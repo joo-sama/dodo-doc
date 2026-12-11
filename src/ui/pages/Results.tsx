@@ -2,9 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { AnimalArt, Seed } from '../Animals.tsx';
-import { PageHead, fmtMs, pct, useSpell, useToast } from '../components.tsx';
+import { PageHead, fmtMs, pct, useSpell } from '../components.tsx';
 import { animalInfo, EGG, nextAnimal } from '../../engine/scoring.ts';
-import { TierSquares, article, tierOfRun } from '../GameBits.tsx';
+import { TierSquares, article } from '../GameBits.tsx';
 import { generalStats } from '../../engine/stats.ts';
 import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
@@ -13,13 +13,12 @@ import { play } from '../sound.ts';
 import { launchDaily, launchPractice, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
-import { APP } from '../../config.ts';
+import { useShare } from '../share.ts';
 import { TIER_LABELS } from '../../engine/types.ts';
 
 export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const api = useApp();
   const { data, qmap, settings, today } = api;
-  const toast = useToast();
   const start = useStart();
   const spell = useSpell();
   const g = data.games.find((x) => x.id === id);
@@ -42,27 +41,11 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const missed = g.runs.filter((r) => r.status !== 'correct').map((r) => r.qid);
 
   const next = nextAnimal(s.normalized);
-  const shareText = () => {
-    const emoji: Record<string, string> = { Student: '⬜', Foundation: '🟩', Registrar: '🟦', Consultant: '🟪', Professor: '🟨' };
-    const squares = g.runs.map((r) => { const t = tierOfRun(r, qmap.get(r.qid)); return t ? emoji[t] : '⬛'; }).join('');
-    const head = g.config.mode === 'daily' ? `${APP.name} – ${g.config.date}` : `${APP.name} – ${g.config.label ?? MODE_LABELS[g.config.mode]}`;
-    const a = animal ? ` – ${animal.name}` : '';
-    return `${head}\n${s.total}/${s.max} seeds${a}\n${squares}`;
-  };
-
   const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
   const canAgain = replayable(g.config.mode);
   const again = () => start((a) => launchDaily(a, g.config.date));
   const keeps = countsForAviary(g);
-  const copy = async () => {
-    const t = shareText();
-    try {
-      await navigator.clipboard.writeText(t);
-      toast('Summary copied (no questions or answers)');
-    } catch {
-      window.prompt('Copy your summary:', t);
-    }
-  };
+  const { share } = useShare();
 
   return (
     <div>
@@ -98,7 +81,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         {g.config.mode === 'daily' && !g.config.official && <div className="small muted mt">Practice replay: your official score is unchanged.</div>}
         <div className="mt"><TierSquares game={g} qmap={qmap} big /></div>
         <div className="grid2 mt">
-          <button className="btn primary" onClick={copy}><Icon name="share" size={18} /> Share</button>
+          <button className="btn primary" onClick={() => share(keeps ? s.animal : null)}><Icon name="share" size={18} /> Share</button>
           <button className="btn" onClick={() => navigate('/aviary')}>Your aviary</button>
         </div>
       </section>

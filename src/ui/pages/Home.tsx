@@ -11,6 +11,7 @@ import { categoriesOf } from '../../engine/selection.ts';
 import { msUntilMidnight } from '../../engine/dates.ts';
 import { APP } from '../../config.ts';
 import { launchDaily, type LaunchResult } from '../launch.ts';
+import { useShare } from '../share.ts';
 import { DayList, pastDays } from './Archive.tsx';
 import { useMinisLeft } from './MiniGames.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
@@ -46,7 +47,6 @@ export function HomePage() {
   const { today, data, officialDaily, activeGame, qmap, ready, settings } = api;
   const start = useStart();
   const online = useOnline();
-  const toast = useToast();
   const acts = useAccountActions();
   const minisLeft = useMinisLeft();
   const done = officialDaily(today);
@@ -78,14 +78,8 @@ export function HomePage() {
   const name = online.status === 'in' ? online.displayName || 'Player' : 'Guest';
   const recentDays = pastDays(today, 4);
   const allPast = pastDays(today).length;
-  const shareAviary = async () => {
-    const url = `${location.origin}${location.pathname}`;
-    const text = `My ${APP.name} aviary: ${birds} bird${birds === 1 ? '' : 's'}, ${stats.currentStreak}-day streak. Daily medical trivia, free:`;
-    try {
-      if (navigator.share) await navigator.share({ title: APP.name, text, url });
-      else { await navigator.clipboard.writeText(`${text} ${url}`); toast('Copied to share'); }
-    } catch { /* cancelled */ }
-  };
+  const { share, latestBird } = useShare();
+  const shareAviary = () => share(latestBird());
   const showHowTo = () => {
     const el = document.getElementById('how-to-play') as HTMLDetailsElement | null;
     if (el) { el.open = true; el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }); }

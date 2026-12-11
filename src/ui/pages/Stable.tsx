@@ -8,10 +8,10 @@ import { useAccountActions } from './Account.tsx';
 import { useOnline } from '../../online/OnlineContext.tsx';
 import { generalStats } from '../../engine/stats.ts';
 import { formatDateKey } from '../../engine/dates.ts';
-import { APP } from '../../config.ts';
 import { AnimalArt } from '../Animals.tsx';
 import { ANIMALS, animalInfo } from '../../engine/scoring.ts';
 import { navigate } from '../router.ts';
+import { useShare } from '../share.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 
 /** My aviary: your stats, every bird you've raised, recent days, and profile & settings. */
@@ -42,14 +42,8 @@ export function StablePage({ focus }: { focus?: string }) {
   useEffect(() => {
     if (focus === 'settings') document.getElementById('lp-sec-4')?.scrollIntoView({ block: 'start' });
   }, [focus]);
-  const invite = async () => {
-    const url = `${location.origin}${location.pathname}`;
-    const text = `Play ${APP.name} with me: a free daily medical trivia game.`;
-    try {
-      if (navigator.share) await navigator.share({ title: APP.name, text, url });
-      else { await navigator.clipboard.writeText(`${text} ${url}`); toast('Link copied'); }
-    } catch { /* cancelled */ }
-  };
+  const { share } = useShare();
+  const invite = () => share(null);
 
   return (
     <div>
