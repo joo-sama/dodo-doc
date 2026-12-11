@@ -440,8 +440,8 @@ function ZenPanel({ game, q }: { game: GameState; q: Question }) {
 }
 
 /**
- * Between questions: a brief result flash, then straight on to the next question.
- * No answers or explanations here; the full review is on the results screen.
+ * Between questions: what this answer earned (tier and carrots), then the player taps Next when ready.
+ * No corrections or explanations here; the full review is on the results screen.
  */
 function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
   const api = useApp();
@@ -469,31 +469,38 @@ function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
     setActiveGame(nextQuestion(g, Date.now()));
   }, [game, api, setActiveGame]);
 
+  const btnRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     window.scrollTo(0, 0);
-    const ms = mine?.darkHorse ? 2200 : lostLife ? 1600 : 1100;
-    const t = window.setTimeout(next, ms);
-    return () => window.clearTimeout(t);
-  }, [next, mine, lostLife]);
+    btnRef.current?.focus({ preventScroll: true });
+  }, [game.index]);
 
   const label = ok ? (mine?.darkHorse ? 'Dark Horse!' : 'Correct') : run.status === 'expired' ? "Time's up" : run.status === 'skipped' ? 'Skipped' : 'No carrots';
 
+  const isLast = isSurvival ? (game.livesLeft ?? 0) <= 0 : game.index >= game.runs.length - 1;
+
   return (
-    <button type="button" className={`flash ${ok ? 'ok' : 'no'} anim-pop`} onClick={next} aria-live="assertive" aria-label={`${label}. Tap to continue`}>
-      <span className="flash-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
-      <span className="flash-label">{label}</span>
-      {ok && mine && (
-        <span className="row" style={{ justifyContent: 'center' }}>
-          <CarrotCount n={run.points} size={22} /> <TierBadge tier={mine.tier} />
-        </span>
-      )}
-      {ok && run.answerText && mine && <span className="small muted">{spell(mine.canonicalAnswer)}</span>}
-      {lostLife && (
-        <span className="small" style={{ color: 'var(--danger)', fontWeight: 600 }}>
-          {(game.livesLeft ?? 0) > 0 ? `Life lost. ${game.livesLeft} left.` : 'Out of lives!'}
-        </span>
-      )}
-      <span className="small muted mt">Tap to continue</span>
-    </button>
+    <div className="anim-fade">
+      <div className={`flash ${ok ? 'ok' : 'no'} anim-pop`} role="status" aria-live="polite">
+        <span className="flash-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
+        <span className="flash-label">{label}</span>
+        {ok && mine && (
+          <span className="row" style={{ justifyContent: 'center' }}>
+            <CarrotCount n={run.points} size={22} /> <TierBadge tier={mine.tier} />
+          </span>
+        )}
+        {ok && mine && <span className="small muted">{spell(mine.canonicalAnswer)}</span>}
+        {lostLife && (
+          <span className="small" style={{ color: 'var(--danger)', fontWeight: 600 }}>
+            {(game.livesLeft ?? 0) > 0 ? `Life lost. ${game.livesLeft} left.` : 'Out of lives!'}
+          </span>
+        )}
+      </div>
+      <div className="sticky-bottom">
+        <button ref={btnRef} className="btn primary block" onClick={next}>
+          {isLast ? 'See results' : `Next question${isSurvival ? '' : ` (${game.index + 2}/${game.runs.length})`}`}
+        </button>
+      </div>
+    </div>
   );
 }

@@ -223,7 +223,7 @@ label.field > span { display: block; font-size: 0.86rem; color: var(--muted); ma
 .attempt.accepted .a-icon, .attempt.chosen .a-icon { background: var(--green-soft); color: var(--green); }
 .clarify { border: 1.5px solid var(--info); background: var(--info-soft); border-radius: 12px; padding: 12px; margin-top: 12px; }
 .game-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
-.flash { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 52vh; padding: 24px; border-radius: 20px; text-align: center; }
+.flash { box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 46vh; padding: 24px; border-radius: 20px; text-align: center; }
 .flash.ok { background: var(--green-soft); }
 .flash.no { background: var(--surface-2); }
 .flash:focus-visible { outline: 3px solid var(--accent, currentColor); outline-offset: 2px; }
