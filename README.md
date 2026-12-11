@@ -21,7 +21,7 @@ join a **friends leaderboard** for the daily challenge.
   and every page has a Back button. Light or dark follows the phone.
 - **Game modes:**
   - Daily Challenge: four announced categories, one official attempt, streaks. Always 30 seconds.
-  - Past days: the last 30 days, free to play, with each day's categories shown (and tomorrow's,
+  - Past days: always the last 10 days, free to play, with each day's categories shown (and tomorrow's,
     locked). Only a day's challenge played on that day adds a bird to the aviary.
 - **Home aviary:** a pixel-art yard with every daily bird you've earned, 8 to a field. When a
   field fills up a new one opens: swipe across to see it. Tap the grass to scatter seeds and feed

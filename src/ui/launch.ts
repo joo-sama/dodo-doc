@@ -40,7 +40,7 @@ function launch(api: AppApi, cfg: GameConfig, ids: string[]): LaunchResult {
 }
 
 /** How many past days can be replayed (the daily itself is always free). */
-export const PAST_DAYS = 30;
+export const PAST_DAYS = 10;
 
 /** The oldest day that can still be played. */
 export function oldestPlayable(today: string): string {

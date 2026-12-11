@@ -13,7 +13,7 @@ describe('aviary rule', () => {
 });
 
 describe('past days window', () => {
-  it('goes back 30 days but never before the first day', () => {
+  it('goes back PAST_DAYS days but never before the first day', () => {
     expect(oldestPlayable(addDays(APP.archiveStart, 10))).toBe(APP.archiveStart);
     const today = addDays(APP.archiveStart, 100);
     expect(oldestPlayable(today)).toBe(addDays(today, -PAST_DAYS));
