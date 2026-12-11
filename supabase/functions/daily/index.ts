@@ -19,7 +19,7 @@ type DailyIndexEntry = { id: string; category: string };
 type DailyClaim = { qid: string; answerIndex?: number | null; text?: string; chosen?: boolean };
 
 // Where the question files are published. The old address is a fallback while the site is renamed.
-const SITES = [Deno.env.get('DODO_SITE_URL'), 'https://playfledge.netlify.app', 'https://playhoot.netlify.app']
+const SITES = [Deno.env.get('DODO_SITE_URL'), 'https://fledged.netlify.app', 'https://playfledge.netlify.app']
   .filter((u): u is string => !!u)
   .map((u) => u.replace(/\/$/, ''));
 async function siteFetch(path: string, init?: RequestInit): Promise<Response> {

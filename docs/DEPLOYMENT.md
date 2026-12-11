@@ -1,6 +1,6 @@
 # Hosting Fledge (free)
 
-Fledge is a website at **https://playfledge.netlify.app**. Netlify builds it from the
+Fledge is a website at **https://fledged.netlify.app**. Netlify builds it from the
 `main` branch of this repository: every push is validated, tested, built and published
 in about two minutes. The optional accounts and friends leaderboard run on a free Supabase
 project (`dodo-doc`). Nothing costs money, and no card is needed.
@@ -24,7 +24,7 @@ project (`dodo-doc`). Nothing costs money, and no card is needed.
    - **Sign In / Providers → Email:** turn **off** "Confirm email". Supabase's built-in
      email service only delivers to the project team, so friends couldn't confirm. Turning it
      off lets anyone sign up with an email and password straight away.
-   - **URL Configuration:** set **Site URL** to `https://playfledge.netlify.app` and add it under
+   - **URL Configuration:** set **Site URL** to `https://fledged.netlify.app` and add it under
      **Redirect URLs**.
    - *Optional, Google login:* create an OAuth client in Google Cloud, paste its ID and secret
      under **Providers → Google**, then set the Netlify environment variable
