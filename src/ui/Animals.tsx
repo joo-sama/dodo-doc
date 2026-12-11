@@ -61,33 +61,40 @@ function Chicken() {
   );
 }
 
-/** Fledge's logo: a young bird lifting off from its nest. */
+/** Fledge's logo: a young bird soaring up from its nest on a branch, in a light sky. */
 function Fledgling() {
   return (
     <g>
-      <g fill="#d9a24a" opacity="0.9">
-        <circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="30" cy="84" r="1" /><circle cx="170" cy="128" r="1.2" /><circle cx="160" cy="34" r="1" /><circle cx="174" cy="82" r="1.3" />
+      {/* Clouds */}
+      <g fill="#ffffff" opacity="0.9">
+        <ellipse cx="54" cy="58" rx="20" ry="8" /><ellipse cx="68" cy="52" rx="14" ry="8" />
+        <ellipse cx="150" cy="138" rx="18" ry="7" /><ellipse cx="162" cy="133" rx="12" ry="6" />
       </g>
-      {/* Nest */}
-      <ellipse cx="100" cy="160" rx="42" ry="12" fill="#8b6a4a" />
-      <path d="M62 156 C80 150 120 150 138 156 M66 164 C86 158 114 158 134 164 M72 152 l12 10 M96 150 l-8 12 M118 151 l10 11" stroke="#6e5238" strokeWidth="3" strokeLinecap="round" fill="none" />
-      {/* Lift-off lines */}
-      <path d="M88 136 C92 130 92 124 88 118 M104 140 C108 132 108 126 104 120" stroke="#f3d27a" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.6" />
-      {/* Far wing */}
-      <path d="M104 86 C108 58 122 40 138 34 C132 56 122 76 108 94 Z" fill="#c9922f" />
-      {/* Tail */}
-      <path d="M80 102 L58 112 L66 98 Z" fill="#d9a24a" />
-      {/* Body */}
-      <ellipse cx="98" cy="96" rx="24" ry="18" fill="#f3d27a" />
-      <ellipse cx="104" cy="102" rx="13" ry="9" fill="#fbe9b0" />
-      {/* Near wing, raised */}
-      <path d="M94 90 C76 62 56 52 40 54 C52 66 64 84 88 102 Z" fill="#e8b33c" />
-      <path d="M86 84 C74 70 62 62 52 60 M80 92 C70 80 60 72 50 68" stroke="#c9922f" strokeWidth="2" strokeLinecap="round" fill="none" />
-      {/* Head */}
-      <circle cx="120" cy="78" r="14" fill="#f3d27a" />
-      <path d="M132 74 L146 70 L134 82 Z" fill="#e8873a" />
-      <circle cx="124" cy="75" r="3" fill="#1f2433" />
-      <circle cx="125" cy="74" r="1" fill="#fff" />
+      {/* Branch and leaves */}
+      <path d="M2 150 C30 146 60 148 96 160" stroke="#8b6a4a" strokeWidth="8" strokeLinecap="round" fill="none" />
+      <path d="M40 148 C46 136 54 132 62 132" stroke="#8b6a4a" strokeWidth="4" strokeLinecap="round" fill="none" />
+      <g fill="#8cc59a">
+        <ellipse cx="66" cy="130" rx="9" ry="5" transform="rotate(-25 66 130)" />
+        <ellipse cx="24" cy="160" rx="9" ry="5" transform="rotate(20 24 160)" />
+        <ellipse cx="90" cy="170" rx="9" ry="5" transform="rotate(35 90 170)" />
+      </g>
+      {/* Nest on the branch */}
+      <path d="M48 150 C50 164 86 166 90 152 Z" fill="#a07a4f" />
+      <path d="M46 150 C58 144 80 144 92 150 M52 156 l10 -6 M66 158 l6 -8 M80 156 l-6 -7" stroke="#7a5a3a" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+      {/* Flight path */}
+      <path d="M74 140 C84 118 100 104 116 96" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeDasharray="2 7" fill="none" />
+      {/* The bird, wings up, rising to the right */}
+      <g transform="rotate(-18 132 82)">
+        <path d="M134 74 C138 50 150 36 164 32 C158 52 150 70 138 82 Z" fill="#e8b33c" />
+        <path d="M114 88 L98 96 L104 84 Z" fill="#e8b33c" />
+        <ellipse cx="128" cy="84" rx="19" ry="13" fill="#f3d27a" />
+        <ellipse cx="132" cy="89" rx="10" ry="6" fill="#fbe9b0" />
+        <path d="M126 80 C112 56 96 48 84 50 C94 60 104 74 122 88 Z" fill="#f0c04a" />
+        <circle cx="146" cy="72" r="11" fill="#f3d27a" />
+        <path d="M155 69 L167 66 L157 76 Z" fill="#e8873a" />
+        <circle cx="149" cy="70" r="2.4" fill="#2a2a2a" />
+        <circle cx="150" cy="69" r="0.8" fill="#fff" />
+      </g>
     </g>
   );
 }
@@ -186,14 +193,20 @@ export function Seed({ size = 16 }: { size?: number }) {
 /** Kept for compatibility with older imports. */
 export const Carrot = Seed;
 
-/** Fledge's logo on a night badge. */
+/** Fledge's logo on a light-sky badge. */
 export function AppLogo({ size = 44 }: { size?: number }) {
   return (
     <svg viewBox="0 0 200 200" width={size} height={size} aria-hidden="true">
-      <circle cx="100" cy="100" r="96" fill="#1f2433" />
-      <circle cx="100" cy="100" r="95" fill="none" stroke="#d9a24a" strokeWidth="2" />
-      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity="0.35" />
-      <Fledgling />
+      <defs>
+        <linearGradient id="fledge-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#bfe1f7" />
+          <stop offset="1" stopColor="#eef8ff" />
+        </linearGradient>
+        <clipPath id="fledge-clip"><circle cx="100" cy="100" r="96" /></clipPath>
+      </defs>
+      <circle cx="100" cy="100" r="96" fill="url(#fledge-sky)" />
+      <g clipPath="url(#fledge-clip)"><Fledgling /></g>
+      <circle cx="100" cy="100" r="95" fill="none" stroke="#a9cde8" strokeWidth="2" />
     </svg>
   );
 }
