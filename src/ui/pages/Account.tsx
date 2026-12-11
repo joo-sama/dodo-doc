@@ -103,6 +103,7 @@ function SignInForm() {
 
 function SignedIn() {
   const online = useOnline();
+  const acts = useAccountActions();
   const confirm = useConfirm();
   const toast = useToast();
   const [name, setName] = useState(online.displayName);
@@ -129,24 +130,8 @@ function SignedIn() {
         <span style={{ flex: 1 }}><strong>Friends leaderboard</strong><span className="small muted" style={{ display: 'block' }}>Groups, invite codes and today's scores</span></span>
       </button>
       <div className="stack mt">
-        <button className="btn block" onClick={async () => {
-          if (await confirm({ title: 'Log out?', body: 'Your progress is saved in your account. This browser goes back to a fresh guest until you log in again.', confirm: 'Log out' })) {
-            await online.signOut();
-            toast('Logged out');
-            navigate('/');
-          }
-        }}>Log out</button>
-        <button className="btn danger block" onClick={async () => {
-          if (await confirm({ title: 'Delete your account?', body: 'Deletes your account, your synced progress, your daily scores and any group only you are in. Progress on this device stays here as guest progress. This cannot be undone.', confirm: 'Delete account', danger: true, typeToConfirm: 'DELETE' })) {
-            try {
-              await online.deleteAccount();
-              toast('Account deleted');
-              navigate('/');
-            } catch (e) {
-              toast((e as Error).message);
-            }
-          }
-        }}>Delete my account</button>
+        <button className="btn block" onClick={acts.logOut}>Log out</button>
+        <button className="btn danger block" onClick={acts.deleteAccount}>Delete my account</button>
       </div>
     </div>
   );
@@ -318,4 +303,31 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
       </div>
     </div>
   );
+}
+
+/** Log out and delete-account flows with their confirm dialogs (used here and in the landing-page footer). */
+export function useAccountActions() {
+  const online = useOnline();
+  const confirm = useConfirm();
+  const toast = useToast();
+  return {
+    logOut: async () => {
+      if (await confirm({ title: 'Log out?', body: 'Your progress is saved in your account. This browser goes back to a fresh guest until you log in again.', confirm: 'Log out' })) {
+        await online.signOut();
+        toast('Logged out');
+        navigate('/');
+      }
+    },
+    deleteAccount: async () => {
+      if (await confirm({ title: 'Delete your account?', body: 'Deletes your account, your synced progress, your daily scores and any group only you are in. Progress on this device stays here as guest progress. This cannot be undone.', confirm: 'Delete account', danger: true, typeToConfirm: 'DELETE' })) {
+        try {
+          await online.deleteAccount();
+          toast('Account deleted');
+          navigate('/');
+        } catch (e) {
+          toast((e as Error).message);
+        }
+      }
+    },
+  };
 }

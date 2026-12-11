@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { useApp } from './AppContext.tsx';
 import { useRoute } from './router.ts';
-import { Icon } from './Icons.tsx';
 import { HomePage, PlayPage } from './pages/Home.tsx';
 import { GamePage } from './pages/Game.tsx';
 import { ResultsPage, ReviewPage } from './pages/Results.tsx';
@@ -14,14 +13,6 @@ import { SettingsPage } from './pages/Settings.tsx';
 import { BankPage, EditQuestionPage, ImportPage } from './pages/Bank.tsx';
 import { MiniGame, MiniHub } from './pages/MiniGames.tsx';
 import { AccountPage, FriendsPage, JoinPage } from './pages/Account.tsx';
-
-const NAV = [
-  { to: '/', label: 'Home', icon: 'home', match: (p: string) => p === '/' },
-  { to: '/play', label: 'Play', icon: 'play', match: (p: string) => p === '/play' || p.startsWith('/specialty') || p.startsWith('/archive') || p.startsWith('/mini') },
-  { to: '/notebook', label: 'Notebook', icon: 'book', match: (p: string) => p.startsWith('/notebook') },
-  { to: '/aviary', label: 'Aviary', icon: 'stable', match: (p: string) => p.startsWith('/aviary') || p.startsWith('/stable') },
-  { to: '/stats', label: 'Stats', icon: 'chart', match: (p: string) => p.startsWith('/stats') },
-];
 
 export function App() {
   const { ready, settings } = useApp();
@@ -67,7 +58,7 @@ export function App() {
   }
 
   return (
-    <div className={`app ${inGame ? '' : 'has-nav'}`}>
+    <div className="app">
       <main className={`main ${inGame ? 'game-main' : ''}`} id="main">
         {!inGame && location.hostname.endsWith('github.io') && (
           <div className="card small" style={{ marginBottom: 12, borderColor: 'var(--carrot)' }}>
@@ -78,16 +69,6 @@ export function App() {
         )}
         {page}
       </main>
-      {!inGame && (
-        <nav className="bottom-nav" aria-label="Main">
-          {NAV.map((n) => (
-            <a key={n.to} href={`#${n.to}`} className={n.match(route.path) ? 'on' : ''} aria-current={n.match(route.path) ? 'page' : undefined}>
-              <Icon name={n.icon} size={22} />
-              {n.label}
-            </a>
-          ))}
-        </nav>
-      )}
     </div>
   );
 }
