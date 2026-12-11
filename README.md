@@ -1,9 +1,9 @@
-# Dodo Doc
+# Hoot
 
 A personal daily medical trivia game. Each day announces four categories and asks seven broad
 questions ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
 common answers earn a few seeds and rare ones earn lots. Your score raises a bird for your
-Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+), Dodo (340+) or Cassowary (500+). Below 30
+Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+), Owl (340+) or Cassowary (500+). Below 30
 seeds there is no bird. Answers are graded Medical Student (10), Junior Registrar (25),
 Senior Registrar (50), Consultant (75) or Professor (100).
 

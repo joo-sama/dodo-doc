@@ -1,6 +1,6 @@
-# Hosting Dodo Doc (free)
+# Hosting Hoot (free)
 
-Dodo Doc is a website at **https://dodo-doc.netlify.app**. Netlify builds it from the
+Hoot is a website at **https://dodo-doc.netlify.app**. Netlify builds it from the
 `main` branch of this repository: every push is validated, tested, built and published
 in about two minutes. The optional accounts and friends leaderboard run on a free Supabase
 project (`dodo-doc`). Nothing costs money, and no card is needed.

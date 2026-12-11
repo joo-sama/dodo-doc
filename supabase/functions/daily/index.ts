@@ -1,5 +1,5 @@
 /**
- * Dodo Doc `daily` edge function.
+ * Hoot `daily` edge function.
  *
  *   POST { action: 'set', date }            -> { date, qids }   the official questions for a day (anyone)
  *   POST { action: 'submit', date, runs }   -> verified score    (logged-in players, once per day)

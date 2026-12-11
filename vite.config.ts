@@ -5,7 +5,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 /**
- * Website mode: Dodo Doc is a normal website, not an installable offline app.
+ * Website mode: Hoot is a normal website, not an installable offline app.
  * This emits a tiny sw.js that removes the offline worker older versions
  * installed, so those visitors get fresh pages from now on.
  */
@@ -14,7 +14,7 @@ function retireServiceWorker(): Plugin {
     name: 'dodo-retire-sw',
     apply: 'build',
     generateBundle() {
-      const source = `/* Dodo Doc: retires the old offline worker. */
+      const source = `/* Hoot: retires the old offline worker. */
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {

@@ -134,27 +134,27 @@ function peacock(): SpriteDef {
 const PEACOCK = peacock();
 PEACOCK.pal.l = '#9a8a7a';
 
-const DODO: SpriteDef = {
-  pal: { g: '#8a8f9e', d: '#6b7080', w: '#f1ead8', y: '#d9a24a', Y: '#b07f2c', k: '#1f2433' },
+/** The owl (id 'dodo' so saved birds carry over). */
+const OWL: SpriteDef = {
+  pal: { b: '#8b6a4a', d: '#6e5238', f: '#f1e3c4', e: '#f3d27a', k: '#1f2433', y: '#d9a24a', c: '#d9c4a0' },
   body: [
-    '..........gggg....',
-    '.........gggggg...',
-    '.........ggkgggyy.',
-    '.........gggggyyyy',
-    '..........gggg.YyY',
-    '..........ggg.....',
-    '....gggggggg......',
-    'w.gggggggggggg....',
-    'wwggggdddgggggg...',
-    'wwgggddddggggggg..',
-    '.wggggdddgggggggg.',
-    '..gggggggggggggg..',
-    '...ggdgggggdggg...',
-    '.....gggggggg.....',
+    '..b........b..',
+    '..bb......bb..',
+    '..bbbbbbbbbb..',
+    '.bffffbbffffb.',
+    '.bfekfbbfkefb.',
+    '.bffffyyffffb.',
+    '..bbbbyybbbb..',
+    '.dbbccccccbbd.',
+    '.dbcdccccdcbd.',
+    '.dbccccccccbd.',
+    '.dbccdccdccbd.',
+    '..bbccccccbb..',
+    '...bbbbbbbb...',
   ],
   legs: [
-    ['......y...y.......', '.....yy..yy.......'],
-    ['......y....y......', '.....yy....yy.....'],
+    ['.....y..y.....', '....yy..yy....'],
+    ['.....y...y....', '....yy...yy...'],
   ],
 };
 
@@ -184,7 +184,7 @@ const CASSOWARY: SpriteDef = {
   ],
 };
 
-export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO, cassowary: CASSOWARY };
+export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: OWL, cassowary: CASSOWARY };
 
 export const HEART = ['.rr.rr.', 'rrrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...'];
 

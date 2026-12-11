@@ -24,7 +24,8 @@ export const ANIMALS: AnimalInfo[] = [
   { id: 'kiwi', name: 'Kiwi', min: 80, max: 159, message: 'Small, shy and sharper than it looks.' },
   { id: 'ostrich', name: 'Ostrich', min: 160, max: 249, message: 'Big strides. Your knowledge covers serious ground.' },
   { id: 'peacock', name: 'Peacock', min: 250, max: 339, message: 'The showiest bird in the aviary. Go on, flaunt it.' },
-  { id: 'dodo', name: 'Dodo', min: 340, max: 499, message: 'Legendary. Everyone has heard of one; hardly anyone has seen one.' },
+  // The owl keeps the id 'dodo' so birds earned before the rename still count.
+  { id: 'dodo', name: 'Owl', min: 340, max: 499, message: 'Wise, sharp-eyed and calm under pressure. A seriously strong day.' },
   { id: 'cassowary', name: 'Cassowary', min: 500, max: 700, message: 'The rarest score bird of all: bold, brilliant and slightly terrifying. An exceptional day.' },
 ];
 

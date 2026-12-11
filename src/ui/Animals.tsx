@@ -1,7 +1,7 @@
 /**
  * Original bird illustrations, drawn with simple SVG shapes so they stay tiny
- * and crisp. The ladder runs Chicken → Penguin → Ostrich → Swan →
- * Peacock, Dodo and Cassowary. Each sits in a round badge.
+ * and crisp. The ladder runs Chicken, Kiwi, Ostrich, Peacock, Owl and
+ * Cassowary. Each sits in a round badge.
  */
 import React from 'react';
 import type { AnimalId, RewardId } from '../engine/scoring.ts';
@@ -19,7 +19,7 @@ const BADGE: Record<AnimalId, { bg: string; ring: string }> = {
 };
 
 const NAMES: Record<AnimalId, string> = {
-  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Dodo', cassowary: 'Cassowary',
+  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Owl', cassowary: 'Cassowary',
 };
 
 function Legs({ xs, top, bottom, color, toe = 6 }: { xs: number[]; top: number; bottom: number; color: string; toe?: number }) {
@@ -130,21 +130,43 @@ function Peacock() {
   );
 }
 
-function Dodo() {
+/** The owl. Its id stays 'dodo' so birds already earned carry over. */
+function Owl() {
   return (
     <g>
       <g fill="#d9a24a" opacity="0.9">
-        <circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="30" cy="74" r="1" /><circle cx="170" cy="138" r="1.2" /><circle cx="154" cy="26" r="1" /><circle cx="176" cy="94" r="1.3" />
+        <circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="30" cy="84" r="1" /><circle cx="170" cy="128" r="1.2" /><circle cx="154" cy="30" r="1" /><circle cx="172" cy="82" r="1.3" />
       </g>
-      <g stroke="#d9a24a" strokeWidth="5" strokeLinecap="round" fill="none"><path d="M88 150 L86 170 M110 150 L112 170" /></g>
-      <path d="M50 104 C38 96 40 82 52 84 C48 76 58 72 64 80 Z" fill="#f1ead8" />
-      <path d="M52 116 C50 88 76 72 104 74 C132 76 146 98 144 122 C142 146 120 158 96 156 C70 154 54 140 52 116 Z" fill="#8a8f9e" />
-      <path d="M70 108 C80 96 104 96 114 106 C104 118 84 122 70 116 Z" fill="#6b7080" />
-      <path d="M118 86 C118 68 130 54 144 54 C156 54 162 66 158 76 C154 84 144 86 136 92 Z" fill="#8a8f9e" />
-      <path d="M150 62 C166 60 180 68 178 80 C176 90 166 88 162 82 C158 76 152 76 148 74 Z" fill="#d9a24a" />
-      <path d="M170 82 C172 86 176 86 178 80" stroke="#7a5a1e" strokeWidth="1.6" fill="none" />
-      <circle cx="146" cy="66" r="3.4" fill="#f3d27a" />
-      <circle cx="146.6" cy="66" r="1.6" fill="#1f2433" />
+      {/* Branch */}
+      <path d="M40 162 C70 158 130 158 166 164" stroke="#7a5a3a" strokeWidth="6" strokeLinecap="round" fill="none" />
+      {/* Ear tufts */}
+      <path d="M64 74 L66 40 L88 62 Z" fill="#8b6a4a" />
+      <path d="M136 74 L134 40 L112 62 Z" fill="#8b6a4a" />
+      {/* Body */}
+      <ellipse cx="100" cy="108" rx="46" ry="52" fill="#8b6a4a" />
+      {/* Wings */}
+      <path d="M56 100 C46 120 52 146 70 156 C66 136 64 118 66 102 Z" fill="#6e5238" />
+      <path d="M144 100 C154 120 148 146 130 156 C134 136 136 118 134 102 Z" fill="#6e5238" />
+      {/* Belly with chevrons */}
+      <ellipse cx="100" cy="128" rx="28" ry="30" fill="#d9c4a0" />
+      <g stroke="#a88b63" strokeWidth="2.4" strokeLinecap="round" fill="none">
+        <path d="M86 114 l4 4 l4 -4 M106 114 l4 4 l4 -4 M96 128 l4 4 l4 -4 M84 140 l4 4 l4 -4 M108 140 l4 4 l4 -4" />
+      </g>
+      {/* Facial discs and eyes */}
+      <circle cx="82" cy="84" r="19" fill="#f1e3c4" />
+      <circle cx="118" cy="84" r="19" fill="#f1e3c4" />
+      <circle cx="82" cy="84" r="11" fill="#f3d27a" />
+      <circle cx="118" cy="84" r="11" fill="#f3d27a" />
+      <circle cx="83" cy="85" r="5.5" fill="#1f2433" />
+      <circle cx="117" cy="85" r="5.5" fill="#1f2433" />
+      <circle cx="85" cy="82.5" r="1.8" fill="#fff" />
+      <circle cx="119" cy="82.5" r="1.8" fill="#fff" />
+      {/* Beak */}
+      <path d="M95 96 L105 96 L100 108 Z" fill="#d9a24a" />
+      {/* Feet */}
+      <g stroke="#d9a24a" strokeWidth="3.4" strokeLinecap="round">
+        <path d="M86 156 l-4 6 M90 156 l0 7 M94 156 l4 6 M106 156 l-4 6 M110 156 l0 7 M114 156 l4 6" />
+      </g>
     </g>
   );
 }
@@ -185,7 +207,7 @@ export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; siz
       {key === 'kiwi' && <Kiwi />}
       {key === 'ostrich' && <Ostrich />}
       {key === 'peacock' && <Peacock />}
-      {key === 'dodo' && <Dodo />}
+      {key === 'dodo' && <Owl />}
       {key === 'cassowary' && <Cassowary />}
     </svg>
   );
