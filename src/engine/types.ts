@@ -7,6 +7,14 @@
 
 export const TIERS = ['Student', 'Foundation', 'Registrar', 'Consultant', 'Professor'] as const;
 export type Tier = (typeof TIERS)[number];
+/** What players see for each tier. The ids above stay as they are in the question data. */
+export const TIER_LABELS: Record<Tier, string> = {
+  Student: 'Medical Student',
+  Foundation: 'Junior Registrar',
+  Registrar: 'Senior Registrar',
+  Consultant: 'Consultant',
+  Professor: 'Professor',
+};
 
 export const TIER_POINTS: Record<Tier, number> = {
   Student: 10,
@@ -66,7 +74,7 @@ export type Specialty = (typeof SPECIALTIES)[number];
  * answer lists; each Daily Challenge announces the categories it draws from.
  */
 export const CATEGORIES = [
-  'Hospital Life',
+  'On the Wards',
   'Terminology',
   'Anatomy',
   'Heart & Circulation',
@@ -85,7 +93,7 @@ export const CATEGORIES = [
   'Kidneys & Hormones',
   'Skin, Eyes & ENT',
   'Emergencies',
-  'Wildcard',
+  'Mixed Bag',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 

@@ -51,7 +51,7 @@ export function SettingsBody() {
         <label className="field"><span>Appearance</span>
           <Seg label="Appearance" value={s.theme} onChange={(v) => set({ theme: v })} options={[{ value: 'system', label: 'Automatic' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
         </label>
-        <p className="small muted" style={{ margin: 0 }}>Automatic follows your phone. Dark is easier on the eyes on night shifts.</p>
+        <p className="small muted" style={{ margin: 0 }}>Automatic follows your phone.</p>
       </div>
 
       <div className="card stack mt">

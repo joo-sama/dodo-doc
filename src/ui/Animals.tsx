@@ -1,7 +1,7 @@
 /**
  * Original bird illustrations, drawn with simple SVG shapes so they stay tiny
  * and crisp. The ladder runs Chicken → Penguin → Ostrich → Swan →
- * Peacock, plus the secret Rare answer (a dodo). Each sits in a round badge.
+ * Peacock, Dodo and Cassowary. Each sits in a round badge.
  */
 import React from 'react';
 import type { AnimalId, RewardId } from '../engine/scoring.ts';
@@ -16,11 +16,10 @@ const BADGE: Record<AnimalId, { bg: string; ring: string }> = {
   peacock: { bg: '#dff0ea', ring: '#7fb9a5' },
   dodo: { bg: '#1f2433', ring: '#d9a24a' },
   cassowary: { bg: '#fff1c9', ring: '#d9a24a' },
-  moa: { bg: '#2b2140', ring: '#e8b968' },
 };
 
 const NAMES: Record<AnimalId, string> = {
-  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Dodo', cassowary: 'Cassowary', moa: 'Moa',
+  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Dodo', cassowary: 'Cassowary',
 };
 
 function Legs({ xs, top, bottom, color, toe = 6 }: { xs: number[]; top: number; bottom: number; color: string; toe?: number }) {
@@ -174,24 +173,6 @@ function Cassowary() {
   );
 }
 
-function Moa() {
-  return (
-    <g>
-      <g fill="#e8b968" opacity="0.9"><circle cx="40" cy="44" r="1.6" /><circle cx="64" cy="26" r="1.1" /><circle cx="30" cy="96" r="1" /><circle cx="170" cy="132" r="1.2" /><circle cx="160" cy="30" r="1.3" /></g>
-      <g stroke="#c9a46a" strokeWidth="7" strokeLinecap="round" fill="none"><path d="M86 146 L82 172 M108 146 L112 172" /></g>
-      <path d="M72 172 l14 0 M100 172 l16 0" stroke="#c9a46a" strokeWidth="4" strokeLinecap="round" />
-      {/* Big round feathered body, no wings */}
-      <path d="M40 118 C38 90 62 76 92 76 C122 76 142 94 140 118 C138 140 118 152 92 152 C62 152 42 140 40 118 Z" fill="#7a5a3a" />
-      <path d="M52 110 C62 100 76 98 88 104 M58 126 C70 118 86 118 98 124 M76 140 C88 134 102 134 112 140" stroke="#5e4329" strokeWidth="2.5" fill="none" strokeLinecap="round" />
-      {/* Long neck and small head */}
-      <path d="M122 92 C130 76 132 58 128 44" stroke="#7a5a3a" strokeWidth="13" strokeLinecap="round" fill="none" />
-      <circle cx="132" cy="38" r="10" fill="#8a6a46" />
-      <path d="M140 36 L156 42 L140 46 Z" fill="#d9c8a0" />
-      <Eye x={135} y={35} r={2.3} color="#f3d27a" />
-    </g>
-  );
-}
-
 export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; size?: number; title?: string; className?: string }) {
   const key = ((BADGE as any)[id] ? id : 'chicken') as AnimalId;
   const B = BADGE[key];
@@ -199,14 +180,13 @@ export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; siz
     <svg viewBox="0 0 200 200" width={size} height={size} role="img" aria-label={title ?? NAMES[key]} className={className}>
       <circle cx="100" cy="100" r="96" fill={B.bg} />
       <circle cx="100" cy="100" r="95" fill="none" stroke={B.ring} strokeWidth="2" />
-      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'dodo' || key === 'moa' ? 0.35 : 0.08} />
+      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'dodo' ? 0.35 : 0.08} />
       {key === 'chicken' && <Chicken />}
       {key === 'kiwi' && <Kiwi />}
       {key === 'ostrich' && <Ostrich />}
       {key === 'peacock' && <Peacock />}
       {key === 'dodo' && <Dodo />}
       {key === 'cassowary' && <Cassowary />}
-      {key === 'moa' && <Moa />}
     </svg>
   );
 }

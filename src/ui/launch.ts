@@ -54,7 +54,7 @@ export function launchDaily(api: AppApi, date = api.today): LaunchResult {
   const ids = api.ensureDailySet(date);
   const official = date === api.today && !api.officialDaily(date);
   const mode = date === api.today ? 'daily' : 'archive';
-  return launch(api, base(api, { mode, official, date, label: official ? 'Daily Challenge' : date === api.today ? 'Daily Challenge (practice replay)' : `Archive · ${date}` }), ids);
+  return launch(api, base(api, { mode, official, date, label: official ? 'Daily Challenge' : date === api.today ? 'Daily Challenge (practice replay)' : `Archive – ${date}` }), ids);
 }
 
 export function nextSurvivalId(api: AppApi, g: GameState): string | null {

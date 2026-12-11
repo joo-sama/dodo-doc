@@ -184,33 +184,7 @@ const CASSOWARY: SpriteDef = {
   ],
 };
 
-const MOA: SpriteDef = {
-  pal: { h: '#8a6a46', b: '#7a5a3a', d: '#5e4329', s: '#d9c8a0', k: '#f3d27a', l: '#c9a46a' },
-  body: [
-    '...........hhh..',
-    '..........hhkhss',
-    '..........hhhh..',
-    '...........bb...',
-    '...........bb...',
-    '...........bb...',
-    '..........bbb...',
-    '..........bb....',
-    '....bbbbbbbb....',
-    '..bbbdbbbbbbbb..',
-    '.bbbbbbbbdbbbbb.',
-    'bbbdbbbbbbbbbbb.',
-    'bbbbbbbdbbbbbbb.',
-    '.bbbbbbbbbbdbb..',
-    '..bbdbbbbbbbb...',
-    '....bbbbbbb.....',
-  ],
-  legs: [
-    ['.....ll..ll.....', '.....ll..ll.....', '.....ll..ll.....', '....lll.lll.....'],
-    ['.....ll...ll....', '.....ll...ll....', '....ll....ll....', '...lll...lll....'],
-  ],
-};
-
-export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO, cassowary: CASSOWARY, moa: MOA };
+export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO, cassowary: CASSOWARY };
 
 export const HEART = ['.rr.rr.', 'rrrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...'];
 

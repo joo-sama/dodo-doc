@@ -32,7 +32,7 @@ function Cats({ ids }: { ids?: string[] }) {
   const { qmap } = useApp();
   const cats = ids?.length ? categoriesOf(ids, qmap) : [];
   if (!cats.length) return null;
-  return <div className="day-cats">{cats.join(' · ')}</div>;
+  return <div className="day-cats">{cats.join(' – ')}</div>;
 }
 
 /** A list of days with a categories preview: tomorrow (locked), then past days to play or review. */
@@ -48,7 +48,7 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
           <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>
             <div className="day-bird"><div className="lp-empty-bed" aria-hidden>🔒</div></div>
             <div style={{ minWidth: 0 }}>
-              <div style={{ fontWeight: 600 }}>Tomorrow · {formatDateKey(tomorrow, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
+              <div style={{ fontWeight: 600 }}>Tomorrow – {formatDateKey(tomorrow, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
               {data.dailySets[tomorrow]?.length ? <Cats ids={data.dailySets[tomorrow]} /> : <div className="day-cats">Categories appear soon</div>}
             </div>
           </div>
@@ -69,13 +69,13 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
                 <div style={{ fontWeight: 600 }}>{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
                 <Cats ids={data.dailySets[d]} />
                 <div className="small muted">
-                  {g ? `${g.summary.total} seeds on the day${g.summary.darkHorse ? ' · ✦' : ''}` : replay ? `${replay.summary.total} seeds (played later)` : 'Not played'}
+                  {g ? `${g.summary.total} seeds on the day` : replay ? `${replay.summary.total} seeds (played later)` : 'Not played'}
                 </div>
               </div>
             </div>
             <div className="row" style={{ gap: 6, flex: 'none' }}>
               {shown
-                ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>Results</button>
+                ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>See answers</button>
                 : <button className="btn sm primary" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
             </div>
           </li>

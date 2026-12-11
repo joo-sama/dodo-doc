@@ -1,11 +1,11 @@
 # Dodo Doc
 
 A personal daily medical trivia game. Each day announces four categories and asks seven broad
-prompts ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
+questions ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
 common answers earn a few seeds and rare ones earn lots. Your score raises a bird for your
 Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+), Dodo (340+) or Cassowary (500+). Below 30
-seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds; a rare answer in the daily, on the day,
-also brings a Moa to your aviary.
+seeds there is no bird. Answers are graded Medical Student (10), Junior Registrar (25),
+Senior Registrar (50), Consultant (75) or Professor (100).
 
 It's a free website with no ads. Play as a **guest** and everything is saved in your own browser,
 or **log in** (optional, free) to keep your streak, birds and progress safe across devices and
@@ -27,7 +27,7 @@ join a **friends leaderboard** for the daily challenge.
   field fills up a new one opens: swipe across to see it. Tap the grass to scatter seeds and feed
   them; the pond ripples.
 - **Daily themes:** each day draws four categories (shown in advance) from 360 broad
-  "Name a…" prompts with 100–500 accepted answers each, from obvious to rare.
+  "Name a…" questions with 100–500 accepted answers each, from obvious to rare.
 - **Mini-games:** Missing Word, Ballpark, Clinical Triads, Connections and Clinical Detective.
   Three rounds each, the same puzzles for everyone, once a day per game (up to 15 seeds each).
 - **Answer recognition:** handles abbreviations, synonyms, British and American spelling,

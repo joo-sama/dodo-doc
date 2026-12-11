@@ -23,7 +23,7 @@ export const SLOTS: [number, number][] = [
 export const FIELD_CAPACITY = 8;
 
 export interface FieldBird { key: string; id: AnimalId }
-const SPEED: Record<AnimalId, number> = { chicken: 26, kiwi: 22, ostrich: 36, peacock: 24, dodo: 18, cassowary: 32, moa: 20 };
+const SPEED: Record<AnimalId, number> = { chicken: 26, kiwi: 22, ostrich: 36, peacock: 24, dodo: 18, cassowary: 32 };
 
 interface Bird {
   key: string;

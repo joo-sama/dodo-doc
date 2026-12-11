@@ -3,7 +3,7 @@ import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { AnimalArt, Seed } from '../Animals.tsx';
 import { PageHead, fmtMs, pct, useSpell, useToast } from '../components.tsx';
-import { animalInfo, EGG, RARE_BIRD, nextAnimal } from '../../engine/scoring.ts';
+import { animalInfo, EGG, nextAnimal } from '../../engine/scoring.ts';
 import { TierSquares, article, tierOfRun } from '../GameBits.tsx';
 import { normalize } from '../../engine/normalize.ts';
 import { generalStats } from '../../engine/stats.ts';
@@ -15,7 +15,7 @@ import { launchDaily, launchPractice, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
 import { APP } from '../../config.ts';
-import { TIERS, TIER_POINTS, type Difficulty } from '../../engine/types.ts';
+import { TIERS, TIER_LABELS, TIER_POINTS, type Difficulty } from '../../engine/types.ts';
 
 export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const api = useApp();
@@ -26,7 +26,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const g = data.games.find((x) => x.id === id);
   const played = useRef(false);
   useEffect(() => {
-    if (fresh && g && !played.current && (g.summary.animal || g.summary.darkHorse)) {
+    if (fresh && g && !played.current && g.summary.animal) {
       played.current = true;
       play('reward', settings);
     }
@@ -46,10 +46,9 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const shareText = () => {
     const emoji: Record<string, string> = { Student: '⬜', Foundation: '🟩', Registrar: '🟦', Consultant: '🟪', Professor: '🟨' };
     const squares = g.runs.map((r) => { const t = tierOfRun(r, qmap.get(r.qid)); return t ? emoji[t] : '⬛'; }).join('');
-    const head = g.config.mode === 'daily' ? `${APP.name} · ${g.config.date}` : `${APP.name} · ${g.config.label ?? MODE_LABELS[g.config.mode]}`;
-    const a = animal ? ` · ${animal.name}` : '';
-    const dh = s.darkHorse ? ' · Rare answer ✦' : '';
-    return `${head}\n${s.total}/${s.max} seeds${a}${dh}\n${squares}`;
+    const head = g.config.mode === 'daily' ? `${APP.name} – ${g.config.date}` : `${APP.name} – ${g.config.label ?? MODE_LABELS[g.config.mode]}`;
+    const a = animal ? ` – ${animal.name}` : '';
+    return `${head}\n${s.total}/${s.max} seeds${a}\n${squares}`;
   };
 
   const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
@@ -84,7 +83,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
           <><span className="no-bird"><AnimalArt id="chicken" size={120} title="" /></span><h2>No bird this time</h2><p className="muted small">{EGG.message}</p></>
         )}
         {g.config.mode === 'zen' ? (
-          <div className="mt"><span className="big-score">{s.correct}</span><span className="muted"> / {g.runs.length} correct · no seeds in Zen</span></div>
+          <div className="mt"><span className="big-score">{s.correct}</span><span className="muted"> / {g.runs.length} correct – no seeds in Zen</span></div>
         ) : (
           <div className="mt">
             <span className="big-score">{s.total}</span>
@@ -105,15 +104,6 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         </div>
       </section>
 
-      {s.darkHorse && (
-        <section className={`card mt row ${fresh ? 'anim-pop' : ''}`} style={{ background: '#1f2433', color: '#f3ead7', borderColor: '#d9a24a' }}>
-          {g.config.mode === 'daily' && g.config.official ? <AnimalArt id="moa" size={56} title="Moa" /> : <span className="rare-star anim-glow" aria-hidden>✦</span>}
-          <div>
-            <div style={{ fontFamily: 'var(--serif)', fontWeight: 700, fontSize: '1.2rem', color: '#e8b968' }}>Rare answer found</div>
-            <div className="small" style={{ color: '#e6dccb' }}>{g.config.mode === 'daily' && g.config.official ? 'A moa has moved into your aviary. They’ve been extinct for 600 years, so look after it.' : `${RARE_BIRD.message} Only a rare answer in the daily, on the day, brings a moa.`}</div>
-          </div>
-        </section>
-      )}
 
       <div className="section-title">Your answers</div>
       <section className="card answers-list">
@@ -125,9 +115,9 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
               <span className="ar-num">{i + 1}</span>
               <span className="ar-main">
                 <span className="ar-q">{q ? spell(q.question) : 'Question no longer available'}</span>
-                <span className="ar-a">{a ? spell(a.canonicalAnswer) : <span className="muted">{r.status === 'expired' ? 'Time up' : r.status === 'revealed' ? 'Revealed' : 'Skipped'}</span>}{r.darkHorse && r.status === 'correct' && <span className="rare-tag">✦ Rare</span>}</span>
+                <span className="ar-a">{a ? spell(a.canonicalAnswer) : <span className="muted">{r.status === 'expired' ? 'Time up' : r.status === 'revealed' ? 'Revealed' : 'Skipped'}</span>}</span>
               </span>
-              {a ? <span className={`tier-chip tf-${a.tier}`}>{a.tier}{g.config.mode === 'zen' ? '' : ` · ${r.points}`}</span> : <span className="tier-chip miss">0</span>}
+              {a ? <span className={`tier-chip tf-${a.tier}`}>{TIER_LABELS[a.tier]}{g.config.mode === 'zen' ? '' : ` – ${r.points}`}</span> : <span className="tier-chip miss">0</span>}
             </button>
           );
         })}
@@ -180,11 +170,11 @@ function AnswerSheets({ g }: { g: GameRecord }) {
                 if (!list.length) return null;
                 return (
                   <div key={t} className="sheet-tier">
-                    <span className={`tier-chip tf-${t}`}>{t} · {TIER_POINTS[t]}</span>
+                    <span className={`tier-chip tf-${t}`}>{TIER_LABELS[t]} – {TIER_POINTS[t]}</span>
                     <div className="sheet-answers">
                       {list.map(({ a, idx }) => (
                         <span key={idx} className={`sheet-a ${r.answerIndex === idx && r.status === 'correct' ? 'mine' : ''}`}>
-                          {spell(a.canonicalAnswer)}{a.darkHorse ? ' ✦' : ''}
+                          {spell(a.canonicalAnswer)}
                         </span>
                       ))}
                     </div>

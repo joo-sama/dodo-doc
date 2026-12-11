@@ -250,12 +250,12 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
                       <span className="rank">{r.score != null ? i + 1 : '–'}</span>
                       <span className="who">
                         <strong>{r.display_name}{r.is_me ? ' (you)' : ''}</strong>
-                        <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} · ` : ''}{r.week_total} this week</span>
+                        <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} – ` : ''}{r.week_total} this week</span>
                       </span>
                       {r.score != null ? (
                         <span className="row" style={{ gap: 6 }}>
                           {r.bird && <AnimalArt id={r.bird as RewardId} size={28} />}
-                          <span className="score">{r.score}{r.rare ? ' ✦' : ''}</span>
+                          <span className="score">{r.score}</span>
                         </span>
                       ) : <span className="small muted">not played</span>}
                     </li>

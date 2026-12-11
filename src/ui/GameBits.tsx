@@ -83,7 +83,7 @@ export function TierSquares({ game, qmap, current, onPick, big = false }: { game
         const open = r.status === 'pending' || r.status === 'active' || r.status === 'paused';
         const cls = tier ? `tf-${tier}` : open ? 'open' : 'miss';
         const label = `Question ${i + 1}: ${tier ?? (open ? 'not answered yet' : 'no seeds')}`;
-        const inner = <>{big ? null : i + 1}{r.darkHorse && r.status === 'correct' ? <span className="sq-star" aria-hidden>✦</span> : null}</>;
+        const inner = <>{big ? null : i + 1}</>;
         return onPick ? (
           <button key={i} role="listitem" className={`sq ${cls} ${current === i ? 'cur' : ''}`} aria-label={label} onClick={() => onPick(i)}>{inner}</button>
         ) : (
@@ -119,9 +119,9 @@ export function HatchedCard({ bird }: { bird: AnimalInfo }) {
 }
 
 const TIER_LINE: Record<Tier, string> = {
-  Student: 'A student answer',
-  Foundation: 'A foundation doctor answer',
-  Registrar: 'A registrar answer',
+  Student: 'A medical student answer',
+  Foundation: 'A junior registrar answer',
+  Registrar: 'A senior registrar answer',
   Consultant: 'A consultant answer',
   Professor: 'A professor answer',
 };

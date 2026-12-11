@@ -5,8 +5,8 @@ export const STANDARD_QUESTIONS = 7;
 export const MAX_POINTS_PER_QUESTION = 100;
 export const STANDARD_MAX = STANDARD_QUESTIONS * MAX_POINTS_PER_QUESTION; // 700
 
-/** Score birds (chicken to cassowary) plus the moa, which comes from a rare answer. */
-export type AnimalId = 'chicken' | 'kiwi' | 'ostrich' | 'peacock' | 'dodo' | 'cassowary' | 'moa';
+/** Score birds, chicken to cassowary. */
+export type AnimalId = 'chicken' | 'kiwi' | 'ostrich' | 'peacock' | 'dodo' | 'cassowary';
 /** 'rarebird' only names the rare-answer info record; it is not a collectible. */
 export type RewardId = AnimalId | 'rarebird';
 
@@ -28,23 +28,13 @@ export const ANIMALS: AnimalInfo[] = [
   { id: 'cassowary', name: 'Cassowary', min: 500, max: 700, message: 'The rarest score bird of all: bold, brilliant and slightly terrifying. An exceptional day.' },
 ];
 
-/** Info for a rare answer (a 100-seed bonus marked ✦; not a separate reward). */
+/** Legacy info record for answers marked darkHorse in the data (no longer shown to players). */
 export const DARK_HORSE: AnimalInfo = {
   id: 'rarebird',
   name: 'Rare answer',
   min: 0,
   max: 0,
   message: 'You found an answer almost nobody thinks of.',
-};
-export const RARE_BIRD = DARK_HORSE;
-
-/** The moa joins your aviary on any day you give a rare ✦ answer in the daily challenge. */
-export const MOA: AnimalInfo = {
-  id: 'moa',
-  name: 'Moa',
-  min: 0,
-  max: 0,
-  message: 'Extinct for 600 years, yet here one is. You gave an answer almost nobody thinks of.',
 };
 
 /** Shown when the score stays under the first bird (30 seeds). */
@@ -75,6 +65,5 @@ export function nextAnimal(normalized: number): AnimalInfo | null {
 
 export function animalInfo(id: RewardId | string): AnimalInfo {
   if (id === 'rarebird' || id === 'darkhorse') return DARK_HORSE;
-  if (id === 'moa') return MOA;
   return ANIMALS.find((a) => a.id === id) ?? ANIMALS[0];
 }

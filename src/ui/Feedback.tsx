@@ -1,7 +1,7 @@
 /** Post-question feedback: result, explanations, all answers by tier, flagging. */
 import React, { useState } from 'react';
 import type { Question, Tier } from '../engine/types.ts';
-import { TIERS, TIER_POINTS } from '../engine/types.ts';
+import { TIERS, TIER_LABELS, TIER_POINTS } from '../engine/types.ts';
 import type { QuestionRun } from '../engine/game.ts';
 import { useApp } from './AppContext.tsx';
 import { sendFlag } from '../online/flags.ts';
@@ -46,25 +46,14 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
         </div>
       </div>
 
-      {mine?.darkHorse && (
-        <div className="card anim-pop" style={{ background: '#1f2433', color: '#f3ead7', borderColor: '#d9a24a' }}>
-          <div className="row">
-            <span className="rare-star anim-glow" aria-hidden>✦</span>
-            <div>
-              <div style={{ fontFamily: 'var(--serif)', fontWeight: 700, fontSize: '1.15rem', color: '#e8b968' }}>Rare answer! +100 seeds</div>
-              <div className="small" style={{ color: '#e6dccb' }}>{spell(mine.darkHorseNote ?? mine.explanation ?? "")}</div>
-            </div>
-          </div>
-        </div>
-      )}
 
       <div className="card flat">
-        <div className="q-specialty">{q.subspecialty} · {q.specialty}</div>
+        <div className="q-specialty">{q.subspecialty} – {q.specialty}</div>
         <p className="q-text" style={{ fontSize: '1.08rem', marginTop: 6 }}>{spell(q.question)}</p>
         {mine?.explanation && <p className="small" style={{ margin: "8px 0 0" }}><strong>Why it counts:</strong> {spell(mine.explanation ?? "")}</p>}
         {run.attempts.length > 0 && (
           <div className="small muted" style={{ marginTop: 8 }}>
-            Your attempts: {run.attempts.map((a) => a.text).filter(Boolean).join(' · ') || '–'}
+            Your attempts: {run.attempts.map((a) => a.text).filter(Boolean).join(' – ') || '–'}
           </div>
         )}
       </div>
@@ -114,7 +103,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
               ))}
             </div>
           )}
-          <div className="tiny faint">Review status: {q.reviewStatus}{q.lastReviewed ? ` (${q.lastReviewed})` : ''} · {q.id}</div>
+          <div className="tiny faint">Review status: {q.reviewStatus}{q.lastReviewed ? ` (${q.lastReviewed})` : ''} – {q.id}</div>
         </>
       )}
       <QuestionActions q={q} run={run} />
@@ -131,13 +120,13 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
       <summary>All {q.answers.length} accepted answers</summary>
       {groups.map(({ t, items }) => (
         <div key={t} className="sheet-tier">
-          <span className={`tier-chip tf-${t}`}>{t} · {TIER_POINTS[t as Tier]}</span>
+          <span className={`tier-chip tf-${t}`}>{TIER_LABELS[t as Tier]} – {TIER_POINTS[t as Tier]}</span>
           <div className="sheet-answers">
             {items.map(({ a, i }) => {
               const mine = run.answerIndex === i && run.status === 'correct';
               return (
                 <span key={i} className={`sheet-a ${mine ? 'mine' : ''}`} title={a.aliases.length ? `Also: ${a.aliases.join(', ')}` : undefined}>
-                  {spell(a.canonicalAnswer)}{a.darkHorse && dhShown ? ' ✦' : ''}{mine && <span className="sr-only"> (your answer)</span>}
+                  {spell(a.canonicalAnswer)}{mine && <span className="sr-only"> (your answer)</span>}
                 </span>
               );
             })}
@@ -175,7 +164,7 @@ export function QuestionActions({ q, run }: { q: Question; run?: QuestionRun }) 
           <button
             className="btn primary block"
             onClick={() => {
-              const attempt = run?.attempts.map((a) => a.text).join(' · ');
+              const attempt = run?.attempts.map((a) => a.text).join(' – ');
               addNote({ type: 'flag', qid: q.id, reason, note, status: 'open', text: attempt });
               void sendFlag({ qid: q.id, reason, note, attempt }).then((ok) => toast(ok ? 'Thanks! Your flag has been sent.' : 'Couldn’t send your flag. Check your connection and try again.'));
               setFlagOpen(false);

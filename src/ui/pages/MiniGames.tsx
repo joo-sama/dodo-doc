@@ -295,7 +295,7 @@ function Triads() {
           {!res && <GuessBox onGuess={guess} />}
           <Attempts list={wrong} />
           {!res && <button className="btn sm ghost mt" onClick={() => finish(found, false)}>Give up</button>}
-          {res && <Reveal ok={res.ok} points={res.pts} answer={`${it.name}: ${it.condition}`} explanation={it.explanation} extra={<p className="small muted" style={{ margin: 0 }}>{it.components.map((c) => c.term).join(' · ')}</p>} onNext={() => { s.finish(res.pts); s.next(); setFound([]); setWrong([]); setRes(null); }} />}
+          {res && <Reveal ok={res.ok} points={res.pts} answer={`${it.name}: ${it.condition}`} explanation={it.explanation} extra={<p className="small muted" style={{ margin: 0 }}>{it.components.map((c) => c.term).join(' – ')}</p>} onNext={() => { s.finish(res.pts); s.next(); setFound([]); setWrong([]); setRes(null); }} />}
         </div>
       )}
     </Shell>
@@ -345,7 +345,7 @@ function Detective() {
     <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
-          <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 100 seeds, and each extra clue costs 20. A wrong guess reveals the next clue.</p>
+          <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 5 seeds, and each extra clue costs 1. A wrong guess reveals the next clue.</p>
           <ol className="stack" style={{ paddingLeft: 20 }}>
             {it.clues.slice(0, res ? it.clues.length : shown).map((c, i) => <li key={i} className="anim-fade">{spell(c)}</li>)}
           </ol>

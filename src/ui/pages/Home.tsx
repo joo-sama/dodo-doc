@@ -71,21 +71,13 @@ export function HomePage() {
   const left = msUntilMidnight(now, settings.timezone);
   const hms = [left / 3600000, (left / 60000) % 60, (left / 1000) % 60].map((v) => String(Math.floor(v)).padStart(2, '0')).join(':');
   // Every daily bird lives in the aviary, oldest first.
-  // A moa also moves in on any day with a rare ✦ answer.
   const flock = data.games
-    .filter((g) => g.config.official && (g.summary.animal || g.summary.darkHorse))
+    .filter(countsForAviary)
     .sort((a, b) => (a.config.date ?? '').localeCompare(b.config.date ?? ''))
-    .flatMap((g) => [
-      ...(g.summary.animal ? [{ key: g.id, id: g.summary.animal as AnimalId }] : []),
-      ...(g.summary.darkHorse ? [{ key: `${g.id}:moa`, id: 'moa' as AnimalId }] : []),
-    ]);
+    .map((g) => ({ key: g.id, id: g.summary.animal as AnimalId }));
   const reduced = settings.reducedMotion === 'on' || (settings.reducedMotion === 'system' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   const name = online.status === 'in' ? online.displayName || 'Doctor' : 'Guest';
-  const recent = data.games
-    .filter((g) => g.config.official && g.config.date && g.config.date < today)
-    .sort((x, y) => (y.config.date! < x.config.date! ? -1 : 1))
-    .slice(0, 4);
   const recentDays = pastDays(today, 4);
   const allPast = pastDays(today).length;
   const shareAviary = async () => {
@@ -119,7 +111,7 @@ export function HomePage() {
           </div>
         </div>
         <div className="lp-strip">
-          <span>7 prompts × 30s</span>
+          <span>7 questions × 30s</span>
           <span>{online.status === 'in' ? `Dr ${name}` : <button className="link-btn" onClick={() => navigate('/account')}>Guest</button>}</span>
           <span>{formatDateKey(today, { day: 'numeric', month: 'short' })}</span>
         </div>
@@ -148,7 +140,7 @@ export function HomePage() {
         />
         <div className="lp-aviary-foot">
           <span>{flock.length ? 'Tap the grass to feed' : 'No birds yet'}</span>
-          <span>{birds} bird{birds === 1 ? '' : 's'}</span>
+          <button className="link-btn" onClick={() => navigate('/aviary')}>{birds} bird{birds === 1 ? '' : 's'} →</button>
           <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
         </div>
       </section>
@@ -167,7 +159,7 @@ export function HomePage() {
                 {done.summary.animal ? <AnimalArt id={done.summary.animal} size={64} /> : <span className="no-bird"><AnimalArt id="chicken" size={64} title="" /></span>}
                 <div>
                   <div style={{ fontFamily: 'var(--serif)', fontSize: '1.8rem', fontWeight: 700 }}>{done.summary.total}<span style={{ fontSize: '1rem', opacity: 0.7 }}> seeds</span></div>
-                  <div className="small" style={{ opacity: 0.85 }}>{done.summary.animal ? `You raised ${article(animalInfo(done.summary.animal).name)}` : 'No bird today'}{done.summary.darkHorse ? ', plus a rare answer ✦' : ''}</div>
+                  <div className="small" style={{ opacity: 0.85 }}>{done.summary.animal ? `You raised ${article(animalInfo(done.summary.animal).name)}` : 'No bird today'}</div>
                 </div>
               </div>
               <TierSquares game={done} qmap={qmap} big />
@@ -183,10 +175,16 @@ export function HomePage() {
             </>
           ) : (
             <>
-              <p style={{ margin: '12px 0 14px', opacity: 0.9 }}>Seven prompts, thirty seconds each. Type any correct answer: the rarer it is, the more seeds you earn.</p>
+              <p style={{ margin: '12px 0 14px', opacity: 0.9 }}>7 questions, 30 seconds each. Every correct answer counts, and the less common ones are worth more seeds.</p>
               <button className="btn on-hero block" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
                 <Icon name="play" size={18} /> {dailyInProgress ? 'Continue today’s challenge' : 'Play today'}
               </button>
+              {online.status !== 'in' && (
+                <p className="small guest-note">
+                  Playing as a guest: your scores and birds are kept on this device only.{' '}
+                  <button className="link-btn" onClick={() => navigate('/account')}>Log in free</button> to keep them on any device and play with friends.
+                </p>
+              )}
             </>
           )}
           <button className="link-btn lp-howto" onClick={showHowTo}>How to play →</button>
@@ -215,38 +213,13 @@ export function HomePage() {
         <p className="small muted" style={{ marginTop: 8 }}>Past days are free to play, but only a day played on the day adds a bird to your aviary.</p>
       </Section>
 
-      <Section n={5} title="Recent birds" right={`${birds} earned`}>
-        {recent.length ? (
-          <div className="lp-birds">
-            {recent.map((g) => (
-              <button key={g.id} className="card card-link lp-bird" onClick={() => navigate(`/results/${g.id}`)}>
-                {g.summary.animal ? <AnimalArt id={g.summary.animal} size={44} /> : <span className="no-bird"><AnimalArt id="chicken" size={44} title="" /></span>}
-                <span className="small" style={{ fontWeight: 600 }}>{formatDateKey(g.config.date!, { day: 'numeric', month: 'short' })}</span>
-                <span className="small muted">{g.summary.total} seeds</span>
-              </button>
-            ))}
-          </div>
-        ) : (
-          <div className="card small muted">Play a daily challenge and your bird for the day shows up here. Score 30 seeds for a chicken, 340 for a dodo.</div>
-        )}
-        <div className="stat-tiles mt">
-          <div className="tile"><div className="v">{stats.currentStreak}</div><div className="l">Streak</div></div>
-          <div className="tile"><div className="v">{stats.bestGameScore}</div><div className="l">Best</div></div>
-          <div className="tile"><div className="v">{birds}</div><div className="l">Birds</div></div>
-          <div className="tile"><div className="v"><CarrotCount n={stats.carrots} label={false} /></div><div className="l">Seeds</div></div>
-        </div>
-        <div className="lp-links mt">
-          <LinkCard icon="stable" title="My aviary" sub="Your numbers, bird register, profile and settings" to="/aviary" />
-        </div>
-      </Section>
-
       <footer className="lp-foot">
         <details id="how-to-play" className="card">
           <summary><strong>How to play</strong></summary>
           <ol className="small">
-            <li>Each day there are seven prompts, such as “a cause of clubbing”. You get 30 seconds for each.</li>
+            <li>Each day there are seven questions, such as “a cause of clubbing”. You get 30 seconds for each.</li>
             <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
-            <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+), dodo (340+) or, on an exceptional day, a cassowary (500+). Give a one-in-a-million answer and a moa moves in too.</li>
+            <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+), dodo (340+) or, on an exceptional day, a cassowary (500+).</li>
             <li>Play every day to keep your streak. Past days (up to 30 back) and mini-games are free, but only the day’s own challenge earns a bird.</li>
             <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
           </ol>
@@ -287,19 +260,6 @@ export function Section({ n, title, right, children }: { n: number; title: strin
       </div>
       {children}
     </section>
-  );
-}
-
-function LinkCard({ icon, title, sub, to }: { icon: string; title: string; sub: string; to: string }) {
-  return (
-    <button className="card card-link tight lp-link" onClick={() => navigate(to)}>
-      <span className="mode-icon"><Icon name={icon} size={20} /></span>
-      <span style={{ flex: 1, minWidth: 0 }}>
-        <strong>{title}</strong>
-        <span className="small muted" style={{ display: 'block' }}>{sub}</span>
-      </span>
-      <span aria-hidden>→</span>
-    </button>
   );
 }
 
@@ -365,12 +325,12 @@ function FriendsSection() {
                   <span className="rank">{r.score != null ? i + 1 : '–'}</span>
                   <span className="who">
                     <strong>{r.display_name}{r.is_me ? ' (you)' : ''}</strong>
-                    <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} · ` : ''}{r.week_total} this week</span>
+                    <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} – ` : ''}{r.week_total} this week</span>
                   </span>
                   {r.score != null ? (
                     <span className="row" style={{ gap: 6 }}>
                       {r.bird && <AnimalArt id={r.bird as AnimalId} size={26} />}
-                      <span className="score">{r.score}{r.rare ? ' ✦' : ''}</span>
+                      <span className="score">{r.score}</span>
                     </span>
                   ) : <span className="small muted">not yet</span>}
                 </li>

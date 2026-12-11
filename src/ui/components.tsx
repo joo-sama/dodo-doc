@@ -1,4 +1,5 @@
 /** Shared presentational components. */
+import { TIER_LABELS } from '../engine/types.ts';
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { Icon } from './Icons.tsx';
 import { Carrot } from './Animals.tsx';
@@ -31,7 +32,7 @@ export function CarrotCount({ n, size = 16, label = true }: { n: number; size?: 
 }
 
 export function TierBadge({ tier }: { tier: Tier }) {
-  return <span className={`tier tier-${tier}`}>{tier}</span>;
+  return <span className={`tier tier-${tier}`}>{TIER_LABELS[tier]}</span>;
 }
 
 /** Text in the player's preferred spelling. */

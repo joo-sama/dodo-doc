@@ -53,7 +53,7 @@ export function AviaryFields({ birds, onFed, celebrate, reducedMotion, capacity 
           {fields.map((_, i) => (
             <button key={i} role="tab" aria-selected={i === at} aria-label={`Field ${i + 1}`} className={i === at ? 'on' : ''} onClick={() => go(i)} />
           ))}
-          <span className="aviary-dots-label">Field {at + 1} of {fields.length} · swipe</span>
+          <span className="aviary-dots-label">Field {at + 1} of {fields.length} – swipe</span>
         </div>
       )}
     </div>

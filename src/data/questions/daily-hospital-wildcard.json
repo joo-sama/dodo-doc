@@ -5,7 +5,7 @@
   {
    "id": "HLIF-0001",
    "question": "Name something you would find on a hospital ward",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -1546,7 +1546,7 @@
   {
    "id": "HLIF-0002",
    "question": "Name a piece of equipment found in an operating theatre",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Anaesthesia & Critical Care",
    "subspecialty": "Hospital life",
    "tags": [
@@ -3088,7 +3088,7 @@
   {
    "id": "HLIF-0003",
    "question": "Name a hospital department, unit or clinic",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -4465,7 +4465,7 @@
   {
    "id": "HLIF-0004",
    "question": "Name a job or role in a hospital team",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -5750,7 +5750,7 @@
   {
    "id": "HLIF-0005",
    "question": "Name an abbreviation commonly written in ward notes",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -7591,7 +7591,7 @@
   {
    "id": "HLIF-0006",
    "question": "Name a procedure done at a patient's bedside",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -8774,7 +8774,7 @@
   {
    "id": "HLIF-0007",
    "question": "Name a chart, form or document in a patient's hospital record",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Forensic Medicine & Ethics",
    "subspecialty": "Hospital life",
    "tags": [
@@ -9821,7 +9821,7 @@
   {
    "id": "HLIF-0008",
    "question": "Name a piece of medical equipment",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -11204,7 +11204,7 @@
   {
    "id": "HLIF-0009",
    "question": "Name a disposable item used in hospital",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -12352,7 +12352,7 @@
   {
    "id": "HLIF-0010",
    "question": "Name a piece of equipment used to examine a patient",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -13380,7 +13380,7 @@
   {
    "id": "HLIF-0011",
    "question": "Name something that can go wrong during a hospital stay",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -14489,7 +14489,7 @@
   {
    "id": "HLIF-0012",
    "question": "Name a room or place inside a hospital",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -15586,7 +15586,7 @@
   {
    "id": "HLIF-0013",
    "question": "Name something a house officer does at work",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -16743,7 +16743,7 @@
   {
    "id": "HLIF-0014",
    "question": "Name something medical students do on clinical postings",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -17838,7 +17838,7 @@
   {
    "id": "HLIF-0015",
    "question": "Name a stage, exam or title in a doctor's career",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -18900,7 +18900,7 @@
   {
    "id": "HLIF-0016",
    "question": "Name a quick test you can do at the bedside or on the ward",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -20002,7 +20002,7 @@
   {
    "id": "HLIF-0017",
    "question": "Name something a nurse does during a shift",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -21232,7 +21232,7 @@
   {
    "id": "HLIF-0018",
    "question": "Name something a patient might bring into hospital",
-   "category": "Hospital Life",
+   "category": "On the Wards",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -22283,9 +22283,9 @@
   {
    "id": "WILD-0001",
    "question": "Name a medical specialty or subspecialty",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Specialties",
     "Careers"
@@ -23565,9 +23565,9 @@
   {
    "id": "WILD-0002",
    "question": "Name something doctors measure in a patient",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Physiology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Measurement",
     "Monitoring",
@@ -24808,9 +24808,9 @@
   {
    "id": "WILD-0003",
    "question": "Name something a doctor asks about when taking a history",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Internal Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "History taking",
     "Communication",
@@ -26315,9 +26315,9 @@
   {
    "id": "WILD-0004",
    "question": "Name a specimen that can be sent to the laboratory",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Pathology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Specimens",
     "Laboratory"
@@ -27340,9 +27340,9 @@
   {
    "id": "WILD-0005",
    "question": "Name a medical test or investigation that is not a blood test",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Radiology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Investigations",
     "Diagnostics"
@@ -28591,9 +28591,9 @@
   {
    "id": "WILD-0006",
    "question": "Name a medical sign or finding named after a food, animal or object",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Pathology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Clinical signs",
     "Radiology signs",
@@ -29946,9 +29946,9 @@
   {
    "id": "WILD-0007",
    "question": "Name a famous hospital outside Nigeria",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Hospitals",
     "World",
@@ -30980,9 +30980,9 @@
   {
    "id": "WILD-0008",
    "question": "Name a hospital or health institution in Nigeria",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Nigeria",
     "Medical education",
@@ -32122,9 +32122,9 @@
   {
    "id": "WILD-0009",
    "question": "Name a medical textbook, journal or reference source",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Textbooks",
     "Journals",
@@ -33468,9 +33468,9 @@
   {
    "id": "WILD-0010",
    "question": "Name something that can be transplanted, donated or implanted",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Surgery",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Transplantation",
     "Donation",
@@ -34506,9 +34506,9 @@
   {
    "id": "WILD-0011",
    "question": "Name something a person can be allergic to",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Internal Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Allergy",
     "Immunology"
@@ -35754,9 +35754,9 @@
   {
    "id": "WILD-0012",
    "question": "Name a clinical scoring system or scale",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Internal Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Scores",
     "Scales",
@@ -37389,9 +37389,9 @@
   {
    "id": "WILD-0013",
    "question": "Name something kept in a home medicine cabinet or first aid kit",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "First aid",
     "Self-care",
@@ -38493,9 +38493,9 @@
   {
    "id": "WILD-0014",
    "question": "Name a condition by its everyday or lay name",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Community Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Lay terms",
     "Communication",
@@ -39719,9 +39719,9 @@
   {
    "id": "WILD-0015",
    "question": "Name a treatment that is not a drug",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Internal Medicine",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Non-pharmacological treatment",
     "Therapies"
@@ -41201,9 +41201,9 @@
   {
    "id": "WILD-0016",
    "question": "Name something you might find in a medical laboratory",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Pathology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Laboratory",
     "Equipment",
@@ -42498,9 +42498,9 @@
   {
    "id": "WILD-0017",
    "question": "Name something that is counted in medicine",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Physiology",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Counting",
     "Measurement",
@@ -43556,9 +43556,9 @@
   {
    "id": "WILD-0018",
    "question": "Name a medical term or condition with a number in it",
-   "category": "Wildcard",
+   "category": "Mixed Bag",
    "specialty": "Biochemistry & Genetics",
-   "subspecialty": "Wildcard",
+   "subspecialty": "Mixed Bag",
    "tags": [
     "Numbers",
     "Terminology",

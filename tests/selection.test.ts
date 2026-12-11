@@ -126,7 +126,7 @@ describe('import and backup', () => {
 });
 
 describe('themed daily set', () => {
-  const cats = ['Hospital Life', 'Terminology', 'Anatomy', 'Drugs', 'Mind', 'Surgery'] as const;
+  const cats = ['On the Wards', 'Terminology', 'Anatomy', 'Drugs', 'Mind', 'Surgery'] as const;
   const prompts = cats.flatMap((c, ci) =>
     Array.from({ length: 6 }, (_, i) => ({ ...HTN, id: `CT${ci}-${i}`, question: `${c} prompt ${i}`, category: c })),
   );

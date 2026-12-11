@@ -28,16 +28,11 @@ export function StablePage({ focus }: { focus?: string }) {
     });
   }, [data.games]);
   const fmt = (t?: number) => (t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
-  const dhAnswers = data.games.flatMap((g) => g.runs.filter((r) => r.darkHorse && r.status === 'correct').map((r) => ({ g, r })));
 
   // Stats from the daily challenge played on the day.
   const dailies = data.games.filter((g) => g.config.mode === 'daily' && g.config.official);
-  const days = dailies.length;
-  const avg = days ? Math.round(dailies.reduce((n, g) => n + g.summary.total, 0) / days) : 0;
   const best = dailies.reduce((m, g) => Math.max(m, g.summary.total), 0);
   const birds = dailies.filter((g) => g.summary.animal).length;
-  const moas = dailies.filter((g) => g.summary.darkHorse).length;
-  const rare = dailies.reduce((n, g) => n + g.runs.filter((r) => r.darkHorse && r.status === 'correct').length, 0);
   const professor = dailies.reduce((n, g) => n + g.runs.filter((r) => r.status === 'correct' && r.tier === 'Professor').length, 0);
   const st = generalStats(data.games, today);
   const recentDays = [...dailies].sort((x, y) => ((y.config.date ?? '') < (x.config.date ?? '') ? -1 : 1)).slice(0, 6);
@@ -60,13 +55,11 @@ export function StablePage({ focus }: { focus?: string }) {
     <div>
       <PageHead title="My aviary" />
 
-      <Section n={1} title="Your numbers" right={`${st.currentStreak}-day streak`}>
+      <Section n={1} title="Your numbers">
         <div className="stat-grid card">
-          <Stat label="Days played" v={days} />
-          <Stat label="Average" v={avg} />
+          <Stat label="Streak" v={st.currentStreak} />
           <Stat label="Best" v={best} />
-          <Stat label="Birds" v={birds + moas} />
-          <Stat label="Rare answers" v={rare} />
+          <Stat label="Birds" v={birds} />
           <Stat label="Professor answers" v={professor} />
           <Stat label="Best streak" v={st.longestStreak} />
         </div>
@@ -85,32 +78,6 @@ export function StablePage({ focus }: { focus?: string }) {
           ))}
         </div>
 
-        <div className="card rare-tile mt-sm">
-          <AnimalArt id="moa" size={64} title="Moa" />
-          <div style={{ flex: 1 }}>
-            <strong>Moa</strong>
-            <div className="small muted">Give a one-in-a-million answer in the daily challenge.</div>
-          </div>
-          <span className="big-score" style={{ fontSize: '1.5rem' }}>{moas}</span>
-        </div>
-        {dhAnswers.length > 0 && (
-          <details className="card mt-sm">
-            <summary><strong>Rare answers you’ve found</strong></summary>
-            <ul className="list" style={{ padding: 0 }}>
-              {dhAnswers.map(({ g, r }, i) => {
-                const q = qmap.get(r.qid);
-                const a = q && r.answerIndex != null ? q.answers[r.answerIndex] : undefined;
-                return (
-                  <li key={i}>
-                    <strong>{a?.canonicalAnswer ?? r.answerText}</strong>{' '}
-                    <span className="pill">{g.config.official ? 'Daily' : 'Practice'}</span>
-                    <div className="small muted">{q?.question}</div>
-                  </li>
-                );
-              })}
-            </ul>
-          </details>
-        )}
       </Section>
 
       <Section n={3} title="Recent days" right={recentDays.length ? `Last ${recentDays.length}` : undefined}>
@@ -120,14 +87,14 @@ export function StablePage({ focus }: { focus?: string }) {
               <button key={g.id} className="card card-link recent-day" onClick={() => navigate(`/results/${g.id}`)}>
                 <span className="tiny muted">{formatDateKey(g.config.date!, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
                 {g.summary.animal ? <AnimalArt id={g.summary.animal} size={56} /> : <span className="no-bird"><AnimalArt id="chicken" size={56} title="" /></span>}
-                <span className="pill">{g.summary.total} · {g.summary.animal ? animalInfo(g.summary.animal).name : 'No bird'}</span>
+                <span className="pill">{g.summary.total} – {g.summary.animal ? animalInfo(g.summary.animal).name : 'No bird'}</span>
               </button>
             ))}
           </div>
         ) : <div className="card small muted">Your daily results will show up here.</div>}
       </Section>
 
-      <Section n={4} title="Profile & settings">
+      <Section n={4} title="Account & settings">
         <div className="card stack">
           {online.status === 'in' ? (
             <>

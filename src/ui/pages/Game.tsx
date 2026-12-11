@@ -152,7 +152,7 @@ function Intro({ game }: { game: GameState }) {
       )}
       <p className="muted">
         {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} question${n === 1 ? '' : 's'}`}
-        {t ? ` · ${t} seconds each` : ' · untimed'}
+        {t ? ` – ${t} seconds each` : ' – untimed'}
       </p>
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
         Type one answer. Common answers earn a few seeds; rare ones earn lots: 10, 25, 50, 75 or 100. Wrong guesses cost nothing while time remains.
@@ -222,7 +222,7 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
         setLast({ result: out.result, text });
         setActiveGame(out.state);
         if (out.result.kind === 'accepted') {
-          play(q.answers[out.result.answerIndex].darkHorse ? 'reward' : 'correct', settings);
+          play('correct', settings);
         } else {
           if (out.result.kind === 'incorrect' || out.result.kind === 'unrecognized' || out.result.kind === 'multiple') play('incorrect', settings);
           setText('');
@@ -491,13 +491,12 @@ function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
     <div className="anim-fade">
       <p className="q-text faded">{spell(q.question)}</p>
       {ok && mine ? (
-        <div className={`earn tf-${mine.tier} ${mine.darkHorse ? 'rare' : ''} anim-pop`} role="status" aria-live="polite">
-          <div className="earn-top"><span>+{run.points}</span> <Seed size={18} />{run.hintUsed ? <span className="small"> · hint used, practice only</span> : null}</div>
+        <div className={`earn tf-${mine.tier} anim-pop`} role="status" aria-live="polite">
+          <div className="earn-top"><span>+{run.points}</span> <Seed size={18} />{run.hintUsed ? <span className="small"> – hint used, practice only</span> : null}</div>
           <div className="earn-body">
-            <div className="earn-tier">{mine.darkHorse ? '✦ A rare answer!' : tierLine(mine.tier)}</div>
+            <div className="earn-tier">{tierLine(mine.tier)}</div>
             <div className="earn-answer">{spell(mine.canonicalAnswer)}</div>
             {typedDiffers && <div className="earn-typed">You typed “{run.answerText}”</div>}
-            {mine.darkHorse && mine.darkHorseNote && <div className="earn-typed">{spell(mine.darkHorseNote)}</div>}
           </div>
         </div>
       ) : (
