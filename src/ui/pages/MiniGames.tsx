@@ -24,7 +24,7 @@ export function MiniHub() {
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Quick side games. Five rounds each, scored out of 500 carrots. They're separate from your main statistics.</p>
+      <p className="small muted">Quick side games. Five rounds each, scored out of 500 seeds. They're separate from your main statistics.</p>
       <div className="stack">
         {GAMES.map((g) => (
           <button key={g.id} className="card card-link row" onClick={() => navigate(`/mini/${g.id}`)}>
@@ -78,7 +78,7 @@ function Shell({ title, children, scores, total, done, onAgain, gameId }: { titl
         <div className="card center anim-pop">
           <h2>Finished</h2>
           <div className="big-score">{sum}</div>
-          <p className="muted">out of {total * 100} carrots</p>
+          <p className="muted">out of {total * 100} seeds</p>
           <div className="grid2">
             <button className="btn primary" onClick={onAgain}>Play again</button>
             <button className="btn" onClick={() => navigate('/mini')}>Mini-games</button>
@@ -320,7 +320,7 @@ function Detective({ onAgain }: { onAgain: () => void }) {
     <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="detective">
       {it && (
         <div className="card">
-          <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 100 carrots, and each extra clue costs 20. A wrong guess reveals the next clue.</p>
+          <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 100 seeds, and each extra clue costs 20. A wrong guess reveals the next clue.</p>
           <ol className="stack" style={{ paddingLeft: 20 }}>
             {it.clues.slice(0, res ? it.clues.length : shown).map((c, i) => <li key={i} className="anim-fade">{spell(c)}</li>)}
           </ol>

@@ -18,7 +18,7 @@ const NAV = [
   { to: '/', label: 'Home', icon: 'home', match: (p: string) => p === '/' },
   { to: '/play', label: 'Play', icon: 'play', match: (p: string) => p === '/play' || p.startsWith('/specialty') || p.startsWith('/archive') || p.startsWith('/mini') },
   { to: '/notebook', label: 'Notebook', icon: 'book', match: (p: string) => p.startsWith('/notebook') },
-  { to: '/stable', label: 'Stable', icon: 'stable', match: (p: string) => p.startsWith('/stable') },
+  { to: '/aviary', label: 'Aviary', icon: 'stable', match: (p: string) => p.startsWith('/aviary') || p.startsWith('/stable') },
   { to: '/stats', label: 'Stats', icon: 'chart', match: (p: string) => p.startsWith('/stats') },
 ];
 
@@ -51,6 +51,7 @@ export function App() {
     case 'archive': page = <ArchivePage />; break;
     case 'specialty': page = <SpecialtyPage />; break;
     case 'notebook': page = <NotebookPage initialTab={route.query.get('tab') ?? undefined} />; break;
+    case 'aviary':
     case 'stable': page = <StablePage />; break;
     case 'stats': page = <StatsPage />; break;
     case 'settings': page = <SettingsPage />; break;

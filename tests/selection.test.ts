@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { dailySet, selectQuestions, survivalNext } from '../src/engine/selection.ts';
+import { dailySet, selectQuestions, survivalNext, themedDailySet } from '../src/engine/selection.ts';
 import { revisionSet, updateSrs } from '../src/engine/srs.ts';
 import { streaks } from '../src/engine/stats.ts';
 import { analyzeImport } from '../src/engine/importer.ts';
 import { checkBackup, makeBackup, emptyData, DEFAULT_SETTINGS } from '../src/storage/model.ts';
 import { addDays, dateKey } from '../src/engine/dates.ts';
-import { HTN } from './fixtures.ts';
+import { HTN, OTHER } from './fixtures.ts';
 import type { Question } from '../src/engine/types.ts';
 import { SPECIALTIES } from '../src/engine/types.ts';
 
@@ -122,5 +122,35 @@ describe('import and backup', () => {
     expect(checkBackup('{"hello":1}').ok).toBe(false);
     expect(checkBackup('nope').ok).toBe(false);
     expect(checkBackup(JSON.stringify({ ...b, schemaVersion: 99 })).ok).toBe(false);
+  });
+});
+
+describe('themed daily set', () => {
+  const cats = ['Hospital Life', 'Terminology', 'Anatomy', 'Drugs', 'Mind', 'Surgery'] as const;
+  const prompts = cats.flatMap((c, ci) =>
+    Array.from({ length: 6 }, (_, i) => ({ ...HTN, id: `CT${ci}-${i}`, question: `${c} prompt ${i}`, category: c })),
+  );
+  const pool = [...prompts, HTN, OTHER];
+  it('is deterministic and uses four categories split 2-2-2-1', () => {
+    const a = themedDailySet('2027-01-05', pool);
+    expect(a).toEqual(themedDailySet('2027-01-05', pool));
+    expect(a).toHaveLength(7);
+    expect(new Set(a).size).toBe(7);
+    const byId = new Map(prompts.map((q) => [q.id, q.category]));
+    const counts: Record<string, number> = {};
+    for (const id of a) counts[byId.get(id)!] = (counts[byId.get(id)!] ?? 0) + 1;
+    expect(Object.values(counts).sort()).toEqual([1, 2, 2, 2]);
+    expect(byId.get(a[0])).not.toBe(byId.get(a[1]));
+  });
+  it('avoids recently used prompts and yesterday’s categories when it can', () => {
+    const first = themedDailySet('2027-01-05', pool);
+    const yesterday = new Set(first.map((id) => prompts.find((q) => q.id === id)!.category as string));
+    const next = themedDailySet('2027-01-06', pool, new Set(first), yesterday);
+    expect(next.some((id) => first.includes(id))).toBe(false);
+    const nextCats = new Set(next.map((id) => prompts.find((q) => q.id === id)!.category as string));
+    expect([...nextCats].filter((c) => yesterday.has(c)).length).toBeLessThanOrEqual(2);
+  });
+  it('falls back to the classic set without category prompts', () => {
+    expect(themedDailySet('2027-01-05', [HTN, OTHER], new Set(), new Set(), 2)).toHaveLength(2);
   });
 });

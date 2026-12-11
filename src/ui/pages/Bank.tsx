@@ -229,10 +229,10 @@ export function EditQuestionPage({ id, query }: { id?: string; query: URLSearchP
                 <select className="input select" value={a.tier} onChange={(e) => updA(i, { tier: e.target.value as Tier, points: TIER_POINTS[e.target.value as Tier] })} aria-label="Tier">
                   {TIERS.map((t) => <option key={t} value={t}>{t} ({TIER_POINTS[t]})</option>)}
                 </select>
-                <label className="row small"><input type="checkbox" checked={a.darkHorse} disabled={a.tier !== 'Professor'} onChange={(e) => updA(i, { darkHorse: e.target.checked })} /> Dark Horse</label>
+                <label className="row small"><input type="checkbox" checked={a.darkHorse} disabled={a.tier !== 'Professor'} onChange={(e) => updA(i, { darkHorse: e.target.checked })} /> Rare answer ✦</label>
               </div>
-              <textarea className="input" placeholder="Explanation" value={a.explanation} onChange={(e) => updA(i, { explanation: e.target.value })} />
-              {a.darkHorse && <input className="input" placeholder="Why it's a Dark Horse" value={a.darkHorseNote ?? ''} onChange={(e) => updA(i, { darkHorseNote: e.target.value })} />}
+              <textarea className="input" placeholder="Explanation" value={a.explanation ?? ''} onChange={(e) => updA(i, { explanation: e.target.value })} />
+              {a.darkHorse && <input className="input" placeholder="Why it's rare" value={a.darkHorseNote ?? ''} onChange={(e) => updA(i, { darkHorseNote: e.target.value })} />}
             </div>
           ))}
           <button className="btn" onClick={() => setQ((x) => ({ ...x, answers: [...x.answers, blankAnswer()] }))}><Icon name="plus" size={16} /> Add answer</button>
@@ -349,7 +349,7 @@ export function ImportPage() {
           )}
         </div>
       )}
-      <p className="small muted mt">Tip: ask an AI to "write 20 questions on X in the MedSafari format" and paste the whole authoring guide. Imported questions stay <em>Unreviewed</em> until you check them.</p>
+      <p className="small muted mt">Tip: ask an AI to "write 20 questions on X in the Dodo Doc format" and paste the whole authoring guide. Imported questions stay <em>Unreviewed</em> until you check them.</p>
     </div>
   );
 }

@@ -23,6 +23,11 @@ describe('IndexedDB store', () => {
     expect(d.games).toHaveLength(1);
     expect(d.notebook).toEqual([]);
     expect((d as any).extra).toBe('kept');
-    expect(migrate(emptyData()).schemaVersion).toBe(1);
+    expect(migrate(emptyData()).schemaVersion).toBe(2);
+  });
+  it('migrates old animal rewards to birds', () => {
+    const d = migrate({ schemaVersion: 1, games: [{ id: 'a', summary: { animal: 'zebra' } }, { id: 'b', summary: { animal: 'mule' } }] });
+    expect(d.games.map((g: any) => g.summary.animal)).toEqual(['dodo', 'chicken']);
+    expect(d.schemaVersion).toBe(2);
   });
 });

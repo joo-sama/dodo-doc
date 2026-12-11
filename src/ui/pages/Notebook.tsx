@@ -14,7 +14,7 @@ const TABS: { id: Tab; label: string }[] = [
   { id: 'bookmarks', label: 'Bookmarks' },
   { id: 'missed', label: 'Missed' },
   { id: 'facts', label: 'Facts' },
-  { id: 'darkhorse', label: 'Dark Horses' },
+  { id: 'darkhorse', label: 'Rare answers' },
   { id: 'notes', label: 'My notes' },
   { id: 'flags', label: 'Flagged' },
   { id: 'unrecognized', label: 'Review queue' },
@@ -196,7 +196,7 @@ function QuestionPeek({ q, answerIndex }: { q: Question; answerIndex?: number })
   return (
     <div className="card flat tight">
       <div style={{ fontWeight: 600 }}>{spell(q.question)}</div>
-      {a && <p style={{ margin: '6px 0 0' }}>{spell(a.explanation)}</p>}
+      {a?.explanation && <p style={{ margin: '6px 0 0' }}>{spell(a.explanation)}</p>}
       <p className="muted" style={{ margin: '6px 0 0' }}>{spell(q.explanation)}</p>
       <details className="disclose">
         <summary>Accepted answers ({q.answers.length})</summary>

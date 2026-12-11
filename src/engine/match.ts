@@ -120,24 +120,51 @@ export interface Lexicon {
   byLength: Map<number, string[]>;
 }
 
+function lexiconTerms(q: Question): string[] {
+  const out: string[] = [];
+  for (const a of q.answers) out.push(a.canonicalAnswer, ...a.aliases);
+  for (const w of q.incorrectAnswers) out.push(w.answer, ...(w.aliases ?? []));
+  for (const v of q.vagueAnswers ?? []) out.push(v.term, ...(v.aliases ?? []));
+  return out;
+}
+
+function addTerm(lex: Lexicon, t: string) {
+  const k = normalize(t);
+  if (!k || lex.keys.has(k)) return;
+  lex.keys.set(k, t);
+  const arr = lex.byLength.get(k.length);
+  if (arr) arr.push(k);
+  else lex.byLength.set(k.length, [k]);
+}
+
 export function buildLexicon(questions: Question[]): Lexicon {
-  const keys = new Map<string, string>();
-  const add = (t: string) => {
-    const k = normalize(t);
-    if (k && !keys.has(k)) keys.set(k, t);
+  const lex: Lexicon = { keys: new Map(), byLength: new Map() };
+  for (const q of questions) for (const t of lexiconTerms(q)) addTerm(lex, t);
+  return lex;
+}
+
+/**
+ * A lexicon that builds itself in small slices during idle time, so a large
+ * bank doesn't delay start-up. Reading it before it is finished completes the
+ * remaining work synchronously, so results are always identical to buildLexicon.
+ */
+export function lazyLexicon(questions: Question[], schedule: (fn: () => void) => void = (fn) => setTimeout(fn, 16)): Lexicon {
+  const lex: Lexicon = { keys: new Map(), byLength: new Map() };
+  let i = 0;
+  const step = (budget: number) => {
+    const end = Math.min(questions.length, i + budget);
+    for (; i < end; i++) for (const t of lexiconTerms(questions[i])) addTerm(lex, t);
   };
-  for (const q of questions) {
-    for (const a of q.answers) [a.canonicalAnswer, ...a.aliases].forEach(add);
-    for (const w of q.incorrectAnswers) [w.answer, ...(w.aliases ?? [])].forEach(add);
-    for (const v of q.vagueAnswers ?? []) [v.term, ...(v.aliases ?? [])].forEach(add);
-  }
-  const byLength = new Map<number, string[]>();
-  for (const k of keys.keys()) {
-    const arr = byLength.get(k.length) ?? [];
-    arr.push(k);
-    byLength.set(k.length, arr);
-  }
-  return { keys, byLength };
+  const finish = () => step(Infinity);
+  const pump = () => {
+    step(40);
+    if (i < questions.length) schedule(pump);
+  };
+  schedule(pump);
+  return {
+    get keys() { finish(); return lex.keys; },
+    get byLength() { finish(); return lex.byLength; },
+  };
 }
 
 /** Allowed edit distance for a stored term of this normalised length. */

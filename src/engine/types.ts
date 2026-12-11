@@ -1,5 +1,5 @@
 /**
- * Core data types for MedSafari.
+ * Core data types for Dodo Doc.
  * The question bank schema here is the single source of truth: the
  * build-time validator (scripts/validate-questions.ts), the in-app importer
  * and the game engine all use these types.
@@ -61,13 +61,42 @@ export const SPECIALTIES = [
 ] as const;
 export type Specialty = (typeof SPECIALTIES)[number];
 
+/**
+ * Daily themes. Questions with a category are broad "name a ..." prompts with long
+ * answer lists; each Daily Challenge announces the categories it draws from.
+ */
+export const CATEGORIES = [
+  'Hospital Life',
+  'Terminology',
+  'Anatomy',
+  'Heart & Circulation',
+  'Lungs & Breathing',
+  'Gut & Liver',
+  'Brain & Nerves',
+  'Infections',
+  'Drugs',
+  'Children',
+  "Women's Health",
+  'Surgery',
+  'Mind',
+  'Public Health',
+  'Eponyms & History',
+  'Blood & Cancer',
+  'Kidneys & Hormones',
+  'Skin, Eyes & ENT',
+  'Emergencies',
+  'Wildcard',
+] as const;
+export type Category = (typeof CATEGORIES)[number];
+
 export interface Answer {
   canonicalAnswer: string;
   aliases: string[];
   tier: Tier;
   points: number;
   darkHorse: boolean;
-  explanation: string;
+  /** Required for classic questions; optional for category prompts. */
+  explanation?: string;
   /** Why this Dark Horse answer is interesting (only when darkHorse is true). */
   darkHorseNote?: string;
 }
@@ -96,6 +125,8 @@ export interface Question {
   question: string;
   specialty: Specialty;
   subspecialty: string;
+  /** Daily theme (broad prompt). Absent for classic, narrower questions. */
+  category?: Category;
   tags: string[];
   questionType: QuestionType;
   difficulty: Difficulty;

@@ -5,10 +5,10 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { Question } from '../engine/types.ts';
 import { SPECIALTIES } from '../engine/types.ts';
-import { buildLexicon, type Lexicon } from '../engine/match.ts';
+import { lazyLexicon, type Lexicon } from '../engine/match.ts';
 import { toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
 import { updateSrs } from '../engine/srs.ts';
-import { dailySet } from '../engine/selection.ts';
+import { themedDailySet } from '../engine/selection.ts';
 import { addDays, dateKey } from '../engine/dates.ts';
 import { getStore, requestPersistence, type Store } from '../storage/db.ts';
 import {
@@ -16,6 +16,7 @@ import {
   type Backup, type NotebookEntry, type Settings, type UserData,
 } from '../storage/model.ts';
 import { BUILT_IN, mergeBank } from '../data/bank.ts';
+import { EMPTY_AVIARY, type AviaryState } from '../engine/aviary.ts';
 
 const KV_KEYS = ['dailySets', 'notebook', 'customQuestions', 'srs', 'meta'] as const;
 type KVKey = (typeof KV_KEYS)[number];
@@ -48,6 +49,7 @@ export interface AppApi {
   resetAll: () => Promise<void>;
   markBackedUp: () => void;
   recordMini: (game: string, score: number) => void;
+  updateAviary: (fn: (a: AviaryState) => Partial<AviaryState>) => void;
 }
 
 const Ctx = createContext<AppApi | null>(null);
@@ -88,6 +90,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         meta: loaded.meta ?? base.meta,
       });
       if (!loaded.meta) await store.setKV('meta', merged.meta);
+      if ((schemaVersion ?? merged.schemaVersion) < merged.schemaVersion) for (const g of merged.games) await store.putGame(g);
       await store.setKV('schemaVersion', merged.schemaVersion);
       setData(merged);
       setReady(true);
@@ -130,7 +133,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const bank = useMemo(() => mergeBank(data.customQuestions), [data.customQuestions]);
   const qmap = useMemo(() => new Map(bank.map((q) => [q.id, q])), [bank]);
-  const lexicon = useMemo(() => buildLexicon(bank), [bank]);
+  const lexicon = useMemo(() => lazyLexicon(bank), [bank]);
   const specialtiesInBank = useMemo(() => SPECIALTIES.filter((s) => bank.some((q) => q.specialty === s && q.reviewStatus !== 'Disabled')), [bank]);
 
   const setActiveGame = useCallback((g: GameState | null) => {
@@ -162,7 +165,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       if (existing?.length) return existing;
       const recent = new Set<string>();
       for (let i = 1; i <= 60; i++) for (const id of dataRef.current.dailySets[addDays(date, -i)] ?? []) recent.add(id);
-      const ids = dailySet(date, BUILT_IN.questions.concat(dataRef.current.customQuestions.filter((q) => !BUILT_IN.questions.some((b) => b.id === q.id))).filter((q) => (qmap.get(q.id) ?? q).reviewStatus !== 'Disabled').map((q) => qmap.get(q.id) ?? q), recent);
+      const yesterday = new Set((dataRef.current.dailySets[addDays(date, -1)] ?? []).map((id) => qmap.get(id)?.category).filter(Boolean) as string[]);
+      const pool = BUILT_IN.questions.concat(dataRef.current.customQuestions.filter((q) => !BUILT_IN.questions.some((b) => b.id === q.id))).map((q) => qmap.get(q.id) ?? q).filter((q) => q.reviewStatus !== 'Disabled');
+      const ids = themedDailySet(date, pool, recent, yesterday);
       if (ids.length) patchData((d) => ({ dailySets: { ...d.dailySets, [date]: ids } }));
       return ids;
     },
@@ -262,10 +267,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     [patchData],
   );
 
+  const updateAviary = useCallback(
+    (fn: (a: AviaryState) => Partial<AviaryState>) =>
+      patchData((d) => {
+        const cur = { ...EMPTY_AVIARY, ...(d.meta.aviary ?? {}) };
+        return { meta: { ...d.meta, aviary: { ...cur, ...fn(cur) } } };
+      }),
+    [patchData],
+  );
+
   const api: AppApi = {
     ready, storageKind: storeRef.current?.kind ?? 'loading', data, settings, bank, qmap, lexicon, specialtiesInBank, today, tzDate,
     activeGame, setActiveGame, recordGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
-    upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, recordMini,
+    upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, recordMini, updateAviary,
   };
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
 }

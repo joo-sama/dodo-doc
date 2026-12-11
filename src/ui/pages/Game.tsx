@@ -10,9 +10,13 @@ import type { MatchResult } from '../../engine/match.ts';
 import { MAX_INPUT_LENGTH } from '../../engine/match.ts';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
-import { CarrotCount, TierBadge, useConfirm, useSpell, useToast } from '../components.tsx';
+import { CarrotCount, useConfirm, useSpell, useToast } from '../components.tsx';
 import { FeedbackView } from '../Feedback.tsx';
 import { play, unlockAudio } from '../sound.ts';
+import { HatchedCard, ScoreTrack, TierSquares, hatchedOn, tierLine } from '../GameBits.tsx';
+import { Seed } from '../Animals.tsx';
+import { categoriesOf } from '../../engine/selection.ts';
+import { normalize as normalizeLoose } from '../../engine/normalize.ts';
 import { nextSurvivalId } from '../launch.ts';
 import type { Question } from '../../engine/types.ts';
 
@@ -88,68 +92,69 @@ export function GamePage() {
 }
 
 function GameTop({ game }: { game: GameState }) {
-  const { setActiveGame, settings } = useApp();
+  const { setActiveGame, qmap } = useApp();
   const confirm = useConfirm();
   const total = game.runs.reduce((n, r) => n + (r.hintUsed || r.revealed ? 0 : r.points), 0);
   const label = game.config.label ?? MODE_LABELS[game.config.mode];
   const isSurvival = game.config.mode === 'survival';
+  const showTrack = !isSurvival && game.config.mode !== 'zen';
   return (
-    <div className="game-top">
-      <button
-        className="icon-btn"
-        aria-label="Leave game"
-        onClick={async () => {
-          const ok = await confirm({
-            title: 'Leave this game?',
-            body: game.config.official
-              ? 'Your daily challenge is saved. The timer keeps running while you are away, as in the real thing.'
-              : 'Your progress is saved and you can resume from the home screen, or end the game now.',
-            confirm: 'Go home',
-          });
-          if (ok) navigate('/');
-        }}
-      >
-        <Icon name="close" />
-      </button>
-      <div style={{ flex: 1, minWidth: 0 }}>
-        <div className="small" style={{ fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{label}</div>
+    <div className="game-head">
+      <div className="game-top">
+        <button
+          className="icon-btn"
+          aria-label="Leave game"
+          onClick={async () => {
+            const ok = await confirm({
+              title: 'Leave this game?',
+              body: game.config.official
+                ? 'Your daily challenge is saved. The timer keeps running while you are away, as in the real thing.'
+                : 'Your progress is saved and you can resume from the home screen, or end the game now.',
+              confirm: 'Go home',
+            });
+            if (ok) navigate('/');
+          }}
+        >
+          <Icon name="close" />
+        </button>
+        <div className="game-label">{label}</div>
         {isSurvival ? (
-          <div className="small" aria-label={`${game.livesLeft} lives left`}>
+          <span className="small" aria-label={`${game.livesLeft} lives left`}>
             {[0, 1, 2].map((i) => (
               <span key={i} style={{ color: i < (game.livesLeft ?? 0) ? 'var(--danger)' : 'var(--line)', marginRight: 2 }} aria-hidden>♥</span>
             ))}
-            <span className="muted"> · Question {game.index + 1}</span>
-          </div>
-        ) : (
-          <div className="progress-dots" aria-label={`Question ${game.index + 1} of ${game.runs.length}`}>
-            {game.runs.map((r, i) => (
-              <span key={i} className={i === game.index && game.phase !== 'feedback' ? 'cur' : r.status === 'correct' ? 'done' : r.status === 'pending' || r.status === 'active' || r.status === 'paused' ? '' : 'miss'} />
-            ))}
-          </div>
+          </span>
+        ) : null}
+        {!showTrack && <CarrotCount n={total} size={18} />}
+        {game.config.mode === 'zen' && (
+          <button className="btn sm" onClick={() => setActiveGame(finishGame(game, Date.now()))}>Finish</button>
         )}
       </div>
-      <CarrotCount n={total} size={18} />
-      {settings.sound.muted ? null : null}
-      {game.config.mode === 'zen' && (
-        <button className="btn sm" onClick={() => setActiveGame(finishGame(game, Date.now()))}>Finish</button>
-      )}
+      {showTrack && <ScoreTrack game={game} qmap={qmap} />}
+      {game.phase !== 'intro' && <TierSquares game={game} qmap={qmap} current={game.phase === 'question' ? game.index : undefined} />}
     </div>
   );
 }
 
 function Intro({ game }: { game: GameState }) {
-  const { setActiveGame } = useApp();
+  const { setActiveGame, qmap } = useApp();
+  const themes = categoriesOf(game.runs.map((r) => r.qid), qmap).slice(0, 5);
   const n = game.runs.length;
   const t = game.config.timeLimit;
   return (
     <div className="card center anim-fade" style={{ padding: '28px 18px' }}>
       <h2>{game.config.label ?? MODE_LABELS[game.config.mode]}</h2>
+      {themes.length > 0 && (
+        <div className="theme-chips" aria-label="Today's categories">
+          {themes.map((c) => <span key={c} className="theme-chip">{c}</span>)}
+        </div>
+      )}
       <p className="muted">
         {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} question${n === 1 ? '' : 's'}`}
         {t ? ` · ${t} seconds each` : ' · untimed'}
       </p>
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
-        Type any correct answer. Rarer answers earn more carrots: 10, 25, 50, 75 or 100. Wrong guesses cost nothing while time remains.
+        Type one answer. Common answers earn a few seeds; rare ones earn lots: 10, 25, 50, 75 or 100. Wrong guesses cost nothing while time remains.
         {game.config.official && ' This is your official attempt for today.'}
       </p>
       <button
@@ -250,10 +255,9 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
   return (
     <div className="anim-fade">
       <section className="card q-card" aria-labelledby="qtext">
-        <div className="q-meta">
-          <span className="q-specialty">{q.subspecialty}</span>
-          <span className="pill">{q.specialty}</span>
-          <span className="pill">{q.difficulty}</span>
+        <div className="q-meta spread">
+          <span className="q-num">{game.config.mode === 'survival' ? `Question ${game.index + 1}` : `Question ${game.index + 1} of ${game.runs.length}`}</span>
+          <span className="q-specialty">{q.category ?? q.subspecialty}</span>
         </div>
         <h2 id="qtext" className="q-text">{spell(q.question)}</h2>
         {remaining != null && (
@@ -280,7 +284,7 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
               className="input"
               value={text}
               onChange={(e) => setText(e.target.value)}
-              placeholder={closed ? '' : 'Type an answer…'}
+              placeholder={closed ? '' : 'Type one answer'}
               disabled={closed}
               maxLength={MAX_INPUT_LENGTH}
               enterKeyHint="go"
@@ -475,30 +479,43 @@ function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
     btnRef.current?.focus({ preventScroll: true });
   }, [game.index]);
 
-  const label = ok ? (mine?.darkHorse ? 'Dark Horse!' : 'Correct') : run.status === 'expired' ? "Time's up" : run.status === 'skipped' ? 'Skipped' : 'No carrots';
-
   const isLast = isSurvival ? (game.livesLeft ?? 0) <= 0 : game.index >= game.runs.length - 1;
+  const bird = hatchedOn(game, game.index);
+  const typedDiffers = ok && mine && run.answerText && normalizeLoose(run.answerText) !== normalizeLoose(mine.canonicalAnswer);
+  const missLabel = run.status === 'expired' ? "Time's up" : run.status === 'skipped' ? 'Skipped' : run.status === 'revealed' ? 'Answers revealed' : 'No seeds';
 
   return (
     <div className="anim-fade">
-      <div className={`flash ${ok ? 'ok' : 'no'} anim-pop`} role="status" aria-live="polite">
-        <span className="flash-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
-        <span className="flash-label">{label}</span>
-        {ok && mine && (
-          <span className="row" style={{ justifyContent: 'center' }}>
-            <CarrotCount n={run.points} size={22} /> <TierBadge tier={mine.tier} />
-          </span>
-        )}
-        {ok && mine && <span className="small muted">{spell(mine.canonicalAnswer)}</span>}
-        {lostLife && (
-          <span className="small" style={{ color: 'var(--danger)', fontWeight: 600 }}>
-            {(game.livesLeft ?? 0) > 0 ? `Life lost. ${game.livesLeft} left.` : 'Out of lives!'}
-          </span>
-        )}
-      </div>
+      <p className="q-text faded">{spell(q.question)}</p>
+      {ok && mine ? (
+        <div className={`earn tf-${mine.tier} ${mine.darkHorse ? 'rare' : ''} anim-pop`} role="status" aria-live="polite">
+          <div className="earn-top"><span>+{run.points}</span> <Seed size={18} />{run.hintUsed ? <span className="small"> · hint used, practice only</span> : null}</div>
+          <div className="earn-body">
+            <div className="earn-tier">{mine.darkHorse ? '✦ A rare answer!' : tierLine(mine.tier)}</div>
+            <div className="earn-answer">{spell(mine.canonicalAnswer)}</div>
+            {typedDiffers && <div className="earn-typed">You typed “{run.answerText}”</div>}
+            {mine.darkHorse && mine.darkHorseNote && <div className="earn-typed">{spell(mine.darkHorseNote)}</div>}
+          </div>
+        </div>
+      ) : (
+        <div className="earn miss anim-pop" role="status" aria-live="polite">
+          <div className="earn-top"><span>+0</span> <Seed size={18} /></div>
+          <div className="earn-body">
+            <div className="earn-tier">{missLabel}</div>
+            <div className="small muted">The answers are waiting for you on the results screen.</div>
+          </div>
+        </div>
+      )}
+      {lostLife && (
+        <p className="small center" style={{ color: 'var(--danger)', fontWeight: 600 }}>
+          {(game.livesLeft ?? 0) > 0 ? `Life lost. ${game.livesLeft} left.` : 'Out of lives!'}
+        </p>
+      )}
+      {bird && <HatchedCard bird={bird} />}
       <div className="sticky-bottom">
-        <button ref={btnRef} className="btn primary block" onClick={next}>
-          {isLast ? 'See results' : `Next question${isSurvival ? '' : ` (${game.index + 2}/${game.runs.length})`}`}
+        <button ref={btnRef} className="btn primary block next-btn" onClick={next}>
+          <span>{isLast ? 'See results' : 'Next question'}</span>
+          {!isLast && !isSurvival && <span className="next-sub">{game.index + 2} of {game.runs.length} →</span>}
         </button>
       </div>
     </div>

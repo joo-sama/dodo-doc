@@ -1,8 +1,10 @@
-# MedSafari
+# Dodo Doc
 
-A personal daily medical trivia game. You get seven open-answer questions with 30 seconds each,
-and rarer correct answers earn more carrots. At the end of a game you earn an animal for your
-Stable: Mule, Donkey, Horse, Okapi, Zebra, or the secret Dark Horse.
+A personal daily medical trivia game. Each day announces four categories and asks seven broad
+prompts ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
+common answers earn a few seeds and rare ones earn lots. Your score raises a bird for your
+Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+) or Dodo (340+). Below 30
+seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds.
 
 It's free and has no ads, accounts, server or paid APIs. It works offline and can be installed on
 an iPhone home screen. Everything you do is saved in your own browser.
@@ -13,22 +15,27 @@ an iPhone home screen. Everything you do is saved in your own browser.
 ## What's inside
 
 - **Game modes:**
-  - Daily Challenge: deterministic, one official attempt, streaks.
+  - Daily Challenge: four announced categories, deterministic, one official attempt, streaks.
   - Unlimited Play.
-  - Specialty Challenge: 5–30 questions, choice of difficulty and timer.
+  - Specialty Challenge: 5–30 questions by daily category or specialty, choice of difficulty and timer.
   - Revision: spaced repetition.
   - Zen: untimed, with hints and reveal.
   - Survival: three lives, rising difficulty.
   - Archive: every past daily, free.
+- **Home aviary:** a pixel-art yard with every bird you've earned. Tap the grass to scatter
+  seeds and feed them. On some days a bird falls sick: **Call the vet** to get a short clinical
+  case with four options, and the right answer cures it (180 original cases in `src/data/vet/`).
+- **Daily themes:** each day draws four categories (shown in advance) from 360 broad
+  "Name a…" prompts with 100–500 accepted answers each, from obvious to rare.
 - **Mini-games:** Stitch, Odds, Clinical Triads, Connections and Clinical Detective.
 - **Answer recognition:** handles abbreviations, synonyms, British and American spelling,
   possessives, plurals, word order and typos. It guards against look-alike terms
   (hyper/hypo, mellitus/insipidus…), asks "Did you mean…?" when your answer is ambiguous, and
   says "not recognised" (rather than "wrong") for answers missing from the bank.
 - **Learning tools:**
-  - The Stable, with collection milestones and achievements.
+  - The Aviary, with collection milestones and achievements.
   - A statistics dashboard by specialty, with a knowledge profile.
-  - My Notebook: bookmarks, missed questions, facts, Dark Horses, notes, flags and a review queue.
+  - My Notebook: bookmarks, missed questions, facts, Rare answers, notes, flags and a review queue.
     It exports to Markdown or CSV.
 - **Question bank tools:** a manager to search, edit, disable and review questions. Imports are
   checked before they're saved. You can export questions and back up or restore your data.

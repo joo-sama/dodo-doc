@@ -4,8 +4,9 @@ import type { Question } from '../engine/types.ts';
 import type { SrsItem } from '../engine/srs.ts';
 import { APP } from '../config.ts';
 import { DEFAULT_TIMEZONE } from '../engine/dates.ts';
+import type { AviaryState } from '../engine/aviary.ts';
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 export type NotebookType = 'bookmark' | 'fact' | 'note' | 'flag' | 'unrecognized';
 
@@ -32,6 +33,8 @@ export interface Meta {
   seenAchievements?: string[];
   /** Mini-game records: game id -> stats. */
   minigames?: Record<string, { played: number; best: number; total: number; lastPlayed: number }>;
+  /** Home-screen aviary: feeding and vet visits. */
+  aviary?: AviaryState;
 }
 
 export interface UserData {
@@ -95,7 +98,12 @@ export function emptyData(now = Date.now()): UserData {
  * Add new steps here when the schema changes; never drop user fields.
  */
 const MIGRATIONS: Record<number, (d: any) => any> = {
-  // 1: (d) => ({ ...d, newField: [], schemaVersion: 2 }),
+  // v1 -> v2: animal rewards became birds.
+  1: (d) => {
+    const map: Record<string, string> = { mule: 'chicken', donkey: 'kiwi', horse: 'ostrich', okapi: 'peacock', zebra: 'dodo' };
+    const games = (d.games ?? []).map((g: any) => (g?.summary?.animal && map[g.summary.animal] ? { ...g, summary: { ...g.summary, animal: map[g.summary.animal] } } : g));
+    return { ...d, games, schemaVersion: 2 };
+  },
 };
 
 export function migrate(d: any): UserData {
@@ -179,7 +187,7 @@ export function checkBackup(text: string): BackupCheck {
   } catch {
     return { ok: false, error: 'This file is not valid JSON.' };
   }
-  if (!b || b.kind !== 'backup' || typeof b.data !== 'object') return { ok: false, error: 'This is not a MedSafari backup file.' };
+  if (!b || b.kind !== 'backup' || typeof b.data !== 'object') return { ok: false, error: 'This is not a Dodo Doc backup file.' };
   if (b.app !== APP.storageKey) return { ok: false, error: `Backup is from a different app ("${b.app}").` };
   if (Number(b.schemaVersion) > SCHEMA_VERSION) return { ok: false, error: 'Backup was made by a newer version of the app. Update first.' };
   const d = b.data;

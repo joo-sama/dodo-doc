@@ -32,7 +32,7 @@ export function ArchivePage() {
                 <div style={{ minWidth: 0 }}>
                   <div style={{ fontWeight: 600 }}>{d === today ? 'Today' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</div>
                   <div className="small muted">
-                    {g ? `${g.summary.total}/700${g.summary.darkHorse ? ' · Dark Horse' : ''}` : d === today ? 'Not played yet' : 'Not played on the day'}
+                    {g ? `${g.summary.total}/700${g.summary.darkHorse ? ' · ✦ Rare answer' : ''}` : d === today ? 'Not played yet' : 'Not played on the day'}
                     {replays ? ` · ${replays} replay${replays > 1 ? 's' : ''}` : ''}
                   </div>
                 </div>

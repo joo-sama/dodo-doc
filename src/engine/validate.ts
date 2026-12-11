@@ -3,6 +3,7 @@
  * and by `npm run validate` (scripts/validate-questions.ts).
  */
 import {
+  CATEGORIES,
   DIFFICULTIES,
   QUESTION_TYPES,
   REVIEW_STATUSES,
@@ -37,6 +38,7 @@ export function validateQuestion(q: any): ValidationIssue[] {
   if (!isStr(q.question)) err('question text missing');
   if (!SPECIALTIES.includes(q.specialty)) err(`specialty "${q.specialty}" is not one of the allowed specialties`);
   if (!isStr(q.subspecialty)) err('subspecialty missing');
+  if (q.category !== undefined && !CATEGORIES.includes(q.category)) err(`category "${q.category}" is not one of the allowed categories`);
   if (!isStrArr(q.tags)) err('tags must be a string array');
   if (!QUESTION_TYPES.includes(q.questionType)) err(`questionType "${q.questionType}" invalid`);
   if (!DIFFICULTIES.includes(q.difficulty)) err(`difficulty "${q.difficulty}" invalid`);
@@ -66,6 +68,7 @@ export function validateQuestion(q: any): ValidationIssue[] {
     return issues;
   }
   if (q.answers.length < 3) warn(`only ${q.answers.length} accepted answers`);
+  if (q.category !== undefined && q.answers.length < 20) warn(`category prompt has only ${q.answers.length} answers (aim for 40+)`);
 
   const seen = new Map<string, string>();
   const tiersUsed = new Set<string>();
@@ -81,7 +84,9 @@ export function validateQuestion(q: any): ValidationIssue[] {
     }
     if (typeof a?.darkHorse !== 'boolean') err(`${label}: darkHorse must be boolean`);
     if (a?.darkHorse && a.tier !== 'Professor') err(`${label}: Dark Horse answers must be Professor tier`);
-    if (!isStr(a?.explanation)) err(`${label}: explanation missing`);
+    if (q.category === undefined && !isStr(a?.explanation)) err(`${label}: explanation missing`);
+    if (a?.explanation !== undefined && typeof a.explanation !== 'string') err(`${label}: explanation must be text`);
+    if (a?.darkHorse && !isStr(a?.darkHorseNote) && !isStr(a?.explanation)) err(`${label}: Rare answer answers need a darkHorseNote`);
     const terms = [a?.canonicalAnswer, ...(isStrArr(a?.aliases) ? a.aliases : [])].filter(isStr);
     for (const t of terms) {
       const n = normalize(t);

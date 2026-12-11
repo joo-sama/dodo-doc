@@ -23,7 +23,7 @@ export function PageHead({ title, back = '/', right }: { title: string; back?: s
 
 export function CarrotCount({ n, size = 16, label = true }: { n: number; size?: number; label?: boolean }) {
   return (
-    <span className="carrots" aria-label={label ? `${n} carrots` : undefined}>
+    <span className="carrots" aria-label={label ? `${n} seeds` : undefined}>
       <Carrot size={size} />
       {n}
     </span>

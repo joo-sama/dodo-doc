@@ -5,7 +5,6 @@
  * built-in ones with the same id.
  */
 import type { Question, QuestionBankFile } from '../engine/types.ts';
-import { validateBank } from '../engine/validate.ts';
 
 const modules = import.meta.glob('./questions/*.json', { eager: true, import: 'default' }) as Record<string, QuestionBankFile | Question[]>;
 
@@ -17,9 +16,22 @@ function loadBuiltIn(): { questions: Question[]; files: { file: string; count: n
     files.push({ file: path.split('/').pop()!, count: qs.length });
     raw.push(...qs);
   }
-  const res = validateBank(raw);
-  const problems = res.issues.filter((i) => i.level === 'error').map((i) => `${i.id}: ${i.message}`);
-  return { questions: res.valid, files, problems };
+  // Built-in files are fully validated by the test suite and scripts/validate-questions.ts,
+  // so at start-up only a cheap structural check runs (full validation of ~1,000 large
+  // questions costs seconds on a phone). Imported questions still get full validation.
+  const problems: string[] = [];
+  const seen = new Set<string>();
+  const questions: Question[] = [];
+  for (const q of raw as Question[]) {
+    if (!q || typeof q.id !== 'string' || typeof q.question !== 'string' || !Array.isArray(q.answers) || !q.answers.length || !Array.isArray(q.incorrectAnswers)) {
+      problems.push(`${(q as any)?.id ?? '?'}: malformed question`);
+      continue;
+    }
+    if (seen.has(q.id)) { problems.push(`${q.id}: duplicate id`); continue; }
+    seen.add(q.id);
+    questions.push(q);
+  }
+  return { questions, files, problems };
 }
 
 export const BUILT_IN = loadBuiltIn();

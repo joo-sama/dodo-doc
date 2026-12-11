@@ -2,13 +2,13 @@
 import React, { useState } from 'react';
 import { TIERS, type Tier } from '../engine/types.ts';
 
-/** Ordinal tiers use one hue, light (common) to dark (rare). */
+/** Tier colours match the in-game rarity colours. */
 export const TIER_RAMP: Record<Tier, string> = {
-  Student: '#f2d3b2',
-  Foundation: '#eab07a',
-  Registrar: '#dc8a43',
-  Consultant: '#b4621f',
-  Professor: '#7a3f10',
+  Student: 'var(--tf-Student)',
+  Foundation: 'var(--tf-Foundation)',
+  Registrar: 'var(--tf-Registrar)',
+  Consultant: 'var(--tf-Consultant)',
+  Professor: 'var(--tf-Professor)',
 };
 
 export function ColumnChart({ data, label, valueLabel }: { data: { key: string; label: string; value: number }[]; label: string; valueLabel: string }) {

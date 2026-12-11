@@ -5,7 +5,7 @@ const P: Record<string, React.ReactNode> = {
   home: <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" />,
   play: <path d="M8 5.5v13l10.5-6.5z" />,
   book: <><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z" /><path d="M5 17a3 3 0 0 1 3-3h10" /></>,
-  stable: <><path d="M3 10 12 4l9 6v10H3z" /><path d="M8 20v-7h8v7" /><path d="m8 13 8 7M16 13l-8 7" /></>,
+  stable: <><path d="M3 13c4 1 7-1 8-5a4 4 0 0 1 8 .5l2 1-2 1c-.5 6-5.5 9-12 8" /><path d="M9 21.5l1.5-3M13 21.5l.5-3" /><circle cx="16" cy="8" r="0.8" fill="currentColor" /></>,
   chart: <><path d="M4 20h16" /><path d="M7 16v-5M12 16V7M17 16v-8" /></>,
   settings: <><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2" /><circle cx="9" cy="17" r="2" /></>,
   back: <path d="M15 5l-7 7 7 7" />,

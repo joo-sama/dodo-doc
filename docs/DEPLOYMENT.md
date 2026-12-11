@@ -1,6 +1,6 @@
-# Putting MedSafari on your phone (free)
+# Putting Dodo Doc on your phone (free)
 
-MedSafari is a static website: a few files with no server, database, accounts or API keys.
+Dodo Doc is a static website: a few files with no server, database, accounts or API keys.
 Any free static host will do. Your progress is **never** uploaded. It lives in your phone's
 browser storage for that web address.
 
@@ -54,7 +54,7 @@ code private, use Option A.
 
 1. Open your app's address in **Safari**.
 2. Tap **Share** (the square with an up arrow), then **Add to Home Screen**, then **Add**.
-3. Open MedSafari from the new icon. It runs full-screen like an app.
+3. Open Dodo Doc from the new icon. It runs full-screen like an app.
 4. Open it once while online so it caches itself. After that it works offline.
 
 ## Option C: one-file offline copy (backup or desktop use)

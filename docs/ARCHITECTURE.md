@@ -1,6 +1,6 @@
 # Architecture
 
-MedSafari is a client-only React + TypeScript app built with Vite. There is no backend: questions
+Dodo Doc is a client-only React + TypeScript app built with Vite. There is no backend: questions
 ship as JSON inside the build, and all player data stays in the browser (IndexedDB, with a
 localStorage fallback).
 
@@ -13,7 +13,7 @@ src/
     distance.ts         Damerau-Levenshtein (OSA) distance
     match.ts            Layers 2-6: exact, alias, variants, guarded fuzzy, clarification, unrecognised
     game.ts             Deadline-based game state machine (start/submit/skip/expire/pause/next)
-    scoring.ts          Tier points, 700-scale normalisation, animal thresholds
+    scoring.ts          Tier points, 700-scale normalisation, bird thresholds
     selection.ts        Daily (deterministic, seeded), mixed, specialty, survival selection
     srs.ts              Leitner-box spaced repetition + revision priority
     stats.ts            Streaks, general/specialty stats, knowledge profile

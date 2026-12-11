@@ -3,7 +3,7 @@ import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { PageHead, Seg, Switch, useToast } from '../components.tsx';
 import { launchSpecialty, previewSpecialty, type SpecialtyOptions } from '../launch.ts';
-import type { Difficulty } from '../../engine/types.ts';
+import { CATEGORIES, type Difficulty } from '../../engine/types.ts';
 
 export function SpecialtyPage() {
   const api = useApp();
@@ -17,12 +17,15 @@ export function SpecialtyPage() {
 
   const counts = useMemo(() => {
     const m: Record<string, number> = {};
-    for (const q of bank) if (q.reviewStatus !== 'Disabled') m[q.specialty] = (m[q.specialty] ?? 0) + 1;
+    for (const q of bank) if (q.reviewStatus !== 'Disabled') {
+      m[q.specialty] = (m[q.specialty] ?? 0) + 1;
+      if (q.category) m[q.category] = (m[q.category] ?? 0) + 1;
+    }
     return m;
   }, [bank]);
   const subs = useMemo(() => {
     const m = new Map<string, number>();
-    for (const q of bank) if (q.reviewStatus !== 'Disabled' && (!chosen.length || chosen.includes(q.specialty))) m.set(q.subspecialty, (m.get(q.subspecialty) ?? 0) + 1);
+    for (const q of bank) if (q.reviewStatus !== 'Disabled' && (!chosen.length || chosen.includes(q.specialty) || (!!q.category && chosen.includes(q.category)))) m.set(q.subspecialty, (m.get(q.subspecialty) ?? 0) + 1);
     return [...m.entries()].sort((a, b) => b[1] - a[1]);
   }, [bank, chosen]);
 
@@ -44,7 +47,19 @@ export function SpecialtyPage() {
   return (
     <div>
       <PageHead title="Specialty Challenge" />
-      <div className="section-title" style={{ marginTop: 0 }}>Specialties {chosen.length ? `(${chosen.length})` : '(all)'}</div>
+      {CATEGORIES.some((c) => counts[c]) && (
+        <>
+          <div className="section-title" style={{ marginTop: 0 }}>Daily categories (quick-fire prompts)</div>
+          <div className="row wrap" style={{ gap: 6 }}>
+            {CATEGORIES.filter((c) => counts[c]).map((s) => (
+              <button key={s} className={`chip ${chosen.includes(s) ? 'on' : ''}`} aria-pressed={chosen.includes(s)} onClick={() => toggle(s)}>
+                {s} <span className="faint tiny">{counts[s]}</span>
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+      <div className="section-title">Specialties (all question styles) {chosen.length ? `· ${chosen.length} chosen` : ''}</div>
       <div className="row wrap" style={{ gap: 6 }}>
         {specialtiesInBank.map((s) => (
           <button key={s} className={`chip ${chosen.includes(s) ? 'on' : ''}`} aria-pressed={chosen.includes(s)} onClick={() => toggle(s)}>
@@ -82,7 +97,7 @@ export function SpecialtyPage() {
           <button className="btn primary block" onClick={() => go()}>Start {count} questions</button>
         )}
         <p className="small muted center mt">
-          Games that aren't 7 questions are scaled to the 700-carrot scale for animals. You'll see both scores.
+          Games that aren't 7 questions are scaled to the 700-seed scale for birds. You'll see both scores.
         </p>
       </div>
     </div>

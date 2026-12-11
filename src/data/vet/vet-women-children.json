@@ -1,0 +1,542 @@
+[
+  {
+    "id": "VET-WCH-001",
+    "specialty": "Neonatology",
+    "stem": "A term baby boy born in Abeokuta is noticed to be yellow at 18 hours of life. He is feeding well and the examination is otherwise normal. The mother's blood group is O Rh-positive and the baby's is A Rh-positive; the direct Coombs test is weakly positive.",
+    "question": "What is the most likely cause of the jaundice?",
+    "options": ["ABO incompatibility haemolysis", "Physiological jaundice", "Breast milk jaundice", "Biliary atresia"],
+    "answer": 0,
+    "explanation": "Jaundice in the first 24 hours is always pathological, and an O mother with an A or B baby and a positive Coombs test points to ABO haemolytic disease. Physiological jaundice never appears before 24 hours."
+  },
+  {
+    "id": "VET-WCH-002",
+    "specialty": "Neonatology",
+    "stem": "A 5-week-old girl is brought to a clinic in Enugu because her yellow colour has persisted since the first week of life. Her stools are pale like clay and her urine stains the nappy dark yellow. The liver is firm and palpable 3 cm below the costal margin, and the conjugated bilirubin is markedly raised.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Breast milk jaundice", "Biliary atresia", "G6PD deficiency", "Crigler-Najjar syndrome"],
+    "answer": 1,
+    "explanation": "Prolonged conjugated jaundice with pale stools and dark urine in an infant is biliary atresia until proven otherwise, and the Kasai procedure works best before about 60 days of age. Breast milk jaundice is unconjugated with normal-coloured stools."
+  },
+  {
+    "id": "VET-WCH-003",
+    "specialty": "Neonatology",
+    "stem": "A 3-day-old Nigerian boy develops rapidly deepening jaundice. His mother reports that she stored his new clothes with naphthalene balls (camphor) before birth. He is pale, the total serum bilirubin is 320 micromol/L, mostly unconjugated, and the blood groups of mother and baby are compatible.",
+    "question": "What underlying condition is most likely?",
+    "options": ["Hereditary spherocytosis", "Congenital hypothyroidism", "G6PD deficiency", "Rhesus isoimmunisation"],
+    "answer": 2,
+    "explanation": "G6PD deficiency is common in Nigeria and causes acute haemolysis after oxidant exposure such as naphthalene, a well-known trigger of severe neonatal jaundice. Rhesus disease is excluded by the compatible blood groups."
+  },
+  {
+    "id": "VET-WCH-004",
+    "specialty": "Neonatology",
+    "stem": "A 5-day-old baby delivered at home in Sokoto is brought with intense jaundice. He is lethargic, feeding poorly, has a high-pitched cry and arches his back and neck. The total serum bilirubin is 450 micromol/L.",
+    "question": "What is the most appropriate immediate management?",
+    "options": ["Phototherapy and reassess in 6 hours", "Oral phenobarbitone", "Increase breastfeeding frequency", "Exchange blood transfusion"],
+    "answer": 3,
+    "explanation": "Signs of acute bilirubin encephalopathy (lethargy, high-pitched cry, opisthotonus) are an indication for urgent exchange transfusion, with intensive phototherapy while it is arranged. Phototherapy alone is too slow once neurological signs appear."
+  },
+  {
+    "id": "VET-WCH-005",
+    "specialty": "Neonatology",
+    "stem": "A 2-day-old baby born after prolonged rupture of membranes is lethargic, feeding poorly and has a temperature of 38.5 °C. The capillary refill time is 3 seconds. A full septic screen including blood culture has been taken.",
+    "question": "What is the most appropriate empirical antibiotic regimen?",
+    "options": ["Ampicillin plus gentamicin", "Oral amoxicillin alone", "Ceftriaxone plus metronidazole", "Oral co-trimoxazole"],
+    "answer": 0,
+    "explanation": "WHO and standard neonatal guidance recommend parenteral ampicillin (or benzylpenicillin) plus gentamicin for suspected neonatal sepsis. Oral antibiotics are inappropriate for a sick neonate."
+  },
+  {
+    "id": "VET-WCH-006",
+    "specialty": "Neonatology",
+    "stem": "An 8-day-old baby from a rural village near Bauchi stopped sucking two days ago and now has stiffness and spasms triggered by touch, with a clenched jaw. He was delivered at home and the cord stump was dressed with cow dung. The mother received no antenatal care.",
+    "question": "Which measure would most effectively have prevented this illness?",
+    "options": ["BCG vaccine at birth", "Tetanus toxoid immunisation of the mother", "Vitamin K at birth", "Oral polio vaccine at birth"],
+    "answer": 1,
+    "explanation": "This is neonatal tetanus; maternal tetanus toxoid immunisation passes protective antibodies to the baby and, with clean cord care, prevents it. BCG, polio vaccine and vitamin K do not protect against tetanus."
+  },
+  {
+    "id": "VET-WCH-007",
+    "specialty": "Paediatrics",
+    "stem": "A 2-year-old boy in Kaduna was weaned abruptly onto pap (akamu) when his younger sibling was born. He is now apathetic and irritable, with bilateral pitting pedal oedema, a peeling 'flaky paint' skin rash and sparse, pale hair. His weight-for-height is near normal.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Marasmus", "Nephrotic syndrome", "Kwashiorkor", "Pellagra"],
+    "answer": 2,
+    "explanation": "Oedema, flaky paint dermatosis and hair changes in a child weaned onto a starchy, protein-poor diet is classic kwashiorkor (oedematous malnutrition). Marasmus is severe wasting without oedema."
+  },
+  {
+    "id": "VET-WCH-008",
+    "specialty": "Paediatrics",
+    "stem": "An 18-month-old girl with severe acute malnutrition (severe wasting, no oedema) is admitted with watery diarrhoea. She has sunken eyes and is drinking eagerly, but has no signs of shock.",
+    "question": "Which fluid is most appropriate for oral rehydration?",
+    "options": ["Standard WHO ORS at full strength", "Intravenous 0.9% saline 20 mL/kg", "Intravenous Ringer's lactate 100 mL/kg", "ReSoMal given slowly by mouth"],
+    "answer": 3,
+    "explanation": "Children with SAM have high body sodium and low potassium, so WHO recommends ReSoMal (lower sodium, higher potassium) given slowly orally or by nasogastric tube. Rapid IV fluids risk heart failure and are reserved for shock."
+  },
+  {
+    "id": "VET-WCH-009",
+    "specialty": "Paediatrics",
+    "stem": "A 3-year-old with severe acute malnutrition and poor appetite is admitted to a stabilisation centre in Katsina. Hypoglycaemia and hypothermia have been corrected and broad-spectrum antibiotics started.",
+    "question": "Which feed should be used during the initial stabilisation phase?",
+    "options": ["F-75 therapeutic milk", "F-100 therapeutic milk", "Ready-to-use therapeutic food", "Full-cream cow's milk"],
+    "answer": 0,
+    "explanation": "F-75 is low in protein and sodium and is used in the stabilisation phase to avoid refeeding problems. F-100 or RUTF is introduced in the rehabilitation phase once appetite returns."
+  },
+  {
+    "id": "VET-WCH-010",
+    "specialty": "Paediatrics",
+    "stem": "A 14-month-old unimmunised girl in Kano has 4 days of high fever, cough, runny nose and red, watery eyes, followed by a red maculopapular rash that started behind the ears and spread down the body. Small white spots are seen on the buccal mucosa opposite the molars.",
+    "question": "Which treatment has been shown to reduce mortality in this illness?",
+    "options": ["Oral aciclovir", "Vitamin A supplementation", "Intravenous immunoglobulin", "Oral prednisolone"],
+    "answer": 1,
+    "explanation": "This is measles, and WHO recommends two doses of vitamin A on consecutive days for all children with measles, which reduces complications and death. There is no effective antiviral for measles."
+  },
+  {
+    "id": "VET-WCH-011",
+    "specialty": "Paediatrics",
+    "stem": "A 9-year-old boy in Jos, who had measles at 1 year of age, has had 6 months of declining school performance and personality change, and now has repetitive myoclonic jerks. EEG shows periodic high-amplitude complexes and the CSF has very high measles antibody titres.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Juvenile myoclonic epilepsy", "Acute disseminated encephalomyelitis", "Subacute sclerosing panencephalitis", "Cerebral malaria"],
+    "answer": 2,
+    "explanation": "SSPE is a rare, fatal late complication of measles presenting years later with cognitive decline and myoclonus, periodic EEG complexes and raised CSF measles antibodies. ADEM occurs within weeks of an infection, not years."
+  },
+  {
+    "id": "VET-WCH-012",
+    "specialty": "Paediatrics",
+    "stem": "A 2-year-old boy weighing 12 kg has had watery diarrhoea for 2 days. He is restless and irritable, has sunken eyes, drinks eagerly and the skin pinch goes back slowly. He has no danger signs.",
+    "question": "What is the most appropriate rehydration plan?",
+    "options": ["Intravenous Ringer's lactate 100 mL/kg", "Home fluids and continue feeding only", "Nasogastric ReSoMal 5 mL/kg per hour", "ORS 75 mL/kg over 4 hours at the clinic"],
+    "answer": 3,
+    "explanation": "Two signs of some dehydration (restless, sunken eyes, thirsty, slow skin pinch) call for WHO Plan B: about 75 mL/kg of ORS over 4 hours under observation. IV fluids (Plan C) are for severe dehydration."
+  },
+  {
+    "id": "VET-WCH-013",
+    "specialty": "Paediatrics",
+    "stem": "During a cholera outbreak in Maiduguri, a 3-year-old girl is brought lethargic after profuse watery stools. Her eyes are very sunken, she cannot drink, and the skin pinch goes back very slowly. IV access is obtained.",
+    "question": "What is the most appropriate initial fluid regimen?",
+    "options": ["Ringer's lactate 30 mL/kg over 30 minutes, then 70 mL/kg over 2.5 hours", "0.9% saline 10 mL/kg over 1 hour, then reassess", "5% dextrose 100 mL/kg over 6 hours", "ORS 75 mL/kg by mouth over 4 hours"],
+    "answer": 0,
+    "explanation": "This is severe dehydration, so WHO Plan C applies: for a child over 12 months, Ringer's lactate 30 mL/kg in 30 minutes then 70 mL/kg in 2.5 hours. Oral rehydration is unsafe in a lethargic child who cannot drink."
+  },
+  {
+    "id": "VET-WCH-014",
+    "specialty": "Paediatrics",
+    "stem": "A 10-month-old boy in Ilorin has acute watery diarrhoea with no dehydration. His mother is taught to give ORS after each loose stool and to continue breastfeeding.",
+    "question": "What other treatment should be given according to WHO guidance?",
+    "options": ["Oral metronidazole for 5 days", "Zinc 20 mg daily for 10-14 days", "Loperamide syrup", "Oral ciprofloxacin for 3 days"],
+    "answer": 1,
+    "explanation": "WHO recommends zinc for 10-14 days (20 mg daily from 6 months, 10 mg under 6 months) in all childhood diarrhoea, reducing its duration and severity. Antimotility drugs are contraindicated, and antibiotics are not needed for simple watery diarrhoea."
+  },
+  {
+    "id": "VET-WCH-015",
+    "specialty": "Paediatrics",
+    "stem": "A 2-year-old girl has had cough and fever for 3 days. She is now unable to drink, has central cyanosis and severe chest indrawing, with a respiratory rate of 62 breaths per minute. Oxygen saturation is 86% on air.",
+    "question": "What is the most appropriate management?",
+    "options": ["Oral amoxicillin and review in 3 days", "Nebulised salbutamol and discharge", "Admit, give oxygen and IV ampicillin plus gentamicin", "Oral co-trimoxazole and home care"],
+    "answer": 2,
+    "explanation": "Cough with a general danger sign (unable to drink) or central cyanosis is severe pneumonia, needing admission, oxygen and injectable ampicillin plus gentamicin. Oral outpatient treatment is only for non-severe pneumonia."
+  },
+  {
+    "id": "VET-WCH-016",
+    "specialty": "Paediatrics",
+    "stem": "A health worker in a primary health centre in Ogun State is assessing a 7-month-old baby with cough using the IMCI guidelines. She counts the respiratory rate for a full minute while the baby is calm.",
+    "question": "At or above what respiratory rate is breathing classed as fast in a child aged 2 to 12 months?",
+    "options": ["30 breaths per minute", "40 breaths per minute", "60 breaths per minute", "50 breaths per minute"],
+    "answer": 3,
+    "explanation": "WHO thresholds are 60 or more under 2 months, 50 or more from 2 to 12 months, and 40 or more from 1 to 5 years. Using 40 would misclassify many normal infants as having fast breathing."
+  },
+  {
+    "id": "VET-WCH-017",
+    "specialty": "Paediatrics",
+    "stem": "A 4-month-old baby develops a runny nose followed two days later by cough, poor feeding, a respiratory rate of 58 breaths per minute, subcostal recession, widespread fine crackles and expiratory wheeze. He is afebrile and it is the rainy season.",
+    "question": "What is the most likely causative organism?",
+    "options": ["Respiratory syncytial virus", "Streptococcus pneumoniae", "Bordetella pertussis", "Mycoplasma pneumoniae"],
+    "answer": 0,
+    "explanation": "Coryza progressing to wheeze and fine crackles in an infant is bronchiolitis, most often caused by RSV. Pneumococcal pneumonia usually causes high fever and focal signs rather than diffuse wheeze."
+  },
+  {
+    "id": "VET-WCH-018",
+    "specialty": "Paediatrics",
+    "stem": "A 9-month-old boy recovering from infected skin sores becomes acutely ill with high fever and rapidly worsening respiratory distress. Chest X-ray shows multiple thin-walled air-filled cysts and a right-sided pleural effusion; aspirated pleural fluid is frank pus.",
+    "question": "What is the most likely causative organism?",
+    "options": ["Haemophilus influenzae type b", "Staphylococcus aureus", "Mycobacterium tuberculosis", "Respiratory syncytial virus"],
+    "answer": 1,
+    "explanation": "Pneumatoceles and empyema after skin infection in an infant are classic for staphylococcal pneumonia, which needs cloxacillin (flucloxacillin) and chest drainage. Hib causes lobar pneumonia but pneumatoceles are typical of S. aureus."
+  },
+  {
+    "id": "VET-WCH-019",
+    "specialty": "Paediatrics",
+    "stem": "A 10-month-old girl in Lagos is brought crying, with painful, warm swelling of both hands and feet for 2 days and a low-grade fever. She has had no injury. Her parents are both known to be HbAS.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Juvenile idiopathic arthritis", "Rheumatic fever", "Dactylitis due to sickle cell disease", "Acute osteomyelitis of the radius"],
+    "answer": 2,
+    "explanation": "Painful swelling of the hands and feet (hand-foot syndrome) is often the first presentation of sickle cell anaemia between 6 months and 2 years, and both parents being AS gives a 1 in 4 risk of SS. Rheumatic fever is rare under 5 and affects large joints."
+  },
+  {
+    "id": "VET-WCH-020",
+    "specialty": "Paediatrics",
+    "stem": "A 2-year-old boy with HbSS becomes suddenly very pale and weak over a few hours. His spleen, previously just palpable, now extends to the umbilicus. Haemoglobin has fallen from 8 g/dL to 3.5 g/dL and the reticulocyte count is raised.",
+    "question": "What is the most appropriate immediate treatment?",
+    "options": ["Oral folic acid and review", "Emergency splenectomy", "Oral hydroxyurea", "Urgent blood transfusion"],
+    "answer": 3,
+    "explanation": "Acute splenic sequestration causes rapid anaemia and hypovolaemia and can kill within hours; the priority is urgent volume support and blood transfusion. Splenectomy may be considered electively after recurrent episodes, not as the emergency treatment."
+  },
+  {
+    "id": "VET-WCH-021",
+    "specialty": "Paediatrics",
+    "stem": "The parents of a well 3-year-old with HbSS attending a sickle cell clinic in Benin City ask what can be done to reduce their child's risk of a stroke.",
+    "question": "Which screening test identifies children at high risk of stroke?",
+    "options": ["Annual transcranial Doppler ultrasound", "Annual CT scan of the brain", "Yearly electroencephalogram", "Haemoglobin electrophoresis every 6 months"],
+    "answer": 0,
+    "explanation": "Transcranial Doppler from age 2 identifies children with high cerebral blood flow velocity, who benefit from regular transfusion or hydroxyurea to prevent stroke. CT exposes children to radiation and does not predict stroke."
+  },
+  {
+    "id": "VET-WCH-022",
+    "specialty": "Paediatrics",
+    "stem": "A 6-month-old baby was diagnosed with HbSS on newborn screening in Ibadan. She is currently well, and the parents ask about routine medicines to keep her healthy.",
+    "question": "Which preventive medicine most reduces her risk of death from invasive pneumococcal infection?",
+    "options": ["Oral hydroxyurea", "Oral penicillin V prophylaxis", "Monthly intramuscular iron", "Oral ciprofloxacin prophylaxis"],
+    "answer": 1,
+    "explanation": "Children with sickle cell anaemia have functional asplenia, and daily penicillin V prophylaxis plus pneumococcal vaccination markedly reduces pneumococcal sepsis and death. Iron is not routinely given, as these children are not usually iron deficient."
+  },
+  {
+    "id": "VET-WCH-023",
+    "specialty": "Paediatrics",
+    "stem": "A 7-year-old boy with sickle cell anaemia has a 1-week history of fever and a painful, swollen left tibia that has not settled like his usual crises. X-ray shows periosteal reaction and a lytic area in the shaft.",
+    "question": "What is the most likely causative organism?",
+    "options": ["Streptococcus pyogenes", "Pseudomonas aeruginosa", "Salmonella species", "Neisseria meningitidis"],
+    "answer": 2,
+    "explanation": "Salmonella is the classic cause of osteomyelitis in sickle cell disease, though Staphylococcus aureus is also common, so antibiotic cover must include both. Pseudomonas osteomyelitis is associated with puncture wounds through footwear."
+  },
+  {
+    "id": "VET-WCH-024",
+    "specialty": "Paediatrics",
+    "stem": "An 18-month-old girl with a known harsh ejection systolic murmur suddenly becomes deeply cyanosed and irritable while crying, and the murmur becomes softer. Her mother says she often squats after walking. Chest X-ray previously showed a boot-shaped heart with oligaemic lung fields.",
+    "question": "What is the most appropriate first step in managing this episode?",
+    "options": ["Give IV furosemide", "Start IV prostaglandin E1", "Give oral digoxin", "Place her in the knee-chest position"],
+    "answer": 3,
+    "explanation": "This is a hypercyanotic (tet) spell in tetralogy of Fallot; knee-chest positioning raises systemic vascular resistance and reduces right-to-left shunting, followed by oxygen and morphine if needed. Furosemide and digoxin would worsen the spell."
+  },
+  {
+    "id": "VET-WCH-025",
+    "specialty": "Paediatrics",
+    "stem": "A 3-month-old boy in Port Harcourt has poor weight gain, sweating and breathlessness during feeds and recurrent chest infections. He is acyanotic, with a loud pansystolic murmur at the left lower sternal edge and hepatomegaly.",
+    "question": "What is the most likely cardiac lesion?",
+    "options": ["Ventricular septal defect", "Tetralogy of Fallot", "Coarctation of the aorta", "Pulmonary stenosis"],
+    "answer": 0,
+    "explanation": "VSD is the commonest congenital heart lesion and a large one causes heart failure at 2-3 months with a pansystolic murmur at the left lower sternal edge. Tetralogy of Fallot presents with cyanosis rather than failure."
+  },
+  {
+    "id": "VET-WCH-026",
+    "specialty": "Paediatrics",
+    "stem": "A newborn baby has upslanting palpebral fissures, flat facial profile, a single palmar crease, hypotonia and a wide sandal gap between the first and second toes. The parents are told the diagnosis needs to be confirmed and that a heart scan is important.",
+    "question": "Which cardiac defect is most characteristically associated with this condition?",
+    "options": ["Transposition of the great arteries", "Atrioventricular septal defect", "Coarctation of the aorta", "Hypoplastic left heart syndrome"],
+    "answer": 1,
+    "explanation": "The features describe Down syndrome, in which about 40-50% have congenital heart disease, with atrioventricular septal defect being the characteristic lesion. Coarctation is classically linked to Turner syndrome."
+  },
+  {
+    "id": "VET-WCH-027",
+    "specialty": "Paediatrics",
+    "stem": "At a well-baby clinic, an infant sits steadily without support, passes a toy from one hand to the other and babbles in syllables. She uses a whole-hand raking grasp and cannot yet pick up small objects between thumb and finger or pull to stand.",
+    "question": "Which age best fits this developmental profile?",
+    "options": ["3 months", "12 months", "7 months", "18 months"],
+    "answer": 2,
+    "explanation": "Sitting without support and transferring objects are achieved around 6-7 months, with a pincer grip and pulling to stand appearing later at about 9-10 months. A 12-month-old would usually have a pincer grip and be cruising or walking."
+  },
+  {
+    "id": "VET-WCH-028",
+    "specialty": "Paediatrics",
+    "stem": "A healthy 9-month-old boy is brought to a primary health centre in Kwara State for routine immunisation. His card shows that he has received all vaccines due up to 14 weeks of age under the Nigerian national schedule.",
+    "question": "Which vaccines are due at this visit?",
+    "options": ["BCG, OPV 0 and hepatitis B birth dose", "Pentavalent 3, PCV 3 and IPV", "HPV and tetanus-diphtheria", "Measles, yellow fever and meningococcal A"],
+    "answer": 3,
+    "explanation": "In the Nigerian schedule, measles first dose, yellow fever and meningococcal A conjugate vaccine are given at 9 months. Pentavalent 3, PCV 3 and IPV are due at 14 weeks."
+  },
+  {
+    "id": "VET-WCH-029",
+    "specialty": "Paediatrics",
+    "stem": "A 2-year-old boy in Onitsha drank an unknown amount of kerosene stored in a soft-drink bottle 30 minutes ago. He coughed and choked immediately afterwards, and now has a mild cough and a respiratory rate of 38 breaths per minute.",
+    "question": "What is the most appropriate management?",
+    "options": ["Do not induce vomiting; observe and monitor for chemical pneumonitis", "Induce vomiting with salt water", "Perform gastric lavage", "Give activated charcoal"],
+    "answer": 0,
+    "explanation": "The main danger of hydrocarbon ingestion is aspiration pneumonitis, so vomiting, lavage and charcoal are avoided; the child is observed with oxygen and a chest X-ray if symptomatic. Inducing vomiting increases the risk of further aspiration."
+  },
+  {
+    "id": "VET-WCH-030",
+    "specialty": "Paediatrics",
+    "stem": "A 4-year-old girl from a farming family in Benue is brought after playing in a store of crop sprays. She has drooling, vomiting, diarrhoea, wheeze, pinpoint pupils, sweating and a heart rate of 58 beats per minute.",
+    "question": "What is the most important immediate drug treatment?",
+    "options": ["Naloxone", "Atropine", "Flumazenil", "N-acetylcysteine"],
+    "answer": 1,
+    "explanation": "Cholinergic features (salivation, miosis, bronchorrhoea, bradycardia) indicate organophosphate poisoning, treated with atropine titrated to dry secretions, with pralidoxime as an adjunct. Naloxone treats opioid poisoning, which causes miosis but not cholinergic secretions."
+  },
+  {
+    "id": "VET-WCH-031",
+    "specialty": "Obstetrics",
+    "stem": "A 24-year-old woman in her first pregnancy books at a primary health centre in Oyo State at 12 weeks. The midwife explains the WHO antenatal care model for a positive pregnancy experience.",
+    "question": "What is the minimum number of antenatal contacts recommended by WHO for an uncomplicated pregnancy?",
+    "options": ["Four", "Six", "Eight", "Twelve"],
+    "answer": 2,
+    "explanation": "The 2016 WHO antenatal care model recommends at least eight contacts, replacing the older four-visit focused antenatal care model. Four visits is the former recommendation."
+  },
+  {
+    "id": "VET-WCH-032",
+    "specialty": "Obstetrics",
+    "stem": "A 27-year-old HIV-negative woman at 16 weeks' gestation lives in Ibadan, where malaria transmission is high all year round. She is well, with no fever, and has been given an insecticide-treated net.",
+    "question": "What is the recommended drug-based malaria prevention in pregnancy?",
+    "options": ["Daily chloroquine throughout pregnancy", "Weekly mefloquine from the first trimester", "Artemether-lumefantrine every month", "Intermittent preventive treatment with sulfadoxine-pyrimethamine"],
+    "answer": 3,
+    "explanation": "WHO recommends IPTp with sulfadoxine-pyrimethamine from 13 weeks, given at least monthly with at least three doses, in areas of moderate to high transmission. Artemisinin combinations are for treatment, not routine prevention."
+  },
+  {
+    "id": "VET-WCH-033",
+    "specialty": "Obstetrics",
+    "stem": "A 22-year-old woman at 28 weeks' gestation in Calabar presents with high fever, confusion and repeated vomiting. A blood film shows Plasmodium falciparum with 8% parasitaemia, and her blood glucose is 2.8 mmol/L, which is corrected.",
+    "question": "What is the antimalarial treatment of choice?",
+    "options": ["Intravenous artesunate", "Oral artemether-lumefantrine", "Oral sulfadoxine-pyrimethamine", "Oral chloroquine"],
+    "answer": 0,
+    "explanation": "This is severe malaria in pregnancy (impaired consciousness, hypoglycaemia, high parasitaemia), and WHO recommends IV artesunate in all trimesters. Oral drugs are unsuitable for severe disease and a vomiting patient."
+  },
+  {
+    "id": "VET-WCH-034",
+    "specialty": "Obstetrics",
+    "stem": "A 19-year-old primigravida at 34 weeks presents with severe frontal headache and blurred vision. Her blood pressure is 165/112 mmHg on repeated measurement and urinalysis shows 3+ protein. She has not had a seizure.",
+    "question": "Which drug should be given to prevent eclamptic seizures?",
+    "options": ["Diazepam", "Magnesium sulfate", "Phenytoin", "Phenobarbitone"],
+    "answer": 1,
+    "explanation": "Magnesium sulfate is the drug of choice to prevent and treat eclampsia in severe pre-eclampsia, and is superior to diazepam and phenytoin. Antihypertensive treatment and planning delivery are also needed."
+  },
+  {
+    "id": "VET-WCH-035",
+    "specialty": "Obstetrics",
+    "stem": "A woman with eclampsia in Zaria is being treated with a magnesium sulfate infusion. Six hours later she is drowsy, her respiratory rate is 9 breaths per minute and her patellar reflexes are absent. Urine output has fallen to 15 mL/hour.",
+    "question": "What is the antidote to give immediately after stopping the infusion?",
+    "options": ["Naloxone 400 micrograms IV", "Sodium bicarbonate 8.4% 50 mL IV", "Calcium gluconate 10% 10 mL IV", "Potassium chloride 20 mmol IV"],
+    "answer": 2,
+    "explanation": "Loss of reflexes and respiratory depression indicate magnesium toxicity, made worse by oliguria; stop the infusion and give 10 mL of 10% calcium gluconate IV slowly. Naloxone reverses opioids, not magnesium."
+  },
+  {
+    "id": "VET-WCH-036",
+    "specialty": "Obstetrics",
+    "stem": "A 30-year-old woman at 35 weeks with pre-eclampsia develops epigastric and right upper quadrant pain with nausea. Tests show haemoglobin 9.1 g/dL with fragmented red cells on the film, raised LDH, AST 280 U/L and platelets 70 x 10^9/L.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Acute cholecystitis", "Acute fatty liver of pregnancy", "Viral hepatitis", "HELLP syndrome"],
+    "answer": 3,
+    "explanation": "Haemolysis, elevated liver enzymes and low platelets in a woman with pre-eclampsia is HELLP syndrome, managed by stabilisation and delivery. Acute fatty liver typically causes hypoglycaemia and marked coagulopathy rather than prominent haemolysis."
+  },
+  {
+    "id": "VET-WCH-037",
+    "specialty": "Obstetrics",
+    "stem": "A 33-year-old woman books at 10 weeks in her second pregnancy. In her first pregnancy she had severe pre-eclampsia requiring delivery at 32 weeks. She is currently normotensive.",
+    "question": "What is the most appropriate preventive measure?",
+    "options": ["Low-dose aspirin daily from 12 weeks until birth", "Methyldopa from booking until delivery", "Magnesium sulfate infusion at 28 weeks", "Strict salt restriction throughout pregnancy"],
+    "answer": 0,
+    "explanation": "Women at high risk of pre-eclampsia, such as those with a previous hypertensive pregnancy, should take low-dose aspirin (75-150 mg) daily from 12 weeks until birth. Prophylactic antihypertensives and salt restriction do not prevent pre-eclampsia."
+  },
+  {
+    "id": "VET-WCH-038",
+    "specialty": "Obstetrics",
+    "stem": "A para 5 woman in Owerri delivers a 4.2 kg baby after a prolonged labour. Ten minutes after complete delivery of the placenta she is bleeding heavily per vaginam, and the uterus is soft, boggy and palpable above the umbilicus. The placenta appears complete.",
+    "question": "What is the most appropriate first step in management?",
+    "options": ["Immediate hysterectomy", "Uterine massage and IV oxytocin", "Repair of the cervix under anaesthesia", "Manual removal of the placenta"],
+    "answer": 1,
+    "explanation": "A soft, boggy uterus after delivery indicates uterine atony, the commonest cause of PPH; call for help, rub up a contraction and give uterotonics such as oxytocin while resuscitating. Hysterectomy is a last resort after other measures fail."
+  },
+  {
+    "id": "VET-WCH-039",
+    "specialty": "Obstetrics",
+    "stem": "A woman is being managed for postpartum haemorrhage 40 minutes after a vaginal delivery in Kano. She has received oxytocin and uterine massage, and IV fluids are running through two large-bore cannulae.",
+    "question": "Which additional drug has been shown to reduce death from bleeding when given within 3 hours of birth?",
+    "options": ["Vitamin K", "Ergometrine for 7 days", "Tranexamic acid 1 g IV", "Fresh frozen plasma"],
+    "answer": 2,
+    "explanation": "The WOMAN trial showed that tranexamic acid 1 g IV given within 3 hours of birth reduces death from bleeding in PPH, and WHO recommends it for all women with PPH alongside standard care. Vitamin K has no role in maternal PPH."
+  },
+  {
+    "id": "VET-WCH-040",
+    "specialty": "Obstetrics",
+    "stem": "A primigravida has a rapid vacuum-assisted delivery of a large baby. The placenta is delivered complete, and the uterus is firm, well contracted and at the umbilicus, but a steady trickle of bright red blood continues from the vagina.",
+    "question": "What is the most likely cause of the bleeding?",
+    "options": ["Uterine atony", "Retained placental tissue", "Coagulopathy", "Genital tract trauma"],
+    "answer": 3,
+    "explanation": "Continued bleeding with a firm, contracted uterus after an instrumental delivery suggests trauma, such as cervical or vaginal tears, needing examination and repair. Atony is excluded by the well-contracted uterus."
+  },
+  {
+    "id": "VET-WCH-041",
+    "specialty": "Obstetrics",
+    "stem": "A midwife in a district hospital in Osun State is about to deliver the anterior shoulder of a baby in a low-risk woman. She wants to follow the recommended active management of the third stage of labour to prevent PPH.",
+    "question": "What is the recommended uterotonic and timing?",
+    "options": ["Oxytocin 10 IU IM within 1 minute of birth", "Ergometrine 0.5 mg IV before delivery of the head", "Misoprostol 800 micrograms orally 1 hour after birth", "Oxytocin 40 IU IV bolus after the placenta is delivered"],
+    "answer": 0,
+    "explanation": "WHO recommends oxytocin 10 IU IM (or IV) within one minute of birth as the uterotonic of choice, with controlled cord traction where a skilled attendant is present. Oxytocin is never given as a large IV bolus because it can cause hypotension."
+  },
+  {
+    "id": "VET-WCH-042",
+    "specialty": "Obstetrics",
+    "stem": "A 31-year-old woman had a massive postpartum haemorrhage requiring transfusion of 8 units of blood 5 months ago. She was unable to breastfeed because milk never came in, she has not menstruated since, and she feels tired and cold. Her axillary and pubic hair have thinned.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Asherman syndrome", "Sheehan syndrome", "Postpartum thyroiditis", "Premature ovarian insufficiency"],
+    "answer": 1,
+    "explanation": "Ischaemic necrosis of the pituitary after severe PPH (Sheehan syndrome) causes failure of lactation, amenorrhoea and features of hypothyroidism and adrenal insufficiency. Asherman syndrome causes amenorrhoea but does not affect lactation or hair."
+  },
+  {
+    "id": "VET-WCH-043",
+    "specialty": "Gynaecology",
+    "stem": "A 26-year-old woman in Abuja collapses with sudden lower abdominal pain after 7 weeks of amenorrhoea. She is pale, with pulse 128 beats per minute, BP 80/50 mmHg, a tender distended abdomen and cervical excitation. Urine pregnancy test is positive.",
+    "question": "What is the most appropriate management?",
+    "options": ["Intramuscular methotrexate", "Repeat serum hCG in 48 hours", "Resuscitation and urgent laparotomy", "Admit for observation and analgesia"],
+    "answer": 2,
+    "explanation": "A positive pregnancy test with shock and peritonism indicates a ruptured ectopic pregnancy; resuscitate and take her for immediate surgery (laparotomy in an unstable patient). Methotrexate is only for stable women with an unruptured ectopic."
+  },
+  {
+    "id": "VET-WCH-044",
+    "specialty": "Gynaecology",
+    "stem": "A 29-year-old woman at 6 weeks of amenorrhoea has mild left iliac fossa discomfort and is haemodynamically stable. Transvaginal ultrasound shows an empty uterus and a 20 mm unruptured left adnexal mass with no fetal heartbeat and no free fluid. Serum hCG is 1200 IU/L.",
+    "question": "What is the most appropriate treatment?",
+    "options": ["Emergency laparotomy and salpingectomy", "Dilatation and curettage", "Oral misoprostol", "Intramuscular methotrexate"],
+    "answer": 3,
+    "explanation": "A stable woman with an unruptured ectopic under 35 mm, no heartbeat, no significant pain and hCG below 1500 IU/L meets criteria for medical treatment with methotrexate. Emergency laparotomy is for rupture or instability."
+  },
+  {
+    "id": "VET-WCH-045",
+    "specialty": "Gynaecology",
+    "stem": "A 25-year-old woman at 10 weeks' gestation has had light vaginal bleeding with mild cramping since yesterday. On speculum examination the cervical os is closed, and ultrasound shows an intrauterine pregnancy with fetal cardiac activity appropriate for dates.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Threatened miscarriage", "Inevitable miscarriage", "Missed miscarriage", "Complete miscarriage"],
+    "answer": 0,
+    "explanation": "Bleeding with a closed os and a viable intrauterine pregnancy is a threatened miscarriage, and most such pregnancies continue. Inevitable miscarriage has an open os, and missed miscarriage has no fetal heartbeat."
+  },
+  {
+    "id": "VET-WCH-046",
+    "specialty": "Gynaecology",
+    "stem": "A 30-year-old woman at 11 weeks' gestation presents with heavy vaginal bleeding and crampy lower abdominal pain. She has passed some tissue at home. The cervical os is open and products of conception are seen in the canal; the uterus is smaller than dates.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Threatened miscarriage", "Incomplete miscarriage", "Missed miscarriage", "Cervical ectropion"],
+    "answer": 1,
+    "explanation": "An open os with passage of some products and retained tissue in the canal is incomplete miscarriage, managed with uterine evacuation (manual vacuum aspiration or misoprostol). A threatened miscarriage has a closed os."
+  },
+  {
+    "id": "VET-WCH-047",
+    "specialty": "Gynaecology",
+    "stem": "A 19-year-old woman at 12 weeks' gestation has severe vomiting and irregular dark vaginal bleeding. Her uterus is the size of an 18-week pregnancy, serum hCG is very much higher than expected for dates, and ultrasound shows a 'snowstorm' appearance with no fetus.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Multiple pregnancy", "Uterine fibroid in pregnancy", "Complete hydatidiform mole", "Missed miscarriage"],
+    "answer": 2,
+    "explanation": "A large-for-dates uterus, hyperemesis, very high hCG and a snowstorm pattern without a fetus is a complete molar pregnancy, treated by suction evacuation and hCG follow-up. Multiple pregnancy also raises hCG but the fetuses would be visible."
+  },
+  {
+    "id": "VET-WCH-048",
+    "specialty": "Obstetrics",
+    "stem": "A 32-year-old woman has had two previous pregnancy losses at 18 and 20 weeks, each with painless cervical dilatation and rapid expulsion of a normal, live fetus. She is now 12 weeks pregnant with a viable singleton.",
+    "question": "What is the most appropriate management?",
+    "options": ["Bed rest until 28 weeks", "Low-dose aspirin and heparin", "Progesterone injections only from 30 weeks", "Elective cervical cerclage at about 12-14 weeks"],
+    "answer": 3,
+    "explanation": "Recurrent painless mid-trimester losses suggest cervical insufficiency, and history-indicated cerclage at about 12-14 weeks is appropriate. Aspirin and heparin are used for antiphospholipid syndrome, which typically causes placental insufficiency rather than painless cervical dilatation."
+  },
+  {
+    "id": "VET-WCH-049",
+    "specialty": "Gynaecology",
+    "stem": "A 17-year-old girl from a rural community in Zamfara delivered a stillborn baby after 3 days of labour at home. Ten days later she complains of constant leakage of urine from the vagina, day and night, with no normal voiding.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Vesicovaginal fistula", "Stress urinary incontinence", "Urinary tract infection", "Detrusor overactivity"],
+    "answer": 0,
+    "explanation": "Prolonged obstructed labour causes pressure necrosis of the bladder base and vagina, and continuous leakage a week or two later is typical of a vesicovaginal fistula. Stress incontinence causes leakage only with coughing or exertion."
+  },
+  {
+    "id": "VET-WCH-050",
+    "specialty": "Obstetrics",
+    "stem": "A para 4 woman has been in labour for 20 hours at a health centre in Gombe. She is dehydrated and tachycardic, the fetal head is 4/5 palpable with marked moulding and caput, and an oblique ridge is seen across the abdomen between the upper and lower uterine segments. The fetal heart rate is 100 beats per minute.",
+    "question": "What is the most appropriate management?",
+    "options": ["Augment labour with oxytocin", "Resuscitate and deliver by urgent caesarean section", "Attempt vacuum delivery", "Continue observation for another 4 hours"],
+    "answer": 1,
+    "explanation": "This is obstructed labour with a Bandl's ring, a sign of impending uterine rupture; after rehydration and antibiotics she needs urgent caesarean section. Oxytocin is contraindicated in obstructed labour, especially in a multipara, as it risks rupture."
+  },
+  {
+    "id": "VET-WCH-051",
+    "specialty": "Obstetrics",
+    "stem": "A labour ward midwife in Ilesa plots cervical dilatation on a WHO partograph for a woman in the active phase of labour. The alert line starts at 4 cm and the action line is drawn 4 hours to its right.",
+    "question": "What rate of cervical dilatation does the alert line represent?",
+    "options": ["0.5 cm per hour", "2 cm per hour", "1 cm per hour", "3 cm per hour"],
+    "answer": 2,
+    "explanation": "The alert line on the classic WHO partograph represents dilatation of 1 cm per hour in the active phase; crossing it prompts closer assessment or referral. Crossing the action line calls for a definitive decision on management."
+  },
+  {
+    "id": "VET-WCH-052",
+    "specialty": "Gynaecology",
+    "stem": "A 23-year-old woman in Akure delivered 2 months ago and is exclusively breastfeeding her baby day and night. She has had no menstrual bleeding since delivery and asks whether breastfeeding alone can protect her from pregnancy.",
+    "question": "Under which conditions is the lactational amenorrhoea method reliable?",
+    "options": ["Partial breastfeeding with periods returned, up to 12 months", "Any breastfeeding, regardless of periods, up to 9 months", "Exclusive breastfeeding with periods returned, up to 6 months", "Full breastfeeding, no periods since birth, and baby under 6 months"],
+    "answer": 3,
+    "explanation": "LAM is over 98% effective only when all three criteria are met: amenorrhoea, full or nearly full breastfeeding and a baby under 6 months old. Once periods return, another method is needed."
+  },
+  {
+    "id": "VET-WCH-053",
+    "specialty": "Gynaecology",
+    "stem": "A 28-year-old woman attends a family planning clinic 4 days after unprotected sexual intercourse, mid-cycle. She wants the most effective method of emergency contraception and would also like long-term contraception.",
+    "question": "What is the most appropriate option?",
+    "options": ["Insertion of a copper intrauterine device", "Levonorgestrel 1.5 mg orally", "Combined oral contraceptive pill (Yuzpe method)", "Depot medroxyprogesterone acetate injection"],
+    "answer": 0,
+    "explanation": "The copper IUD is the most effective emergency contraceptive, can be inserted up to 5 days after intercourse, and provides ongoing contraception. Levonorgestrel is licensed only up to 72 hours and is less effective."
+  },
+  {
+    "id": "VET-WCH-054",
+    "specialty": "Gynaecology",
+    "stem": "A 29-year-old non-smoking woman with a BMI of 24 kg/m² requests the combined oral contraceptive pill. She has a long history of migraine, with flashing zigzag lights in her vision lasting 20 minutes before each headache.",
+    "question": "What is the main concern about prescribing the combined pill?",
+    "options": ["It will worsen acne", "Increased risk of ischaemic stroke", "Increased risk of ectopic pregnancy", "It will cause heavy menstrual bleeding"],
+    "answer": 1,
+    "explanation": "Migraine with aura is an absolute contraindication (UKMEC 4) to combined oestrogen-containing contraception because of the increased risk of ischaemic stroke. Progestogen-only methods or a copper IUD are suitable alternatives."
+  },
+  {
+    "id": "VET-WCH-055",
+    "specialty": "Gynaecology",
+    "stem": "A 36-year-old nulliparous woman in Enugu has 2 years of heavy, prolonged periods and a feeling of fullness in the lower abdomen. Her haemoglobin is 8.2 g/dL. On examination there is a firm, irregular, non-tender pelvic mass equivalent to a 16-week pregnancy, and pregnancy test is negative.",
+    "question": "What is the most appropriate initial investigation?",
+    "options": ["CT scan of the abdomen", "Serum CA-125", "Pelvic ultrasound scan", "Hysterosalpingography"],
+    "answer": 2,
+    "explanation": "The picture is typical of uterine fibroids, which are especially common in Black African women, and pelvic ultrasound is the first-line investigation. CA-125 is non-specific and is used when an ovarian malignancy is suspected."
+  },
+  {
+    "id": "VET-WCH-056",
+    "specialty": "Obstetrics",
+    "stem": "A 32-year-old woman at 20 weeks' gestation, known to have a 7 cm intramural fibroid, presents with acute localised abdominal pain, low-grade fever and vomiting. The fibroid is tender on palpation, the fetal heart is present and there is no vaginal bleeding.",
+    "question": "What is the most appropriate management?",
+    "options": ["Emergency myomectomy", "Termination of pregnancy", "Immediate caesarean section", "Conservative management with rest and analgesia"],
+    "answer": 3,
+    "explanation": "Red (carneous) degeneration of a fibroid in mid-pregnancy causes pain and tenderness over the fibroid and is managed conservatively with rest and analgesia. Myomectomy during pregnancy is avoided because of the risk of severe haemorrhage."
+  },
+  {
+    "id": "VET-WCH-057",
+    "specialty": "Gynaecology",
+    "stem": "A community health officer in Kogi State is teaching women about cervical cancer prevention and explains that a single infection is responsible for almost all cases of the disease, and that a vaccine against it is now being given to girls.",
+    "question": "Which organism is the main cause of cervical cancer?",
+    "options": ["High-risk human papillomavirus, especially types 16 and 18", "Herpes simplex virus type 2", "Chlamydia trachomatis", "Epstein-Barr virus"],
+    "answer": 0,
+    "explanation": "Persistent infection with high-risk HPV, mainly types 16 and 18, causes the great majority of cervical cancers, which is the basis for HPV vaccination and screening. HSV-2 was once suspected but is not a causal agent."
+  },
+  {
+    "id": "VET-WCH-058",
+    "specialty": "Gynaecology",
+    "stem": "A 48-year-old para 6 woman in Kaduna has 4 months of postcoital bleeding and an offensive vaginal discharge. Speculum examination shows a friable, irregular growth on the cervix that bleeds on contact.",
+    "question": "What is the most appropriate next step to confirm the diagnosis?",
+    "options": ["Cervical cytology (Pap smear)", "Punch biopsy of the cervical lesion", "Visual inspection with acetic acid", "Serum CA-125"],
+    "answer": 1,
+    "explanation": "A visible cervical lesion must be biopsied for histological diagnosis; screening tests such as cytology or VIA are for women without symptoms or visible lesions. CA-125 is a marker for ovarian, not cervical, cancer."
+  },
+  {
+    "id": "VET-WCH-059",
+    "specialty": "Gynaecology",
+    "stem": "A 30-year-old woman in Benin City has been unable to conceive for 3 years despite regular unprotected intercourse. She had an induced abortion complicated by fever and pelvic pain at age 20. Her cycles are regular with a mid-luteal progesterone confirming ovulation, and her husband's semen analysis is normal.",
+    "question": "Which investigation best assesses the most likely cause of her infertility?",
+    "options": ["Serum prolactin", "Pelvic MRI", "Hysterosalpingography", "Thyroid function tests"],
+    "answer": 2,
+    "explanation": "Tubal damage after post-abortal or pelvic infection is the commonest cause of female infertility in Nigeria, and hysterosalpingography assesses tubal patency. Prolactin and thyroid tests are aimed at ovulatory disorders, but she is ovulating."
+  },
+  {
+    "id": "VET-WCH-060",
+    "specialty": "Gynaecology",
+    "stem": "A 24-year-old woman with a BMI of 33 kg/m² has had irregular periods every 2 to 4 months since menarche, with acne and excess hair on her chin and abdomen. Ultrasound shows enlarged ovaries each with more than 20 small peripheral follicles, and her pregnancy test is negative.",
+    "question": "What is the most likely diagnosis?",
+    "options": ["Congenital adrenal hyperplasia", "Cushing syndrome", "Hyperprolactinaemia", "Polycystic ovary syndrome"],
+    "answer": 3,
+    "explanation": "Oligomenorrhoea, clinical hyperandrogenism and polycystic ovarian morphology meet the Rotterdam criteria for PCOS. Cushing syndrome would usually show features such as proximal myopathy, purple striae and hypertension."
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "VET-SUR-001",
+    "specialty": "General surgery",
+    "stem": "A 19-year-old student in Ibadan has 18 hours of abdominal pain that began around the umbilicus and has moved to the right iliac fossa. He has anorexia, one episode of vomiting and a temperature of 37.9 °C. There is guarding and rebound tenderness at McBurney's point, and urinalysis is normal.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Acute appendicitis",
+      "Mesenteric adenitis",
+      "Right ureteric colic",
+      "Typhoid ileal perforation"
+    ],
+    "answer": 0,
+    "explanation": "Migratory periumbilical-to-RIF pain with anorexia, low-grade fever and localised peritonism is classic acute appendicitis. Ureteric colic is colicky loin-to-groin pain, usually with haematuria, and the urinalysis here is normal."
+  },
+  {
+    "id": "VET-SUR-002",
+    "specialty": "General surgery",
+    "stem": "A 14-year-old boy from Ilorin has had fever and headache for 2 weeks, treated at home with herbal remedies. Today he developed sudden severe generalised abdominal pain; he is now distended and tender with guarding, and an erect chest radiograph shows gas under the diaphragm.",
+    "question": "Where is the perforation most likely to be?",
+    "options": [
+      "First part of the duodenum",
+      "Antimesenteric border of the terminal ileum",
+      "Sigmoid colon",
+      "Gastric antrum"
+    ],
+    "answer": 1,
+    "explanation": "Typhoid perforation typically occurs through an ulcerated Peyer's patch on the antimesenteric border of the terminal ileum, usually in the second or third week of illness. Duodenal perforation is from peptic ulcer disease, which does not fit the 2-week febrile illness."
+  },
+  {
+    "id": "VET-SUR-003",
+    "specialty": "General surgery",
+    "stem": "A 45-year-old man who has been taking diclofenac for back pain develops sudden severe epigastric pain that quickly spreads across his abdomen. He lies still, and the abdomen is board-like and silent. His pulse is 112/min.",
+    "question": "What is the most appropriate initial investigation?",
+    "options": [
+      "Upper GI endoscopy",
+      "Serum amylase alone",
+      "Erect chest radiograph",
+      "Barium meal"
+    ],
+    "answer": 2,
+    "explanation": "An erect chest radiograph looking for free subdiaphragmatic gas is the quick first test for a suspected perforated peptic ulcer. Endoscopy and barium studies are contraindicated when perforation is suspected."
+  },
+  {
+    "id": "VET-SUR-004",
+    "specialty": "General surgery",
+    "stem": "A 58-year-old woman who had an abdominal hysterectomy 6 years ago presents with 2 days of colicky central abdominal pain, repeated bilious vomiting, distension and no passage of flatus. Her hernial orifices are normal, and an abdominal radiograph shows dilated central small-bowel loops.",
+    "question": "What is the most likely cause of her obstruction?",
+    "options": [
+      "Postoperative adhesions",
+      "Obstructed femoral hernia",
+      "Colorectal carcinoma",
+      "Gallstone ileus"
+    ],
+    "answer": 0,
+    "explanation": "With a previous laparotomy and normal hernial orifices, adhesions are the commonest cause of small-bowel obstruction. Hernias are a major cause in Nigeria, which is why the hernial orifices must always be checked, but here they are normal."
+  },
+  {
+    "id": "VET-SUR-005",
+    "specialty": "General surgery",
+    "stem": "A 66-year-old man from Sokoto has 2 days of gross abdominal distension, colicky pain and absolute constipation. He is not peritonitic and is haemodynamically stable. A plain abdominal radiograph shows a large inverted U-shaped loop of bowel ('coffee bean') arising from the left iliac fossa.",
+    "question": "What is the most appropriate initial management after resuscitation?",
+    "options": [
+      "Immediate subtotal colectomy",
+      "Gastrografin enema and observation",
+      "Endoscopic decompression with a flatus tube",
+      "Oral laxatives and review"
+    ],
+    "answer": 2,
+    "explanation": "Sigmoid volvulus without peritonitis or ischaemia is first managed by sigmoidoscopic decompression with a flatus tube left in place. Emergency laparotomy is reserved for failed decompression, gangrene or peritonitis."
+  },
+  {
+    "id": "VET-SUR-006",
+    "specialty": "Trauma",
+    "stem": "A 28-year-old okada rider is brought in after a crash on the Lagos–Ibadan expressway. He has a GCS of 7, snoring respirations with blood in the mouth, a pulse of 104/min, a BP of 118/76 mmHg, and a deformed right thigh.",
+    "question": "What is the first priority in his management?",
+    "options": [
+      "Obtain IV access and start fluids",
+      "Secure the airway with cervical spine protection",
+      "Arrange an urgent CT scan of the head",
+      "Splint the deformed right thigh"
+    ],
+    "answer": 1,
+    "explanation": "ATLS starts with A: airway with cervical spine protection, and a GCS of 7 with snoring means an airway at risk. Circulation, imaging and splinting come after the airway is secured."
+  },
+  {
+    "id": "VET-SUR-007",
+    "specialty": "Trauma",
+    "stem": "A 24-year-old man is stabbed in the left chest. He is breathless with a BP of 80/50 mmHg. The trachea is deviated to the right, the left chest is hyperresonant with absent breath sounds, and the neck veins are distended.",
+    "question": "What is the most appropriate immediate step?",
+    "options": [
+      "Chest radiograph to confirm the diagnosis",
+      "Emergency pericardiocentesis",
+      "Immediate needle decompression of the left chest",
+      "Intubation and positive-pressure ventilation"
+    ],
+    "answer": 2,
+    "explanation": "This is tension pneumothorax, a clinical diagnosis that needs immediate decompression followed by a chest drain. Waiting for a radiograph delays life-saving treatment, and positive-pressure ventilation would make the tension worse."
+  },
+  {
+    "id": "VET-SUR-008",
+    "specialty": "Trauma",
+    "stem": "A 30-year-old man has a stab wound just left of the sternum. He is hypotensive at 78/50 mmHg with distended neck veins and quiet heart sounds. Both lung fields have normal breath sounds and the trachea is central.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Cardiac tamponade",
+      "Tension pneumothorax",
+      "Massive haemothorax",
+      "Hypovolaemic shock from aortic injury"
+    ],
+    "answer": 0,
+    "explanation": "Beck's triad of hypotension, raised JVP and muffled heart sounds after a precordial stab wound points to cardiac tamponade. Tension pneumothorax would cause tracheal deviation and absent breath sounds on one side."
+  },
+  {
+    "id": "VET-SUR-009",
+    "specialty": "Trauma",
+    "stem": "A 35-year-old woman is involved in a road traffic collision and has left upper quadrant tenderness and left lower rib fractures. Despite 1 litre of warmed crystalloid and blood, her BP stays at 76/40 mmHg with a pulse of 140/min. FAST scan shows free fluid in the left upper quadrant and pelvis.",
+    "question": "What is the most appropriate next step?",
+    "options": [
+      "Emergency laparotomy",
+      "CT scan of the abdomen",
+      "Repeat FAST in 30 minutes",
+      "Diagnostic peritoneal lavage"
+    ],
+    "answer": 0,
+    "explanation": "A haemodynamically unstable patient with a positive FAST (likely splenic injury) needs immediate laparotomy. CT is only for stable patients, because the scanner is no place for someone in shock."
+  },
+  {
+    "id": "VET-SUR-010",
+    "specialty": "Burns",
+    "stem": "A 60 kg man has 30% total body surface area partial-thickness burns after a kerosene lamp explosion and arrives 30 minutes after the injury.",
+    "question": "Using the Parkland formula (4 mL/kg/%TBSA), how much Ringer's lactate should he receive in the first 8 hours from the time of the burn?",
+    "options": [
+      "1800 mL",
+      "7200 mL",
+      "4800 mL",
+      "3600 mL"
+    ],
+    "answer": 3,
+    "explanation": "4 × 60 × 30 = 7200 mL over 24 hours, half of which (3600 mL) is given in the first 8 hours from the time of injury. 7200 mL is the 24-hour total, not the 8-hour volume."
+  },
+  {
+    "id": "VET-SUR-011",
+    "specialty": "Burns",
+    "stem": "An adult man is scalded by boiling water from a cooking pot. The burns cover the whole of his right upper limb and the entire front of his trunk. There are no other burns.",
+    "question": "Using the Wallace rule of nines, what is the burnt total body surface area?",
+    "options": [
+      "27%",
+      "18%",
+      "36%",
+      "45%"
+    ],
+    "answer": 0,
+    "explanation": "One upper limb is 9% and the anterior trunk is 18%, giving 27%. 36% would be the whole anterior trunk plus both upper limbs."
+  },
+  {
+    "id": "VET-SUR-012",
+    "specialty": "Burns",
+    "stem": "A 32-year-old man has deep full-thickness burns that go all the way around his chest after a petrol fire. Over the next few hours his breathing becomes shallow, ventilation becomes difficult, and his oxygen saturation falls despite a clear airway.",
+    "question": "What is the most appropriate intervention?",
+    "options": [
+      "Increase IV fluid rate",
+      "Bronchodilator nebulisers",
+      "Early split-skin grafting",
+      "Escharotomy of the chest wall"
+    ],
+    "answer": 3,
+    "explanation": "Inelastic circumferential eschar restricts chest wall movement and needs urgent escharotomy. Grafting is done later and does not relieve the immediate restriction."
+  },
+  {
+    "id": "VET-SUR-013",
+    "specialty": "General surgery",
+    "stem": "A 52-year-old woman notices a small, tender lump in her right groin. On examination it lies below and lateral to the pubic tubercle and cannot be reduced, but there are no signs of obstruction.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Femoral hernia",
+      "Direct inguinal hernia",
+      "Indirect inguinal hernia",
+      "Saphena varix"
+    ],
+    "answer": 0,
+    "explanation": "A lump below and lateral to the pubic tubercle in a woman is typically a femoral hernia, which carries a high risk of strangulation and needs early repair. Inguinal hernias lie above and medial to the pubic tubercle."
+  },
+  {
+    "id": "VET-SUR-014",
+    "specialty": "Paediatric surgery",
+    "stem": "A 1-year-old girl in Enugu has a soft, reducible swelling at the umbilicus that bulges when she cries. The defect is 1 cm across, and she is thriving with no episodes of pain or vomiting. Her grandmother wants to strap a coin over it.",
+    "question": "What is the most appropriate management?",
+    "options": [
+      "Strap a coin over the umbilicus",
+      "Reassure and observe; most close spontaneously",
+      "Urgent umbilical herniorrhaphy",
+      "Abdominal ultrasound scan"
+    ],
+    "answer": 1,
+    "explanation": "Most small infantile umbilical hernias close spontaneously, so management is observation and repair only if the hernia persists beyond about 4–5 years of age or complicates. Coin strapping does not help and can damage the skin."
+  },
+  {
+    "id": "VET-SUR-015",
+    "specialty": "Breast surgery",
+    "stem": "A 22-year-old woman in Port Harcourt notices a painless lump in her left breast. It is a 2 cm smooth, rubbery, well-defined mass that moves freely under the fingers, and there are no axillary nodes.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Breast carcinoma",
+      "Breast abscess",
+      "Fat necrosis",
+      "Fibroadenoma"
+    ],
+    "answer": 3,
+    "explanation": "A highly mobile, smooth, rubbery 'breast mouse' in a young woman is classic for fibroadenoma, which is still confirmed by triple assessment. Carcinoma is typically hard, irregular and fixed, in an older woman."
+  },
+  {
+    "id": "VET-SUR-016",
+    "specialty": "Breast surgery",
+    "stem": "A 48-year-old woman has a 4 cm hard, irregular lump in her right breast with peau d'orange of the overlying skin and a palpable hard axillary node.",
+    "question": "Which investigation is most appropriate to confirm the diagnosis?",
+    "options": [
+      "Serum CA 15-3",
+      "Excision of the axillary node",
+      "Repeat examination after menstruation",
+      "Core needle biopsy for histology"
+    ],
+    "answer": 3,
+    "explanation": "Triple assessment (clinical, imaging and core biopsy) is standard, and core biopsy gives histology and receptor status before treatment. Tumour markers do not diagnose breast cancer."
+  },
+  {
+    "id": "VET-SUR-017",
+    "specialty": "Breast surgery",
+    "stem": "A woman who gave birth 3 weeks ago has a painful, red, hot swelling in her left breast with fever. Ultrasound shows a 3 cm fluid collection.",
+    "question": "What is the most appropriate management?",
+    "options": [
+      "Stop breastfeeding and give bromocriptine",
+      "Drainage of the abscess and flucloxacillin",
+      "Oral antibiotics alone and review in 2 weeks",
+      "Mammography to exclude carcinoma"
+    ],
+    "answer": 1,
+    "explanation": "A lactational breast abscess needs drainage (needle aspiration or incision) together with an anti-staphylococcal antibiotic, and breastfeeding or expressing should continue. Antibiotics alone do not resolve an established collection."
+  },
+  {
+    "id": "VET-SUR-018",
+    "specialty": "Endocrine surgery",
+    "stem": "A 40-year-old woman has a total thyroidectomy for multinodular goitre. The next day she reports tingling around her mouth and fingers, and tapping over the facial nerve causes twitching of the corner of her mouth.",
+    "question": "What is the most likely cause?",
+    "options": [
+      "Recurrent laryngeal nerve injury",
+      "Thyroid storm",
+      "Hypokalaemia from vomiting",
+      "Hypocalcaemia from parathyroid injury"
+    ],
+    "answer": 3,
+    "explanation": "Perioral paraesthesia and a positive Chvostek sign after total thyroidectomy indicate hypocalcaemia from parathyroid damage or devascularisation. Recurrent laryngeal nerve injury causes hoarseness, not tetany."
+  },
+  {
+    "id": "VET-SUR-019",
+    "specialty": "Endocrine surgery",
+    "stem": "A 35-year-old woman has a 2.5 cm solitary nodule in the right lobe of her thyroid. She is clinically euthyroid with a normal TSH and has no lymphadenopathy.",
+    "question": "What is the most appropriate next investigation?",
+    "options": [
+      "Radioisotope thyroid scan",
+      "CT scan of the neck",
+      "Ultrasound-guided fine-needle aspiration cytology",
+      "Total thyroidectomy for histology"
+    ],
+    "answer": 2,
+    "explanation": "In a euthyroid patient, a solitary thyroid nodule is assessed with ultrasound and FNAC to rule out malignancy. An isotope scan is mainly useful when the TSH is suppressed."
+  },
+  {
+    "id": "VET-SUR-020",
+    "specialty": "Perioperative care",
+    "stem": "Four hours after a subtotal thyroidectomy, a patient becomes increasingly breathless with stridor. The neck under the wound is tense and swollen.",
+    "question": "What is the most appropriate immediate action?",
+    "options": [
+      "Nebulised adrenaline and observe",
+      "Urgent CT scan of the neck",
+      "IV dexamethasone and return to the ward",
+      "Open the wound at the bedside to evacuate the haematoma"
+    ],
+    "answer": 3,
+    "explanation": "A haematoma under the wound compressing the airway is an emergency: remove the skin closure and open the wound at the bedside, then return to theatre. Delaying for imaging or drugs risks airway obstruction."
+  },
+  {
+    "id": "VET-SUR-021",
+    "specialty": "Urology",
+    "stem": "A 68-year-old man in Abeokuta has a year of poor stream, hesitancy, frequency and nocturia that bother him. The prostate is smoothly enlarged on rectal examination, his PSA is within normal limits for his age, and renal function is normal.",
+    "question": "What is the most appropriate first-line drug treatment?",
+    "options": [
+      "Finasteride alone",
+      "Oxybutynin",
+      "Tamsulosin",
+      "Ciprofloxacin"
+    ],
+    "answer": 2,
+    "explanation": "An alpha-1 blocker such as tamsulosin is first-line for moderate to severe bothersome LUTS from BPH. A 5-alpha-reductase inhibitor such as finasteride is added for large prostates and takes months to work."
+  },
+  {
+    "id": "VET-SUR-022",
+    "specialty": "Urology",
+    "stem": "A 34-year-old man has sudden severe colicky pain from the right loin to the groin. He is restless, vomiting, and has microscopic haematuria on dipstick. He has no fever, and his renal function is normal.",
+    "question": "What is the investigation of choice to confirm the diagnosis?",
+    "options": [
+      "Intravenous urogram",
+      "Plain abdominal radiograph alone",
+      "Retrograde pyelography",
+      "Non-contrast CT of the kidneys, ureters and bladder"
+    ],
+    "answer": 3,
+    "explanation": "Non-contrast CT KUB is the most sensitive and specific test for suspected ureteric stones in adults. A plain radiograph misses radiolucent stones and many small calculi."
+  },
+  {
+    "id": "VET-SUR-023",
+    "specialty": "Urology",
+    "stem": "A 15-year-old boy wakes with sudden severe left scrotal pain and vomiting. The left testis is very tender and lies high with a horizontal lie, and the cremasteric reflex is absent on that side.",
+    "question": "What is the most appropriate next step?",
+    "options": [
+      "Immediate scrotal exploration",
+      "Doppler ultrasound before deciding",
+      "Oral antibiotics for epididymo-orchitis",
+      "Analgesia and review in the morning"
+    ],
+    "answer": 0,
+    "explanation": "Clinically suspected testicular torsion needs immediate surgical exploration with detorsion and bilateral fixation, because salvage falls quickly after about 6 hours. Imaging should not delay surgery."
+  },
+  {
+    "id": "VET-SUR-024",
+    "specialty": "Orthopaedics",
+    "stem": "A 25-year-old man had a closed tibial shaft fracture placed in an above-knee cast 6 hours ago. He now has severe pain not relieved by morphine, worse when his toes are passively stretched, and the leg feels tense. Foot pulses are present.",
+    "question": "What is the most appropriate management?",
+    "options": [
+      "Elevate the leg high above the heart",
+      "Increase the opioid dose and observe",
+      "Release the cast and perform urgent fasciotomy",
+      "Wait until the foot pulses are lost"
+    ],
+    "answer": 2,
+    "explanation": "Pain out of proportion and pain on passive stretch are early signs of compartment syndrome, which needs the cast removed and urgent fasciotomy. Pulses are often present until late, and high elevation reduces perfusion."
+  },
+  {
+    "id": "VET-SUR-025",
+    "specialty": "Orthopaedics",
+    "stem": "A 9-year-old boy's forearm fracture was tightly bound with splints by a traditional bone setter. Two months later, his wrist and fingers are stuck in flexion, the forearm muscles are wasted and hard, and the fingers straighten only when the wrist is flexed.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Dupuytren's contracture",
+      "Malunion of the radius",
+      "Volkmann's ischaemic contracture",
+      "Chronic osteomyelitis"
+    ],
+    "answer": 2,
+    "explanation": "Tight splintage causing forearm compartment ischaemia leads to fibrosis of the flexor muscles, which is Volkmann's ischaemic contracture, and is a well-known complication of traditional bone setting. Dupuytren's affects the palmar fascia in older adults."
+  },
+  {
+    "id": "VET-SUR-026",
+    "specialty": "Orthopaedics",
+    "stem": "A 10-year-old girl with sickle cell anaemia (HbSS) has 2 weeks of fever and a swollen, tender, warm left lower leg. Radiographs show periosteal reaction and lytic areas in the tibial shaft, and a bone infection is suspected.",
+    "question": "Which organism is characteristically associated with osteomyelitis in sickle cell disease more than in the general population?",
+    "options": [
+      "Streptococcus pyogenes",
+      "Mycobacterium leprae",
+      "Salmonella species",
+      "Pseudomonas aeruginosa"
+    ],
+    "answer": 2,
+    "explanation": "Salmonella osteomyelitis is classically associated with sickle cell disease, probably because of bowel infarcts and impaired splenic function. Staphylococcus aureus is still common, so antibiotics should cover both."
+  },
+  {
+    "id": "VET-SUR-027",
+    "specialty": "Surgical oncology",
+    "stem": "A 50-year-old man from Makurdi with known hepatitis B infection has 2 months of weight loss and right upper quadrant pain. The liver is hard, irregular and enlarged, with a bruit over it, and serum alpha-fetoprotein is markedly raised.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Hepatocellular carcinoma",
+      "Amoebic liver abscess",
+      "Hydatid cyst of the liver",
+      "Hepatic schistosomiasis"
+    ],
+    "answer": 0,
+    "explanation": "Chronic hepatitis B with a hard, irregular liver, a hepatic bruit and a very high AFP strongly suggests hepatocellular carcinoma, which is common in West Africa. An amoebic abscess causes a tender liver with fever and a normal AFP."
+  },
+  {
+    "id": "VET-SUR-028",
+    "specialty": "Surgical oncology",
+    "stem": "A 67-year-old woman has tiredness and breathlessness. She has a haemoglobin of 7.8 g/dL with a microcytic, hypochromic film and a firm mass in the right iliac fossa. She reports no change in bowel habit and no rectal bleeding.",
+    "question": "What is the most appropriate investigation to establish the diagnosis?",
+    "options": [
+      "Upper GI endoscopy only",
+      "Colonoscopy with biopsy",
+      "Faecal occult blood test",
+      "Serum CEA level"
+    ],
+    "answer": 1,
+    "explanation": "Unexplained iron-deficiency anaemia with a right iliac fossa mass in an older adult suggests caecal carcinoma, and colonoscopy with biopsy confirms it. CEA is for follow-up, not diagnosis."
+  },
+  {
+    "id": "VET-SUR-029",
+    "specialty": "Perioperative care",
+    "stem": "Five days after an anterior resection for rectal cancer, a 62-year-old man develops fever of 38.6 °C, a pulse of 120/min and increasing abdominal pain with generalised tenderness. His recovery had been uneventful until then.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Postoperative atelectasis",
+      "Anastomotic leak",
+      "Deep vein thrombosis",
+      "Urinary tract infection"
+    ],
+    "answer": 1,
+    "explanation": "Sudden deterioration with sepsis and peritonism around days 3–7 after a bowel anastomosis is an anastomotic leak until proven otherwise. Atelectasis happens earlier and does not cause peritonitis."
+  },
+  {
+    "id": "VET-SUR-030",
+    "specialty": "Perioperative care",
+    "stem": "Seven days after an emergency midline laparotomy for typhoid perforation, a malnourished 30-year-old woman has a sudden gush of pink serous fluid from her wound. Moments later, bowel loops can be seen in the wound.",
+    "question": "What is the most appropriate immediate management?",
+    "options": [
+      "Push the bowel back and strap the wound",
+      "Cover with sterile saline-soaked packs and return to theatre",
+      "Oral antibiotics and daily dressings",
+      "Apply a dry dressing and review in 48 hours"
+    ],
+    "answer": 1,
+    "explanation": "Pink serous discharge followed by evisceration is complete wound dehiscence (burst abdomen). The bowel should be covered with warm, moist sterile packs and the patient resuscitated and taken back to theatre for closure."
+  },
+  {
+    "id": "VET-SUR-031",
+    "specialty": "Psychiatry",
+    "stem": "A 22-year-old university student in Zaria has become withdrawn over 8 months. He hears voices discussing him in the third person and believes his thoughts are being taken out of his head by his neighbours. His mood is normal, and there is no substance use.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Bipolar affective disorder",
+      "Psychotic depression",
+      "Schizophrenia",
+      "Delusional disorder"
+    ],
+    "answer": 2,
+    "explanation": "Third-person auditory hallucinations and thought withdrawal are first-rank symptoms, and with months of decline and no mood disorder this is schizophrenia. Delusional disorder does not include prominent hallucinations or thought interference."
+  },
+  {
+    "id": "VET-SUR-032",
+    "specialty": "Psychiatry",
+    "stem": "A 35-year-old teacher in Benin City has 2 months of persistent low mood, loss of interest, early-morning waking, poor appetite and feelings of worthlessness. She has no psychotic features and no history of mania.",
+    "question": "What is the most appropriate first-line drug treatment?",
+    "options": [
+      "Haloperidol",
+      "Sertraline",
+      "Diazepam",
+      "Lithium carbonate"
+    ],
+    "answer": 1,
+    "explanation": "A selective serotonin reuptake inhibitor such as sertraline is first-line drug treatment for moderate to severe depression, together with psychological support. Benzodiazepines do not treat depression and carry a risk of dependence."
+  },
+  {
+    "id": "VET-SUR-033",
+    "specialty": "Psychiatry",
+    "stem": "A 26-year-old man was started on high-dose haloperidol for acute psychosis 3 days ago. He now has a temperature of 40 °C, severe lead-pipe rigidity, confusion, sweating and a labile BP. Creatine kinase is markedly raised.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Serotonin syndrome",
+      "Neuroleptic malignant syndrome",
+      "Acute dystonic reaction",
+      "Cerebral malaria"
+    ],
+    "answer": 1,
+    "explanation": "Fever, lead-pipe rigidity, altered consciousness, autonomic instability and a high CK after starting an antipsychotic are typical of neuroleptic malignant syndrome. Serotonin syndrome causes clonus and hyperreflexia and follows serotonergic drugs."
+  },
+  {
+    "id": "VET-SUR-034",
+    "specialty": "Psychiatry",
+    "stem": "A 50-year-old man who drinks heavily every day is admitted for a leg fracture. Two days later he becomes agitated, confused and tremulous, with sweating, tachycardia and frightening visual hallucinations of insects on the walls.",
+    "question": "What is the most appropriate drug treatment?",
+    "options": [
+      "Chlordiazepoxide",
+      "Haloperidol alone",
+      "Naltrexone",
+      "Disulfiram"
+    ],
+    "answer": 0,
+    "explanation": "This is alcohol withdrawal delirium (delirium tremens). A long-acting benzodiazepine such as chlordiazepoxide, together with parenteral thiamine, is first-line. Disulfiram and naltrexone are for preventing relapse, not for treating withdrawal."
+  },
+  {
+    "id": "VET-SUR-035",
+    "specialty": "Ophthalmology",
+    "stem": "A 45-year-old farmer from a village beside a fast-flowing river in Kwara State has severe itching, depigmented 'leopard skin' patches on his shins, firm subcutaneous nodules over his hips, and worsening vision.",
+    "question": "Which drug is used for community-directed mass treatment of this condition?",
+    "options": [
+      "Albendazole alone",
+      "Praziquantel",
+      "Ivermectin",
+      "Diethylcarbamazine"
+    ],
+    "answer": 2,
+    "explanation": "Onchocerciasis (river blindness) from Onchocerca volvulus, spread by Simulium blackflies, is controlled by community-directed treatment with ivermectin. Diethylcarbamazine is avoided because it can cause severe Mazzotti reactions and eye damage."
+  },
+  {
+    "id": "VET-SUR-036",
+    "specialty": "Ophthalmology",
+    "stem": "A 5-year-old girl from a dry, dusty village in Jigawa State with poor water supply has chronic red, irritated eyes. Eversion of the upper eyelid shows many white follicles on the upper tarsal conjunctiva, and flies are seen around her face.",
+    "question": "What is the causative organism?",
+    "options": [
+      "Neisseria gonorrhoeae",
+      "Onchocerca volvulus",
+      "Adenovirus",
+      "Chlamydia trachomatis"
+    ],
+    "answer": 3,
+    "explanation": "Follicular conjunctivitis of the upper tarsal plate in a child from a poor-sanitation area is active trachoma, caused by Chlamydia trachomatis and controlled by the SAFE strategy. Onchocerciasis affects the cornea and retina, not the tarsal conjunctiva."
+  },
+  {
+    "id": "VET-SUR-037",
+    "specialty": "Ophthalmology",
+    "stem": "A 60-year-old woman suddenly develops a severely painful red right eye with headache, vomiting and blurred vision with haloes around lights. The cornea is hazy, the pupil is fixed and mid-dilated, and the eye feels stony hard.",
+    "question": "Which drug should be given immediately?",
+    "options": [
+      "Intravenous acetazolamide",
+      "Atropine eye drops",
+      "Topical chloramphenicol",
+      "Oral aspirin"
+    ],
+    "answer": 0,
+    "explanation": "Acute angle-closure glaucoma needs urgent lowering of intraocular pressure with IV acetazolamide and topical agents (for example pilocarpine once pressure starts to fall), followed by laser iridotomy. Atropine dilates the pupil and makes angle closure worse."
+  },
+  {
+    "id": "VET-SUR-038",
+    "specialty": "Ophthalmology",
+    "stem": "A 70-year-old man in Owerri has gradual, painless loss of vision in both eyes over 2 years. Visual acuity is hand movements in the right eye, the red reflex is absent, and a grey-white opacity is seen behind the pupil.",
+    "question": "What is the most appropriate definitive treatment for the right eye?",
+    "options": [
+      "Topical steroid drops",
+      "Laser peripheral iridotomy",
+      "Spectacles and review in a year",
+      "Cataract extraction with intraocular lens implant"
+    ],
+    "answer": 3,
+    "explanation": "Gradual painless visual loss with an absent red reflex and a white lens opacity is mature cataract, which is treated by extraction (for example small-incision cataract surgery) with an intraocular lens. No drops reverse lens opacity."
+  },
+  {
+    "id": "VET-SUR-039",
+    "specialty": "Ophthalmology",
+    "stem": "A 2-day-old baby born at home in Calabar has both eyelids swollen and a copious, thick purulent discharge that reappears quickly after wiping. The mother had a vaginal discharge in late pregnancy that was not treated.",
+    "question": "What is the most likely causative organism?",
+    "options": [
+      "Chlamydia trachomatis",
+      "Staphylococcus epidermidis",
+      "Herpes simplex virus",
+      "Neisseria gonorrhoeae"
+    ],
+    "answer": 3,
+    "explanation": "A hyperacute, copious purulent conjunctivitis in the first 2–5 days of life is typical of gonococcal ophthalmia neonatorum, which can perforate the cornea and needs systemic ceftriaxone. Chlamydial conjunctivitis usually appears later, at around 5–14 days, and is milder."
+  },
+  {
+    "id": "VET-SUR-040",
+    "specialty": "ENT",
+    "stem": "A 12-year-old boy has a sudden nosebleed from the right nostril while playing in the heat. He is otherwise well, with normal observations and no bleeding disorder.",
+    "question": "What is the most appropriate first-aid measure?",
+    "options": [
+      "Sit forward and pinch the soft part of the nose",
+      "Lie flat and tilt the head back",
+      "Pinch the bridge of the nose",
+      "Immediate posterior nasal packing"
+    ],
+    "answer": 0,
+    "explanation": "Most childhood nosebleeds come from Little's area. Sitting up, leaning forward and firmly pinching the soft cartilaginous part of the nose for 10–15 minutes usually stops them. Tilting the head back makes the child swallow blood and hides ongoing bleeding."
+  },
+  {
+    "id": "VET-SUR-041",
+    "specialty": "ENT",
+    "stem": "A 3-year-old boy has 2 days of fever, irritability and pulling at his right ear. Otoscopy shows a red, bulging tympanic membrane with loss of the light reflex. He has no allergies, and the doctor decides to give an antibiotic.",
+    "question": "What is the most appropriate first-line antibiotic?",
+    "options": [
+      "Oral ciprofloxacin",
+      "IV gentamicin",
+      "Topical neomycin drops",
+      "Oral amoxicillin"
+    ],
+    "answer": 3,
+    "explanation": "Amoxicillin is the first-line oral antibiotic for acute otitis media when one is indicated, because it covers Streptococcus pneumoniae and most Haemophilus influenzae. Ciprofloxacin is not used for AOM in young children."
+  },
+  {
+    "id": "VET-SUR-042",
+    "specialty": "ENT",
+    "stem": "A 24-year-old woman has 5 days of worsening sore throat, now on one side, with fever, drooling, a muffled 'hot potato' voice and difficulty opening her mouth. There is a bulge above the left tonsil, and the uvula is pushed to the right.",
+    "question": "What is the most appropriate management?",
+    "options": [
+      "Oral amoxicillin alone at home",
+      "Elective tonsillectomy in 6 weeks only",
+      "Needle aspiration or incision and drainage with IV antibiotics",
+      "Nebulised salbutamol and steroids"
+    ],
+    "answer": 2,
+    "explanation": "This is a peritonsillar abscess (quinsy), which needs drainage by needle aspiration or incision together with IV antibiotics and fluids. Oral antibiotics alone will not resolve the pus collection."
+  },
+  {
+    "id": "VET-SUR-043",
+    "specialty": "ENT",
+    "stem": "A 15-year-old boy has several months of progressive one-sided nasal blockage and repeated, heavy nosebleeds from the same side. Examination shows a smooth reddish mass in the back of the nasal cavity.",
+    "question": "What is the most likely diagnosis?",
+    "options": [
+      "Antrochoanal polyp",
+      "Nasopharyngeal carcinoma",
+      "Juvenile nasopharyngeal angiofibroma",
+      "Adenoid hypertrophy"
+    ],
+    "answer": 2,
+    "explanation": "A highly vascular nasopharyngeal mass with heavy recurrent epistaxis in an adolescent boy is classic for juvenile nasopharyngeal angiofibroma, and it should not be biopsied in clinic because it bleeds heavily. Antrochoanal polyps are pale and do not cause major bleeding."
+  },
+  {
+    "id": "VET-SUR-044",
+    "specialty": "Anaesthesia",
+    "stem": "A healthy 30-year-old woman is listed for an elective laparoscopic cholecystectomy in the morning, under general anaesthesia. She asks how long before the operation she can still drink water.",
+    "question": "Up to how long before induction can she safely drink clear fluids?",
+    "options": [
+      "6 hours",
+      "8 hours",
+      "12 hours",
+      "2 hours"
+    ],
+    "answer": 3,
+    "explanation": "Standard pre-operative fasting guidance allows clear fluids up to 2 hours, breast milk up to 4 hours and light food up to 6 hours before elective anaesthesia. Fasting longer causes dehydration and discomfort with no benefit."
+  },
+  {
+    "id": "VET-SUR-045",
+    "specialty": "Anaesthesia",
+    "stem": "During general anaesthesia with a volatile agent after suxamethonium, a 20-year-old man develops masseter rigidity, a rapidly rising end-tidal CO2, tachycardia and a temperature climbing to 40 °C.",
+    "question": "Which drug is the specific treatment?",
+    "options": [
+      "Neostigmine",
+      "Dantrolene",
+      "Naloxone",
+      "Paracetamol"
+    ],
+    "answer": 1,
+    "explanation": "This is malignant hyperthermia, triggered by volatile agents and suxamethonium in susceptible people. Management is to stop the trigger, cool the patient and give IV dantrolene, which reduces calcium release from the sarcoplasmic reticulum."
+  },
+  {
+    "id": "VET-SUR-046",
+    "specialty": "Anaesthesia",
+    "stem": "A few minutes after a large volume of lidocaine is injected for a nerve block, a patient complains of perioral numbness and a metallic taste, then has a generalised seizure followed by a broad-complex arrhythmia.",
+    "question": "Which specific treatment should be given in addition to resuscitation?",
+    "options": [
+      "Intravenous flumazenil",
+      "Intravenous naloxone",
+      "Intravenous 20% lipid emulsion",
+      "Intravenous calcium gluconate"
+    ],
+    "answer": 2,
+    "explanation": "Local anaesthetic systemic toxicity is treated with airway support, seizure control and IV 20% lipid emulsion, which binds the lipophilic drug. Flumazenil reverses benzodiazepines and may worsen seizures."
+  },
+  {
+    "id": "VET-SUR-047",
+    "specialty": "Anaesthesia",
+    "stem": "A 35-year-old man with 40% burns 10 days ago needs urgent anaesthesia for debridement, and a rapid sequence induction is planned.",
+    "question": "Which complication makes suxamethonium dangerous in this patient?",
+    "options": [
+      "Severe hypoglycaemia",
+      "Severe hyperkalaemia",
+      "Malignant hypertension",
+      "Prolonged bronchospasm"
+    ],
+    "answer": 1,
+    "explanation": "From about 24–48 hours after a major burn, extrajunctional acetylcholine receptors increase and suxamethonium can cause a large, life-threatening rise in potassium. A non-depolarising agent such as rocuronium is used instead."
+  },
+  {
+    "id": "VET-SUR-048",
+    "specialty": "Community health",
+    "stem": "A mother brings her healthy newborn, born the day before, to a primary health centre in Kaduna for his first vaccines under the Nigerian routine immunisation schedule.",
+    "question": "Which vaccines should be given at birth?",
+    "options": [
+      "BCG, OPV0 and hepatitis B birth dose",
+      "Pentavalent, PCV and rotavirus",
+      "Measles and yellow fever",
+      "IPV and meningococcal A"
+    ],
+    "answer": 0,
+    "explanation": "At birth the Nigerian schedule gives BCG, oral polio vaccine (OPV0) and the hepatitis B birth dose. Pentavalent, PCV and rotavirus start at 6 weeks, and measles and yellow fever are given at 9 months."
+  },
+  {
+    "id": "VET-SUR-049",
+    "specialty": "Community health",
+    "stem": "A new rapid test for a disease is evaluated in 1000 people, of whom 100 have the disease. The test is positive in 90 of the 100 with the disease and in 45 of the 900 without it.",
+    "question": "What is the positive predictive value of the test?",
+    "options": [
+      "90%",
+      "95%",
+      "99%",
+      "67%"
+    ],
+    "answer": 3,
+    "explanation": "PPV = true positives ÷ all positives = 90 ÷ (90 + 45) = 67%. 90% is the sensitivity and 95% is the specificity (855 ÷ 900)."
+  },
+  {
+    "id": "VET-SUR-050",
+    "specialty": "Community health",
+    "stem": "After a wedding reception in Enugu, 60 of the 150 guests who ate the jollof rice developed diarrhoea and vomiting within 6 hours, compared with 5 of the 50 guests who did not eat it.",
+    "question": "What is the relative risk of illness for those who ate the rice?",
+    "options": [
+      "0.4",
+      "4.0",
+      "2.5",
+      "12.0"
+    ],
+    "answer": 1,
+    "explanation": "The attack rate in the exposed group is 60/150 = 0.4 and in the unexposed group 5/50 = 0.1, so the relative risk is 0.4 ÷ 0.1 = 4.0. 0.4 is only the attack rate among those exposed."
+  },
+  {
+    "id": "VET-SUR-051",
+    "specialty": "Community health",
+    "stem": "During a cholera outbreak in a crowded camp for displaced people in Maiduguri, the health team has set up oral rehydration points and treatment centres and wants to stop further spread of the disease.",
+    "question": "Which measure is most important for controlling transmission?",
+    "options": [
+      "Mass antibiotic chemoprophylaxis for all residents",
+      "Closing the camp to all movement",
+      "Routine stool culture of every resident",
+      "Provision of safe water, sanitation and hygiene"
+    ],
+    "answer": 3,
+    "explanation": "Cholera spreads through faecally contaminated water and food, so safe water, sanitation and hygiene are the key to control, and oral cholera vaccine can be added. Mass chemoprophylaxis is not recommended because it encourages resistance and does not stop transmission."
+  },
+  {
+    "id": "VET-SUR-052",
+    "specialty": "Community health",
+    "stem": "Several cases of Lassa fever are confirmed in a rural community in Ondo State. The local government asks how to reduce the risk of new primary infections in households.",
+    "question": "What is the natural reservoir of the virus that control measures should target?",
+    "options": [
+      "The Aedes aegypti mosquito",
+      "Fruit bats of the Pteropodidae family",
+      "The multimammate rat, Mastomys natalensis",
+      "Domestic dogs"
+    ],
+    "answer": 2,
+    "explanation": "Lassa virus is carried by the multimammate rat Mastomys natalensis, and people are infected through contact with its urine or droppings on food. Rodent control, safe food storage and infection prevention in hospitals are the key measures."
+  },
+  {
+    "id": "VET-SUR-053",
+    "specialty": "Forensic medicine",
+    "stem": "At autopsy, a gunshot entry wound on the temple has a muzzle-shaped abrasion imprint, a ragged star-shaped tear over the bone, and soot and burnt tissue inside the wound track.",
+    "question": "What is the most likely range of discharge?",
+    "options": [
+      "Close range of about 30 cm",
+      "Intermediate range of about 1 metre",
+      "Contact (muzzle against the skin)",
+      "Distant range beyond 2 metres"
+    ],
+    "answer": 2,
+    "explanation": "A muzzle imprint, stellate splitting over bone and soot deposited inside the wound mean the gas was driven into the tissues, which happens in a contact wound. At close and intermediate range, soot and powder tattooing appear on the skin around the wound, not within it."
+  },
+  {
+    "id": "VET-SUR-054",
+    "specialty": "Forensic medicine",
+    "stem": "At autopsy, a woman found dead at home has a horizontal ligature mark of uniform depth that goes all the way around her neck below the level of the thyroid cartilage. There are petechial haemorrhages in the conjunctivae.",
+    "question": "What is the most likely cause of death?",
+    "options": [
+      "Ligature strangulation",
+      "Suicidal hanging",
+      "Manual strangulation",
+      "Smothering"
+    ],
+    "answer": 0,
+    "explanation": "A horizontal, complete, uniform ligature mark low on the neck is typical of ligature strangulation. In hanging the mark is usually oblique, rises towards the knot and lies above the thyroid cartilage."
+  },
+  {
+    "id": "VET-SUR-055",
+    "specialty": "Forensic medicine",
+    "stem": "A man found dead beside a river has a knife gripped so firmly in his right hand that it is very hard to remove. The rest of his body is still flaccid, and death is estimated to have occurred less than an hour ago.",
+    "question": "What is this finding called?",
+    "options": [
+      "Cadaveric spasm",
+      "Rigor mortis",
+      "Heat stiffening",
+      "Cold stiffening"
+    ],
+    "answer": 0,
+    "explanation": "Cadaveric spasm is instantaneous rigidity of a group of muscles at the moment of death, often during intense activity, and it cannot be produced after death, so it can suggest the person was holding the weapon when they died. Ordinary rigor mortis develops gradually over hours and affects the whole body."
+  },
+  {
+    "id": "VET-SUR-056",
+    "specialty": "Pharmacology",
+    "stem": "A 25-year-old farmer from Kano is brought in after drinking a household insecticide ('Sniper'). He has pinpoint pupils, profuse salivation, sweating, bronchorrhoea, muscle fasciculations and a pulse of 48/min.",
+    "question": "Which drug should be given first?",
+    "options": [
+      "Physostigmine",
+      "Neostigmine",
+      "Flumazenil",
+      "Atropine"
+    ],
+    "answer": 3,
+    "explanation": "Organophosphate poisoning causes a cholinergic crisis. IV atropine is given and titrated until the chest is clear and secretions are dry, with pralidoxime as an adjunct where available. Neostigmine and physostigmine are themselves anticholinesterases and would worsen poisoning."
+  },
+  {
+    "id": "VET-SUR-057",
+    "specialty": "Pharmacology",
+    "stem": "An 18-year-old woman took 30 tablets of paracetamol 500 mg 6 hours ago after an argument. Her plasma paracetamol level is above the treatment line, and she has no symptoms apart from nausea.",
+    "question": "What is the most appropriate treatment?",
+    "options": [
+      "Oral activated charcoal only",
+      "Intravenous acetylcysteine",
+      "Intravenous naloxone",
+      "Urinary alkalinisation"
+    ],
+    "answer": 1,
+    "explanation": "A paracetamol level above the treatment line needs IV acetylcysteine, which replenishes glutathione and prevents liver damage. Activated charcoal helps only within about an hour of ingestion."
+  },
+  {
+    "id": "VET-SUR-058",
+    "specialty": "Pharmacology",
+    "stem": "A 30-year-old man treated with metronidazole for amoebic dysentery attends a party and drinks beer. Within minutes he develops flushing, throbbing headache, palpitations, nausea and vomiting.",
+    "question": "What is the mechanism of this reaction?",
+    "options": [
+      "IgE-mediated hypersensitivity to metronidazole",
+      "Inhibition of aldehyde dehydrogenase causing acetaldehyde build-up",
+      "Induction of hepatic cytochrome P450 enzymes",
+      "Direct cardiotoxicity of metronidazole"
+    ],
+    "answer": 1,
+    "explanation": "Metronidazole can cause a disulfiram-like reaction by inhibiting aldehyde dehydrogenase, so acetaldehyde builds up after alcohol, and patients are advised to avoid alcohol during treatment and for 48 hours afterwards. This is not an allergic reaction."
+  },
+  {
+    "id": "VET-SUR-059",
+    "specialty": "Pharmacology",
+    "stem": "A 27-year-old woman taking the combined oral contraceptive pill starts treatment for pulmonary tuberculosis with a regimen that contains rifampicin. Three months later she has an unplanned pregnancy.",
+    "question": "What is the most likely mechanism of the contraceptive failure?",
+    "options": [
+      "Inhibition of hepatic cytochrome P450 enzymes",
+      "Induction of hepatic cytochrome P450 enzymes",
+      "Reduced absorption of oestrogen from the gut",
+      "Displacement of hormones from plasma proteins"
+    ],
+    "answer": 1,
+    "explanation": "Rifampicin is a strong enzyme inducer that speeds up metabolism of oestrogen and progestogen, making hormonal contraception unreliable, so a copper IUD or injectable progestogen is advised. Enzyme inhibition would raise hormone levels, not lower them."
+  },
+  {
+    "id": "VET-SUR-060",
+    "specialty": "Pharmacology",
+    "stem": "A 40-year-old woman living with HIV in Jos, on treatment for tuberculosis, develops burning pain, pins and needles, and numbness in both feet in a stocking distribution after 2 months of therapy.",
+    "question": "Which drug should have been given with her TB treatment to prevent this?",
+    "options": [
+      "Pyridoxine",
+      "Folic acid",
+      "Thiamine",
+      "Cyanocobalamin"
+    ],
+    "answer": 0,
+    "explanation": "Isoniazid causes peripheral neuropathy by interfering with pyridoxine (vitamin B6), especially in people with HIV, malnutrition, diabetes or alcohol use, so pyridoxine is given as prophylaxis. Thiamine deficiency causes beriberi and Wernicke's encephalopathy instead."
+  }
+]

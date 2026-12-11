@@ -1,4 +1,4 @@
-# Writing questions for MedSafari
+# Writing questions for Dodo Doc
 
 This guide is for anyone adding questions, including another AI you ask to write a batch.
 You can paste the whole file into a chat with any AI and ask for questions "in this format".
@@ -92,7 +92,7 @@ A plain array of questions is also accepted.
    Student = the first answer most students give. Foundation = common but less obvious.
    Registrar = needs real knowledge. Consultant = specialist-level. Professor = rare, specific and
    impressive. Most questions should have at least one Student and one Consultant or Professor answer.
-3. **Dark Horse answers** (`darkHorse: true`) must be Professor tier and genuinely surprising but
+3. **Rare answer answers** (`darkHorse: true`) must be Professor tier and genuinely surprising but
    correct. Use them in roughly one question in three, and at most one per question. Add a
    `darkHorseNote` saying why the answer is interesting.
 4. **Aliases.** The matcher already handles capitals, British and American spelling (ae/e, oe/e,
@@ -121,3 +121,49 @@ A plain array of questions is also accepted.
     `"lastReviewed": null`. Only you should mark a question Reviewed, after checking it.
 12. **Vary the wording.** Mix "Name a…", "Give one…", "Which… can cause…", short clinical vignettes
     and "A patient with…" formats.
+
+## Daily prompts (category questions)
+
+The Daily Challenge and Unlimited Play use **broad, quick-fire prompts** such as
+"Name something a doctor wears or carries at work" or "Name a medical term
+beginning with anti-". They differ from classic questions in a few ways:
+
+- They set a `category` field, one of the daily themes listed in
+  `CATEGORIES` in `src/engine/types.ts` (Hospital Life, Terminology, Anatomy,
+  Heart & Circulation, Lungs & Breathing, Gut & Liver, Brain & Nerves,
+  Infections, Drugs, Children, Women's Health, Surgery, Mind, Public Health,
+  Eponyms & History, Blood & Cancer, Kidneys & Hormones, Skin, Eyes & ENT,
+  Emergencies, Wildcard). Each day announces four categories and draws seven
+  prompts from them (2-2-2-1).
+- They should have **long answer lists**: at least 30 genuine answers, usually
+  50-120. The validator warns below 20.
+- Tiers mean **rarity**: Student = the obvious answers most people say first;
+  Professor = obscure but definitely correct. Rough share 15/20/25/20/20%.
+- Per-answer `explanation` is **optional** (add a short one for rarer answers
+  when the link isn't obvious). Classic questions still need one per answer.
+- "Rare answer" answers use the existing `darkHorse: true` flag plus a
+  `darkHorseNote` fun fact, and must be Professor tier.
+- `difficulty` is normally `"Basic"`; `incorrectAnswers` lists 3-6 plausible
+  wrong answers.
+
+Check a file with both:
+
+```
+node scripts/validate-questions.ts src/data/questions/<file>.json
+node scripts/check-matching.ts src/data/questions/<file>.json
+```
+
+The second confirms every answer and alias is recognised as itself and no
+listed incorrect answer is accepted.
+
+## Vet cases (Call the vet)
+
+Vet cases live in `src/data/vet/*.json` as a JSON array. Each case has an `id` (`VET-XXX-001`),
+`specialty`, `stem` (2–5 sentences), `question`, exactly four `options`, `answer` (index 0–3)
+and a short `explanation`. Check them with:
+
+```
+node scripts/validate-vet.ts
+```
+
+Keep the correct answer position balanced across A–D and make exactly one option clearly best.

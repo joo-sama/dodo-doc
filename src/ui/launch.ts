@@ -1,6 +1,6 @@
 /** Helpers that build a new game from the current app state. */
 import { createGame, startQuestion, type GameConfig, type GameState } from '../engine/game.ts';
-import { selectQuestions, survivalNext, type QuestionHistory } from '../engine/selection.ts';
+import { isDailyPrompt, selectQuestions, survivalNext, type QuestionHistory } from '../engine/selection.ts';
 import { revisionSet } from '../engine/srs.ts';
 import { specialtyStats } from '../engine/stats.ts';
 import type { AppApi } from './AppContext.tsx';
@@ -49,7 +49,9 @@ export function launchDaily(api: AppApi, date = api.today): LaunchResult {
 
 export function launchUnlimited(api: AppApi): LaunchResult {
   const s = api.settings;
-  const sel = selectQuestions(api.bank, historyOf(api), { count: 7, difficulty: 'Mixed' });
+  // Unlimited uses the broad daily-style prompts once there are enough of them.
+  const prompts = api.bank.filter(isDailyPrompt);
+  const sel = selectQuestions(prompts.length >= 21 ? prompts : api.bank, historyOf(api), { count: 7, difficulty: 'Mixed' });
   return launch(api, base(api, { mode: 'unlimited', timeLimit: s.timeLimit || 30, explanations: 'end', allowPause: s.allowPause, label: 'Unlimited Play' }), sel.ids);
 }
 

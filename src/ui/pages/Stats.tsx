@@ -51,7 +51,7 @@ export function StatsPage() {
         <Tile v={gs.questions} l="Questions" />
         <Tile v={gs.correct} l="Correct" />
         <Tile v={pct(gs.accuracy)} l="Accuracy" />
-        <Tile v={gs.carrots} l="Carrots" />
+        <Tile v={gs.carrots} l="Seeds" />
         <Tile v={Math.round(gs.avgGameScore)} l="Avg game" />
         <Tile v={gs.bestGameScore} l="Best game" />
         <Tile v={fmtMs(gs.avgResponseMs)} l="Avg answer" />
@@ -62,8 +62,8 @@ export function StatsPage() {
         <Tile v={all.longestStreak} l="Longest streak" />
       </div>
 
-      <div className="section-title">Carrots per day</div>
-      <div className="card"><ColumnChart label="Carrots earned per day" valueLabel="carrots" data={series.map((d) => ({ key: d.date, label: formatDateKey(d.date, { day: 'numeric', month: 'short' }), value: d.carrots }))} /></div>
+      <div className="section-title">Seeds per day</div>
+      <div className="card"><ColumnChart label="Seeds earned per day" valueLabel="seeds" data={series.map((d) => ({ key: d.date, label: formatDateKey(d.date, { day: 'numeric', month: 'short' }), value: d.carrots }))} /></div>
 
       <div className="section-title">Answer rarity</div>
       <div className="card stack">

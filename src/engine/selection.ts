@@ -3,7 +3,7 @@
  * revision (spaced repetition) and survival (rising difficulty).
  * Never fabricates questions: it only picks from the supplied pool.
  */
-import type { Difficulty, Question } from './types.ts';
+import type { Category, Difficulty, Question } from './types.ts';
 import { hashString, mulberry32, shuffle } from './random.ts';
 
 export interface QuestionHistory {
@@ -76,6 +76,72 @@ export function dailySet(date: string, pool: Question[], exclude: Set<string> = 
   return picked.map((q) => q.id);
 }
 
+/** Broad, category-tagged prompts (the daily-game style). */
+export function isDailyPrompt(q: Question): boolean {
+  return !!q.category && isPlayable(q);
+}
+
+/** Categories of a set of question ids, in first-appearance order. */
+export function categoriesOf(ids: string[], qmap: Map<string, Question>): string[] {
+  const out: string[] = [];
+  for (const id of ids) {
+    const q = qmap.get(id);
+    const c = q?.category ?? q?.subspecialty;
+    if (c && !out.includes(c)) out.push(c);
+  }
+  return out;
+}
+
+/** How many prompts come from each of the day's categories. */
+const THEME_SHAPE = [2, 2, 2, 1];
+
+/**
+ * Themed daily set: four categories announced in advance, seven prompts drawn
+ * 2-2-2-1 from them, interleaved so consecutive questions differ.
+ * Deterministic for a given date and pool. Falls back to the classic mixed set
+ * when there are not enough category prompts.
+ */
+export function themedDailySet(date: string, pool: Question[], exclude: Set<string> = new Set(), avoidCategories: Set<string> = new Set(), n = 7): string[] {
+  const prompts = pool.filter(isDailyPrompt).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  if (prompts.length < n) return dailySet(date, pool, exclude, n);
+  const rnd = mulberry32(hashString(`medsafari:theme:${date}`));
+  const byCat = new Map<Category, Question[]>();
+  for (const q of shuffle(prompts, rnd)) {
+    const list = byCat.get(q.category!) ?? [];
+    list.push(q);
+    byCat.set(q.category!, list);
+  }
+  const freshCount = (c: Category) => (byCat.get(c) ?? []).filter((q) => !exclude.has(q.id)).length;
+  const cats = shuffle([...byCat.keys()], rnd);
+  // Prefer categories with enough fresh prompts that weren't used yesterday.
+  const ranked = [
+    ...cats.filter((c) => !avoidCategories.has(c) && freshCount(c) >= 2),
+    ...cats.filter((c) => avoidCategories.has(c) && freshCount(c) >= 2),
+    ...cats.filter((c) => freshCount(c) < 2),
+  ];
+  const chosen = ranked.slice(0, THEME_SHAPE.length);
+  const picked: Question[] = [];
+  const take = (c: Category) => {
+    const list = byCat.get(c) ?? [];
+    const q = list.find((x) => !exclude.has(x.id) && !picked.includes(x)) ?? list.find((x) => !picked.includes(x));
+    if (q) picked.push(q);
+    return !!q;
+  };
+  // Interleave: one from each category, then the second round.
+  const rounds = Math.max(...THEME_SHAPE);
+  for (let r = 0; r < rounds; r++) chosen.forEach((c, i) => { if (r < THEME_SHAPE[i] && picked.length < n) take(c); });
+  // Top up from any category if a theme ran dry.
+  for (const q of shuffle(prompts, rnd)) {
+    if (picked.length >= n) break;
+    if (!picked.includes(q) && !exclude.has(q.id)) picked.push(q);
+  }
+  for (const q of prompts) {
+    if (picked.length >= n) break;
+    if (!picked.includes(q)) picked.push(q);
+  }
+  return picked.slice(0, n).map((q) => q.id);
+}
+
 /**
  * Order a pool so unseen questions come first, then the least recently seen.
  * A little randomness keeps games fresh.
@@ -109,7 +175,7 @@ export function selectQuestions(pool: Question[], history: QuestionHistory, opts
   let candidates = pool.filter(isPlayable);
   if (opts.specialties?.length) {
     const set = new Set(opts.specialties);
-    candidates = candidates.filter((q) => set.has(q.specialty) || set.has(q.subspecialty));
+    candidates = candidates.filter((q) => set.has(q.specialty) || set.has(q.subspecialty) || (!!q.category && set.has(q.category)));
   }
   if (opts.excludeIds) candidates = candidates.filter((q) => !opts.excludeIds!.has(q.id));
   let ordered = freshnessOrder(candidates, history, now);

@@ -20,9 +20,10 @@ export interface AchievementState extends AchievementDef {
 }
 
 export const ACHIEVEMENTS: AchievementDef[] = [
-  { id: 'first-game', name: 'First steps', description: 'Complete your first game.', icon: '🐾' },
-  { id: 'first-zebra', name: 'Stripes earned', description: 'Earn your first zebra.', icon: '🦓' },
-  { id: 'first-darkhorse', name: 'Dark horse', description: 'Discover your first Dark Horse answer.', icon: '🐎' },
+  { id: 'first-game', name: 'First steps', description: 'Complete your first game.', icon: '🐣' },
+  { id: 'first-zebra', name: 'Back from extinction', description: 'Earn your first dodo.', icon: '🦤' },
+  { id: 'first-cure', name: 'Vet on call', description: 'Cure a sick bird by solving the vet’s case.', icon: '🩺' },
+  { id: 'first-darkhorse', name: 'Rare find', description: 'Give your first rare (✦) answer.', icon: '✦' },
   { id: 'streak-3', name: 'Three in a row', description: 'Complete the daily challenge three days running.', icon: '🔥' },
   { id: 'streak-7', name: 'Week on the wards', description: 'A seven-day daily streak.', icon: '📅' },
   { id: 'streak-30', name: 'Month of rounds', description: 'A thirty-day daily streak.', icon: '🏆' },
@@ -31,16 +32,17 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: 'correct-1000', name: 'Thousand-answer safari', description: 'Give 1,000 correct answers.', icon: '🌍' },
   { id: 'professor-10', name: 'Deep cuts', description: 'Give 10 Professor-tier answers.', icon: '🔬' },
   { id: 'survival-10', name: 'Survivor', description: 'Answer 10 questions in one Survival run.', icon: '❤️' },
-  { id: 'all-animals', name: 'Full stable', description: 'Collect every animal from Mule to Zebra.', icon: '🏠' },
-  { id: 'mastery', name: 'Specialty mastery', description: 'Answer 25 questions correctly in one specialty with an average of 50+ carrots.', icon: '⭐' },
+  { id: 'all-animals', name: 'Full aviary', description: 'Collect every bird from Chicken to Dodo.', icon: '🪺' },
+  { id: 'mastery', name: 'Specialty mastery', description: 'Answer 25 questions correctly in one specialty with an average of 50+ seeds.', icon: '⭐' },
 ];
 
-export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Question>): AchievementState[] {
+export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Question>, aviary?: { firstCureAt?: number }): AchievementState[] {
   const games = gamesIn.slice().sort((a, b) => (a.finishedAt ?? a.createdAt) - (b.finishedAt ?? b.createdAt));
   const unlocked: Record<string, number> = {};
   const mark = (id: string, t: number) => {
     if (unlocked[id] == null) unlocked[id] = t;
   };
+  if (aviary?.firstCureAt) mark('first-cure', aviary.firstCureAt);
   let correct = 0;
   let professor = 0;
   const animals = new Set<string>();
@@ -50,7 +52,7 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
     const t = g.finishedAt ?? g.createdAt;
     mark('first-game', t);
     if (g.summary.animal) animals.add(g.summary.animal);
-    if (g.summary.animal === 'zebra') mark('first-zebra', t);
+    if (g.summary.animal === 'dodo') mark('first-zebra', t);
     if (g.runs.length === 7 && g.summary.total === 700) mark('perfect', t);
     let survivalCorrect = 0;
     for (const r of g.runs) {
@@ -74,7 +76,7 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
       if (professor === 10) mark('professor-10', t);
     }
     if (g.config.mode === 'survival' && survivalCorrect >= 10) mark('survival-10', t);
-    if (['mule', 'donkey', 'horse', 'okapi', 'zebra'].every((a) => animals.has(a))) mark('all-animals', t);
+    if (['chicken', 'kiwi', 'ostrich', 'peacock', 'dodo'].every((a) => animals.has(a))) mark('all-animals', t);
     if (g.config.mode === 'daily' && g.config.official && g.config.date && !dailyDates.includes(g.config.date)) {
       dailyDates.push(g.config.date);
       dailyDates.sort();
@@ -95,7 +97,7 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
     'correct-100': { value: Math.min(correct, 100), target: 100 },
     'correct-1000': { value: Math.min(correct, 1000), target: 1000 },
     'professor-10': { value: Math.min(professor, 10), target: 10 },
-    'all-animals': { value: animals.size - (animals.has('darkhorse') ? 1 : 0), target: 5 },
+    'all-animals': { value: animals.size, target: 5 },
   };
   return ACHIEVEMENTS.map((a) => ({ ...a, unlockedAt: unlocked[a.id] ?? null, progress: progress[a.id] }));
 }

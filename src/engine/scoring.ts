@@ -1,12 +1,13 @@
-/** Scoring and animal rewards. */
+/** Scoring and bird rewards. */
 import { TIER_POINTS, type Tier } from './types.ts';
 
 export const STANDARD_QUESTIONS = 7;
 export const MAX_POINTS_PER_QUESTION = 100;
 export const STANDARD_MAX = STANDARD_QUESTIONS * MAX_POINTS_PER_QUESTION; // 700
 
-export type AnimalId = 'mule' | 'donkey' | 'horse' | 'okapi' | 'zebra';
-export type RewardId = AnimalId | 'darkhorse';
+export type AnimalId = 'chicken' | 'kiwi' | 'ostrich' | 'peacock' | 'dodo';
+/** 'rarebird' only names the rare-answer info record; it is not a collectible. */
+export type RewardId = AnimalId | 'rarebird';
 
 export interface AnimalInfo {
   id: RewardId;
@@ -16,22 +17,27 @@ export interface AnimalInfo {
   message: string;
 }
 
-/** Thresholds on the 700-point scale. Ordered from lowest. */
+/** Thresholds on the 700-point scale, from lowest. Below 30 seeds there is no bird. */
 export const ANIMALS: AnimalInfo[] = [
-  { id: 'mule', name: 'Mule', min: 30, max: 79, message: 'Steady and stubborn. A respectable start.' },
-  { id: 'donkey', name: 'Donkey', min: 80, max: 159, message: 'Reliable recall. The ward round can count on you.' },
-  { id: 'horse', name: 'Horse', min: 160, max: 249, message: 'Solid, broad knowledge. Galloping along nicely.' },
-  { id: 'okapi', name: 'Okapi', min: 250, max: 339, message: 'Rare and quietly impressive. Few spot an okapi.' },
-  { id: 'zebra', name: 'Zebra', min: 340, max: 700, message: 'When you hear hoofbeats, you thought of zebras. Outstanding.' },
+  { id: 'chicken', name: 'Chicken', min: 30, max: 79, message: 'Everyone starts in the coop. Good honest scratching around.' },
+  { id: 'kiwi', name: 'Kiwi', min: 80, max: 159, message: 'Small, shy and sharper than it looks.' },
+  { id: 'ostrich', name: 'Ostrich', min: 160, max: 249, message: 'Big strides. Your knowledge covers serious ground.' },
+  { id: 'peacock', name: 'Peacock', min: 250, max: 339, message: 'The showiest bird in the aviary. Go on, flaunt it.' },
+  { id: 'dodo', name: 'Dodo', min: 340, max: 700, message: 'Legendary. Everyone has heard of one; hardly anyone has seen one.' },
 ];
 
+/** Info for a rare answer (a 100-seed bonus marked ✦; not a separate reward). */
 export const DARK_HORSE: AnimalInfo = {
-  id: 'darkhorse',
-  name: 'Dark Horse',
+  id: 'rarebird',
+  name: 'Rare answer',
   min: 0,
   max: 0,
-  message: 'You found an answer almost nobody thinks of. A true dark horse.',
+  message: 'You found an answer almost nobody thinks of.',
 };
+export const RARE_BIRD = DARK_HORSE;
+
+/** Shown when the score stays under the first bird (30 seeds). */
+export const EGG = { name: 'No bird', message: 'No bird this time. Reach 30 seeds for a chicken.' };
 
 export function pointsForTier(tier: Tier): number {
   return TIER_POINTS[tier];
@@ -44,13 +50,19 @@ export function normalizeScore(total: number, questionCount: number): number {
   return Math.round((total / (questionCount * MAX_POINTS_PER_QUESTION)) * STANDARD_MAX);
 }
 
-/** Animal earned for a 700-scale score, or null below 30. */
+/** Bird earned for a 700-scale score, or null below 30. */
 export function animalForScore(normalized: number): AnimalInfo | null {
   let found: AnimalInfo | null = null;
   for (const a of ANIMALS) if (normalized >= a.min) found = a;
   return found;
 }
 
-export function animalInfo(id: RewardId): AnimalInfo {
-  return id === 'darkhorse' ? DARK_HORSE : ANIMALS.find((a) => a.id === id)!;
+/** The next bird up from a 700-scale score, or null at the top. */
+export function nextAnimal(normalized: number): AnimalInfo | null {
+  return ANIMALS.find((a) => normalized < a.min) ?? null;
+}
+
+export function animalInfo(id: RewardId | string): AnimalInfo {
+  if (id === 'rarebird' || id === 'darkhorse') return DARK_HORSE;
+  return ANIMALS.find((a) => a.id === id) ?? ANIMALS[0];
 }

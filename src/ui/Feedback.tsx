@@ -34,7 +34,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
       <div className={`result-banner ${ok ? 'ok' : 'no'}`} role="status" aria-live="polite">
         <div style={{ flex: 1 }}>
           <div className="small muted">{ok ? (run.hintUsed ? 'Accepted (hint used: practice only)' : 'Accepted') : STATUS_TEXT[run.status]}</div>
-          <div style={{ fontWeight: 700, fontSize: '1.1rem' }}>{ok ? spell(mine!.canonicalAnswer) : 'No carrots this time'}</div>
+          <div style={{ fontWeight: 700, fontSize: '1.1rem' }}>{ok ? spell(mine!.canonicalAnswer) : 'No seeds this time'}</div>
           {ok && run.answerText && run.answerText.toLowerCase() !== mine!.canonicalAnswer.toLowerCase() && (
             <div className="small muted">You typed “{run.answerText}”</div>
           )}
@@ -48,10 +48,10 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
       {mine?.darkHorse && (
         <div className="card anim-pop" style={{ background: '#1f2433', color: '#f3ead7', borderColor: '#d9a24a' }}>
           <div className="row">
-            <AnimalArt id="darkhorse" size={64} className="anim-glow" title="Dark Horse" />
+            <span className="rare-star anim-glow" aria-hidden>✦</span>
             <div>
-              <div style={{ fontFamily: 'var(--serif)', fontWeight: 700, fontSize: '1.15rem', color: '#e8b968' }}>Dark Horse found</div>
-              <div className="small" style={{ color: '#e6dccb' }}>{spell(mine.darkHorseNote ?? mine.explanation)}</div>
+              <div style={{ fontFamily: 'var(--serif)', fontWeight: 700, fontSize: '1.15rem', color: '#e8b968' }}>Rare answer! +100 seeds</div>
+              <div className="small" style={{ color: '#e6dccb' }}>{spell(mine.darkHorseNote ?? mine.explanation ?? "")}</div>
             </div>
           </div>
         </div>
@@ -60,7 +60,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
       <div className="card flat">
         <div className="q-specialty">{q.subspecialty} · {q.specialty}</div>
         <p className="q-text" style={{ fontSize: '1.08rem', marginTop: 6 }}>{spell(q.question)}</p>
-        {mine && <p className="small" style={{ margin: '8px 0 0' }}><strong>Why it counts:</strong> {spell(mine.explanation)}</p>}
+        {mine?.explanation && <p className="small" style={{ margin: "8px 0 0" }}><strong>Why it counts:</strong> {spell(mine.explanation ?? "")}</p>}
         {run.attempts.length > 0 && (
           <div className="small muted" style={{ marginTop: 8 }}>
             Your attempts: {run.attempts.map((a) => a.text).filter(Boolean).join(' · ') || '–'}
@@ -78,7 +78,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
                   <strong>{spell(a.canonicalAnswer)}</strong>
                   <TierBadge tier={a.tier} />
                 </div>
-                <div className="small muted">{spell(a.explanation)}</div>
+                {a.explanation && <div className="small muted">{spell(a.explanation)}</div>}
               </li>
             ))}
           </ul>
@@ -132,7 +132,7 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
       <summary>All {q.answers.length} accepted answers</summary>
       {groups.map(({ t, items }) => (
         <div key={t} className="tier-group">
-          <h4><TierBadge tier={t as Tier} /> <span className="muted">{TIER_POINTS[t as Tier]} carrots</span></h4>
+          <h4><TierBadge tier={t as Tier} /> <span className="muted">{TIER_POINTS[t as Tier]} seeds</span></h4>
           <ul className="answer-list">
             {items.map(({ a, i }) => {
               const saved = factFor(i);
@@ -141,7 +141,7 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
                   <div className="spread">
                     <strong>
                       {spell(a.canonicalAnswer)}
-                      {a.darkHorse && dhShown && <span className="pill" style={{ marginLeft: 6, background: '#1f2433', color: '#e8b968' }}>Dark Horse</span>}
+                      {a.darkHorse && dhShown && <span className="pill" style={{ marginLeft: 6, background: '#1f2433', color: '#e8b968' }}>Rare answer</span>}
                       {run.answerIndex === i && run.status === 'correct' && <span className="sr-only"> (your answer)</span>}
                     </strong>
                     <button
@@ -160,7 +160,7 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
                     </button>
                   </div>
                   {a.aliases.length > 0 && <div className="tiny faint">Also: {a.aliases.join(', ')}</div>}
-                  <div className="small muted">{spell(a.explanation)}</div>
+                  {a.explanation && <div className="small muted">{spell(a.explanation)}</div>}
                 </li>
               );
             })}

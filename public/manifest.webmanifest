@@ -1,6 +1,6 @@
 {
-  "name": "MedSafari",
-  "short_name": "MedSafari",
+  "name": "Dodo Doc",
+  "short_name": "Dodo Doc",
   "description": "A daily open-answer medical trivia game.",
   "start_url": "./",
   "scope": "./",

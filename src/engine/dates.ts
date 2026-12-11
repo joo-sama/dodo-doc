@@ -37,3 +37,11 @@ export function formatDateKey(key: string, opts: Intl.DateTimeFormatOptions = { 
   const [y, m, d] = key.split('-').map(Number);
   return new Intl.DateTimeFormat('en-GB', { ...opts, timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, d)));
 }
+
+/** Milliseconds until the next midnight in a timezone. */
+export function msUntilMidnight(now: number = Date.now(), timeZone = DEFAULT_TIMEZONE): number {
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(now));
+  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value ?? 0);
+  const elapsed = (get('hour') * 3600 + get('minute') * 60 + get('second')) * 1000 + (now % 1000);
+  return Math.max(0, 86400000 - elapsed);
+}

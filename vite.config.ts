@@ -15,7 +15,7 @@ function serviceWorker(): Plugin {
       const files = Object.keys(bundle).filter((f) => !f.endsWith('.map'));
       const extra = ['./', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
       const version = Date.now().toString(36);
-      const source = `/* MedSafari service worker (generated at build) */
+      const source = `/* Dodo Doc service worker (generated at build) */
 const CACHE = 'medsafari-${version}';
 const ASSETS = ${JSON.stringify([...extra, ...files.map((f) => './' + f)])};
 self.addEventListener('install', (e) => {
@@ -43,6 +43,7 @@ self.addEventListener('fetch', (e) => {
 export default defineConfig(({ mode }) => ({
   base: './',
   plugins: mode === 'single' ? [react(), viteSingleFile()] : [react(), serviceWorker()],
+  json: { stringify: true },
   build: {
     outDir: mode === 'single' ? 'dist-single' : 'dist',
     chunkSizeWarningLimit: 4000,

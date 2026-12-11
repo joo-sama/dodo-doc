@@ -149,7 +149,7 @@ export function SettingsPage() {
         <button
           className="btn danger"
           onClick={async () => {
-            if (await confirm({ title: 'Reset ALL progress?', body: 'Deletes all games, streaks, animals, notebook entries and your imported or edited questions. This cannot be undone. Export a backup first.', confirm: 'Delete everything', danger: true, typeToConfirm: 'DELETE' })) {
+            if (await confirm({ title: 'Reset ALL progress?', body: 'Deletes all games, streaks, birds, notebook entries and your imported or edited questions. This cannot be undone. Export a backup first.', confirm: 'Delete everything', danger: true, typeToConfirm: 'DELETE' })) {
               await api.resetAll();
               toast('All progress deleted');
             }
