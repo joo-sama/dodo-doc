@@ -6,27 +6,30 @@ import { GamePage } from './pages/Game.tsx';
 import { ResultsPage, ReviewPage } from './pages/Results.tsx';
 import { ArchivePage } from './pages/Archive.tsx';
 import { StablePage } from './pages/Stable.tsx';
-import { SettingsPage } from './pages/Settings.tsx';
 import { MiniGame, MiniHub } from './pages/MiniGames.tsx';
 import { AccountPage, FriendsPage, JoinPage } from './pages/Account.tsx';
 
 export function App() {
-  const { ready } = useApp();
+  const { ready, settings } = useApp();
   const route = useRoute();
   const [a, b, c] = route.parts;
 
   useEffect(() => {
-    // Appearance follows the phone or computer: light or dark, text size and motion.
+    // Light, dark, or automatic (follow the phone). Text size and motion follow the device.
     const root = document.documentElement;
-    root.removeAttribute('data-theme');
+    if (settings.theme === 'system') root.removeAttribute('data-theme');
+    else root.setAttribute('data-theme', settings.theme);
     root.removeAttribute('data-text');
     root.removeAttribute('data-motion');
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const paint = () => document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mq.matches ? '#1c1b22' : '#fbf7f9');
+    const paint = () => {
+      const dark = settings.theme === 'dark' || (settings.theme === 'system' && mq.matches);
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1c1b22' : '#fbf7f9');
+    };
     paint();
     mq.addEventListener?.('change', paint);
     return () => mq.removeEventListener?.('change', paint);
-  }, []);
+  }, [settings.theme]);
 
   if (!ready) return <div className="main center muted" style={{ paddingTop: '30vh' }}>Loading…</div>;
 
@@ -40,7 +43,7 @@ export function App() {
     case 'archive': page = <ArchivePage />; break;
     case 'aviary':
     case 'stable': page = <StablePage />; break;
-    case 'settings': page = <SettingsPage />; break;
+    case 'settings': page = <StablePage focus="settings" />; break;
     case 'account': page = <AccountPage />; break;
     case 'friends': page = <FriendsPage initialGroup={route.query.get('g') ?? undefined} />; break;
     case 'join': page = <JoinPage code={decodeURIComponent(b ?? '')} />; break;

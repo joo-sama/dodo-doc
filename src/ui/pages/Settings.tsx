@@ -1,13 +1,14 @@
 import React, { useRef, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
-import { ABOUT, DISCLAIMER, PageHead, Switch, download, readFile, useConfirm, useToast } from '../components.tsx';
+import { Seg, Switch, download, readFile, useConfirm, useToast } from '../components.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { checkBackup } from '../../storage/model.ts';
 import { APP } from '../../config.ts';
 import { useOnline } from '../../online/OnlineContext.tsx';
 
-export function SettingsPage() {
+/** Appearance, sound, backup and reset: shown in the settings part of My aviary. */
+export function SettingsBody() {
   const api = useApp();
   const { settings: s, updateSettings: set, data, storageKind } = api;
   const confirm = useConfirm();
@@ -46,10 +47,14 @@ export function SettingsPage() {
 
   return (
     <div>
-      <PageHead title="Settings" />
-
-      <div className="section-title" style={{ marginTop: 0 }}>Sound</div>
       <div className="card stack">
+        <label className="field"><span>Appearance</span>
+          <Seg label="Appearance" value={s.theme} onChange={(v) => set({ theme: v })} options={[{ value: 'system', label: 'Automatic' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
+        </label>
+        <p className="small muted" style={{ margin: 0 }}>Automatic follows your phone. Dark is easier on the eyes on night shifts.</p>
+      </div>
+
+      <div className="card stack mt">
         <Switch checked={!s.sound.muted} onChange={(v) => set({ sound: { ...s.sound, muted: !v, correct: true, incorrect: true, countdown: true, reward: true } })} label="Sound effects" hint="Little chimes for answers, the last five seconds and new birds." />
       </div>
 
@@ -61,10 +66,9 @@ export function SettingsPage() {
             : `Playing as a guest: progress is saved only in this browser (${storageKind === 'indexeddb' ? 'IndexedDB' : 'local storage'}). Log in to keep it safe across devices, or download a backup now and then.`}
           {data.meta.lastBackupAt ? ` Last backup: ${new Date(data.meta.lastBackupAt).toLocaleDateString()}.` : ' No backup yet.'}
         </p>
-        <button className="btn block" onClick={() => navigate('/account')}><Icon name="user" size={18} /> {online.status === 'in' ? 'Account' : 'Log in or create an account'}</button>
         <div className="grid2">
-          <button className="btn" onClick={exportBackup}><Icon name="download" size={18} /> Export backup</button>
-          <button className="btn" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={18} /> Import backup</button>
+          <button className="btn" onClick={exportBackup}><Icon name="download" size={18} /> Back up</button>
+          <button className="btn" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={18} /> Restore</button>
         </div>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) importBackup(f); e.target.value = ''; }} />
       </div>
@@ -95,8 +99,6 @@ export function SettingsPage() {
         </button>
       </div>
 
-      <p className="disclaimer">{DISCLAIMER}</p>
-      <p className="disclaimer"><strong>About.</strong> {ABOUT}</p>
     </div>
   );
 }

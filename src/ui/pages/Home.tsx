@@ -263,8 +263,7 @@ export function HomePage() {
           <div className="tile"><div className="v"><CarrotCount n={stats.carrots} label={false} /></div><div className="l">Seeds</div></div>
         </div>
         <div className="lp-links mt">
-          <LinkCard icon="stable" title="My aviary" sub={ach ? `Latest: ${ach.icon} ${ach.name}` : 'Birds and achievements'} to="/aviary" />
-          <LinkCard icon="settings" title="Settings" sub="Sound, backup and reset" to="/settings" />
+          <LinkCard icon="stable" title="My aviary" sub="Your numbers, bird register, profile and settings" to="/aviary" />
         </div>
       </Section>
 
@@ -300,7 +299,7 @@ export function HomePage() {
   );
 }
 
-function Section({ n, title, right, children }: { n: number; title: string; right?: React.ReactNode; children: React.ReactNode }) {
+export function Section({ n, title, right, children }: { n: number; title: string; right?: React.ReactNode; children: React.ReactNode }) {
   const id = `lp-sec-${n}`;
   return (
     <section className="lp-sec" aria-labelledby={id}>
