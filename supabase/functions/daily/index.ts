@@ -18,7 +18,21 @@ type Question = { id: string; answers: unknown[] };
 type DailyIndexEntry = { id: string; category: string };
 type DailyClaim = { qid: string; answerIndex?: number | null; text?: string; chosen?: boolean };
 
-const SITE = (Deno.env.get('DODO_SITE_URL') ?? 'https://dodo-doc.netlify.app').replace(/\/$/, '');
+// Where the question files are published. The old address is a fallback while the site is renamed.
+const SITES = [Deno.env.get('DODO_SITE_URL'), 'https://playhoot.netlify.app', 'https://dodo-doc.netlify.app']
+  .filter((u): u is string => !!u)
+  .map((u) => u.replace(/\/$/, ''));
+async function siteFetch(path: string, init?: RequestInit): Promise<Response> {
+  let last: Response | null = null;
+  for (const site of SITES) {
+    try {
+      const res = await fetch(`${site}${path}`, init);
+      if (res.ok) return res;
+      last = res;
+    } catch { /* try the next address */ }
+  }
+  return last ?? new Response(null, { status: 502 });
+}
 const FIRST_DAY = '2026-12-01';
 const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, {
   auth: { persistSession: false, autoRefreshToken: false },
@@ -42,7 +56,7 @@ const utcToday = () => new Date().toISOString().slice(0, 10);
 let indexCache: { at: number; index: DailyIndexEntry[] } | null = null;
 async function dailyIndex(): Promise<DailyIndexEntry[]> {
   if (indexCache && Date.now() - indexCache.at < 10 * 60_000) return indexCache.index;
-  const res = await fetch(`${SITE}/daily/index.json`, { headers: { 'cache-control': 'no-cache' } });
+  const res = await siteFetch('/daily/index.json', { headers: { 'cache-control': 'no-cache' } });
   if (!res.ok) throw new Error(`Could not load the question index (${res.status}).`);
   const index = (await res.json()) as DailyIndexEntry[];
   indexCache = { at: Date.now(), index };
@@ -54,7 +68,7 @@ async function question(id: string): Promise<Question> {
   const hit = questionCache.get(id);
   if (hit) return hit;
   if (!/^[A-Za-z0-9_-]+$/.test(id)) throw new Error('Bad question id.');
-  const res = await fetch(`${SITE}/daily/q/${id}.json`);
+  const res = await siteFetch(`/daily/q/${id}.json`);
   if (!res.ok) throw new Error(`Could not load question ${id} (${res.status}).`);
   const q = (await res.json()) as Question;
   questionCache.set(id, q);
