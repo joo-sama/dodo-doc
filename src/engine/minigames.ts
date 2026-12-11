@@ -1,10 +1,10 @@
-/** Mini-game rules: everyone gets the same five puzzles per game each day. */
+/** Mini-game rules: everyone gets the same three puzzles per game each day. */
 import { hashString, mulberry32, shuffle } from './random.ts';
 import { daysBetween } from './dates.ts';
 
-export const MINI_ROUNDS = 5;
-/** Seeds per round at most (rounds are scored 0-100 internally, then divided by this). */
-export const MINI_SEED_DIVISOR = 10;
+export const MINI_ROUNDS = 3;
+/** Rounds are scored 0-100 internally, then divided by this: at most 5 seeds a round. */
+export const MINI_SEED_DIVISOR = 20;
 
 export interface MiniDay {
   date: string;
@@ -13,7 +13,7 @@ export interface MiniDay {
   done: boolean;
 }
 
-/** The day's puzzles for a game: a fixed shuffle of all items, walked through five at a time. */
+/** The day's puzzles for a game: a fixed shuffle of all items, walked through three at a time. */
 export function dailyPick<T>(items: T[], game: string, date: string, start: string, n = MINI_ROUNDS): T[] {
   if (!items.length) return [];
   const perm = shuffle(items, mulberry32(hashString(`dodo-doc:mini:${game}`)));

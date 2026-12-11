@@ -24,9 +24,9 @@ import { dailyPick } from '../src/engine/minigames.ts';
 
 describe('daily mini-games', () => {
   const items = Array.from({ length: 12 }, (_, i) => `p${i}`);
-  it('gives everyone the same five puzzles on a day', () => {
+  it('gives everyone the same three puzzles on a day', () => {
     expect(dailyPick(items, 'stitch', '2026-12-11', '2026-12-01')).toEqual(dailyPick(items, 'stitch', '2026-12-11', '2026-12-01'));
-    expect(dailyPick(items, 'stitch', '2026-12-11', '2026-12-01')).toHaveLength(5);
+    expect(dailyPick(items, 'stitch', '2026-12-11', '2026-12-01')).toHaveLength(3);
   });
   it('moves on to new puzzles the next day', () => {
     const a = dailyPick(items, 'stitch', '2026-12-11', '2026-12-01');

@@ -84,7 +84,14 @@ export function HomePage() {
   const owned = ANIMALS.map((a) => a.id).filter((id) => counts.get(id)) as AnimalId[];
   const sick = sickBirdFor(today, owned);
   // Every daily bird lives in the aviary, oldest first.
-  const flock = data.games.filter(countsForAviary).sort((a, b) => (a.config.date ?? '').localeCompare(b.config.date ?? '')).map((g) => ({ key: g.id, id: g.summary.animal as AnimalId }));
+  // A moa also moves in on any day with a rare ✦ answer.
+  const flock = data.games
+    .filter((g) => g.config.official && (g.summary.animal || g.summary.darkHorse))
+    .sort((a, b) => (a.config.date ?? '').localeCompare(b.config.date ?? ''))
+    .flatMap((g) => [
+      ...(g.summary.animal ? [{ key: g.id, id: g.summary.animal as AnimalId }] : []),
+      ...(g.summary.darkHorse ? [{ key: `${g.id}:moa`, id: 'moa' as AnimalId }] : []),
+    ]);
   const sickKey = sick ? [...flock].reverse().find((b) => b.id === sick)?.key ?? null : null;
   const curedToday = (data.meta.aviary?.cured ?? []).includes(today);
   const sickNow = !!sick && !curedToday;
@@ -273,7 +280,7 @@ export function HomePage() {
           <ol className="small">
             <li>Each day there are seven prompts, such as “a cause of clubbing”. You get 30 seconds for each.</li>
             <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
-            <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+) or dodo (340+).</li>
+            <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+), dodo (340+) or, on an exceptional day, a cassowary (500+). Give a one-in-a-million answer and a moa moves in too.</li>
             <li>Play every day to keep your streak. Past days (up to 30 back) and the extra modes are free, but only the day’s own challenge earns a bird.</li>
             <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
           </ol>

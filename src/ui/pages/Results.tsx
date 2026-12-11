@@ -112,10 +112,10 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
 
       {s.darkHorse && (
         <section className={`card mt row ${fresh ? 'anim-pop' : ''}`} style={{ background: '#1f2433', color: '#f3ead7', borderColor: '#d9a24a' }}>
-          <span className="rare-star anim-glow" aria-hidden>✦</span>
+          {g.config.mode === 'daily' && g.config.official ? <AnimalArt id="moa" size={56} title="Moa" /> : <span className="rare-star anim-glow" aria-hidden>✦</span>}
           <div>
             <div style={{ fontFamily: 'var(--serif)', fontWeight: 700, fontSize: '1.2rem', color: '#e8b968' }}>Rare answer found</div>
-            <div className="small" style={{ color: '#e6dccb' }}>{RARE_BIRD.message}{!(g.config.mode === 'daily' && g.config.official) && ' (practice discovery)'}</div>
+            <div className="small" style={{ color: '#e6dccb' }}>{g.config.mode === 'daily' && g.config.official ? 'A moa has moved into your aviary. They’ve been extinct for 600 years, so look after it.' : `${RARE_BIRD.message} Only a rare answer in the daily, on the day, brings a moa.`}</div>
           </div>
         </section>
       )}

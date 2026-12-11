@@ -3,8 +3,9 @@
 A personal daily medical trivia game. Each day announces four categories and asks seven broad
 prompts ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
 common answers earn a few seeds and rare ones earn lots. Your score raises a bird for your
-Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+) or Dodo (340+). Below 30
-seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds.
+Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+), Dodo (340+) or Cassowary (500+). Below 30
+seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds; a rare answer in the daily, on the day,
+also brings a Moa to your aviary.
 
 It's a free website with no ads. Play as a **guest** and everything is saved in your own browser,
 or **log in** (optional, free) to keep your streak, birds and progress safe across devices and
@@ -33,7 +34,7 @@ join a **friends leaderboard** for the daily challenge.
 - **Daily themes:** each day draws four categories (shown in advance) from 360 broad
   "Name a…" prompts with 100–500 accepted answers each, from obvious to rare.
 - **Mini-games:** Missing Word, Ballpark, Clinical Triads, Connections and Clinical Detective.
-  Five rounds each, the same puzzles for everyone, once a day per game (up to 50 seeds each).
+  Three rounds each, the same puzzles for everyone, once a day per game (up to 15 seeds each).
 - **Answer recognition:** handles abbreviations, synonyms, British and American spelling,
   possessives, plurals, word order and typos. It guards against look-alike terms
   (hyper/hypo, mellitus/insipidus…), asks "Did you mean…?" when your answer is ambiguous, and

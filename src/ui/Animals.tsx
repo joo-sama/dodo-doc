@@ -15,10 +15,12 @@ const BADGE: Record<AnimalId, { bg: string; ring: string }> = {
   ostrich: { bg: '#efe4d3', ring: '#d3b98f' },
   peacock: { bg: '#dff0ea', ring: '#7fb9a5' },
   dodo: { bg: '#1f2433', ring: '#d9a24a' },
+  cassowary: { bg: '#fff1c9', ring: '#d9a24a' },
+  moa: { bg: '#2b2140', ring: '#e8b968' },
 };
 
 const NAMES: Record<AnimalId, string> = {
-  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Dodo',
+  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Dodo', cassowary: 'Cassowary', moa: 'Moa',
 };
 
 function Legs({ xs, top, bottom, color, toe = 6 }: { xs: number[]; top: number; bottom: number; color: string; toe?: number }) {
@@ -148,6 +150,48 @@ function Dodo() {
   );
 }
 
+function Cassowary() {
+  return (
+    <g>
+      <g fill="#d9a24a" opacity="0.8"><circle cx="34" cy="60" r="1.6" /><circle cx="168" cy="40" r="1.4" /><circle cx="172" cy="120" r="1.2" /><circle cx="28" cy="120" r="1.1" /></g>
+      <Legs xs={[88, 112]} top={140} bottom={172} color="#8c8a80" toe={8} />
+      {/* Shaggy black body */}
+      <path d="M44 118 C40 92 62 74 92 74 C120 74 140 90 142 112 C144 132 128 146 100 148 C72 150 48 140 44 118 Z" fill="#1c1b20" />
+      <path d="M48 120 l-6 10 M60 134 l-4 10 M76 142 l-2 10 M92 146 l0 10 M108 146 l2 10 M124 140 l4 9 M136 128 l6 8" stroke="#1c1b20" strokeWidth="4" strokeLinecap="round" />
+      <path d="M60 100 C74 90 100 88 116 96" stroke="#3a3842" strokeWidth="2" fill="none" />
+      {/* Blue neck and head */}
+      <path d="M118 96 C124 80 128 66 130 54" stroke="#2f7fd0" strokeWidth="14" strokeLinecap="round" fill="none" />
+      <path d="M126 70 C128 64 130 60 131 56" stroke="#7a4fc0" strokeWidth="6" strokeLinecap="round" fill="none" />
+      <circle cx="134" cy="48" r="11" fill="#2f7fd0" />
+      {/* Casque */}
+      <path d="M126 42 C126 26 134 18 142 20 C146 28 144 38 140 44 Z" fill="#9a6a3a" />
+      {/* Red wattles */}
+      <path d="M124 74 C118 82 118 92 124 96 C128 90 128 82 124 74 Z" fill="#d6362d" />
+      <path d="M130 76 C128 86 130 94 135 96 C137 88 135 80 130 76 Z" fill="#e0524a" />
+      <path d="M144 48 L158 52 L144 56 Z" fill="#2a2a2a" />
+      <Eye x={138} y={46} r={2.6} color="#7a3b12" />
+    </g>
+  );
+}
+
+function Moa() {
+  return (
+    <g>
+      <g fill="#e8b968" opacity="0.9"><circle cx="40" cy="44" r="1.6" /><circle cx="64" cy="26" r="1.1" /><circle cx="30" cy="96" r="1" /><circle cx="170" cy="132" r="1.2" /><circle cx="160" cy="30" r="1.3" /></g>
+      <g stroke="#c9a46a" strokeWidth="7" strokeLinecap="round" fill="none"><path d="M86 146 L82 172 M108 146 L112 172" /></g>
+      <path d="M72 172 l14 0 M100 172 l16 0" stroke="#c9a46a" strokeWidth="4" strokeLinecap="round" />
+      {/* Big round feathered body, no wings */}
+      <path d="M40 118 C38 90 62 76 92 76 C122 76 142 94 140 118 C138 140 118 152 92 152 C62 152 42 140 40 118 Z" fill="#7a5a3a" />
+      <path d="M52 110 C62 100 76 98 88 104 M58 126 C70 118 86 118 98 124 M76 140 C88 134 102 134 112 140" stroke="#5e4329" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      {/* Long neck and small head */}
+      <path d="M122 92 C130 76 132 58 128 44" stroke="#7a5a3a" strokeWidth="13" strokeLinecap="round" fill="none" />
+      <circle cx="132" cy="38" r="10" fill="#8a6a46" />
+      <path d="M140 36 L156 42 L140 46 Z" fill="#d9c8a0" />
+      <Eye x={135} y={35} r={2.3} color="#f3d27a" />
+    </g>
+  );
+}
+
 export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; size?: number; title?: string; className?: string }) {
   const key = ((BADGE as any)[id] ? id : 'chicken') as AnimalId;
   const B = BADGE[key];
@@ -155,12 +199,14 @@ export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; siz
     <svg viewBox="0 0 200 200" width={size} height={size} role="img" aria-label={title ?? NAMES[key]} className={className}>
       <circle cx="100" cy="100" r="96" fill={B.bg} />
       <circle cx="100" cy="100" r="95" fill="none" stroke={B.ring} strokeWidth="2" />
-      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'dodo' ? 0.35 : 0.08} />
+      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'dodo' || key === 'moa' ? 0.35 : 0.08} />
       {key === 'chicken' && <Chicken />}
       {key === 'kiwi' && <Kiwi />}
       {key === 'ostrich' && <Ostrich />}
       {key === 'peacock' && <Peacock />}
       {key === 'dodo' && <Dodo />}
+      {key === 'cassowary' && <Cassowary />}
+      {key === 'moa' && <Moa />}
     </svg>
   );
 }

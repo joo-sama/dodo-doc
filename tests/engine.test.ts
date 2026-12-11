@@ -151,7 +151,7 @@ describe('game engine', () => {
 
 describe('scoring and animals', () => {
   it('maps thresholds exactly', () => {
-    const cases: [number, string | null][] = [[0, null], [29, null], [30, 'chicken'], [79, 'chicken'], [80, 'kiwi'], [159, 'kiwi'], [160, 'ostrich'], [249, 'ostrich'], [250, 'peacock'], [339, 'peacock'], [340, 'dodo'], [700, 'dodo']];
+    const cases: [number, string | null][] = [[0, null], [29, null], [30, 'chicken'], [79, 'chicken'], [80, 'kiwi'], [159, 'kiwi'], [160, 'ostrich'], [249, 'ostrich'], [250, 'peacock'], [339, 'peacock'], [340, 'dodo'], [499, 'dodo'], [500, 'cassowary'], [700, 'cassowary']];
     for (const [s, a] of cases) expect(animalForScore(s)?.id ?? null).toBe(a);
   });
   it('normalises non-standard game lengths to 700', () => {

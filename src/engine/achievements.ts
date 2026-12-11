@@ -32,7 +32,7 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   { id: 'correct-1000', name: 'Thousand-answer safari', description: 'Give 1,000 correct answers.', icon: '🌍' },
   { id: 'professor-10', name: 'Deep cuts', description: 'Give 10 Professor-tier answers.', icon: '🔬' },
   { id: 'survival-10', name: 'Survivor', description: 'Answer 10 questions in one Survival run.', icon: '❤️' },
-  { id: 'all-animals', name: 'Full aviary', description: 'Collect every bird from Chicken to Dodo.', icon: '🪺' },
+  { id: 'all-animals', name: 'Full aviary', description: 'Collect every bird from Chicken to Cassowary.', icon: '🪺' },
   { id: 'mastery', name: 'Specialty mastery', description: 'Answer 25 questions correctly in one specialty with an average of 50+ seeds.', icon: '⭐' },
 ];
 
@@ -76,7 +76,7 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
       if (professor === 10) mark('professor-10', t);
     }
     if (g.config.mode === 'survival' && survivalCorrect >= 10) mark('survival-10', t);
-    if (['chicken', 'kiwi', 'ostrich', 'peacock', 'dodo'].every((a) => animals.has(a))) mark('all-animals', t);
+    if (['chicken', 'kiwi', 'ostrich', 'peacock', 'dodo', 'cassowary'].every((a) => animals.has(a))) mark('all-animals', t);
     if (g.config.mode === 'daily' && g.config.official && g.config.date && !dailyDates.includes(g.config.date)) {
       dailyDates.push(g.config.date);
       dailyDates.sort();
@@ -97,7 +97,7 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
     'correct-100': { value: Math.min(correct, 100), target: 100 },
     'correct-1000': { value: Math.min(correct, 1000), target: 1000 },
     'professor-10': { value: Math.min(professor, 10), target: 10 },
-    'all-animals': { value: animals.size, target: 5 },
+    'all-animals': { value: animals.size, target: 6 },
   };
   return ACHIEVEMENTS.map((a) => ({ ...a, unlockedAt: unlocked[a.id] ?? null, progress: progress[a.id] }));
 }

@@ -97,7 +97,7 @@ Deno.serve(async (req) => {
 
     if (body.action === 'submit') {
       // Timezones run from UTC-12 to UTC+14, so "today" is one of three UTC dates.
-      if (date < addDays(today, -1) || date > addDays(today, 1)) return json({ error: 'Only today's challenge can go on the leaderboard.' }, 400);
+      if (date < addDays(today, -1) || date > addDays(today, 1)) return json({ error: "Only today's challenge can go on the leaderboard." }, 400);
       const token = (req.headers.get('Authorization') ?? '').replace(/^Bearer\s+/i, '');
       const { data: auth, error: authError } = await admin.auth.getUser(token);
       if (authError || !auth?.user) return json({ error: 'Log in to post scores.' }, 401);

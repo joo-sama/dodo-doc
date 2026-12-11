@@ -38,6 +38,7 @@ export function StablePage({ focus }: { focus?: string }) {
   const avg = days ? Math.round(dailies.reduce((n, g) => n + g.summary.total, 0) / days) : 0;
   const best = dailies.reduce((m, g) => Math.max(m, g.summary.total), 0);
   const birds = dailies.filter((g) => g.summary.animal).length;
+  const moas = dailies.filter((g) => g.summary.darkHorse).length;
   const rare = dailies.reduce((n, g) => n + g.runs.filter((r) => r.darkHorse && r.status === 'correct').length, 0);
   const professor = dailies.reduce((n, g) => n + g.runs.filter((r) => r.status === 'correct' && r.tier === 'Professor').length, 0);
   const st = generalStats(data.games, today);
@@ -66,7 +67,7 @@ export function StablePage({ focus }: { focus?: string }) {
           <Stat label="Days played" v={days} />
           <Stat label="Average" v={avg} />
           <Stat label="Best" v={best} />
-          <Stat label="Birds" v={birds} />
+          <Stat label="Birds" v={birds + moas} />
           <Stat label="Rare answers" v={rare} />
           <Stat label="Professor answers" v={professor} />
           <Stat label="Best streak" v={st.longestStreak} />
@@ -87,12 +88,12 @@ export function StablePage({ focus }: { focus?: string }) {
         </div>
 
         <div className="card rare-tile mt-sm">
-          <span className="rare-star" aria-hidden>✦</span>
+          <AnimalArt id="moa" size={64} title="Moa" />
           <div style={{ flex: 1 }}>
-            <strong>Rare answers</strong>
-            <div className="small muted">Give an answer almost nobody thinks of. Worth the full 100 seeds.</div>
+            <strong>Moa</strong>
+            <div className="small muted">Give a one-in-a-million answer in the daily challenge.</div>
           </div>
-          <span className="big-score" style={{ fontSize: '1.5rem' }}>{rare}</span>
+          <span className="big-score" style={{ fontSize: '1.5rem' }}>{moas}</span>
         </div>
         {dhAnswers.length > 0 && (
           <details className="card mt-sm">

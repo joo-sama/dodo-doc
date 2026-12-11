@@ -158,7 +158,59 @@ const DODO: SpriteDef = {
   ],
 };
 
-export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO };
+const CASSOWARY: SpriteDef = {
+  pal: { c: '#9a6a3a', b: '#2f7fd0', p: '#7a4fc0', r: '#d6362d', k: '#111', n: '#1c1b20', m: '#3a3842', y: '#2a2a2a', l: '#8c8a80' },
+  body: [
+    '...........cc...',
+    '..........ccc...',
+    '..........bbbb..',
+    '..........bkbyy.',
+    '..........bbb...',
+    '..........bp....',
+    '.........rbp....',
+    '.........rbb....',
+    '.........rbb....',
+    '....nnnnnnbb....',
+    '..nnnnnnnnnnn...',
+    '.nnnmnnnnnnnnn..',
+    'nnnnnnnnmnnnnn..',
+    'nnnnnnnnnnnnnn..',
+    '.nnmnnnnnnnnn...',
+    '.n.nn.nnn.nn....',
+  ],
+  legs: [
+    ['......l..l......', '......l..l......', '......l..l......', '.....ll.ll......'],
+    ['......l...l.....', '......l...l.....', '.....l....l.....', '....ll...ll.....'],
+  ],
+};
+
+const MOA: SpriteDef = {
+  pal: { h: '#8a6a46', b: '#7a5a3a', d: '#5e4329', s: '#d9c8a0', k: '#f3d27a', l: '#c9a46a' },
+  body: [
+    '...........hhh..',
+    '..........hhkhss',
+    '..........hhhh..',
+    '...........bb...',
+    '...........bb...',
+    '...........bb...',
+    '..........bbb...',
+    '..........bb....',
+    '....bbbbbbbb....',
+    '..bbbdbbbbbbbb..',
+    '.bbbbbbbbdbbbbb.',
+    'bbbdbbbbbbbbbbb.',
+    'bbbbbbbdbbbbbbb.',
+    '.bbbbbbbbbbdbb..',
+    '..bbdbbbbbbbb...',
+    '....bbbbbbb.....',
+  ],
+  legs: [
+    ['.....ll..ll.....', '.....ll..ll.....', '.....ll..ll.....', '....lll.lll.....'],
+    ['.....ll...ll....', '.....ll...ll....', '....ll....ll....', '...lll...lll....'],
+  ],
+};
+
+export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO, cassowary: CASSOWARY, moa: MOA };
 
 export const HEART = ['.rr.rr.', 'rrrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...'];
 export const THERMO = ['.w.', 'wrw', 'w.w', 'wrw', 'wrw', 'rrr', 'rrr'];

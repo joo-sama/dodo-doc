@@ -41,7 +41,7 @@ export function MiniHub() {
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Five quick rounds each, new every day: everyone gets the same puzzles. Each game can be played once a day. New puzzles in {next}.</p>
+      <p className="small muted">Three quick rounds each, up to 5 seeds a round. New every day, and everyone gets the same puzzles. Each game can be played once a day. New puzzles in {next}.</p>
       <div className="stack">
         {GAMES.map((g) => {
           const day = recs[g.id]?.day?.date === today ? recs[g.id]!.day! : null;
@@ -81,7 +81,7 @@ function useSession<T>(items: T[], gameId: string) {
   const [i, setI] = useState(start.length);
   return {
     order, i, item: order[i], scores, done: i >= order.length,
-    /** Record a round scored 0-100; it is saved as seeds (0-10). */
+    /** Record a round scored 0-100; it is saved as seeds (0-5). */
     finish: (n: number) => {
       const next = [...scores, Math.round(n / MINI_SEED_DIVISOR)];
       setScores(next);
