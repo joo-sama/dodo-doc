@@ -6,8 +6,9 @@ common answers earn a few seeds and rare ones earn lots. Your score raises a bir
 Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+) or Dodo (340+). Below 30
 seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds.
 
-It's free and has no ads, accounts, server or paid APIs. It works offline and can be installed on
-an iPhone home screen. Everything you do is saved in your own browser.
+It's a free website with no ads. Play as a **guest** and everything is saved in your own browser,
+or **log in** (optional, free) to keep your streak, birds and notebook safe across devices and
+join a **friends leaderboard** for the daily challenge.
 
 > This application is intended for medical trivia and educational revision. It is not a substitute
 > for verified medical literature, professional clinical judgment or clinical guidelines.
@@ -32,6 +33,9 @@ an iPhone home screen. Everything you do is saved in your own browser.
   possessives, plurals, word order and typos. It guards against look-alike terms
   (hyper/hypo, mellitus/insipidus…), asks "Did you mean…?" when your answer is ambiguous, and
   says "not recognised" (rather than "wrong") for answers missing from the bank.
+- **Friends:** create a group, share its invite code or link, and compare each day's score,
+  bird, 7-day total and streak. Leaderboard scores are re-checked on the server from the
+  answers typed, so they can't be made up.
 - **Learning tools:**
   - The Aviary, with collection milestones and achievements.
   - A statistics dashboard by specialty, with a knowledge profile.
@@ -49,8 +53,8 @@ npm test           # run the automated tests
 npm run build      # production build in dist/
 ```
 
-To get it onto your phone, see **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** for free hosting and
-home-screen install.
+It's hosted on Netlify and rebuilds itself on every push to `main`; accounts and the leaderboard
+use a free Supabase project. See **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**.
 
 ## Adding questions
 
@@ -68,15 +72,14 @@ stay *Unreviewed* until you check them.
 
 ## Renaming the app
 
-Change `name` in `src/config.ts`, `name` and `short_name` in `public/manifest.webmanifest`, and the
-`<title>` and `apple-mobile-web-app-title` in `index.html`. Leave `storageKey` alone, or your
+Change `name` in `src/config.ts` and the `<title>` in `index.html`. Leave `storageKey` alone, or your
 saved progress will seem to disappear.
 
 ## How it's built
 
 See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**. In short, it's React + TypeScript + Vite,
-entirely client-side. A pure, deadline-based game engine stores data in IndexedDB, and a
-generated service worker provides offline use.
+with a pure, deadline-based game engine that stores data in IndexedDB. An optional Supabase
+layer adds login, sync and the server-checked friends leaderboard.
 
 ## About the content
 

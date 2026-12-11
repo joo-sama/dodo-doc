@@ -4,22 +4,23 @@ import './styles.css';
 import { AppProvider } from './ui/AppContext.tsx';
 import { OverlayProvider } from './ui/components.tsx';
 import { App } from './ui/App.tsx';
+import { OnlineProvider } from './online/OnlineContext.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <AppProvider>
-      <OverlayProvider>
-        <App />
-      </OverlayProvider>
+      <OnlineProvider>
+        <OverlayProvider>
+          <App />
+        </OverlayProvider>
+      </OnlineProvider>
     </AppProvider>
   </React.StrictMode>,
 );
 
-// Offline support: register the service worker in production builds served over http(s).
-if ('serviceWorker' in navigator && import.meta.env.PROD && location.protocol.startsWith('http')) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {
-      /* offline caching unavailable; the app still works online */
-    });
-  });
+// Website mode: remove the offline worker and caches that older versions installed,
+// so every visit loads the latest version.
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister())).catch(() => {});
+  if ('caches' in window) caches.keys().then((keys) => keys.forEach((k) => caches.delete(k))).catch(() => {});
 }

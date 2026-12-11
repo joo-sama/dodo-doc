@@ -1,72 +1,63 @@
-# Putting Dodo Doc on your phone (free)
+# Hosting Dodo Doc (free)
 
-Dodo Doc is a static website: a few files with no server, database, accounts or API keys.
-Any free static host will do. Your progress is **never** uploaded. It lives in your phone's
-browser storage for that web address.
+Dodo Doc is a website at **https://dodo-doc.netlify.app**. Netlify builds it from the
+`main` branch of this repository: every push is validated, tested, built and published
+in about two minutes. The optional accounts and friends leaderboard run on a free Supabase
+project (`dodo-doc`). Nothing costs money, and no card is needed.
 
-## What's public and what's private
+## What lives where
 
-| Thing | Where it lives | Who can see it |
+| Thing | Where | Who can see it |
 |---|---|---|
-| App code and question bank | The host you choose | Anyone who has the link (and anyone who reads the repository, if it's public) |
-| Your games, streaks, notebook, notes, edited/imported questions | Your browser on your device only | Only you |
+| App code and question bank | Netlify (built from GitHub) | Anyone with the link |
+| A guest's progress | That browser only | Only them |
+| A logged-in player's progress | Their browser and their Supabase account rows | Only them |
+| Display name, daily scores, streak | Supabase | People in the same friends group |
+| Email and password | Supabase Auth | Nobody else (passwords are hashed) |
 
-Your progress belongs to **one browser on one web address**. Safari and an installed home-screen
-app share it on iOS 17+ only in some cases, so pick one and stick to it. If you change the address
-(a new host) or device, use **Settings → Export backup**, then **Import backup** on the new one.
+## One-time setup
 
-> iOS can delete website data that hasn't been used for a few weeks. Installing to the home
-> screen and opening it regularly helps, and so does a backup now and then.
+1. **Link Netlify to GitHub (continuous deployment).** In Netlify open the `dodo-doc` project →
+   **Project configuration → Build & deploy → Continuous deployment → Link repository** →
+   GitHub → `joo-sama/dodo-doc`, branch `main`. The build settings come from `netlify.toml`.
+2. **Supabase sign-in settings** (supabase.com → project `dodo-doc` → Authentication):
+   - **Sign In / Providers → Email:** turn **off** "Confirm email". Supabase's built-in
+     email service only delivers to the project team, so friends couldn't confirm. Turning it
+     off lets anyone sign up with an email and password straight away.
+   - **URL Configuration:** set **Site URL** to `https://dodo-doc.netlify.app` and add it under
+     **Redirect URLs**.
+   - *Optional, Google login:* create an OAuth client in Google Cloud, paste its ID and secret
+     under **Providers → Google**, then set the Netlify environment variable
+     `VITE_AUTH_GOOGLE=true` and redeploy to show the button.
+3. **Supabase pauses free projects after 7 days with no activity at all.** Daily play keeps it
+   awake. If it ever pauses, open the project in Supabase and press **Restore**. Guest play
+   keeps working meanwhile.
 
-## Option A: Netlify Drop (easiest, no Git, code not published)
+## The server parts (already deployed)
 
-1. On a computer, install Node.js 20 or newer (free from nodejs.org).
-2. In the project folder run:
-   ```
-   npm install
-   npm run build
-   ```
-   This creates a `dist` folder.
-3. Go to **app.netlify.com/drop**, create a free account, and drag the `dist` folder onto the page.
-4. You get a permanent address like `https://something-random.netlify.app`. You can rename it
-   in Site settings.
-5. To update later: run `npm run build` again and drag the new `dist` folder onto your site's
-   **Deploys** tab.
+- `supabase/migrations/*.sql`: tables, row-level security and the group/leaderboard functions.
+  Apply new files in order (Supabase SQL editor, or ask Claude with the Supabase connector).
+- `supabase/functions/daily`: the edge function that picks each day's shared questions and
+  re-scores leaderboard posts. It reads the question files that the Netlify build publishes
+  under `/daily/`. After changing `src/engine`, run `node scripts/sync-function-engine.ts` and
+  redeploy it.
 
-Only the built files are uploaded, not your source folder. Anyone with the link can open the app,
-but the address is hard to guess, and none of your personal data is on the server anyway.
+## Updating
 
-Cloudflare Pages (pages.cloudflare.com → *Upload assets*) works the same way and is also free.
+Ask Claude (with this repository selected) for a change. It is made, tested and pushed to
+`main`, and Netlify republishes. Visitors get the new version on their next page load. There is
+no offline copy to go stale. Guest progress lives in the browser and accounts live in Supabase,
+so deploys never touch either.
 
-## Option B: GitHub Pages (automatic updates from Git)
+## The old GitHub Pages address
 
-1. Create a GitHub repository and push this project to the `main` branch.
-2. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. The included workflow (`.github/workflows/deploy.yml`) validates the question bank, runs the
-   tests, builds, and publishes on every push.
-4. Your app appears at `https://<username>.github.io/<repository>/`.
+`https://joo-sama.github.io/dodo-doc/` still serves the app (`.github/workflows/deploy.yml`),
+with a banner pointing to the Netlify address. Anyone with guest progress there can log in on the
+old address (which uploads it), then log in on the new one, or move it with a backup file.
+On a free GitHub plan, Pages stops if the repository is made private, so move your progress
+before doing that. The Netlify site is unaffected.
 
-On a free GitHub account, Pages needs a **public** repository, so the source code and question bank
-are visible to anyone. Your personal progress is still never uploaded. If you'd rather keep the
-code private, use Option A.
+## One-file copy
 
-## Add it to your iPhone home screen
-
-1. Open your app's address in **Safari**.
-2. Tap **Share** (the square with an up arrow), then **Add to Home Screen**, then **Add**.
-3. Open Dodo Doc from the new icon. It runs full-screen like an app.
-4. Open it once while online so it caches itself. After that it works offline.
-
-## Option C: one-file offline copy (backup or desktop use)
-
-`npm run build:single` creates `dist-single/index.html`, the whole app in one file. You can keep it
-in cloud storage or open it on a laptop by double-clicking. Offline caching and home-screen install
-need a real web address, so on the iPhone use Option A or B. Progress saved in the one-file copy is
-separate from the hosted version (use backup and restore to move it).
-
-## Updating safely
-
-Updates never touch your saved progress. Data lives in the browser, not in the app files. Data
-format changes run through versioned migrations (`src/storage/model.ts`). The app picks up a new
-version the next time it's opened online (sometimes a second relaunch is needed). Before big
-changes, export a backup anyway.
+`npm run build:single` still creates `dist-single/index.html`, a single-file copy of the game for
+playing as a guest on a laptop. It doesn't include accounts or sync.

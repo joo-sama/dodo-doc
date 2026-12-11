@@ -13,6 +13,7 @@ import { StatsPage } from './pages/Stats.tsx';
 import { SettingsPage } from './pages/Settings.tsx';
 import { BankPage, EditQuestionPage, ImportPage } from './pages/Bank.tsx';
 import { MiniGame, MiniHub } from './pages/MiniGames.tsx';
+import { AccountPage, FriendsPage, JoinPage } from './pages/Account.tsx';
 
 const NAV = [
   { to: '/', label: 'Home', icon: 'home', match: (p: string) => p === '/' },
@@ -58,13 +59,25 @@ export function App() {
     case 'bank':
       page = b === 'edit' ? <EditQuestionPage key={c} id={decodeURIComponent(c ?? '')} query={route.query} /> : b === 'new' ? <EditQuestionPage key="new" query={route.query} /> : b === 'import' ? <ImportPage /> : <BankPage query={route.query} />;
       break;
+    case 'account': page = <AccountPage />; break;
+    case 'friends': page = <FriendsPage initialGroup={route.query.get('g') ?? undefined} />; break;
+    case 'join': page = <JoinPage code={decodeURIComponent(b ?? '')} />; break;
     case 'mini': page = b ? <MiniGame id={b} /> : <MiniHub />; break;
     default: page = <div className="card center">Page not found. <a href="#/">Home</a></div>;
   }
 
   return (
     <div className={`app ${inGame ? '' : 'has-nav'}`}>
-      <main className={`main ${inGame ? 'game-main' : ''}`} id="main">{page}</main>
+      <main className={`main ${inGame ? 'game-main' : ''}`} id="main">
+        {!inGame && location.hostname.endsWith('github.io') && (
+          <div className="card small" style={{ marginBottom: 12, borderColor: 'var(--carrot)' }}>
+            <strong>Dodo Doc has moved to <a href="https://dodo-doc.netlify.app/">dodo-doc.netlify.app</a>.</strong>{' '}
+            To bring your progress from this old address, <a href="#/account">log in or create an account</a> here first
+            (it uploads everything), then log in on the new site. Or use Settings → Export backup, then Import backup there.
+          </div>
+        )}
+        {page}
+      </main>
       {!inGame && (
         <nav className="bottom-nav" aria-label="Main">
           {NAV.map((n) => (

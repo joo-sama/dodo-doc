@@ -7,6 +7,7 @@ import { checkBackup } from '../../storage/model.ts';
 import { APP } from '../../config.ts';
 import { deviceTimezone, DEFAULT_TIMEZONE } from '../../engine/dates.ts';
 import { BUILT_IN } from '../../data/bank.ts';
+import { useOnline } from '../../online/OnlineContext.tsx';
 
 export function SettingsPage() {
   const api = useApp();
@@ -16,6 +17,7 @@ export function SettingsPage() {
   const fileRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const dev = deviceTimezone();
+  const online = useOnline();
 
   const exportBackup = () => {
     const b = api.exportBackup();
@@ -113,9 +115,12 @@ export function SettingsPage() {
       <div className="section-title">Your data</div>
       <div className="card stack">
         <p className="small muted" style={{ margin: 0 }}>
-          Progress is saved automatically in this browser ({storageKind === 'indexeddb' ? 'IndexedDB' : 'local storage'}). Browsers can clear storage, so download a backup now and then.
+          {online.status === 'in'
+            ? `Progress is saved in this browser and synced to your account (${online.user?.email}).`
+            : `Playing as a guest: progress is saved only in this browser (${storageKind === 'indexeddb' ? 'IndexedDB' : 'local storage'}). Log in to keep it safe across devices, or download a backup now and then.`}
           {data.meta.lastBackupAt ? ` Last backup: ${new Date(data.meta.lastBackupAt).toLocaleDateString()}.` : ' No backup yet.'}
         </p>
+        <button className="btn block" onClick={() => navigate('/account')}><Icon name="user" size={18} /> {online.status === 'in' ? 'Account' : 'Log in or create an account'}</button>
         <div className="grid2">
           <button className="btn" onClick={exportBackup}><Icon name="download" size={18} /> Export backup</button>
           <button className="btn" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={18} /> Import backup</button>
@@ -149,7 +154,7 @@ export function SettingsPage() {
         <button
           className="btn danger"
           onClick={async () => {
-            if (await confirm({ title: 'Reset ALL progress?', body: 'Deletes all games, streaks, birds, notebook entries and your imported or edited questions. This cannot be undone. Export a backup first.', confirm: 'Delete everything', danger: true, typeToConfirm: 'DELETE' })) {
+            if (await confirm({ title: 'Reset ALL progress?', body: online.status === 'in' ? 'Deletes all games, streaks, birds, notebook entries and your imported or edited questions, here AND in your account. Leaderboard scores already posted stay. This cannot be undone. Export a backup first.' : 'Deletes all games, streaks, birds, notebook entries and your imported or edited questions. This cannot be undone. Export a backup first.', confirm: 'Delete everything', danger: true, typeToConfirm: 'DELETE' })) {
               await api.resetAll();
               toast('All progress deleted');
             }
@@ -161,7 +166,7 @@ export function SettingsPage() {
 
       <div className="section-title">About</div>
       <div className="card small">
-        <p><strong>{APP.name}</strong> v{APP.version}. Works offline after the first visit. No accounts, no ads, no tracking: everything stays on this device.</p>
+        <p><strong>{APP.name}</strong> v{APP.version}. Free, with no ads or tracking. Play as a guest and everything stays on this device; log in and it is also kept in your account so you can play on any device and with friends.</p>
         <p className="muted">Questions are original and were drafted with AI assistance. They are marked <em>Unreviewed</em> until you check them. Flag anything doubtful.</p>
         <p className="muted" style={{ marginBottom: 0 }}>{DISCLAIMER}</p>
       </div>

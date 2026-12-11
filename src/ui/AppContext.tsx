@@ -12,11 +12,12 @@ import { themedDailySet } from '../engine/selection.ts';
 import { addDays, dateKey } from '../engine/dates.ts';
 import { getStore, requestPersistence, type Store } from '../storage/db.ts';
 import {
-  emptyData, loadActiveGame, loadSettings, makeBackup, migrate, saveActiveGame, saveSettings,
+  DEFAULT_SETTINGS, emptyData, loadActiveGame, loadSettings, makeBackup, migrate, saveActiveGame, saveSettings,
   type Backup, type NotebookEntry, type Settings, type UserData,
 } from '../storage/model.ts';
 import { BUILT_IN, mergeBank } from '../data/bank.ts';
 import { EMPTY_AVIARY, type AviaryState } from '../engine/aviary.ts';
+import { sync } from '../online/sync.ts';
 
 const KV_KEYS = ['dailySets', 'notebook', 'customQuestions', 'srs', 'meta'] as const;
 type KVKey = (typeof KV_KEYS)[number];
@@ -50,6 +51,10 @@ export interface AppApi {
   markBackedUp: () => void;
   recordMini: (game: string, score: number) => void;
   updateAviary: (fn: (a: AviaryState) => Partial<AviaryState>) => void;
+  /** Replace everything in this browser (used by account sync; not uploaded again). */
+  replaceData: (d: UserData, settings?: Settings) => Promise<void>;
+  /** Use the shared official question set for a day, unless that day is already under way. */
+  adoptDailySet: (date: string, qids: string[]) => boolean;
 }
 
 const Ctx = createContext<AppApi | null>(null);
@@ -115,6 +120,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const persistKV = useCallback((key: KVKey, value: unknown) => {
     storeRef.current?.setKV(key, value).catch((e) => console.error('save failed', key, e));
+    sync.noteKV(key, value);
   }, []);
 
   const patchData = useCallback(
@@ -145,6 +151,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     async (g: GameState) => {
       const rec = toRecord(g);
       await storeRef.current?.putGame(rec);
+      sync.noteGame(rec);
       patchData((d) => {
         const srs = { ...d.srs };
         for (const r of rec.runs) {
@@ -183,6 +190,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setSettings((s) => {
       const next = { ...s, ...patch, sound: { ...s.sound, ...(patch.sound ?? {}) } };
       saveSettings(next);
+      sync.noteKV('settings', next);
       return next;
     });
   }, []);
@@ -226,9 +234,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     await store.setKV('schemaVersion', d.schemaVersion);
   }, []);
 
+  /** Tell the account about a wholesale change made in this browser. */
+  const noteReplaced = useCallback((before: UserData, after: UserData, settings?: Settings) => {
+    const keep = new Set(after.games.map((g) => g.id));
+    sync.noteDeletedGames(before.games.filter((g) => !keep.has(g.id)).map((g) => g.id));
+    for (const g of after.games) sync.noteGame(g);
+    for (const k of KV_KEYS) sync.noteKV(k, after[k]);
+    if (settings) sync.noteKV('settings', settings);
+  }, []);
+
   const restoreBackup = useCallback(
     async (b: Backup) => {
       const d = migrate(b.data);
+      noteReplaced(dataRef.current, d, b.settings);
       await writeAll(d);
       dataRef.current = d;
       setData(d);
@@ -236,23 +254,54 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setSettings(b.settings);
       setActiveGame(b.activeGame ?? null);
     },
-    [writeAll, setActiveGame],
+    [writeAll, setActiveGame, noteReplaced],
+  );
+
+  const replaceData = useCallback(
+    async (d: UserData, s?: Settings) => {
+      await writeAll(d);
+      dataRef.current = d;
+      setData(d);
+      if (s) {
+        const next = { ...DEFAULT_SETTINGS, ...s, sound: { ...DEFAULT_SETTINGS.sound, ...(s.sound ?? {}) } };
+        saveSettings(next);
+        setSettings(next);
+      }
+    },
+    [writeAll],
+  );
+
+  const adoptDailySet = useCallback(
+    (date: string, qids: string[]) => {
+      const d = dataRef.current;
+      if (!qids.length || !qids.every((id) => qmap.has(id))) return false;
+      if ((d.dailySets[date] ?? []).join() === qids.join()) return true;
+      const played = d.games.some((g) => (g.config.mode === 'daily' || g.config.mode === 'archive') && g.config.date === date && g.config.official);
+      const ag = loadActiveGame();
+      const underway = !!ag && ag.phase !== 'done' && ag.config.date === date && (ag.config.mode === 'daily' || ag.config.mode === 'archive');
+      if (played || underway) return false;
+      patchData((x) => ({ dailySets: { ...x.dailySets, [date]: qids } }));
+      return true;
+    },
+    [patchData, qmap],
   );
 
   const resetPractice = useCallback(async () => {
     const keep = dataRef.current.games.filter((g) => g.config.mode === 'daily' && g.config.official);
     const store = storeRef.current!;
     for (const g of dataRef.current.games) if (!keep.includes(g)) await store.deleteGame(g.id);
+    sync.noteDeletedGames(dataRef.current.games.filter((g) => !keep.includes(g)).map((g) => g.id));
     patchData(() => ({ games: keep }));
   }, [patchData]);
 
   const resetAll = useCallback(async () => {
     const d = emptyData();
+    noteReplaced(dataRef.current, d);
     await writeAll(d);
     dataRef.current = d;
     setData(d);
     setActiveGame(null);
-  }, [writeAll, setActiveGame]);
+  }, [writeAll, setActiveGame, noteReplaced]);
 
   const markBackedUp = useCallback(() => patchData((d) => ({ meta: { ...d.meta, lastBackupAt: Date.now() } })), [patchData]);
 
@@ -280,6 +329,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     ready, storageKind: storeRef.current?.kind ?? 'loading', data, settings, bank, qmap, lexicon, specialtiesInBank, today, tzDate,
     activeGame, setActiveGame, recordGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
     upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, recordMini, updateAviary,
+    replaceData, adoptDailySet,
   };
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
 }

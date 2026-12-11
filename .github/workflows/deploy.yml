@@ -1,19 +1,22 @@
-# Free deployment to GitHub Pages. Push to `main` and the site rebuilds.
-# One-time setup: repository Settings -> Pages -> Source: "GitHub Actions".
-name: Deploy to GitHub Pages
+# Dodo Doc now lives on Netlify (https://dodo-doc.netlify.app), which builds from `main`.
+# This workflow checks every push (validate, test, build) and keeps publishing the old
+# GitHub Pages address, where the app shows a "Dodo Doc has moved" banner so players can
+# carry their guest progress over (log in there, or export a backup).
+name: Check and publish GitHub Pages copy
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  build:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,11 +28,13 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
-    needs: build
+    if: github.event_name != 'pull_request'
+    needs: check
     runs-on: ubuntu-latest
     environment:
       name: github-pages

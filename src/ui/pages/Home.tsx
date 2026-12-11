@@ -18,6 +18,7 @@ import { AviaryScene } from '../aviary/AviaryScene.tsx';
 import { VetVisit } from '../aviary/VetVisit.tsx';
 import { sickBirdFor } from '../../engine/aviary.ts';
 import type { AnimalId } from '../../engine/scoring.ts';
+import { useOnline } from '../../online/OnlineContext.tsx';
 
 export function useStart() {
   const api = useApp();
@@ -45,7 +46,9 @@ export function HomePage() {
   const api = useApp();
   const { today, data, officialDaily, activeGame, qmap, ready, settings } = api;
   const start = useStart();
+  const online = useOnline();
   const done = officialDaily(today);
+  const posted = online.submissions[today];
   const stats = generalStats(data.games, today);
   const birds = data.games.filter((g) => g.summary.animal).length;
   const ach = computeAchievements(data.games, qmap, data.meta.aviary).filter((a) => a.unlockedAt).sort((a, b) => b.unlockedAt! - a.unlockedAt!)[0];
@@ -58,7 +61,7 @@ export function HomePage() {
   useEffect(() => {
     if (ready) setDailyIds(api.ensureDailySet(today));
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ready, today]);
+  }, [ready, today, data.dailySets[today]?.join()]);
   const themes = categoriesOf(dailyIds, qmap);
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
@@ -92,6 +95,9 @@ export function HomePage() {
           <span className="pill carrot" title="Current daily streak" aria-label={`Daily streak ${stats.currentStreak}`}>
             <Icon name="flame" size={14} /> {stats.currentStreak}
           </span>
+          <button className="icon-btn" onClick={() => navigate('/account')} aria-label={online.status === 'in' ? 'Account' : 'Log in'} title={online.status === 'in' ? online.displayName || 'Account' : 'Log in'}>
+            <Icon name="user" />
+          </button>
           <button className="icon-btn" onClick={() => navigate('/settings')} aria-label="Settings">
             <Icon name="settings" />
           </button>
@@ -129,6 +135,11 @@ export function HomePage() {
               </div>
             </div>
             <TierSquares game={done} qmap={qmap} big />
+            {online.status === 'in' && (
+              <div className="small" style={{ opacity: 0.85, marginTop: 8 }}>
+                {posted?.state === 'posted' ? `✓ On the friends leaderboard${posted.rejected ? ` (${posted.rejected} answer${posted.rejected === 1 ? '' : 's'} not accepted by the server)` : ''}` : posted?.state === 'refused' ? `Not on the leaderboard: ${posted.message}` : 'Posting to the friends leaderboard…'}
+              </div>
+            )}
             <div className="row mt">
               <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>See answers</button>
               <button className="btn on-hero-ghost" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>
@@ -143,6 +154,17 @@ export function HomePage() {
           </>
         )}
       </section>
+
+      <button className="card card-link tight row mt" style={{ display: 'flex' }} onClick={() => navigate(online.status === 'in' ? '/friends' : '/account')}>
+        <span className="mode-icon" style={{ width: 40, height: 40, borderRadius: 12, display: 'grid', placeItems: 'center', background: 'var(--surface-2)', color: 'var(--green)', flex: 'none' }}><Icon name="users" /></span>
+        <span style={{ flex: 1 }}>
+          <strong>{online.status === 'in' ? 'Friends leaderboard' : 'Play with friends'}</strong>
+          <span className="small muted" style={{ display: 'block' }}>
+            {online.status === 'in' ? 'See how your group did today' : 'Log in to save your streak and join a friends leaderboard. Optional and free.'}
+          </span>
+        </span>
+        <Icon name="play" size={18} />
+      </button>
 
       <section className="card aviary-card mt" aria-labelledby="aviary-h">
         <div className="spread">

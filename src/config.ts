@@ -14,3 +14,16 @@ export const APP = {
   archiveStart: '2026-12-01',
   version: '1.0.0',
 };
+
+/**
+ * Online features (optional login, sync and friends leaderboard) use a free
+ * Supabase project. These values are public by design: the database's
+ * row-level security rules decide what each player may read or write.
+ * Override them with VITE_SUPABASE_URL / VITE_SUPABASE_KEY when building.
+ */
+export const ONLINE = {
+  supabaseUrl: (import.meta.env?.VITE_SUPABASE_URL as string | undefined) ?? 'https://zxmibsthqqhuzgplinco.supabase.co',
+  supabaseKey: (import.meta.env?.VITE_SUPABASE_KEY as string | undefined) ?? 'sb_publishable_NBr4-CGsXm__xW1LSgfLpA_1H9gqhmx',
+  /** Show "Continue with Google" (turn on after enabling Google in Supabase Auth). */
+  google: (import.meta.env?.VITE_AUTH_GOOGLE as string | undefined) === 'true',
+};
