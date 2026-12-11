@@ -453,3 +453,5 @@ button.sq { cursor: pointer; }
 .board .who strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .board .score { font-family: var(--serif); font-weight: 700; font-size: 1.2rem; min-width: 3ch; text-align: right; }
 .icon-btn:disabled { opacity: 0.35; cursor: default; }
+/* Netlify can inject a "Powered by Netlify" badge that covers the bottom tabs and dialog buttons. */
+#nl-badge-frame { display: none !important; }
