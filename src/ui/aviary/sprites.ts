@@ -35,156 +35,82 @@ const CHICKEN: SpriteDef = {
   ],
 };
 
-const KIWI: SpriteDef = {
-  pal: { b: '#8a6a45', d: '#6e5234', c: '#e6d2a8', k: '#2a2018', p: '#c9a46a' },
+const DUCK: SpriteDef = {
+  pal: { g: '#2f7a4a', y: '#e8b33c', w: '#f4f1ea', b: '#c9b79c', d: '#7b6a55', s: '#3a6fd0', c: '#8a5a3c', k: '#111' },
   body: [
-    '................',
-    '....bbbbbb......',
-    '..bbbbbbbbbb....',
-    '.bbbdbbbbdbbbb..',
-    '.bbbbbbbbbbbkb..',
-    'bbbdbbbbdbbbbbc.',
-    'bbbbbbbbbbbbb.cc',
-    '.bbbdbbbbbbbb..c',
-    '.bdbbbbdbbbbb..c',
-    '..bbbbbbbbbd....',
-    '....dbbbbb......',
+    '...........ggg..',
+    '..........ggggg.',
+    '..........ggkgyy',
+    '..........gggg..',
+    '...........ww...',
+    '.....bbbbbbcc...',
+    'w..bbbbbbbbccc..',
+    'wwbbddddsbbccc..',
+    '.bbbddddsbbbcc..',
+    '..bbbbbbbbbbb...',
+    '....bbbbbbbb....',
   ],
   legs: [
-    ['....p..p........', '...pp.pp........'],
-    ['....p...p.......', '...pp...pp......'],
+    ['......y..y......', '.....yy.yy......'],
+    ['......y...y.....', '.....yy..yy.....'],
   ],
 };
 
-const OSTRICH: SpriteDef = {
-  pal: { p: '#e2b8a0', n: '#2b2622', m: '#45403a', w: '#f7f3ea', c: '#c98d6c', k: '#1d1d1d', l: '#d99f86' },
+const GOOSE: SpriteDef = {
+  pal: { n: '#8f8678', o: '#e8873a', b: '#a59c8e', d: '#7f776b', l: '#d8d2c6', k: '#111', p: '#e0907a' },
   body: [
-    '..........ppp...',
-    '..........pkpc..',
-    '..........ppp...',
-    '...........p....',
-    '...........p....',
-    '...........p....',
-    '...........p....',
-    '..........pp....',
-    '..........pp....',
-    '....nnnnnnnp....',
-    '..nnmnnnmnnnn...',
-    'wwnnnnnnnnnnnn..',
-    'wwwnnmnnnnmnnn..',
-    '.wwnnnnnnnnnnn..',
-    '...nnnmnnnnnn...',
-    '.....nnnnnn.....',
+    '...........nnn..',
+    '..........nnknoo',
+    '..........nnnnoo',
+    '..........nnn...',
+    '..........nnn...',
+    '.........nnn....',
+    '....bbbbbbnn....',
+    '..bbbbbbbbbbl...',
+    '.ddddddbbbbbll..',
+    '..ddddddbbblll..',
+    '...bbbbbbllll...',
+    '.....llllll.....',
   ],
   legs: [
-    ['......l..l......', '......l..l......', '.....l...l......', '.....l....l.....', '.....l....l.....', '....ll...ll.....'],
-    ['......l..l......', '......l..l......', '......l...l.....', '.....l....l.....', '....l.....l.....', '...ll....ll.....'],
+    ['......p..p......', '.....pp.pp......'],
+    ['......p...p.....', '.....pp..pp.....'],
   ],
 };
 
-const PEACOCK_BODY = [
-  '..............q.q.....',
-  '...............q......',
-  '..............uuu.....',
-  '..............ukuc....',
-  '..............uuu.....',
-  '..............uu......',
-  '.............uu.......',
-  '.............uu.......',
-  '...........uuuu.......',
-  '..........uuuuuu......',
-  '..........uuuvuu......',
-  '..........vuuuuu......',
-  '...........vuuu.......',
-  '............vv........',
+const SWAN_BODY = [
+  '............ww....',
+  '...........wwkoo..',
+  '...........www.o..',
+  '...........ww.....',
+  '...........ww.....',
+  '............ww....',
+  '............ww....',
+  '...www.....ww.....',
+  '..wwwwwwwwwww.....',
+  '.wwsswwwwwwww.....',
+  'wwwssswwwwwww.....',
+  '.wwwwwwwwwwww.....',
+  '..wwwwwwwwww......',
+];
+const SWAN_LEGS: [string[], string[]] = [
+  ['.....l....l.......', '....ll...ll.......'],
+  ['.....l.....l......', '....ll....ll......'],
 ];
 
-/** Peacock: the fan is generated (a half-disc with eye spots), then the body drawn over it. */
-function peacock(): SpriteDef {
-  const W = 22;
-  const H = PEACOCK_BODY.length;
-  const grid = Array.from({ length: H }, () => Array(W).fill('.'));
-  const cx = 11;
-  const cy = H - 1;
-  for (let y = 0; y < H; y++) {
-    for (let x = 0; x < W; x++) {
-      const d = Math.hypot(x - cx, (y - cy) * 1.15);
-      if (d <= 10.5 && y >= 2) grid[y][x] = d > 9.5 ? 'G' : 'g';
-    }
-  }
-  for (let i = 0; i < 7; i++) {
-    const a = Math.PI * (0.12 + (i * 0.76) / 6);
-    const x = Math.round(cx - Math.cos(a) * 8.2);
-    const y = Math.round(cy - (Math.sin(a) * 8.2) / 1.15);
-    if (grid[y]?.[x]) {
-      grid[y][x] = 'e';
-      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) if (grid[y + dy]?.[x + dx] && grid[y + dy][x + dx] !== '.') grid[y + dy][x + dx] = 'a';
-    }
-  }
-  PEACOCK_BODY.forEach((row, y) => [...row].forEach((ch, x) => { if (ch !== '.') grid[y][x] = ch; }));
-  return {
-    pal: { g: '#2f9a6e', G: '#1f7a5a', e: '#1e5aa8', a: '#e3b341', u: '#1d5fb0', v: '#164a8a', q: '#2f9a6e', c: '#c9b48a', k: '#111' },
-    body: grid.map((r) => r.join('')),
-    legs: [
-      ['...........e..e.......', '..........ee.ee.......'].map((r) => r.replace(/e/g, 'l')),
-      ['...........e...e......', '..........ee...ee.....'].map((r) => r.replace(/e/g, 'l')),
-    ] as [string[], string[]],
-  };
-}
-const PEACOCK = peacock();
-PEACOCK.pal.l = '#9a8a7a';
-
-/** The owl (id 'dodo' so saved birds carry over). */
-const OWL: SpriteDef = {
-  pal: { b: '#8b6a4a', d: '#6e5238', f: '#f1e3c4', e: '#f3d27a', k: '#1f2433', y: '#d9a24a', c: '#d9c4a0' },
-  body: [
-    '..b........b..',
-    '..bb......bb..',
-    '..bbbbbbbbbb..',
-    '.bffffbbffffb.',
-    '.bfekfbbfkefb.',
-    '.bffffyyffffb.',
-    '..bbbbyybbbb..',
-    '.dbbccccccbbd.',
-    '.dbcdccccdcbd.',
-    '.dbccccccccbd.',
-    '.dbccdccdccbd.',
-    '..bbccccccbb..',
-    '...bbbbbbbb...',
-  ],
-  legs: [
-    ['.....y..y.....', '....yy..yy....'],
-    ['.....y...y....', '....yy...yy...'],
-  ],
+const SWAN: SpriteDef = {
+  pal: { w: '#f7f5ef', s: '#dcd8cc', o: '#e8873a', k: '#111', l: '#3a3a3a' },
+  body: SWAN_BODY,
+  legs: SWAN_LEGS,
 };
 
-const CASSOWARY: SpriteDef = {
-  pal: { c: '#9a6a3a', b: '#2f7fd0', p: '#7a4fc0', r: '#d6362d', k: '#111', n: '#1c1b20', m: '#3a3842', y: '#2a2a2a', l: '#8c8a80' },
-  body: [
-    '...........cc...',
-    '..........ccc...',
-    '..........bbbb..',
-    '..........bkbyy.',
-    '..........bbb...',
-    '..........bp....',
-    '.........rbp....',
-    '.........rbb....',
-    '.........rbb....',
-    '....nnnnnnbb....',
-    '..nnnnnnnnnnn...',
-    '.nnnmnnnnnnnnn..',
-    'nnnnnnnnmnnnnn..',
-    'nnnnnnnnnnnnnn..',
-    '.nnmnnnnnnnnn...',
-    '.n.nn.nnn.nn....',
-  ],
-  legs: [
-    ['......l..l......', '......l..l......', '......l..l......', '.....ll.ll......'],
-    ['......l...l.....', '......l...l.....', '.....l....l.....', '....ll...ll.....'],
-  ],
+const BLACK_SWAN: SpriteDef = {
+  pal: { w: '#1c1b20', s: '#f3efe6', o: '#d6362d', k: '#f3e9e0', l: '#3a3a3a' },
+  body: SWAN_BODY,
+  legs: SWAN_LEGS,
 };
 
-export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: OWL, cassowary: CASSOWARY };
+export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, duck: DUCK, goose: GOOSE, swan: SWAN, blackswan: BLACK_SWAN };
 
 export const HEART = ['.rr.rr.', 'rrrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...'];
 

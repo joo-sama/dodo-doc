@@ -6,8 +6,8 @@ import { addDays } from '../src/engine/dates.ts';
 
 describe('aviary rule', () => {
   it('only the official daily, played on the day, adds a bird', () => {
-    expect(countsForAviary({ config: { official: true }, summary: { animal: 'kiwi' } })).toBe(true);
-    expect(countsForAviary({ config: { official: false }, summary: { animal: 'kiwi' } })).toBe(false);
+    expect(countsForAviary({ config: { official: true }, summary: { animal: 'duck' } })).toBe(true);
+    expect(countsForAviary({ config: { official: false }, summary: { animal: 'duck' } })).toBe(false);
     expect(countsForAviary({ config: { official: true }, summary: { animal: null } })).toBe(false);
   });
 });

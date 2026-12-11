@@ -1,3 +1,4 @@
+import { animalForScore } from '../engine/scoring.ts';
 /** Persisted user data model, settings, migrations and backups. */
 import type { GameRecord, GameState } from '../engine/game.ts';
 import type { Question } from '../engine/types.ts';
@@ -6,7 +7,7 @@ import { APP } from '../config.ts';
 import { DEFAULT_TIMEZONE } from '../engine/dates.ts';
 import type { AviaryState } from '../engine/aviary.ts';
 
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 3;
 
 export type NotebookType = 'bookmark' | 'fact' | 'note' | 'flag' | 'unrecognized';
 
@@ -103,6 +104,15 @@ const MIGRATIONS: Record<number, (d: any) => any> = {
     const map: Record<string, string> = { mule: 'chicken', donkey: 'kiwi', horse: 'ostrich', okapi: 'peacock', zebra: 'dodo' };
     const games = (d.games ?? []).map((g: any) => (g?.summary?.animal && map[g.summary.animal] ? { ...g, summary: { ...g.summary, animal: map[g.summary.animal] } } : g));
     return { ...d, games, schemaVersion: 2 };
+  },
+  // v2 -> v3: the birds became chicken, duck, goose, swan and black swan. Re-award from each score.
+  2: (d) => {
+    const games = (d.games ?? []).map((g: any) => {
+      if (!g?.summary?.animal) return g;
+      const n = Number(g.summary.normalized ?? g.summary.total ?? 0);
+      return { ...g, summary: { ...g.summary, animal: animalForScore(n)?.id ?? null } };
+    });
+    return { ...d, games, schemaVersion: 3 };
   },
 };
 

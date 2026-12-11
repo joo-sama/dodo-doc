@@ -1,3 +1,4 @@
+import { animalForScore } from '../../engine/scoring.ts';
 /** Account (optional login), friends groups and the daily leaderboard. */
 import React, { useCallback, useEffect, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
@@ -254,7 +255,7 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
                       </span>
                       {r.score != null ? (
                         <span className="row" style={{ gap: 6 }}>
-                          {r.bird && <AnimalArt id={r.bird as RewardId} size={28} />}
+                          {animalForScore(r.score) && <AnimalArt id={animalForScore(r.score)!.id} size={28} />}
                           <span className="score">{r.score}</span>
                         </span>
                       ) : <span className="small muted">not played</span>}

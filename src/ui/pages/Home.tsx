@@ -1,8 +1,9 @@
+import { animalForScore } from '../../engine/scoring.ts';
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
-import { AnimalArt } from '../Animals.tsx';
+import { AnimalArt, OwlLogo } from '../Animals.tsx';
 import { ABOUT, CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
 import { addDays, formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
@@ -98,7 +99,7 @@ export function HomePage() {
       <header className="card lp-head">
         <div className="spread">
           <div className="brand">
-            <AnimalArt id="dodo" size={44} title="" />
+            <OwlLogo size={44} />
             <div>
               <div className="brand-name">{APP.name}</div>
               <div className="brand-date">{APP.tagline}</div>
@@ -219,7 +220,7 @@ export function HomePage() {
           <ol className="small">
             <li>Each day there are seven questions, such as “a cause of clubbing”. You get 30 seconds for each.</li>
             <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
-            <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+), owl (340+) or, on an exceptional day, a cassowary (500+).</li>
+            <li>Your total decides the bird you raise that day: chicken (30+), duck (110+), goose (220+), swan (340+) or, on an exceptional day, a black swan (480+).</li>
             <li>Play every day to keep your streak. Past days (the last 10) and mini-games are free, but only the day’s own challenge earns a bird.</li>
             <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
           </ol>
@@ -329,7 +330,7 @@ function FriendsSection() {
                   </span>
                   {r.score != null ? (
                     <span className="row" style={{ gap: 6 }}>
-                      {r.bird && <AnimalArt id={r.bird as AnimalId} size={26} />}
+                      {animalForScore(r.score) && <AnimalArt id={animalForScore(r.score)!.id} size={26} />}
                       <span className="score">{r.score}</span>
                     </span>
                   ) : <span className="small muted">not yet</span>}

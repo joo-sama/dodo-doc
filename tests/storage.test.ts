@@ -23,11 +23,16 @@ describe('IndexedDB store', () => {
     expect(d.games).toHaveLength(1);
     expect(d.notebook).toEqual([]);
     expect((d as any).extra).toBe('kept');
-    expect(migrate(emptyData()).schemaVersion).toBe(2);
+    expect(migrate(emptyData()).schemaVersion).toBe(3);
   });
   it('migrates old animal rewards to birds', () => {
-    const d = migrate({ schemaVersion: 1, games: [{ id: 'a', summary: { animal: 'zebra' } }, { id: 'b', summary: { animal: 'mule' } }] });
-    expect(d.games.map((g: any) => g.summary.animal)).toEqual(['dodo', 'chicken']);
-    expect(d.schemaVersion).toBe(2);
+    const d = migrate({ schemaVersion: 1, games: [{ id: 'a', summary: { animal: 'zebra', normalized: 400 } }, { id: 'b', summary: { animal: 'mule', normalized: 40 } }] });
+    expect(d.games.map((g: any) => g.summary.animal)).toEqual(['swan', 'chicken']);
+    expect(d.schemaVersion).toBe(3);
+  });
+  it('re-awards old birds from the score', () => {
+    const games = [['kiwi', 120], ['peacock', 300], ['dodo', 400], ['cassowary', 520], ['chicken', 50]].map(([a, n], i) => ({ id: `g${i}`, summary: { animal: a, normalized: n } }));
+    const d = migrate({ schemaVersion: 2, games });
+    expect(d.games.map((g: any) => g.summary.animal)).toEqual(['duck', 'goose', 'swan', 'blackswan', 'chicken']);
   });
 });

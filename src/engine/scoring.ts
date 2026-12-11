@@ -5,8 +5,8 @@ export const STANDARD_QUESTIONS = 7;
 export const MAX_POINTS_PER_QUESTION = 100;
 export const STANDARD_MAX = STANDARD_QUESTIONS * MAX_POINTS_PER_QUESTION; // 700
 
-/** Score birds, chicken to cassowary. */
-export type AnimalId = 'chicken' | 'kiwi' | 'ostrich' | 'peacock' | 'dodo' | 'cassowary';
+/** Score birds, chicken to black swan. */
+export type AnimalId = 'chicken' | 'duck' | 'goose' | 'swan' | 'blackswan';
 /** 'rarebird' only names the rare-answer info record; it is not a collectible. */
 export type RewardId = AnimalId | 'rarebird';
 
@@ -20,13 +20,11 @@ export interface AnimalInfo {
 
 /** Thresholds on the 700-point scale, from lowest. Below 30 seeds there is no bird. */
 export const ANIMALS: AnimalInfo[] = [
-  { id: 'chicken', name: 'Chicken', min: 30, max: 79, message: 'Everyone starts in the coop. Good honest scratching around.' },
-  { id: 'kiwi', name: 'Kiwi', min: 80, max: 159, message: 'Small, shy and sharper than it looks.' },
-  { id: 'ostrich', name: 'Ostrich', min: 160, max: 249, message: 'Big strides. Your knowledge covers serious ground.' },
-  { id: 'peacock', name: 'Peacock', min: 250, max: 339, message: 'The showiest bird in the aviary. Go on, flaunt it.' },
-  // The owl keeps the id 'dodo' so birds earned before the rename still count.
-  { id: 'dodo', name: 'Owl', min: 340, max: 499, message: 'Wise, sharp-eyed and calm under pressure. A seriously strong day.' },
-  { id: 'cassowary', name: 'Cassowary', min: 500, max: 700, message: 'The rarest score bird of all: bold, brilliant and slightly terrifying. An exceptional day.' },
+  { id: 'chicken', name: 'Chicken', min: 30, max: 109, message: 'Everyone starts in the coop. Good honest scratching around.' },
+  { id: 'duck', name: 'Duck', min: 110, max: 219, message: 'Calm on the surface, paddling hard underneath. Solid work.' },
+  { id: 'goose', name: 'Goose', min: 220, max: 339, message: 'Loud, confident and hard to argue with. A strong showing.' },
+  { id: 'swan', name: 'Swan', min: 340, max: 479, message: 'Graceful and powerful. A seriously impressive day.' },
+  { id: 'blackswan', name: 'Black Swan', min: 480, max: 700, message: 'Rare and unexpected. Almost nobody gets here. An exceptional day.' },
 ];
 
 /** Legacy info record for answers marked darkHorse in the data (no longer shown to players). */

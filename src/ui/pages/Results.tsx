@@ -78,7 +78,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         ) : isSurvival ? (
           <><div style={{ fontSize: 48 }} aria-hidden>♥</div><h2>Survival over</h2><p className="muted small">You answered {s.correct} question{s.correct === 1 ? '' : 's'} correctly.</p></>
         ) : g.config.mode === 'zen' ? (
-          <><AnimalArt id="ostrich" size={110} /><h2>Zen session complete</h2><p className="muted small">Zen is for learning, so it doesn’t award seeds or birds.</p></>
+          <><AnimalArt id="duck" size={110} /><h2>Zen session complete</h2><p className="muted small">Zen is for learning, so it doesn’t award seeds or birds.</p></>
         ) : (
           <><span className="no-bird"><AnimalArt id="chicken" size={120} title="" /></span><h2>No bird this time</h2><p className="muted small">{EGG.message}</p></>
         )}

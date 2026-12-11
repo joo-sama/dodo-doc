@@ -1,7 +1,7 @@
 /**
  * Original bird illustrations, drawn with simple SVG shapes so they stay tiny
- * and crisp. The ladder runs Chicken, Kiwi, Ostrich, Peacock, Owl and
- * Cassowary. Each sits in a round badge.
+ * and crisp. The ladder runs Chicken, Duck, Goose, Swan and Black Swan.
+ * The owl is Hoot's logo. Each sits in a round badge.
  */
 import React from 'react';
 import type { AnimalId, RewardId } from '../engine/scoring.ts';
@@ -11,15 +11,14 @@ type ArtId = RewardId;
 
 const BADGE: Record<AnimalId, { bg: string; ring: string }> = {
   chicken: { bg: '#fbefc9', ring: '#ecd38a' },
-  kiwi: { bg: '#e4eedb', ring: '#a9c591' },
-  ostrich: { bg: '#efe4d3', ring: '#d3b98f' },
-  peacock: { bg: '#dff0ea', ring: '#7fb9a5' },
-  dodo: { bg: '#1f2433', ring: '#d9a24a' },
-  cassowary: { bg: '#fff1c9', ring: '#d9a24a' },
+  duck: { bg: '#e3f0f7', ring: '#9cc3d8' },
+  goose: { bg: '#efe9df', ring: '#c9b79c' },
+  swan: { bg: '#eaf2fb', ring: '#a9c1de' },
+  blackswan: { bg: '#1f2433', ring: '#d9a24a' },
 };
 
 const NAMES: Record<AnimalId, string> = {
-  chicken: 'Chicken', kiwi: 'Kiwi', ostrich: 'Ostrich', peacock: 'Peacock', dodo: 'Owl', cassowary: 'Cassowary',
+  chicken: 'Chicken', duck: 'Duck', goose: 'Goose', swan: 'Swan', blackswan: 'Black Swan',
 };
 
 function Legs({ xs, top, bottom, color, toe = 6 }: { xs: number[]; top: number; bottom: number; color: string; toe?: number }) {
@@ -62,75 +61,7 @@ function Chicken() {
   );
 }
 
-function Kiwi() {
-  return (
-    <g>
-      <g stroke="#c9a46a" strokeWidth="4" strokeLinecap="round" fill="none">
-        <path d="M92 146 L88 168 M110 146 L112 168" />
-        <path d="M88 168 l-8 2 M88 168 l8 1 M112 168 l-7 2 M112 168 l9 1" strokeWidth="3" />
-      </g>
-      <path d="M44 118 C44 88 70 72 100 72 C132 72 150 94 148 118 C146 142 124 154 96 154 C66 154 44 142 44 118 Z" fill="#8a6a45" />
-      <g stroke="#6e5234" strokeWidth="1.6" strokeLinecap="round" opacity="0.8">
-        <path d="M60 104 l6 6 M74 92 l5 7 M90 86 l4 7 M108 86 l3 7 M70 120 l6 6 M86 112 l5 7 M104 106 l4 7 M120 102 l3 7 M64 136 l6 5 M84 132 l5 6 M102 128 l4 7 M120 124 l3 7" />
-      </g>
-      <path d="M128 96 C134 84 144 80 152 84 C158 88 158 98 152 104 C146 108 138 108 132 106 Z" fill="#8a6a45" />
-      <path d="M154 92 C166 104 176 122 182 140" stroke="#e6d2a8" strokeWidth="4.5" strokeLinecap="round" fill="none" />
-      <path d="M156 88 l8 -3 M157 94 l9 0" stroke="#4a3a28" strokeWidth="1" />
-      <Eye x={146} y={90} r={2.4} />
-    </g>
-  );
-}
-
-function Ostrich() {
-  return (
-    <g>
-      <g stroke="#d9a58a" strokeWidth="5" strokeLinecap="round" fill="none">
-        <path d="M86 120 L80 146 L86 172 M108 120 L114 146 L110 172" />
-        <path d="M86 172 l8 0 M110 172 l8 0" strokeWidth="4" />
-      </g>
-      <path d="M40 96 C36 78 50 70 62 76 C56 66 66 58 78 66 C82 56 98 58 100 68 C118 66 138 78 136 98 C134 118 112 128 86 126 C60 124 44 114 40 96 Z" fill="#2b2622" />
-      <path d="M38 92 C30 84 32 72 42 72 C40 64 50 60 56 66 C46 74 44 84 50 94 Z" fill="#f7f3ea" />
-      <path d="M124 92 C130 70 136 50 138 30" stroke="#e9c3ae" strokeWidth="9" strokeLinecap="round" fill="none" />
-      <ellipse cx="143" cy="26" rx="13" ry="10" fill="#e9c3ae" />
-      <path d="M154 24 L170 28 L154 32 Z" fill="#c98d6c" />
-      <path d="M134 18 C136 14 140 14 142 16" stroke="#6e5c4f" strokeWidth="2" fill="none" />
-      <Eye x={146} y={23} r={3.2} />
-    </g>
-  );
-}
-
-function Peacock() {
-  const feathers: React.ReactNode[] = [];
-  for (let i = 0; i < 11; i++) {
-    const a = (-170 + i * 16) * (Math.PI / 180);
-    const x = 92 + Math.cos(a) * 66, y = 120 + Math.sin(a) * 66;
-    feathers.push(
-      <g key={i}>
-        <path d={`M92 120 L${x.toFixed(1)} ${y.toFixed(1)}`} stroke="#3f8f5f" strokeWidth="2" />
-        <ellipse cx={x} cy={y} rx="11" ry="13" transform={`rotate(${(a * 180) / Math.PI + 90} ${x} ${y})`} fill="#2f9a6e" />
-        <ellipse cx={x} cy={y} rx="7" ry="8.5" transform={`rotate(${(a * 180) / Math.PI + 90} ${x} ${y})`} fill="#e3b341" />
-        <circle cx={x} cy={y} r="4.2" fill="#1e5aa8" />
-      </g>,
-    );
-  }
-  return (
-    <g>
-      <path d="M26 120 A66 66 0 0 1 158 120 Z" fill="#1f7a5a" opacity="0.35" />
-      {feathers}
-      <g stroke="#9a8a7a" strokeWidth="3.5" strokeLinecap="round"><path d="M88 150 L86 170 M100 150 L102 170" /></g>
-      <path d="M76 132 C74 112 86 100 98 104 C112 108 116 124 110 140 C104 154 82 154 76 132 Z" fill="#1d5fb0" />
-      <path d="M98 108 C104 92 106 80 104 70" stroke="#1d5fb0" strokeWidth="10" strokeLinecap="round" fill="none" />
-      <circle cx="106" cy="64" r="10" fill="#1d5fb0" />
-      <path d="M100 54 L96 40 M106 53 L106 38 M112 54 L116 40" stroke="#1d5fb0" strokeWidth="1.5" />
-      <circle cx="96" cy="39" r="2.6" fill="#2f9a6e" /><circle cx="106" cy="37" r="2.6" fill="#2f9a6e" /><circle cx="116" cy="39" r="2.6" fill="#2f9a6e" />
-      <path d="M114 62 L126 66 L114 69 Z" fill="#c9b48a" />
-      <path d="M104 60 C107 58 111 59 112 62" stroke="#fff" strokeWidth="2" fill="none" />
-      <Eye x={109} y={63} r={2.3} />
-    </g>
-  );
-}
-
-/** The owl. Its id stays 'dodo' so birds already earned carry over. */
+/** The owl: Hoot's logo, not one of the score birds. */
 function Owl() {
   return (
     <g>
@@ -171,26 +102,66 @@ function Owl() {
   );
 }
 
-function Cassowary() {
+function Duck() {
   return (
     <g>
-      <g fill="#d9a24a" opacity="0.8"><circle cx="34" cy="60" r="1.6" /><circle cx="168" cy="40" r="1.4" /><circle cx="172" cy="120" r="1.2" /><circle cx="28" cy="120" r="1.1" /></g>
-      <Legs xs={[88, 112]} top={140} bottom={172} color="#8c8a80" toe={8} />
-      {/* Shaggy black body */}
-      <path d="M44 118 C40 92 62 74 92 74 C120 74 140 90 142 112 C144 132 128 146 100 148 C72 150 48 140 44 118 Z" fill="#1c1b20" />
-      <path d="M48 120 l-6 10 M60 134 l-4 10 M76 142 l-2 10 M92 146 l0 10 M108 146 l2 10 M124 140 l4 9 M136 128 l6 8" stroke="#1c1b20" strokeWidth="4" strokeLinecap="round" />
-      <path d="M60 100 C74 90 100 88 116 96" stroke="#3a3842" strokeWidth="2" fill="none" />
-      {/* Blue neck and head */}
-      <path d="M118 96 C124 80 128 66 130 54" stroke="#2f7fd0" strokeWidth="14" strokeLinecap="round" fill="none" />
-      <path d="M126 70 C128 64 130 60 131 56" stroke="#7a4fc0" strokeWidth="6" strokeLinecap="round" fill="none" />
-      <circle cx="134" cy="48" r="11" fill="#2f7fd0" />
-      {/* Casque */}
-      <path d="M126 42 C126 26 134 18 142 20 C146 28 144 38 140 44 Z" fill="#9a6a3a" />
-      {/* Red wattles */}
-      <path d="M124 74 C118 82 118 92 124 96 C128 90 128 82 124 74 Z" fill="#d6362d" />
-      <path d="M130 76 C128 86 130 94 135 96 C137 88 135 80 130 76 Z" fill="#e0524a" />
-      <path d="M144 48 L158 52 L144 56 Z" fill="#2a2a2a" />
-      <Eye x={138} y={46} r={2.6} color="#7a3b12" />
+      <path d="M28 150 C60 144 140 144 172 150" stroke="#9cc3d8" strokeWidth="4" strokeLinecap="round" fill="none" />
+      <Legs xs={[92, 110]} top={136} bottom={150} color="#e8973a" />
+      <path d="M44 112 C34 100 36 92 48 96 Z" fill="#f4f1ea" />
+      <ellipse cx="94" cy="118" rx="52" ry="26" fill="#c9b79c" />
+      <path d="M118 104 C134 102 146 112 144 126 C136 136 122 134 116 124 Z" fill="#8a5a3c" />
+      <path d="M58 112 C72 100 100 100 112 112 C100 124 72 126 58 116 Z" fill="#7b6a55" />
+      <path d="M92 110 L108 110 L106 116 L90 116 Z" fill="#3a6fd0" />
+      <path d="M124 104 C124 94 128 88 132 84" stroke="#f4f1ea" strokeWidth="14" strokeLinecap="round" fill="none" />
+      <path d="M126 96 C126 88 130 82 134 78" stroke="#2f7a4a" strokeWidth="14" strokeLinecap="round" fill="none" />
+      <circle cx="138" cy="70" r="18" fill="#2f7a4a" />
+      <path d="M150 70 C162 68 172 72 172 77 C166 80 156 80 150 78 Z" fill="#e8b33c" />
+      <Eye x={142} y={66} r={2.6} />
+    </g>
+  );
+}
+
+function Goose() {
+  return (
+    <g>
+      <Legs xs={[90, 108]} top={140} bottom={166} color="#e0907a" toe={7} />
+      <path d="M40 118 C30 108 32 100 44 102 Z" fill="#7f776b" />
+      <ellipse cx="94" cy="122" rx="54" ry="28" fill="#a59c8e" />
+      <path d="M90 136 C110 148 140 140 146 124 C140 138 112 144 90 136 Z" fill="#d8d2c6" />
+      <path d="M50 116 C64 102 96 100 112 112 C98 128 66 130 50 120 Z" fill="#7f776b" />
+      <path d="M62 112 l12 2 M66 118 l14 1 M76 108 l12 3" stroke="#a59c8e" strokeWidth="2" strokeLinecap="round" />
+      <path d="M128 112 C130 90 132 70 134 58" stroke="#8f8678" strokeWidth="16" strokeLinecap="round" fill="none" />
+      <circle cx="138" cy="52" r="15" fill="#8f8678" />
+      <path d="M148 50 C162 48 172 54 170 59 C162 62 154 62 148 58 Z" fill="#e8873a" />
+      <Eye x={140} y={48} r={2.5} />
+    </g>
+  );
+}
+
+function SwanShape({ body, wing, bill, knob, eye }: { body: string; wing: string; bill: string; knob: string; eye: string }) {
+  return (
+    <g>
+      <path d="M26 156 C60 150 140 150 174 156" stroke="#9cc3d8" strokeWidth="4" strokeLinecap="round" fill="none" opacity="0.8" />
+      <path d="M40 126 C34 104 50 92 70 96 C90 100 112 104 128 118 C138 128 136 146 120 150 C96 156 58 154 44 146 C38 140 38 132 40 126 Z" fill={body} />
+      <path d="M52 118 C60 102 86 100 104 110 C94 126 72 132 56 128 Z" fill={wing} />
+      <path d="M120 122 C108 100 104 80 112 62 C118 48 132 42 140 50 C146 56 144 64 138 66" stroke={body} strokeWidth="13" strokeLinecap="round" fill="none" />
+      <circle cx="140" cy="56" r="12" fill={body} />
+      <path d="M148 56 C160 58 170 66 170 70 C162 72 154 68 148 64 Z" fill={bill} />
+      <path d="M146 52 C150 50 152 54 150 58 C148 58 146 56 146 52 Z" fill={knob} />
+      <circle cx="141" cy="54" r="2.3" fill={eye} />
+    </g>
+  );
+}
+
+function Swan() {
+  return <SwanShape body="#f7f5ef" wing="#dcd8cc" bill="#e8873a" knob="#1d1d1d" eye="#1d1d1d" />;
+}
+
+function BlackSwan() {
+  return (
+    <g>
+      <g fill="#d9a24a" opacity="0.9"><circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="164" cy="30" r="1.2" /><circle cx="176" cy="104" r="1.3" /></g>
+      <SwanShape body="#1c1b20" wing="#f3efe6" bill="#d6362d" knob="#f3efe6" eye="#e06a5a" />
     </g>
   );
 }
@@ -202,13 +173,12 @@ export function AnimalArt({ id, size = 120, title, className }: { id: ArtId; siz
     <svg viewBox="0 0 200 200" width={size} height={size} role="img" aria-label={title ?? NAMES[key]} className={className}>
       <circle cx="100" cy="100" r="96" fill={B.bg} />
       <circle cx="100" cy="100" r="95" fill="none" stroke={B.ring} strokeWidth="2" />
-      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'dodo' ? 0.35 : 0.08} />
+      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity={key === 'blackswan' ? 0.35 : 0.08} />
       {key === 'chicken' && <Chicken />}
-      {key === 'kiwi' && <Kiwi />}
-      {key === 'ostrich' && <Ostrich />}
-      {key === 'peacock' && <Peacock />}
-      {key === 'dodo' && <Owl />}
-      {key === 'cassowary' && <Cassowary />}
+      {key === 'duck' && <Duck />}
+      {key === 'goose' && <Goose />}
+      {key === 'swan' && <Swan />}
+      {key === 'blackswan' && <BlackSwan />}
     </svg>
   );
 }
@@ -225,3 +195,15 @@ export function Seed({ size = 16 }: { size?: number }) {
 }
 /** Kept for compatibility with older imports. */
 export const Carrot = Seed;
+
+/** Hoot's logo: the owl on a night badge. */
+export function OwlLogo({ size = 44 }: { size?: number }) {
+  return (
+    <svg viewBox="0 0 200 200" width={size} height={size} aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="#1f2433" />
+      <circle cx="100" cy="100" r="95" fill="none" stroke="#d9a24a" strokeWidth="2" />
+      <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity="0.35" />
+      <Owl />
+    </svg>
+  );
+}
