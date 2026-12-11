@@ -1,0 +1,311 @@
+/**
+ * Layered answer recognition.
+ *
+ *  1. Normalisation (normalize.ts)
+ *  2. Exact match on canonical answers
+ *  3. Alias / abbreviation match (plus word-order and spacing variants)
+ *  4. Fuzzy match (OSA distance) with strict guards for short terms,
+ *     numbers and "contrast" prefixes (hyper/hypo etc.)
+ *  5. Clarification for ambiguous or vague input
+ *  6. Unrecognised-answer handling (distinct from known-incorrect)
+ */
+import type { Question, IncorrectAnswer } from './types.ts';
+import { clean, compactKey, contentTokens, normalize, sortedKey } from './normalize.ts';
+import { osaDistance } from './distance.ts';
+
+export const MAX_INPUT_LENGTH = 120;
+
+export type MatchVia = 'exact' | 'alias' | 'variant' | 'fuzzy' | 'clarified';
+
+export type MatchResult =
+  | { kind: 'accepted'; answerIndex: number; via: MatchVia; matchedTerm: string }
+  | { kind: 'incorrect'; incorrect: IncorrectAnswer }
+  | { kind: 'ambiguous'; options: number[]; message: string }
+  | { kind: 'vague'; message: string }
+  | { kind: 'multiple'; message: string }
+  | { kind: 'unrecognized'; message: string; knownTerm: boolean }
+  | { kind: 'empty' }
+  | { kind: 'tooLong' };
+
+interface Entry {
+  answerIndex: number;
+  term: string;
+  key: string;
+  sorted: string;
+  compact: string;
+  loose: string;
+  tokens: string[];
+  abbreviation: boolean;
+}
+
+/** Pairs of word parts that flip meaning while looking alike. */
+const CONTRAST_PAIRS: [string, string][] = [
+  ['hyper', 'hypo'],
+  ['hyper', 'hyp'],
+  ['inter', 'intra'],
+  ['ante', 'anti'],
+  ['pre', 'post'],
+  ['mellitus', 'insipidus'],
+  ['ileum', 'ilium'],
+  ['ileo', 'ilio'],
+  ['ileal', 'iliac'],
+  ['micro', 'macro'],
+  ['brady', 'tachy'],
+  ['hemi', 'hemo'],
+  ['itis', 'osis'],
+  ['plasia', 'trophy'],
+  ['ectomy', 'otomy'],
+  ['ectomy', 'ostomy'],
+  ['lateral', 'medial'],
+  ['afferent', 'efferent'],
+  ['anterior', 'posterior'],
+  ['superior', 'inferior'],
+  ['primary', 'secondary'],
+  ['secondary', 'tertiary'],
+  ['acute', 'chronic'],
+  ['mono', 'poly'],
+  ['uni', 'bi'],
+  ['endo', 'exo'],
+  ['emia', 'uria'],
+  ['kalemia', 'natremia'],
+  ['calcemia', 'kalemia'],
+  ['philia', 'phobia'],
+  ['sinus', 'sinusitis'],
+  ['venous', 'arterial'],
+  ['vein', 'artery'],
+  ['infra', 'supra'],
+  ['sub', 'supra'],
+  ['dys', 'dis'],
+  ['retro', 'pro'],
+  ['ana', 'para'],
+];
+
+const LOOSE_WORDS = new Set(['disease', 'syndrome', 'disorder', 'condition', 'infection', 'deficiency']);
+
+function looseKey(tokens: string[]): string {
+  const t = tokens.filter((x) => !LOOSE_WORDS.has(x));
+  return (t.length ? t : tokens).join(' ');
+}
+
+function makeEntry(term: string, answerIndex: number): Entry | null {
+  const key = normalize(term);
+  if (!key) return null;
+  const toks = contentTokens(term);
+  const raw = term.trim();
+  const abbreviation =
+    (!/\s/.test(raw) && raw.length <= 5) || (/^[A-Z0-9-]+$/.test(raw.replace(/\s/g, '')) && raw.length <= 8);
+  return { answerIndex, term, key, sorted: sortedKey(term), compact: compactKey(term), loose: looseKey(toks), tokens: toks, abbreviation };
+}
+
+const indexCache = new WeakMap<Question, Entry[]>();
+
+export function questionEntries(q: Question): Entry[] {
+  let e = indexCache.get(q);
+  if (!e) {
+    e = [];
+    q.answers.forEach((a, i) => {
+      for (const t of [a.canonicalAnswer, ...a.aliases]) {
+        const en = makeEntry(t, i);
+        if (en) e!.push(en);
+      }
+    });
+    indexCache.set(q, e);
+  }
+  return e;
+}
+
+/** Global lexicon: every known term across the bank (answers and known-incorrect). */
+export interface Lexicon {
+  keys: Map<string, string>; // normalised key -> display term
+  byLength: Map<number, string[]>;
+}
+
+export function buildLexicon(questions: Question[]): Lexicon {
+  const keys = new Map<string, string>();
+  const add = (t: string) => {
+    const k = normalize(t);
+    if (k && !keys.has(k)) keys.set(k, t);
+  };
+  for (const q of questions) {
+    for (const a of q.answers) [a.canonicalAnswer, ...a.aliases].forEach(add);
+    for (const w of q.incorrectAnswers) [w.answer, ...(w.aliases ?? [])].forEach(add);
+    for (const v of q.vagueAnswers ?? []) [v.term, ...(v.aliases ?? [])].forEach(add);
+  }
+  const byLength = new Map<number, string[]>();
+  for (const k of keys.keys()) {
+    const arr = byLength.get(k.length) ?? [];
+    arr.push(k);
+    byLength.set(k.length, arr);
+  }
+  return { keys, byLength };
+}
+
+/** Allowed edit distance for a stored term of this normalised length. */
+export function fuzzyThreshold(len: number): number {
+  if (len <= 5) return 0;
+  if (len <= 8) return 1;
+  if (len <= 14) return 2;
+  return 3;
+}
+
+function digits(s: string): string {
+  return (s.match(/\d+/g) ?? []).join(',');
+}
+
+/** True when the two strings differ by a meaning-changing contrast pair. */
+export function contrastConflict(a: string, b: string): boolean {
+  for (const [x, y] of CONTRAST_PAIRS) {
+    const ax = hasPart(a, x), ay = hasPart(a, y), bx = hasPart(b, x), by = hasPart(b, y);
+    if ((ax && !ay && by && !bx) || (ay && !ax && bx && !by)) return true;
+  }
+  return false;
+}
+
+function hasPart(s: string, part: string): boolean {
+  // "hyp" should not fire on "hyper"/"hypo" words, it is for "hypertension" vs "hypotension" style roots.
+  if (part === 'hyp') return /\bhyp(?!er|o)/.test(s);
+  return s.includes(part);
+}
+
+const SEPARATORS = /\s*(?:,|;|\/|\band\b|\bor\b|\bplus\b|&|\+)\s*/i;
+
+/**
+ * Match a free-text answer against one question.
+ * Pure function: no side effects, safe to call repeatedly.
+ */
+export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): MatchResult {
+  const raw = (input ?? '').trim();
+  if (!raw || !clean(raw)) return { kind: 'empty' };
+  if (raw.length > MAX_INPUT_LENGTH) return { kind: 'tooLong' };
+
+  const whole = matchSingle(raw, q, lexicon);
+  if (whole.kind === 'accepted' || whole.kind === 'incorrect') return whole;
+
+  // Multiple answers typed at once ("SLE, sarcoidosis")
+  if (SEPARATORS.test(raw)) {
+    const parts = raw.split(SEPARATORS).map((p) => p.trim()).filter((p) => clean(p).length > 0);
+    if (parts.length >= 2) {
+      const hits = parts.map((p) => matchSingle(p, q, lexicon));
+      const recognised = hits.filter((h) => h.kind === 'accepted' || h.kind === 'incorrect' || h.kind === 'ambiguous');
+      if (recognised.length >= 2 || (recognised.length >= 1 && parts.length >= 2 && hits.some((h) => h.kind === 'accepted'))) {
+        return { kind: 'multiple', message: 'Looks like more than one answer. Submit just one at a time.' };
+      }
+    }
+  }
+  return whole;
+}
+
+function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
+  const entries = questionEntries(q);
+  const key = normalize(raw);
+  const sKey = sortedKey(raw);
+  const cKey = compactKey(raw);
+  const toks = contentTokens(raw);
+  const lKey = looseKey(toks);
+
+  // Layer 2 + 3: exact / alias.
+  const exact = entries.find((e) => e.key === key);
+  if (exact) {
+    const canonical = q.answers[exact.answerIndex].canonicalAnswer;
+    return { kind: 'accepted', answerIndex: exact.answerIndex, via: normalize(canonical) === key ? 'exact' : 'alias', matchedTerm: exact.term };
+  }
+  // Known incorrect answers (exact).
+  for (const w of q.incorrectAnswers) {
+    if ([w.answer, ...(w.aliases ?? [])].some((t) => normalize(t) === key)) return { kind: 'incorrect', incorrect: w };
+  }
+  // Vague answers.
+  for (const v of q.vagueAnswers ?? []) {
+    if ([v.term, ...(v.aliases ?? [])].some((t) => normalize(t) === key)) return { kind: 'vague', message: v.prompt };
+  }
+  // Word order and spacing variants.
+  const variant = entries.filter((e) => (toks.length > 1 && e.sorted === sKey) || (!e.abbreviation && e.compact === cKey));
+  const variantIdx = uniq(variant.map((e) => e.answerIndex));
+  if (variantIdx.length === 1) return { kind: 'accepted', answerIndex: variantIdx[0], via: 'variant', matchedTerm: variant[0].term };
+
+  // "Graves" for "Graves disease": only when the input itself omits the generic word.
+  if (lKey === key) {
+    const loose = entries.filter((e) => e.loose === lKey && e.key !== e.loose);
+    const looseIdx = uniq(loose.map((e) => e.answerIndex));
+    if (looseIdx.length === 1 && !(lexicon && lexicon.keys.has(key))) {
+      return { kind: 'accepted', answerIndex: looseIdx[0], via: 'variant', matchedTerm: loose[0].term };
+    }
+    if (looseIdx.length > 1) return ambiguous(looseIdx, q);
+  }
+
+  const knownElsewhere = !!lexicon && lexicon.keys.has(key);
+
+  // Layer 4: fuzzy (skipped when the input is itself a known, different term).
+  if (!knownElsewhere && key.length >= 5) {
+    let best = Infinity;
+    let bestEntries: Entry[] = [];
+    for (const e of entries) {
+      if (e.abbreviation) continue;
+      const th = fuzzyThreshold(e.key.length);
+      if (th === 0) continue;
+      if (digits(e.key) !== digits(key)) continue;
+      // Short distinguishing tokens ("Kerley B lines", "type A") must match exactly.
+      if (e.tokens.some((t) => t.length === 1 && !toks.includes(t)) || toks.some((t) => t.length === 1 && !e.tokens.includes(t))) continue;
+      if (contrastConflict(key, e.key)) continue;
+      const d = Math.min(osaDistance(key, e.key, th), osaDistance(cKey, e.compact, th));
+      if (d > th) continue;
+      if (d < best) {
+        best = d;
+        bestEntries = [e];
+      } else if (d === best) bestEntries.push(e);
+    }
+    if (bestEntries.length) {
+      const idx = uniq(bestEntries.map((e) => e.answerIndex));
+      // Guard: input is at least as close to some other known term in the bank.
+      const rival = lexicon ? closerLexiconTerm(key, best, bestEntries.map((e) => e.key), lexicon) : null;
+      if (!rival) {
+        if (idx.length === 1) return { kind: 'accepted', answerIndex: idx[0], via: 'fuzzy', matchedTerm: bestEntries[0].term };
+        return ambiguous(idx, q);
+      }
+    }
+  }
+
+  // Layer 5: partial input ("hyperparathyroidism" for primary/secondary...).
+  if (toks.length) {
+    const partial = entries.filter((e) => e.tokens.length > toks.length && toks.every((t) => e.tokens.includes(t)));
+    const idx = uniq(partial.map((e) => e.answerIndex));
+    if (idx.length >= 2 && idx.length <= 3) return ambiguous(idx, q);
+    if (idx.length > 3) return { kind: 'vague', message: 'Too general. Can you be more specific?' };
+    if (idx.length === 1) {
+      const e = partial[0];
+      if (e.tokens.length - toks.length === 1 && e.tokens.length >= 3) return ambiguous(idx, q);
+      return { kind: 'vague', message: 'Too general. Can you be more specific?' };
+    }
+  }
+
+  // Layer 6: unrecognised.
+  return {
+    kind: 'unrecognized',
+    knownTerm: knownElsewhere,
+    message: knownElsewhere
+      ? 'A real term, but not on the accepted list for this question.'
+      : 'Not recognised. It may be wrong, or missing from the answer bank.',
+  };
+}
+
+function ambiguous(idx: number[], q: Question): MatchResult {
+  const names = idx.map((i) => q.answers[i].canonicalAnswer);
+  const message =
+    names.length === 1
+      ? `Did you mean ${names[0]}?`
+      : `Did you mean ${names.slice(0, -1).join(', ')} or ${names[names.length - 1]}?`;
+  return { kind: 'ambiguous', options: idx, message };
+}
+
+function uniq(a: number[]): number[] {
+  return [...new Set(a)];
+}
+
+function closerLexiconTerm(key: string, best: number, own: string[], lex: Lexicon): string | null {
+  for (let len = key.length - best; len <= key.length + best; len++) {
+    for (const k of lex.byLength.get(len) ?? []) {
+      if (own.includes(k)) continue;
+      if (osaDistance(key, k, best) < best) return k;
+    }
+  }
+  return null;
+}

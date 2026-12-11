@@ -1,0 +1,6514 @@
+{
+ "bank": "Pathology, microbiology and pharmacology",
+ "version": 1,
+ "questions": [
+  {
+   "id": "PATH-0001",
+   "question": "Name a cause of granulomatous inflammation.",
+   "specialty": "Pathology",
+   "subspecialty": "General Pathology",
+   "tags": [
+    "Granuloma",
+    "Chronic inflammation"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Tuberculosis",
+     "aliases": [
+      "TB",
+      "Mycobacterium tuberculosis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Classic caseating granulomas with Langhans giant cells; still the commonest cause in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Sarcoidosis",
+     "aliases": [
+      "Sarcoid"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Non-caseating epithelioid granulomas, typically in hilar nodes, lungs, skin and eyes."
+    },
+    {
+     "canonicalAnswer": "Leprosy",
+     "aliases": [
+      "Hansen disease",
+      "Mycobacterium leprae"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Tuberculoid leprosy produces well-formed granulomas around dermal nerves."
+    },
+    {
+     "canonicalAnswer": "Crohn's disease",
+     "aliases": [
+      "Crohn disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Transmural inflammation with non-caseating granulomas distinguishes it from ulcerative colitis."
+    },
+    {
+     "canonicalAnswer": "Syphilis",
+     "aliases": [
+      "Tertiary syphilis",
+      "Gumma",
+      "Treponema pallidum"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Tertiary syphilis forms gummas: granulomatous lesions with central necrosis."
+    },
+    {
+     "canonicalAnswer": "Schistosomiasis",
+     "aliases": [
+      "Bilharzia",
+      "Schistosoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Granulomas form around trapped eggs in liver, bladder and bowel."
+    },
+    {
+     "canonicalAnswer": "Histoplasmosis",
+     "aliases": [
+      "Histoplasma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Fungal infection producing caseating granulomas resembling TB."
+    },
+    {
+     "canonicalAnswer": "Cat-scratch disease",
+     "aliases": [
+      "Bartonella henselae"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Stellate necrotising granulomas in regional lymph nodes."
+    },
+    {
+     "canonicalAnswer": "Granulomatosis with polyangiitis",
+     "aliases": [
+      "GPA",
+      "Wegener granulomatosis",
+      "Wegener's granulomatosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Necrotising granulomatous vasculitis of upper and lower airways and kidneys."
+    },
+    {
+     "canonicalAnswer": "Berylliosis",
+     "aliases": [
+      "Chronic beryllium disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Occupational beryllium exposure causes sarcoid-like non-caseating lung granulomas."
+    },
+    {
+     "canonicalAnswer": "Foreign body granuloma",
+     "aliases": [
+      "Foreign body reaction",
+      "Suture granuloma"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Inert material such as sutures or talc provokes foreign-body giant cell granulomas."
+    },
+    {
+     "canonicalAnswer": "Primary biliary cholangitis",
+     "aliases": [
+      "PBC",
+      "Primary biliary cirrhosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Florid duct lesions show granulomas around damaged interlobular bile ducts."
+    },
+    {
+     "canonicalAnswer": "Common variable immunodeficiency",
+     "aliases": [
+      "CVID",
+      "Granulomatous CVID"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "A subset of CVID develops granulomatous-lymphocytic disease of lungs, nodes and liver.",
+     "darkHorseNote": "An antibody deficiency paradoxically producing granulomas, often misdiagnosed as sarcoidosis."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Ulcerative colitis",
+     "aliases": [
+      "UC"
+     ],
+     "explanation": "Inflammation is mucosal; granulomas are not a feature except around ruptured crypts."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Infection",
+     "prompt": "Which infection? Name a specific organism or disease."
+    },
+    {
+     "term": "Vasculitis",
+     "prompt": "Which vasculitis? Name one."
+    }
+   ],
+   "hint": "Think mycobacteria, fungi, autoimmune and foreign material.",
+   "explanation": "Granulomas are collections of activated epithelioid macrophages, often with giant cells, driven by persistent antigen and Th1 cytokines.",
+   "references": [
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0002",
+   "question": "Name a tumour that can cause a raised serum alpha-fetoprotein (AFP).",
+   "specialty": "Pathology",
+   "subspecialty": "Histopathology",
+   "tags": [
+    "Tumour markers",
+    "Alpha-fetoprotein"
+   ],
+   "questionType": "Associations",
+   "difficulty": "Advanced",
+   "answers": [
+    {
+     "canonicalAnswer": "Hepatocellular carcinoma",
+     "aliases": [
+      "HCC",
+      "Hepatoma",
+      "Primary liver cancer"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "AFP is the classic HCC marker, used in surveillance of hepatitis B carriers."
+    },
+    {
+     "canonicalAnswer": "Yolk sac tumour",
+     "aliases": [
+      "Endodermal sinus tumour",
+      "Yolk sac tumor"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Yolk sac elements secrete AFP; Schiller-Duval bodies on histology."
+    },
+    {
+     "canonicalAnswer": "Hepatoblastoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Commonest childhood primary liver malignancy; AFP is markedly raised and tracks response."
+    },
+    {
+     "canonicalAnswer": "Pancreatoblastoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Rare childhood pancreatic tumour; AFP is elevated in a substantial proportion."
+    },
+    {
+     "canonicalAnswer": "Hepatoid adenocarcinoma of the stomach",
+     "aliases": [
+      "Hepatoid gastric adenocarcinoma",
+      "AFP-producing gastric cancer"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Gastric adenocarcinoma with hepatocyte-like differentiation secreting AFP.",
+     "darkHorseNote": "A gastric cancer masquerading biochemically as a liver tumour."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Seminoma",
+     "aliases": [
+      "Pure seminoma"
+     ],
+     "explanation": "Pure seminoma does not raise AFP; a raised AFP implies non-seminomatous elements."
+    },
+    {
+     "answer": "Choriocarcinoma",
+     "aliases": [],
+     "explanation": "Secretes beta-hCG rather than AFP."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Germ cell tumour",
+     "prompt": "Which germ cell tumour? Name the AFP-secreting type."
+    },
+    {
+     "term": "Liver cancer",
+     "prompt": "Which liver tumour? Name the type."
+    }
+   ],
+   "hint": "Fetal yolk sac and liver make AFP.",
+   "explanation": "AFP is a fetal protein re-expressed by tumours of hepatic and yolk sac lineage; it also rises in pregnancy, neural tube defects and hepatitis.",
+   "references": [
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0003",
+   "question": "Name a tumour in which psammoma bodies are characteristically seen.",
+   "specialty": "Pathology",
+   "subspecialty": "Histopathology",
+   "tags": [
+    "Psammoma bodies",
+    "Calcification"
+   ],
+   "questionType": "Associations",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Papillary thyroid carcinoma",
+     "aliases": [
+      "Papillary carcinoma of thyroid",
+      "PTC"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Laminated calcified bodies with Orphan Annie nuclei are classic."
+    },
+    {
+     "canonicalAnswer": "Serous ovarian carcinoma",
+     "aliases": [
+      "Serous cystadenocarcinoma of ovary",
+      "Serous ovarian cystadenocarcinoma",
+      "High-grade serous carcinoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Papillary serous tumours of the ovary frequently contain psammoma bodies."
+    },
+    {
+     "canonicalAnswer": "Meningioma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Psammomatous meningioma is a classic subtype, especially in the spinal canal."
+    },
+    {
+     "canonicalAnswer": "Mesothelioma",
+     "aliases": [
+      "Malignant mesothelioma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Papillary mesotheliomas may contain psammoma bodies."
+    },
+    {
+     "canonicalAnswer": "Papillary renal cell carcinoma",
+     "aliases": [
+      "Papillary RCC"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Foamy macrophages and psammoma bodies are common in papillary RCC."
+    },
+    {
+     "canonicalAnswer": "Serous endometrial carcinoma",
+     "aliases": [
+      "Uterine serous carcinoma",
+      "Papillary serous carcinoma of endometrium"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Aggressive type II endometrial cancer with papillae and psammoma bodies."
+    },
+    {
+     "canonicalAnswer": "Prolactinoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Some prolactin-secreting pituitary adenomas contain psammoma bodies or amyloid."
+    },
+    {
+     "canonicalAnswer": "Duodenal somatostatinoma",
+     "aliases": [
+      "Somatostatinoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Periampullary somatostatinomas, often with NF1, contain psammoma bodies."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Follicular thyroid carcinoma",
+     "aliases": [],
+     "explanation": "Psammoma bodies are not a feature; diagnosis rests on capsular or vascular invasion."
+    },
+    {
+     "answer": "Medullary thyroid carcinoma",
+     "aliases": [],
+     "explanation": "Shows amyloid stroma rather than psammoma bodies."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Thyroid cancer",
+     "prompt": "Which type of thyroid cancer?"
+    },
+    {
+     "term": "Ovarian cancer",
+     "prompt": "Which type of ovarian tumour?"
+    }
+   ],
+   "hint": "Mnemonic PSaMMoma.",
+   "explanation": "Psammoma bodies are concentric laminated dystrophic calcifications, typical of papillary tumours (Papillary thyroid, Serous ovary, Meningioma, Mesothelioma).",
+   "references": [
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0004",
+   "question": "Mallory–Denk bodies are seen on a liver biopsy. Name a condition associated with them.",
+   "specialty": "Pathology",
+   "subspecialty": "Histopathology",
+   "tags": [
+    "Liver",
+    "Mallory-Denk bodies"
+   ],
+   "questionType": "Associations",
+   "difficulty": "Advanced",
+   "answers": [
+    {
+     "canonicalAnswer": "Alcoholic hepatitis",
+     "aliases": [
+      "Alcoholic liver disease",
+      "Alcohol-related hepatitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Eosinophilic cytokeratin aggregates in ballooned hepatocytes are classic in alcoholic hepatitis."
+    },
+    {
+     "canonicalAnswer": "Non-alcoholic steatohepatitis",
+     "aliases": [
+      "NASH",
+      "Metabolic dysfunction-associated steatohepatitis",
+      "MASH"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Steatohepatitis from metabolic causes produces identical Mallory-Denk bodies."
+    },
+    {
+     "canonicalAnswer": "Wilson disease",
+     "aliases": [
+      "Hepatolenticular degeneration"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Copper-laden hepatocytes may contain Mallory-Denk bodies."
+    },
+    {
+     "canonicalAnswer": "Primary biliary cholangitis",
+     "aliases": [
+      "PBC",
+      "Primary biliary cirrhosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Chronic cholestasis causes periportal Mallory-Denk bodies."
+    },
+    {
+     "canonicalAnswer": "Hepatocellular carcinoma",
+     "aliases": [
+      "HCC"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Some HCCs contain Mallory-Denk bodies in tumour cells."
+    },
+    {
+     "canonicalAnswer": "Amiodarone hepatotoxicity",
+     "aliases": [
+      "Amiodarone"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Amiodarone causes a pseudo-alcoholic steatohepatitis with Mallory-Denk bodies."
+    },
+    {
+     "canonicalAnswer": "Indian childhood cirrhosis",
+     "aliases": [
+      "Copper-associated childhood cirrhosis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Copper-associated infantile cirrhosis with abundant Mallory-Denk bodies."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Hepatitis A",
+     "aliases": [
+      "HAV"
+     ],
+     "explanation": "Acute viral hepatitis features apoptotic (Councilman) bodies rather than Mallory-Denk bodies."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Cirrhosis",
+     "prompt": "Cirrhosis from what? Name the underlying condition."
+    }
+   ],
+   "hint": "Alcohol is the obvious one; think metabolic, copper and cholestatic.",
+   "explanation": "Mallory–Denk bodies are intracytoplasmic aggregates of ubiquitinated keratin 8/18; they indicate hepatocyte injury but are not specific to alcohol.",
+   "references": [
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0005",
+   "question": "Name a cause of a raised mean cell volume (macrocytosis).",
+   "specialty": "Pathology",
+   "subspecialty": "Haematology",
+   "tags": [
+    "Anaemia",
+    "Macrocytosis"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Vitamin B12 deficiency",
+     "aliases": [
+      "B12 deficiency",
+      "Cobalamin deficiency",
+      "Pernicious anaemia"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Impaired DNA synthesis causes megaloblastic macrocytosis."
+    },
+    {
+     "canonicalAnswer": "Folate deficiency",
+     "aliases": [
+      "Folic acid deficiency"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Common in pregnancy, haemolysis and poor diet; megaloblastic."
+    },
+    {
+     "canonicalAnswer": "Alcohol excess",
+     "aliases": [
+      "Alcohol",
+      "Alcoholism",
+      "Alcohol misuse"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Direct marrow toxicity causes macrocytosis even without folate deficiency."
+    },
+    {
+     "canonicalAnswer": "Liver disease",
+     "aliases": [
+      "Chronic liver disease",
+      "Cirrhosis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Altered lipid deposition in red cell membranes produces round macrocytes."
+    },
+    {
+     "canonicalAnswer": "Hypothyroidism",
+     "aliases": [
+      "Myxoedema"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "A recognised non-megaloblastic cause of mild macrocytosis."
+    },
+    {
+     "canonicalAnswer": "Reticulocytosis",
+     "aliases": [
+      "Haemolysis",
+      "Haemolytic anaemia",
+      "Acute blood loss"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Reticulocytes are larger than mature red cells, raising the MCV."
+    },
+    {
+     "canonicalAnswer": "Hydroxycarbamide",
+     "aliases": [
+      "Hydroxyurea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Used in sickle cell disease; macrocytosis is expected and used to judge adherence."
+    },
+    {
+     "canonicalAnswer": "Myelodysplastic syndrome",
+     "aliases": [
+      "MDS",
+      "Myelodysplasia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Dysplastic erythropoiesis often presents as unexplained macrocytosis in older adults."
+    },
+    {
+     "canonicalAnswer": "Methotrexate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Dihydrofolate reductase inhibition causes megaloblastic change."
+    },
+    {
+     "canonicalAnswer": "Zidovudine",
+     "aliases": [
+      "AZT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "This antiretroviral regularly causes macrocytosis and anaemia."
+    },
+    {
+     "canonicalAnswer": "Pregnancy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Physiological MCV rise in pregnancy, independent of folate status."
+    },
+    {
+     "canonicalAnswer": "Aplastic anaemia",
+     "aliases": [
+      "Aplastic anemia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Stress erythropoiesis produces macrocytes in marrow failure."
+    },
+    {
+     "canonicalAnswer": "Multiple myeloma",
+     "aliases": [
+      "Myeloma"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Can cause macrocytosis, sometimes artefactual from rouleaux."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Iron deficiency",
+     "aliases": [
+      "Iron deficiency anaemia"
+     ],
+     "explanation": "Causes microcytosis."
+    },
+    {
+     "answer": "Thalassaemia trait",
+     "aliases": [
+      "Beta thalassaemia trait"
+     ],
+     "explanation": "Causes microcytosis with a relatively high red cell count."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Drugs",
+     "prompt": "Which drug? Name a specific one."
+    },
+    {
+     "term": "Vitamin deficiency",
+     "prompt": "Which vitamin?"
+    }
+   ],
+   "hint": "Megaloblastic versus non-megaloblastic.",
+   "explanation": "Macrocytosis is divided into megaloblastic (B12, folate, antifolate drugs) and normoblastic (alcohol, liver, thyroid, reticulocytosis, marrow disorders) causes.",
+   "references": [
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0006",
+   "question": "Name a non-parasitic cause of peripheral blood eosinophilia.",
+   "specialty": "Pathology",
+   "subspecialty": "Haematology",
+   "tags": [
+    "Eosinophilia"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Asthma",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Allergic airway disease commonly causes mild eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Atopic eczema",
+     "aliases": [
+      "Eczema",
+      "Atopic dermatitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Atopic skin disease is a frequent cause of mild eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Allergic rhinitis",
+     "aliases": [
+      "Hay fever"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Part of the atopic triad with mild eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Drug reaction with eosinophilia and systemic symptoms",
+     "aliases": [
+      "DRESS",
+      "DRESS syndrome",
+      "Drug hypersensitivity syndrome"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Drug hypersensitivity with rash, fever, organ involvement and eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Hodgkin lymphoma",
+     "aliases": [
+      "Hodgkin's disease",
+      "Hodgkin disease"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "IL-5 from tumour cells drives eosinophilia, especially in nodular sclerosis."
+    },
+    {
+     "canonicalAnswer": "Eosinophilic granulomatosis with polyangiitis",
+     "aliases": [
+      "EGPA",
+      "Churg-Strauss syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "ANCA-associated vasculitis with late-onset asthma and marked eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Allergic bronchopulmonary aspergillosis",
+     "aliases": [
+      "ABPA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Hypersensitivity to Aspergillus in asthma or cystic fibrosis."
+    },
+    {
+     "canonicalAnswer": "Addison disease",
+     "aliases": [
+      "Primary adrenal insufficiency",
+      "Adrenal insufficiency"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Loss of cortisol removes its eosinopenic effect."
+    },
+    {
+     "canonicalAnswer": "Hypereosinophilic syndrome",
+     "aliases": [
+      "HES",
+      "Idiopathic hypereosinophilic syndrome"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Persistent eosinophils above 1.5 x 10^9/L with organ damage, e.g. endomyocardial fibrosis."
+    },
+    {
+     "canonicalAnswer": "Chronic eosinophilic leukaemia",
+     "aliases": [
+      "CEL",
+      "PDGFRA-rearranged myeloid neoplasm"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Clonal myeloid neoplasm, often FIP1L1-PDGFRA positive and imatinib-responsive."
+    },
+    {
+     "canonicalAnswer": "Systemic mastocytosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Mast cell neoplasm frequently accompanied by eosinophilia."
+    },
+    {
+     "canonicalAnswer": "Cholesterol embolism",
+     "aliases": [
+      "Atheroembolism",
+      "Cholesterol crystal embolism"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Transient eosinophilia after arterial catheterisation suggests atheroembolic renal disease."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Cushing syndrome",
+     "aliases": [
+      "Cushing's syndrome"
+     ],
+     "explanation": "Glucocorticoid excess lowers eosinophils."
+    },
+    {
+     "answer": "Bacterial sepsis",
+     "aliases": [
+      "Sepsis"
+     ],
+     "explanation": "Acute bacterial infection usually causes eosinopenia."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Allergy",
+     "prompt": "Which allergic condition? Name one."
+    },
+    {
+     "term": "Malignancy",
+     "prompt": "Which malignancy?"
+    }
+   ],
+   "hint": "Allergy, vasculitis, malignancy, adrenal.",
+   "explanation": "Common non-parasitic causes are atopy and drugs; consider vasculitis, haematological neoplasms and adrenal insufficiency. In Nigeria, always exclude helminths first.",
+   "references": [
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    },
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0007",
+   "question": "A 7-year-old Nigerian boy with sickle cell anaemia (HbSS) presents with pallor and a haemoglobin 3 g/dL below his steady state. Name a cause of this acute fall.",
+   "specialty": "Pathology",
+   "subspecialty": "Haematology",
+   "tags": [
+    "Sickle cell disease",
+    "Anaemia",
+    "Nigeria"
+   ],
+   "questionType": "Clinical scenario",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Acute splenic sequestration",
+     "aliases": [
+      "Splenic sequestration",
+      "Splenic sequestration crisis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Rapid pooling of blood in an enlarging spleen; can cause hypovolaemic shock."
+    },
+    {
+     "canonicalAnswer": "Malaria",
+     "aliases": [
+      "Plasmodium falciparum",
+      "Falciparum malaria"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Malaria precipitates haemolysis and crises; a major cause of anaemia in Nigerian children with SCD."
+    },
+    {
+     "canonicalAnswer": "Aplastic crisis",
+     "aliases": [
+      "Transient red cell aplasia",
+      "Parvovirus B19 infection",
+      "Parvovirus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Parvovirus B19 halts erythropoiesis; reticulocytes are very low."
+    },
+    {
+     "canonicalAnswer": "Hyperhaemolytic crisis",
+     "aliases": [
+      "Hyperhaemolysis",
+      "Acute haemolytic crisis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Accelerated haemolysis with reticulocytosis and rising bilirubin."
+    },
+    {
+     "canonicalAnswer": "Folate deficiency",
+     "aliases": [
+      "Megaloblastic crisis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "High red cell turnover increases folate demand; deficiency causes megaloblastic anaemia."
+    },
+    {
+     "canonicalAnswer": "Hepatic sequestration",
+     "aliases": [
+      "Hepatic sequestration crisis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Red cells trapped in an enlarging tender liver."
+    },
+    {
+     "canonicalAnswer": "Delayed haemolytic transfusion reaction",
+     "aliases": [
+      "DHTR",
+      "Post-transfusion hyperhaemolysis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Alloantibodies after recent transfusion can destroy donor and own red cells."
+    },
+    {
+     "canonicalAnswer": "G6PD deficiency",
+     "aliases": [
+      "Glucose-6-phosphate dehydrogenase deficiency"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Coinherited G6PD deficiency, common in Nigeria, can add oxidant haemolysis."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Iron deficiency",
+     "aliases": [],
+     "explanation": "Causes gradual not acute decline; iron overload is more typical with transfusion."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Crisis",
+     "prompt": "Which type of crisis?"
+    },
+    {
+     "term": "Infection",
+     "prompt": "Which infection? Name it."
+    }
+   ],
+   "hint": "Check the reticulocytes and the spleen.",
+   "explanation": "An acute fall in Hb in SCD is due to sequestration, aplasia or increased haemolysis; the reticulocyte count and spleen size distinguish them.",
+   "references": [
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    },
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PATH-0008",
+   "question": "Name a cause of a prolonged APTT with a normal prothrombin time.",
+   "specialty": "Pathology",
+   "subspecialty": "Haematology",
+   "tags": [
+    "Coagulation",
+    "APTT"
+   ],
+   "questionType": "Investigations",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Haemophilia A",
+     "aliases": [
+      "Factor VIII deficiency",
+      "Hemophilia A"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "X-linked factor VIII deficiency affecting the intrinsic pathway."
+    },
+    {
+     "canonicalAnswer": "Unfractionated heparin",
+     "aliases": [
+      "Heparin",
+      "UFH"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Potentiates antithrombin against thrombin and Xa; APTT is the monitoring test."
+    },
+    {
+     "canonicalAnswer": "Haemophilia B",
+     "aliases": [
+      "Christmas disease",
+      "Factor IX deficiency"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "X-linked factor IX deficiency, clinically indistinguishable from haemophilia A."
+    },
+    {
+     "canonicalAnswer": "Von Willebrand disease",
+     "aliases": [
+      "vWD",
+      "VWD"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Low vWF reduces factor VIII half-life, prolonging the APTT in some cases."
+    },
+    {
+     "canonicalAnswer": "Lupus anticoagulant",
+     "aliases": [
+      "Antiphospholipid syndrome",
+      "Antiphospholipid antibodies"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "In vitro phospholipid interference prolongs APTT despite a thrombotic tendency."
+    },
+    {
+     "canonicalAnswer": "Factor XI deficiency",
+     "aliases": [
+      "Haemophilia C",
+      "Rosenthal syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Mild variable bleeding, commoner in Ashkenazi Jewish populations."
+    },
+    {
+     "canonicalAnswer": "Factor XII deficiency",
+     "aliases": [
+      "Hageman factor deficiency",
+      "Hageman trait"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Very prolonged APTT yet no bleeding tendency."
+    },
+    {
+     "canonicalAnswer": "Acquired haemophilia A",
+     "aliases": [
+      "Acquired factor VIII inhibitor",
+      "Factor VIII inhibitor"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Autoantibody to factor VIII, often in the elderly or postpartum; APTT does not correct on mixing."
+    },
+    {
+     "canonicalAnswer": "Prekallikrein deficiency",
+     "aliases": [
+      "Fletcher factor deficiency",
+      "Fletcher trait"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Prolonged APTT that shortens with longer pre-incubation; no bleeding.",
+     "darkHorseNote": "A contact factor defect diagnosed by simply incubating the sample longer."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Warfarin",
+     "aliases": [],
+     "explanation": "Mainly prolongs the PT/INR via factor VII."
+    },
+    {
+     "answer": "Vitamin K deficiency",
+     "aliases": [],
+     "explanation": "PT is prolonged first because factor VII has the shortest half-life."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Haemophilia",
+     "prompt": "Which haemophilia?"
+    },
+    {
+     "term": "Factor deficiency",
+     "prompt": "Which factor?"
+    }
+   ],
+   "hint": "Intrinsic pathway factors and their inhibitors.",
+   "explanation": "Isolated APTT prolongation points to the intrinsic pathway (VIII, IX, XI, XII) or an inhibitor; a mixing study separates deficiency from inhibitor.",
+   "references": [
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "CHEM-0001",
+   "question": "Name a cause of a raised anion gap metabolic acidosis.",
+   "specialty": "Pathology",
+   "subspecialty": "Chemical Pathology",
+   "tags": [
+    "Acid-base",
+    "Anion gap"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Diabetic ketoacidosis",
+     "aliases": [
+      "DKA"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Ketoacids accumulate from insulin deficiency."
+    },
+    {
+     "canonicalAnswer": "Lactic acidosis",
+     "aliases": [
+      "Sepsis",
+      "Shock"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Tissue hypoperfusion causes type A lactic acidosis."
+    },
+    {
+     "canonicalAnswer": "Renal failure",
+     "aliases": [
+      "AKI",
+      "Acute kidney injury",
+      "Uraemia",
+      "Kidney failure",
+      "Chronic kidney disease",
+      "CKD"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Retained sulphate, phosphate and urate anions."
+    },
+    {
+     "canonicalAnswer": "Salicylate poisoning",
+     "aliases": [
+      "Aspirin overdose",
+      "Salicylate overdose"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Mixed respiratory alkalosis and raised anion gap acidosis."
+    },
+    {
+     "canonicalAnswer": "Methanol poisoning",
+     "aliases": [
+      "Methanol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Formic acid accumulates; illicit spirits cause outbreaks including in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Ethylene glycol poisoning",
+     "aliases": [
+      "Ethylene glycol",
+      "Antifreeze poisoning"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Glycolate and oxalate; calcium oxalate crystals in urine."
+    },
+    {
+     "canonicalAnswer": "Alcoholic ketoacidosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Binge drinking with starvation causes beta-hydroxybutyrate predominant ketosis."
+    },
+    {
+     "canonicalAnswer": "Starvation ketosis",
+     "aliases": [
+      "Starvation"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Usually mild acidosis from prolonged fasting."
+    },
+    {
+     "canonicalAnswer": "Iron poisoning",
+     "aliases": [
+      "Iron overdose"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Mitochondrial toxicity and shock produce lactic acidosis."
+    },
+    {
+     "canonicalAnswer": "Isoniazid overdose",
+     "aliases": [
+      "Isoniazid poisoning"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Seizures and lactic acidosis; treat with pyridoxine."
+    },
+    {
+     "canonicalAnswer": "D-lactic acidosis",
+     "aliases": [
+      "Short bowel syndrome"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Colonic bacteria ferment carbohydrate to D-lactate, missed by standard lactate assays."
+    },
+    {
+     "canonicalAnswer": "Pyroglutamic acidosis",
+     "aliases": [
+      "5-oxoprolinaemia",
+      "5-oxoproline acidosis",
+      "Chronic paracetamol use"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Glutathione depletion from chronic paracetamol, especially in malnourished women.",
+     "darkHorseNote": "A therapeutic-dose paracetamol effect behind unexplained anion gap."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Diarrhoea",
+     "aliases": [
+      "Diarrhea"
+     ],
+     "explanation": "Bicarbonate loss causes a normal anion gap (hyperchloraemic) acidosis."
+    },
+    {
+     "answer": "Renal tubular acidosis",
+     "aliases": [
+      "RTA"
+     ],
+     "explanation": "Typically normal anion gap."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Poisoning",
+     "prompt": "Which poison?"
+    },
+    {
+     "term": "Ketoacidosis",
+     "prompt": "Which type of ketoacidosis?"
+    }
+   ],
+   "hint": "MUDPILES or GOLDMARK.",
+   "explanation": "Anion gap = Na − (Cl + HCO3); a raised gap means unmeasured acid anions such as ketones, lactate, toxic alcohols or uraemic anions.",
+   "references": [
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    },
+    {
+     "title": "Clinical Chemistry (Marshall & Bangert)"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "CHEM-0003",
+   "question": "Name a cause of the syndrome of inappropriate ADH secretion (SIADH).",
+   "specialty": "Pathology",
+   "subspecialty": "Chemical Pathology",
+   "tags": [
+    "Sodium",
+    "SIADH"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Small cell lung cancer",
+     "aliases": [
+      "SCLC",
+      "Small cell carcinoma of lung",
+      "Oat cell carcinoma"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Ectopic ADH secretion is a classic paraneoplastic syndrome."
+    },
+    {
+     "canonicalAnswer": "Pneumonia",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Lung infection is a common cause, including Legionella."
+    },
+    {
+     "canonicalAnswer": "Meningitis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "CNS infections commonly cause SIADH."
+    },
+    {
+     "canonicalAnswer": "Head injury",
+     "aliases": [
+      "Traumatic brain injury",
+      "Subarachnoid haemorrhage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Intracranial pathology stimulates ADH release."
+    },
+    {
+     "canonicalAnswer": "Carbamazepine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Enhances ADH action; hyponatraemia is common."
+    },
+    {
+     "canonicalAnswer": "Selective serotonin reuptake inhibitors",
+     "aliases": [
+      "SSRIs",
+      "SSRI",
+      "Fluoxetine",
+      "Sertraline",
+      "Citalopram"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Particular risk in elderly patients."
+    },
+    {
+     "canonicalAnswer": "Tuberculosis",
+     "aliases": [
+      "TB",
+      "Pulmonary tuberculosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Pulmonary and meningeal TB are recognised causes."
+    },
+    {
+     "canonicalAnswer": "Postoperative state",
+     "aliases": [
+      "Postoperative pain",
+      "Surgery"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Pain, nausea and opioids stimulate ADH."
+    },
+    {
+     "canonicalAnswer": "Cyclophosphamide",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "High-dose IV use with fluids causes hyponatraemia."
+    },
+    {
+     "canonicalAnswer": "Vincristine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Vinca alkaloids are a recognised cause."
+    },
+    {
+     "canonicalAnswer": "Guillain-Barré syndrome",
+     "aliases": [
+      "GBS"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "A recognised neurological cause."
+    },
+    {
+     "canonicalAnswer": "MDMA",
+     "aliases": [
+      "Ecstasy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "ADH release plus excess water drinking causes severe hyponatraemia."
+    },
+    {
+     "canonicalAnswer": "Acute intermittent porphyria",
+     "aliases": [
+      "AIP"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Attacks feature hyponatraemia from SIADH with abdominal pain and neuropathy."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Diabetes insipidus",
+     "aliases": [
+      "DI"
+     ],
+     "explanation": "Opposite problem: ADH deficiency or resistance with hypernatraemia."
+    },
+    {
+     "answer": "Addison disease",
+     "aliases": [
+      "Adrenal insufficiency"
+     ],
+     "explanation": "Causes hyponatraemia but must be excluded before SIADH is diagnosed."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Drugs",
+     "prompt": "Which drug?"
+    },
+    {
+     "term": "Lung disease",
+     "prompt": "Which lung disease?"
+    },
+    {
+     "term": "Cancer",
+     "prompt": "Which cancer?"
+    }
+   ],
+   "hint": "Lungs, brain, drugs, tumours.",
+   "explanation": "SIADH is euvolaemic hypotonic hyponatraemia with inappropriately concentrated urine; hypothyroidism and adrenal insufficiency must be excluded.",
+   "references": [
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    },
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "IMMU-0001",
+   "question": "Name an autoantibody associated with systemic lupus erythematosus.",
+   "specialty": "Pathology",
+   "subspecialty": "Immunology",
+   "tags": [
+    "Autoantibodies",
+    "SLE"
+   ],
+   "questionType": "Investigations",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Antinuclear antibody",
+     "aliases": [
+      "ANA",
+      "Antinuclear antibodies"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Positive in over 95% of SLE; sensitive but not specific."
+    },
+    {
+     "canonicalAnswer": "Anti-double-stranded DNA",
+     "aliases": [
+      "Anti-dsDNA",
+      "dsDNA antibodies"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Highly specific; titres track nephritis activity."
+    },
+    {
+     "canonicalAnswer": "Anti-Smith",
+     "aliases": [
+      "Anti-Sm"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Most specific SLE antibody, though present in a minority."
+    },
+    {
+     "canonicalAnswer": "Anti-Ro",
+     "aliases": [
+      "Anti-SSA",
+      "Anti-Ro/SSA"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Associated with subacute cutaneous lupus and neonatal heart block."
+    },
+    {
+     "canonicalAnswer": "Anti-La",
+     "aliases": [
+      "Anti-SSB",
+      "Anti-La/SSB"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Usually accompanies anti-Ro."
+    },
+    {
+     "canonicalAnswer": "Anticardiolipin antibodies",
+     "aliases": [
+      "Anticardiolipin",
+      "aCL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antiphospholipid antibodies linked to thrombosis and miscarriage."
+    },
+    {
+     "canonicalAnswer": "Lupus anticoagulant",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antiphospholipid antibody detected by clotting tests."
+    },
+    {
+     "canonicalAnswer": "Anti-histone antibodies",
+     "aliases": [
+      "Anti-histone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Typical of drug-induced lupus but also found in idiopathic SLE."
+    },
+    {
+     "canonicalAnswer": "Anti-U1 RNP",
+     "aliases": [
+      "Anti-RNP",
+      "Anti-U1-RNP"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Found in SLE; high titres define mixed connective tissue disease."
+    },
+    {
+     "canonicalAnswer": "Anti-beta-2 glycoprotein I",
+     "aliases": [
+      "Anti-β2GPI",
+      "Anti-beta2-glycoprotein 1"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Antiphospholipid antibody in the laboratory criteria for APS."
+    },
+    {
+     "canonicalAnswer": "Anti-ribosomal P",
+     "aliases": [
+      "Anti-ribosomal P protein",
+      "Anti-P"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Linked to neuropsychiatric lupus and lupus hepatitis."
+    },
+    {
+     "canonicalAnswer": "Anti-C1q",
+     "aliases": [
+      "Anti-C1q antibodies"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Strongly associated with active lupus nephritis."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Anti-centromere",
+     "aliases": [
+      "ACA"
+     ],
+     "explanation": "Characteristic of limited cutaneous systemic sclerosis."
+    },
+    {
+     "answer": "Anti-Jo-1",
+     "aliases": [],
+     "explanation": "Associated with antisynthetase syndrome in myositis."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antiphospholipid antibodies",
+     "prompt": "Which antiphospholipid antibody?"
+    }
+   ],
+   "hint": "Nuclear, cytoplasmic and phospholipid antigens.",
+   "explanation": "ANA is the screening test; anti-dsDNA and anti-Smith are specific, and antiphospholipid antibodies predict thrombosis and pregnancy loss.",
+   "references": [
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    },
+    {
+     "title": "Janeway's Immunobiology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "IMMU-0002",
+   "question": "Name a disease mediated mainly by type III (immune complex) hypersensitivity.",
+   "specialty": "Pathology",
+   "subspecialty": "Immunology",
+   "tags": [
+    "Hypersensitivity",
+    "Immune complex"
+   ],
+   "questionType": "Classification",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Systemic lupus erythematosus",
+     "aliases": [
+      "SLE",
+      "Lupus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Immune complex deposition causes nephritis, arthritis and serositis."
+    },
+    {
+     "canonicalAnswer": "Post-streptococcal glomerulonephritis",
+     "aliases": [
+      "PSGN",
+      "Acute post-streptococcal glomerulonephritis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Subepithelial humps of immune complexes after streptococcal infection."
+    },
+    {
+     "canonicalAnswer": "Serum sickness",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Reaction to foreign protein, e.g. antivenom, with fever, rash and arthralgia."
+    },
+    {
+     "canonicalAnswer": "Arthus reaction",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Localised immune complex vasculitis at an injection site."
+    },
+    {
+     "canonicalAnswer": "Polyarteritis nodosa",
+     "aliases": [
+      "PAN"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Classically linked to hepatitis B antigen-antibody complexes."
+    },
+    {
+     "canonicalAnswer": "Extrinsic allergic alveolitis",
+     "aliases": [
+      "Hypersensitivity pneumonitis",
+      "Farmer's lung",
+      "Bird fancier's lung"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhaled antigen; type III with a type IV component."
+    },
+    {
+     "canonicalAnswer": "IgA vasculitis",
+     "aliases": [
+      "Henoch-Schönlein purpura",
+      "HSP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "IgA immune complexes in skin, gut and kidney."
+    },
+    {
+     "canonicalAnswer": "Cryoglobulinaemia",
+     "aliases": [
+      "Mixed cryoglobulinaemia",
+      "Cryoglobulinaemic vasculitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Cold-precipitating immune complexes, often with hepatitis C."
+    },
+    {
+     "canonicalAnswer": "Infective endocarditis glomerulonephritis",
+     "aliases": [
+      "Endocarditis-associated glomerulonephritis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Circulating immune complexes cause focal glomerulonephritis."
+    },
+    {
+     "canonicalAnswer": "Quartan malarial nephropathy",
+     "aliases": [
+      "Plasmodium malariae nephropathy",
+      "Malarial nephrotic syndrome"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Immune complexes from P. malariae cause nephrotic syndrome in African children.",
+     "darkHorseNote": "A tropical immune-complex nephropathy described in Nigerian children."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Goodpasture syndrome",
+     "aliases": [
+      "Anti-GBM disease"
+     ],
+     "explanation": "Antibody directed at a fixed tissue antigen: type II."
+    },
+    {
+     "answer": "Contact dermatitis",
+     "aliases": [
+      "Allergic contact dermatitis"
+     ],
+     "explanation": "T-cell mediated: type IV."
+    },
+    {
+     "answer": "Anaphylaxis",
+     "aliases": [],
+     "explanation": "IgE-mediated: type I."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Vasculitis",
+     "prompt": "Which vasculitis?"
+    },
+    {
+     "term": "Glomerulonephritis",
+     "prompt": "Which glomerulonephritis?"
+    }
+   ],
+   "hint": "Antigen-antibody complexes deposit and fix complement.",
+   "explanation": "Type III reactions occur when soluble immune complexes deposit in vessels, glomeruli and joints, activating complement and neutrophils.",
+   "references": [
+    {
+     "title": "Janeway's Immunobiology"
+    },
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "IMMU-0003",
+   "question": "Name a disease mediated by type II (antibody-mediated cytotoxic) hypersensitivity.",
+   "specialty": "Pathology",
+   "subspecialty": "Immunology",
+   "tags": [
+    "Hypersensitivity",
+    "Antibody-mediated"
+   ],
+   "questionType": "Classification",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Autoimmune haemolytic anaemia",
+     "aliases": [
+      "AIHA",
+      "Warm autoimmune haemolytic anaemia"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "IgG coats red cells for splenic destruction."
+    },
+    {
+     "canonicalAnswer": "Haemolytic transfusion reaction",
+     "aliases": [
+      "ABO incompatibility",
+      "Acute haemolytic transfusion reaction"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Preformed anti-A or anti-B lyses transfused cells."
+    },
+    {
+     "canonicalAnswer": "Graves disease",
+     "aliases": [
+      "Graves' disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "TSH receptor-stimulating antibodies (a stimulatory type II, sometimes called type V)."
+    },
+    {
+     "canonicalAnswer": "Myasthenia gravis",
+     "aliases": [
+      "MG"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Antibodies block and degrade acetylcholine receptors."
+    },
+    {
+     "canonicalAnswer": "Goodpasture syndrome",
+     "aliases": [
+      "Anti-GBM disease",
+      "Anti-glomerular basement membrane disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Antibodies to type IV collagen in glomerular and alveolar basement membrane."
+    },
+    {
+     "canonicalAnswer": "Haemolytic disease of the newborn",
+     "aliases": [
+      "HDN",
+      "Rhesus disease",
+      "Haemolytic disease of the fetus and newborn",
+      "HDFN"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Maternal IgG anti-D crosses the placenta."
+    },
+    {
+     "canonicalAnswer": "Immune thrombocytopenia",
+     "aliases": [
+      "ITP",
+      "Immune thrombocytopenic purpura"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Anti-GPIIb/IIIa antibodies cause platelet destruction."
+    },
+    {
+     "canonicalAnswer": "Pemphigus vulgaris",
+     "aliases": [
+      "Pemphigus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antibodies to desmoglein 3 cause intraepidermal blisters."
+    },
+    {
+     "canonicalAnswer": "Bullous pemphigoid",
+     "aliases": [
+      "Pemphigoid"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antibodies to hemidesmosomal BP180/BP230 cause subepidermal blisters."
+    },
+    {
+     "canonicalAnswer": "Acute rheumatic fever",
+     "aliases": [
+      "Rheumatic fever"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Molecular mimicry: streptococcal M protein antibodies cross-react with cardiac tissue."
+    },
+    {
+     "canonicalAnswer": "Pernicious anaemia",
+     "aliases": [
+      "Autoimmune gastritis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Antibodies to parietal cells and intrinsic factor."
+    },
+    {
+     "canonicalAnswer": "Hyperacute transplant rejection",
+     "aliases": [
+      "Hyperacute rejection"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Preformed donor-specific antibodies cause graft thrombosis within minutes."
+    },
+    {
+     "canonicalAnswer": "Neuromyelitis optica",
+     "aliases": [
+      "NMO",
+      "Devic disease",
+      "NMOSD"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Anti-aquaporin-4 antibodies with complement-mediated astrocyte injury."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Systemic lupus erythematosus",
+     "aliases": [
+      "SLE"
+     ],
+     "explanation": "Mainly immune complex (type III), though cytopenias are type II."
+    },
+    {
+     "answer": "Tuberculin reaction",
+     "aliases": [
+      "Mantoux reaction"
+     ],
+     "explanation": "Delayed T-cell (type IV) response."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Anaemia",
+     "prompt": "Which anaemia?"
+    },
+    {
+     "term": "Blistering disease",
+     "prompt": "Which blistering disease?"
+    }
+   ],
+   "hint": "Antibody against a fixed cell or tissue antigen.",
+   "explanation": "Type II reactions involve IgG or IgM against cell-surface or matrix antigens, causing lysis, opsonisation or receptor dysfunction.",
+   "references": [
+    {
+     "title": "Janeway's Immunobiology"
+    },
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "IMMU-0004",
+   "question": "Howell–Jolly bodies are seen on a blood film. Name a cause of hyposplenism or asplenia.",
+   "specialty": "Pathology",
+   "subspecialty": "Immunology",
+   "tags": [
+    "Hyposplenism",
+    "Infection risk",
+    "Sickle cell disease"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Sickle cell disease",
+     "aliases": [
+      "Sickle cell anaemia",
+      "HbSS"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Repeated splenic infarction causes autosplenectomy by later childhood."
+    },
+    {
+     "canonicalAnswer": "Splenectomy",
+     "aliases": [
+      "Surgical splenectomy",
+      "Post-splenectomy"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Removal for trauma or haematological disease."
+    },
+    {
+     "canonicalAnswer": "Coeliac disease",
+     "aliases": [
+      "Celiac disease",
+      "Gluten enteropathy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Hyposplenism occurs in a significant minority of adults."
+    },
+    {
+     "canonicalAnswer": "Inflammatory bowel disease",
+     "aliases": [
+      "IBD",
+      "Ulcerative colitis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Recognised association, particularly with ulcerative colitis."
+    },
+    {
+     "canonicalAnswer": "Alcoholic liver disease",
+     "aliases": [
+      "Alcohol-related liver disease"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Hyposplenism reported in advanced alcoholic liver disease."
+    },
+    {
+     "canonicalAnswer": "Systemic lupus erythematosus",
+     "aliases": [
+      "SLE"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Functional hyposplenism is a recognised complication."
+    },
+    {
+     "canonicalAnswer": "Amyloidosis",
+     "aliases": [
+      "AL amyloidosis",
+      "Splenic amyloidosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Splenic infiltration impairs filtration."
+    },
+    {
+     "canonicalAnswer": "Graft-versus-host disease",
+     "aliases": [
+      "GVHD",
+      "Chronic GVHD"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Chronic GVHD after stem cell transplant causes hyposplenism."
+    },
+    {
+     "canonicalAnswer": "Splenic irradiation",
+     "aliases": [
+      "Splenic radiotherapy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Radiotherapy to the spleen causes atrophy."
+    },
+    {
+     "canonicalAnswer": "Congenital asplenia",
+     "aliases": [
+      "Ivemark syndrome",
+      "Heterotaxy",
+      "Isolated congenital asplenia"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Heterotaxy syndromes with complex congenital heart disease."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Hereditary spherocytosis",
+     "aliases": [
+      "Spherocytosis"
+     ],
+     "explanation": "Causes splenomegaly; hyposplenism only follows splenectomy."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Bowel disease",
+     "prompt": "Which bowel disease?"
+    }
+   ],
+   "hint": "Sickling, surgery and the gut.",
+   "explanation": "Hyposplenic patients risk overwhelming infection with encapsulated bacteria and need vaccination and often prophylactic penicillin.",
+   "references": [
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0001",
+   "question": "Name an organism that causes neonatal meningitis.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Meningitis",
+    "Neonatology"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Group B Streptococcus",
+     "aliases": [
+      "GBS",
+      "Streptococcus agalactiae"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Leading cause in high-income settings; acquired from maternal vaginal colonisation."
+    },
+    {
+     "canonicalAnswer": "Escherichia coli",
+     "aliases": [
+      "E. coli",
+      "E coli K1"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "K1 capsular strains predominate, especially in preterm infants."
+    },
+    {
+     "canonicalAnswer": "Listeria monocytogenes",
+     "aliases": [
+      "Listeria"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Transplacental or perinatal; granulomatosis infantiseptica in severe cases."
+    },
+    {
+     "canonicalAnswer": "Klebsiella pneumoniae",
+     "aliases": [
+      "Klebsiella"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Major cause of neonatal sepsis and meningitis in Nigerian and other African units."
+    },
+    {
+     "canonicalAnswer": "Streptococcus pneumoniae",
+     "aliases": [
+      "Pneumococcus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Less common in neonates than later infancy but well recognised."
+    },
+    {
+     "canonicalAnswer": "Non-typhoidal Salmonella",
+     "aliases": [
+      "Salmonella",
+      "Salmonella enterica"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "An important neonatal and infant meningitis pathogen in sub-Saharan Africa."
+    },
+    {
+     "canonicalAnswer": "Herpes simplex virus",
+     "aliases": [
+      "HSV",
+      "Neonatal herpes"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Neonatal HSV causes meningoencephalitis; give aciclovir empirically when suspected."
+    },
+    {
+     "canonicalAnswer": "Citrobacter koseri",
+     "aliases": [
+      "Citrobacter diversus",
+      "Citrobacter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Notorious for causing brain abscesses complicating neonatal meningitis."
+    },
+    {
+     "canonicalAnswer": "Serratia marcescens",
+     "aliases": [
+      "Serratia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Nosocomial outbreaks in neonatal units."
+    },
+    {
+     "canonicalAnswer": "Enterococcus",
+     "aliases": [
+      "Enterococcus faecalis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Late-onset infection in hospitalised preterm infants."
+    },
+    {
+     "canonicalAnswer": "Candida",
+     "aliases": [
+      "Candida albicans",
+      "Candida meningitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Very low birthweight infants on prolonged antibiotics."
+    },
+    {
+     "canonicalAnswer": "Cronobacter sakazakii",
+     "aliases": [
+      "Enterobacter sakazakii",
+      "Cronobacter"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Linked to contaminated powdered infant formula; causes meningitis with brain infarcts.",
+     "darkHorseNote": "Traced to the feeding bottle rather than the birth canal."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Neisseria meningitidis",
+     "aliases": [
+      "Meningococcus"
+     ],
+     "explanation": "A leading cause in older children and adults, but rare in neonates."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Streptococcus",
+     "prompt": "Which streptococcus?"
+    },
+    {
+     "term": "Gram-negative bacilli",
+     "prompt": "Name a specific Gram-negative organism."
+    }
+   ],
+   "hint": "Birth canal flora and the neonatal unit.",
+   "explanation": "Neonatal meningitis is caused mainly by GBS, E. coli and Listeria; in African units Klebsiella and Salmonella are prominent. Empirical cover is typically ampicillin plus a third-generation cephalosporin or aminoglycoside.",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    },
+    {
+     "title": "Nelson Textbook of Pediatrics"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0002",
+   "question": "A 34-year-old man with untreated HIV (CD4 count 40 cells/µL) presents with headache and fever. Name an organism that could be causing his meningitis.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Meningitis",
+    "HIV"
+   ],
+   "questionType": "Clinical scenario",
+   "difficulty": "Advanced",
+   "answers": [
+    {
+     "canonicalAnswer": "Cryptococcus neoformans",
+     "aliases": [
+      "Cryptococcus",
+      "Cryptococcal meningitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Leading cause of adult meningitis in much of sub-Saharan Africa; check CrAg and opening pressure."
+    },
+    {
+     "canonicalAnswer": "Mycobacterium tuberculosis",
+     "aliases": [
+      "Tuberculosis",
+      "TB",
+      "Tuberculous meningitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "TB meningitis has high mortality in HIV; CSF lymphocytes, high protein, low glucose."
+    },
+    {
+     "canonicalAnswer": "Streptococcus pneumoniae",
+     "aliases": [
+      "Pneumococcus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Pneumococcal meningitis is much commoner in HIV."
+    },
+    {
+     "canonicalAnswer": "Treponema pallidum",
+     "aliases": [
+      "Syphilis",
+      "Neurosyphilis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Early neurosyphilis with meningitis is more frequent in HIV."
+    },
+    {
+     "canonicalAnswer": "Listeria monocytogenes",
+     "aliases": [
+      "Listeria"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Cell-mediated immune defects predispose to Listeria meningitis."
+    },
+    {
+     "canonicalAnswer": "HIV",
+     "aliases": [
+      "Human immunodeficiency virus",
+      "HIV aseptic meningitis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "HIV itself can cause aseptic meningitis, particularly at seroconversion."
+    },
+    {
+     "canonicalAnswer": "Non-typhoidal Salmonella",
+     "aliases": [
+      "Salmonella"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "NTS bacteraemia and meningitis occur in African adults with advanced HIV."
+    },
+    {
+     "canonicalAnswer": "Histoplasma capsulatum",
+     "aliases": [
+      "Histoplasma",
+      "Histoplasmosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Disseminated histoplasmosis can involve the meninges."
+    },
+    {
+     "canonicalAnswer": "Cytomegalovirus",
+     "aliases": [
+      "CMV"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Causes ventriculoencephalitis at very low CD4 counts."
+    },
+    {
+     "canonicalAnswer": "Varicella zoster virus",
+     "aliases": [
+      "VZV"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Causes meningitis and vasculopathy in immunosuppression."
+    },
+    {
+     "canonicalAnswer": "Coccidioides immitis",
+     "aliases": [
+      "Coccidioides",
+      "Coccidioidomycosis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Chronic basal meningitis in endemic Americas."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "JC virus",
+     "aliases": [
+      "John Cunningham virus",
+      "PML"
+     ],
+     "explanation": "Causes progressive multifocal leukoencephalopathy, not meningitis."
+    },
+    {
+     "answer": "Toxoplasma gondii",
+     "aliases": [
+      "Toxoplasma"
+     ],
+     "explanation": "Typically causes ring-enhancing abscesses rather than meningitis."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Fungus",
+     "prompt": "Which fungus?"
+    },
+    {
+     "term": "Virus",
+     "prompt": "Which virus?"
+    }
+   ],
+   "hint": "Fungal, mycobacterial and bacterial causes.",
+   "explanation": "At low CD4 counts, cryptococcal and TB meningitis dominate in Africa; WHO recommends CrAg screening and deferring ART for 4–6 weeks in cryptococcal meningitis.",
+   "references": [
+    {
+     "title": "WHO Guidelines for diagnosing, preventing and managing cryptococcal disease"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO"
+  },
+  {
+   "id": "MICR-0003",
+   "question": "Name a bacterial cause of \"atypical\" pneumonia.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Pneumonia",
+    "Atypical organisms"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Mycoplasma pneumoniae",
+     "aliases": [
+      "Mycoplasma"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Young adults; cold agglutinins, erythema multiforme."
+    },
+    {
+     "canonicalAnswer": "Legionella pneumophila",
+     "aliases": [
+      "Legionella",
+      "Legionnaires' disease"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Water systems; hyponatraemia, diarrhoea, confusion; urinary antigen test."
+    },
+    {
+     "canonicalAnswer": "Chlamydophila pneumoniae",
+     "aliases": [
+      "Chlamydia pneumoniae"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Mild pneumonia with pharyngitis and hoarseness."
+    },
+    {
+     "canonicalAnswer": "Chlamydophila psittaci",
+     "aliases": [
+      "Chlamydia psittaci",
+      "Psittacosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Bird exposure; splenomegaly and high fever."
+    },
+    {
+     "canonicalAnswer": "Coxiella burnetii",
+     "aliases": [
+      "Q fever",
+      "Coxiella"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Livestock exposure; pneumonia, hepatitis or endocarditis."
+    },
+    {
+     "canonicalAnswer": "Francisella tularensis",
+     "aliases": [
+      "Tularaemia",
+      "Francisella"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Pneumonic tularaemia after rabbit or tick exposure."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Streptococcus pneumoniae",
+     "aliases": [
+      "Pneumococcus"
+     ],
+     "explanation": "The commonest typical pneumonia pathogen."
+    },
+    {
+     "answer": "Klebsiella pneumoniae",
+     "aliases": [
+      "Klebsiella"
+     ],
+     "explanation": "Typical lobar pneumonia, often in alcoholics."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Chlamydia",
+     "prompt": "Which Chlamydia species?"
+    }
+   ],
+   "hint": "They lack a cell wall or live intracellularly.",
+   "explanation": "Atypical organisms are not seen on Gram stain or routine culture and do not respond to beta-lactams; macrolides, tetracyclines or quinolones are used.",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    },
+    {
+     "title": "BTS guidelines for the management of community acquired pneumonia in adults"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0004",
+   "question": "Name a bacterium whose disease is caused mainly by an exotoxin.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Toxins",
+    "Exotoxins"
+   ],
+   "questionType": "Mechanism",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Clostridium tetani",
+     "aliases": [
+      "Tetanus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Tetanospasmin blocks inhibitory GABA and glycine release; neonatal tetanus remains a problem in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Vibrio cholerae",
+     "aliases": [
+      "Cholera"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Cholera toxin raises cAMP causing secretory diarrhoea."
+    },
+    {
+     "canonicalAnswer": "Corynebacterium diphtheriae",
+     "aliases": [
+      "Diphtheria"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Diphtheria toxin ADP-ribosylates EF-2, halting protein synthesis."
+    },
+    {
+     "canonicalAnswer": "Clostridium botulinum",
+     "aliases": [
+      "Botulism"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Botulinum toxin cleaves SNARE proteins, blocking acetylcholine release."
+    },
+    {
+     "canonicalAnswer": "Clostridioides difficile",
+     "aliases": [
+      "Clostridium difficile",
+      "C. difficile",
+      "C diff"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Toxins A and B cause pseudomembranous colitis."
+    },
+    {
+     "canonicalAnswer": "Staphylococcus aureus",
+     "aliases": [
+      "S. aureus",
+      "Staph aureus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "TSST-1, enterotoxins and exfoliative toxins."
+    },
+    {
+     "canonicalAnswer": "Bordetella pertussis",
+     "aliases": [
+      "Pertussis",
+      "Whooping cough"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Pertussis toxin inhibits Gi, raising cAMP; lymphocytosis."
+    },
+    {
+     "canonicalAnswer": "Streptococcus pyogenes",
+     "aliases": [
+      "Group A Streptococcus",
+      "GAS"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Pyrogenic exotoxins cause scarlet fever and toxic shock."
+    },
+    {
+     "canonicalAnswer": "Enterohaemorrhagic Escherichia coli",
+     "aliases": [
+      "EHEC",
+      "E. coli O157:H7",
+      "STEC",
+      "Shiga toxin-producing E. coli"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Shiga-like toxin causes bloody diarrhoea and HUS."
+    },
+    {
+     "canonicalAnswer": "Enterotoxigenic Escherichia coli",
+     "aliases": [
+      "ETEC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Heat-labile and heat-stable toxins cause travellers diarrhoea."
+    },
+    {
+     "canonicalAnswer": "Bacillus anthracis",
+     "aliases": [
+      "Anthrax"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Oedema factor and lethal factor with protective antigen."
+    },
+    {
+     "canonicalAnswer": "Clostridium perfringens",
+     "aliases": [
+      "Gas gangrene"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Alpha toxin (lecithinase) destroys cell membranes."
+    },
+    {
+     "canonicalAnswer": "Bacillus cereus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Emetic toxin from reheated rice; diarrhoeal enterotoxin."
+    },
+    {
+     "canonicalAnswer": "Shigella dysenteriae",
+     "aliases": [
+      "Shigella dysenteriae type 1"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Shiga toxin inhibits the 60S ribosome; can cause HUS."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Neisseria meningitidis",
+     "aliases": [
+      "Meningococcus"
+     ],
+     "explanation": "Shock is driven mainly by endotoxin (lipooligosaccharide)."
+    },
+    {
+     "answer": "Mycobacterium tuberculosis",
+     "aliases": [
+      "TB"
+     ],
+     "explanation": "Disease results from cell-mediated immunity, not exotoxin."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Clostridium",
+     "prompt": "Which Clostridium species?"
+    },
+    {
+     "term": "Escherichia coli",
+     "prompt": "Which pathotype of E. coli?"
+    }
+   ],
+   "hint": "Think toxin-mediated syndromes and vaccines made from toxoids.",
+   "explanation": "Exotoxins are secreted proteins, often with A-B structure; several are prevented by toxoid vaccines (tetanus, diphtheria, pertussis).",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    },
+    {
+     "title": "Mims' Medical Microbiology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0005",
+   "question": "Name a genus of Gram-positive bacilli (rods) of medical importance.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Gram stain",
+    "Gram-positive bacilli"
+   ],
+   "questionType": "Classification",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Clostridium",
+     "aliases": [
+      "Clostridioides"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Spore-forming anaerobes: tetanus, botulism, gas gangrene and C. difficile colitis."
+    },
+    {
+     "canonicalAnswer": "Bacillus",
+     "aliases": [
+      "Bacillus anthracis",
+      "Bacillus cereus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Aerobic spore-formers: anthrax and food poisoning."
+    },
+    {
+     "canonicalAnswer": "Listeria",
+     "aliases": [
+      "Listeria monocytogenes"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Tumbling motility; neonatal and pregnancy infections."
+    },
+    {
+     "canonicalAnswer": "Corynebacterium",
+     "aliases": [
+      "Corynebacterium diphtheriae"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Club-shaped rods in Chinese-letter arrangement; diphtheria."
+    },
+    {
+     "canonicalAnswer": "Actinomyces",
+     "aliases": [
+      "Actinomyces israelii"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Branching anaerobes forming sulphur granules; cervicofacial actinomycosis."
+    },
+    {
+     "canonicalAnswer": "Nocardia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Branching, weakly acid-fast aerobes; lung and brain abscess in immunosuppression."
+    },
+    {
+     "canonicalAnswer": "Mycobacterium",
+     "aliases": [
+      "Mycobacteria"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Gram-positive-type wall but stains poorly; identified as acid-fast bacilli."
+    },
+    {
+     "canonicalAnswer": "Cutibacterium",
+     "aliases": [
+      "Propionibacterium",
+      "Cutibacterium acnes",
+      "Propionibacterium acnes"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Skin anaerobe linked to acne and prosthetic shoulder infections."
+    },
+    {
+     "canonicalAnswer": "Lactobacillus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Vaginal commensal; occasional endocarditis."
+    },
+    {
+     "canonicalAnswer": "Erysipelothrix",
+     "aliases": [
+      "Erysipelothrix rhusiopathiae",
+      "Erysipeloid"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Occupational skin infection in fish and meat handlers.",
+     "darkHorseNote": "A Gram-positive rod named for its pig disease that infects butchers."
+    },
+    {
+     "canonicalAnswer": "Tropheryma",
+     "aliases": [
+      "Tropheryma whipplei",
+      "Whipple's disease"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Actinomycete causing Whipple disease with PAS-positive macrophages."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Neisseria",
+     "aliases": [
+      "Neisseria meningitidis"
+     ],
+     "explanation": "Gram-negative diplococci."
+    },
+    {
+     "answer": "Haemophilus",
+     "aliases": [
+      "Haemophilus influenzae"
+     ],
+     "explanation": "Gram-negative coccobacilli."
+    }
+   ],
+   "hint": "Spore formers, branching rods and diphtheroids.",
+   "explanation": "Medically important Gram-positive rods include spore-formers (Clostridium, Bacillus) and non-spore-formers (Listeria, Corynebacterium, Actinomyces, Nocardia).",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0006",
+   "question": "Name a virus that is directly implicated in causing a human cancer.",
+   "specialty": "Microbiology",
+   "subspecialty": "Virology",
+   "tags": [
+    "Oncogenic viruses",
+    "Cancer"
+   ],
+   "questionType": "Associations",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Human papillomavirus",
+     "aliases": [
+      "HPV",
+      "HPV 16",
+      "HPV 18"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "E6 and E7 inactivate p53 and Rb; cervical, anal and oropharyngeal cancer."
+    },
+    {
+     "canonicalAnswer": "Hepatitis B virus",
+     "aliases": [
+      "HBV",
+      "Hepatitis B"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Major cause of hepatocellular carcinoma in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Epstein-Barr virus",
+     "aliases": [
+      "EBV",
+      "HHV-4",
+      "Human herpesvirus 4"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Endemic Burkitt lymphoma, nasopharyngeal carcinoma and Hodgkin lymphoma."
+    },
+    {
+     "canonicalAnswer": "Hepatitis C virus",
+     "aliases": [
+      "HCV",
+      "Hepatitis C"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Chronic infection leads to HCC and B-cell lymphoma."
+    },
+    {
+     "canonicalAnswer": "Human herpesvirus 8",
+     "aliases": [
+      "HHV-8",
+      "KSHV",
+      "Kaposi sarcoma-associated herpesvirus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Causes Kaposi sarcoma, primary effusion lymphoma and multicentric Castleman disease."
+    },
+    {
+     "canonicalAnswer": "Human T-lymphotropic virus 1",
+     "aliases": [
+      "HTLV-1",
+      "HTLV-I"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Adult T-cell leukaemia/lymphoma; endemic in parts of West Africa."
+    },
+    {
+     "canonicalAnswer": "Merkel cell polyomavirus",
+     "aliases": [
+      "MCPyV",
+      "Merkel cell virus"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Clonally integrated in most Merkel cell carcinomas."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "HIV",
+     "aliases": [
+      "Human immunodeficiency virus"
+     ],
+     "explanation": "Raises cancer risk mainly through immunosuppression rather than direct oncogenesis."
+    },
+    {
+     "answer": "Cytomegalovirus",
+     "aliases": [
+      "CMV"
+     ],
+     "explanation": "Not established as a direct cause of human cancer."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Herpesvirus",
+     "prompt": "Which herpesvirus?"
+    },
+    {
+     "term": "Hepatitis virus",
+     "prompt": "Which hepatitis virus?"
+    }
+   ],
+   "hint": "Burkitt, cervix, liver, Kaposi.",
+   "explanation": "About one in ten cancers worldwide are virus-related, more in sub-Saharan Africa; HBV and HPV vaccines prevent many of them.",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    },
+    {
+     "title": "Robbins & Cotran Pathologic Basis of Disease"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0007",
+   "question": "Name an infectious cause of bloody diarrhoea (dysentery).",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Dysentery",
+    "Diarrhoea"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Shigella",
+     "aliases": [
+      "Shigellosis",
+      "Shigella dysenteriae",
+      "Shigella flexneri",
+      "Bacillary dysentery"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Commonest cause of bacillary dysentery in children in Africa; very low infectious dose."
+    },
+    {
+     "canonicalAnswer": "Entamoeba histolytica",
+     "aliases": [
+      "Amoebic dysentery",
+      "Amoebiasis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Flask-shaped ulcers; may cause amoebic liver abscess."
+    },
+    {
+     "canonicalAnswer": "Campylobacter jejuni",
+     "aliases": [
+      "Campylobacter"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Commonest bacterial gastroenteritis in many countries; linked to Guillain-Barré syndrome."
+    },
+    {
+     "canonicalAnswer": "Enterohaemorrhagic Escherichia coli",
+     "aliases": [
+      "EHEC",
+      "E. coli O157:H7",
+      "STEC"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Bloody diarrhoea that may progress to HUS; avoid antibiotics."
+    },
+    {
+     "canonicalAnswer": "Non-typhoidal Salmonella",
+     "aliases": [
+      "Salmonella enteritidis",
+      "Salmonella typhimurium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Usually watery but can cause dysentery."
+    },
+    {
+     "canonicalAnswer": "Clostridioides difficile",
+     "aliases": [
+      "Clostridium difficile",
+      "C. difficile"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antibiotic-associated colitis, occasionally bloody."
+    },
+    {
+     "canonicalAnswer": "Enteroinvasive Escherichia coli",
+     "aliases": [
+      "EIEC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Invades colonic mucosa like Shigella."
+    },
+    {
+     "canonicalAnswer": "Yersinia enterocolitica",
+     "aliases": [
+      "Yersinia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Mesenteric adenitis mimicking appendicitis."
+    },
+    {
+     "canonicalAnswer": "Cytomegalovirus colitis",
+     "aliases": [
+      "CMV colitis",
+      "Cytomegalovirus"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "In advanced HIV or transplant recipients."
+    },
+    {
+     "canonicalAnswer": "Schistosoma mansoni",
+     "aliases": [
+      "Intestinal schistosomiasis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Colonic egg granulomas cause bloody diarrhoea and polyps."
+    },
+    {
+     "canonicalAnswer": "Balantidium coli",
+     "aliases": [
+      "Balantidiasis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "The only ciliate pathogen of humans; pig contact."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Vibrio cholerae",
+     "aliases": [
+      "Cholera"
+     ],
+     "explanation": "Causes profuse watery rice-water stools, not dysentery."
+    },
+    {
+     "answer": "Rotavirus",
+     "aliases": [],
+     "explanation": "Causes watery diarrhoea in infants."
+    },
+    {
+     "answer": "Giardia lamblia",
+     "aliases": [
+      "Giardia"
+     ],
+     "explanation": "Causes non-bloody, greasy diarrhoea."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Escherichia coli",
+     "prompt": "Which E. coli pathotype?"
+    }
+   ],
+   "hint": "Invasive bacteria and an amoeba.",
+   "explanation": "Dysentery results from mucosal invasion or cytotoxins; WHO recommends ciprofloxacin for presumed shigellosis in children.",
+   "references": [
+    {
+     "title": "Sherris Medical Microbiology"
+    },
+    {
+     "title": "Manson's Tropical Diseases"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0008",
+   "question": "Name an organism that causes infective endocarditis.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Infective endocarditis"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Staphylococcus aureus",
+     "aliases": [
+      "S. aureus",
+      "Staph aureus",
+      "MRSA"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Commonest overall cause, acute, and typical in people who inject drugs."
+    },
+    {
+     "canonicalAnswer": "Viridans streptococci",
+     "aliases": [
+      "Streptococcus viridans",
+      "Streptococcus sanguinis",
+      "Streptococcus mitis",
+      "Streptococcus mutans"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Subacute endocarditis on damaged, often rheumatic, valves after dental bacteraemia."
+    },
+    {
+     "canonicalAnswer": "Enterococcus",
+     "aliases": [
+      "Enterococcus faecalis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Elderly men after genitourinary procedures."
+    },
+    {
+     "canonicalAnswer": "Coagulase-negative staphylococci",
+     "aliases": [
+      "Staphylococcus epidermidis",
+      "CoNS"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Prosthetic valve endocarditis."
+    },
+    {
+     "canonicalAnswer": "Streptococcus gallolyticus",
+     "aliases": [
+      "Streptococcus bovis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Strongly associated with colorectal neoplasia; colonoscopy needed."
+    },
+    {
+     "canonicalAnswer": "HACEK organisms",
+     "aliases": [
+      "HACEK",
+      "Haemophilus parainfluenzae",
+      "Aggregatibacter",
+      "Cardiobacterium hominis",
+      "Eikenella corrodens",
+      "Kingella kingae"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Fastidious Gram-negatives causing culture-negative endocarditis."
+    },
+    {
+     "canonicalAnswer": "Candida",
+     "aliases": [
+      "Candida albicans",
+      "Fungal endocarditis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Prosthetic valves, IV drug use and long-term lines."
+    },
+    {
+     "canonicalAnswer": "Coxiella burnetii",
+     "aliases": [
+      "Q fever"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Culture-negative endocarditis; diagnose by serology."
+    },
+    {
+     "canonicalAnswer": "Bartonella",
+     "aliases": [
+      "Bartonella quintana",
+      "Bartonella henselae"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Culture-negative endocarditis in homeless people and cat owners."
+    },
+    {
+     "canonicalAnswer": "Brucella",
+     "aliases": [
+      "Brucellosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Endocarditis is the main cause of brucellosis deaths."
+    },
+    {
+     "canonicalAnswer": "Tropheryma whipplei",
+     "aliases": [
+      "Whipple's disease endocarditis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Blood culture-negative endocarditis diagnosed by PCR of excised valves.",
+     "darkHorseNote": "Whipple disease can present solely as valve infection without gut symptoms."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Streptococcus pyogenes",
+     "aliases": [
+      "Group A Streptococcus"
+     ],
+     "explanation": "Causes rheumatic heart disease via autoimmunity, but is an uncommon direct cause of endocarditis."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Streptococcus",
+     "prompt": "Which streptococcus?"
+    },
+    {
+     "term": "Staphylococcus",
+     "prompt": "Which staphylococcus?"
+    }
+   ],
+   "hint": "Mouth, skin, gut and culture-negative causes.",
+   "explanation": "In Nigeria, rheumatic valve disease remains a key substrate; blood cultures before antibiotics and the modified Duke criteria guide diagnosis.",
+   "references": [
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    },
+    {
+     "title": "ESC Guidelines for the management of endocarditis"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "MICR-0009",
+   "question": "A 9-year-old with sickle cell disease has fever and a swollen, tender tibia. Name an organism that commonly causes osteomyelitis in this setting.",
+   "specialty": "Microbiology",
+   "subspecialty": "Microbiology",
+   "tags": [
+    "Osteomyelitis",
+    "Sickle cell disease"
+   ],
+   "questionType": "Clinical scenario",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Salmonella",
+     "aliases": [
+      "Non-typhoidal Salmonella",
+      "Salmonella typhimurium",
+      "Salmonella typhi"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "The classic association; infarcted bowel and bone favour Salmonella seeding."
+    },
+    {
+     "canonicalAnswer": "Staphylococcus aureus",
+     "aliases": [
+      "S. aureus",
+      "Staph aureus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "The commonest cause of osteomyelitis overall and frequent in SCD."
+    },
+    {
+     "canonicalAnswer": "Escherichia coli",
+     "aliases": [
+      "E. coli"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Gram-negative enteric organisms seed infarcted bone."
+    },
+    {
+     "canonicalAnswer": "Klebsiella",
+     "aliases": [
+      "Klebsiella pneumoniae"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Another enteric Gram-negative reported in SCD osteomyelitis."
+    },
+    {
+     "canonicalAnswer": "Streptococcus pneumoniae",
+     "aliases": [
+      "Pneumococcus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Hyposplenism predisposes to invasive pneumococcal disease including bone."
+    },
+    {
+     "canonicalAnswer": "Haemophilus influenzae",
+     "aliases": [
+      "Hib",
+      "Haemophilus influenzae type b"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Encapsulated organism; now less common after Hib vaccination."
+    },
+    {
+     "canonicalAnswer": "Mycobacterium tuberculosis",
+     "aliases": [
+      "Tuberculosis",
+      "TB",
+      "Tuberculous osteomyelitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Tuberculous osteomyelitis and dactylitis occur in endemic areas."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Pseudomonas aeruginosa",
+     "aliases": [
+      "Pseudomonas"
+     ],
+     "explanation": "Classically linked to puncture wounds through shoes and IV drug use, not sickle cell disease."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Gram-negative bacilli",
+     "prompt": "Name a specific Gram-negative organism."
+    }
+   ],
+   "hint": "Think about infarcted gut and bone.",
+   "explanation": "Distinguishing osteomyelitis from bone infarction is difficult in SCD; blood cultures and imaging guide therapy, and empirical cover must include Salmonella.",
+   "references": [
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    },
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PARA-0001",
+   "question": "Name a helminth that can cause pulmonary infiltrates with eosinophilia.",
+   "specialty": "Microbiology",
+   "subspecialty": "Parasitology",
+   "tags": [
+    "Helminths",
+    "Eosinophilia",
+    "Lung"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Ascaris lumbricoides",
+     "aliases": [
+      "Ascaris",
+      "Roundworm",
+      "Ascariasis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Larval lung migration causes Löffler syndrome."
+    },
+    {
+     "canonicalAnswer": "Hookworm",
+     "aliases": [
+      "Necator americanus",
+      "Ancylostoma duodenale"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Larvae migrate through lungs after skin penetration."
+    },
+    {
+     "canonicalAnswer": "Strongyloides stercoralis",
+     "aliases": [
+      "Strongyloides",
+      "Strongyloidiasis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Lung migration; hyperinfection in steroid-treated or HTLV-1 patients."
+    },
+    {
+     "canonicalAnswer": "Schistosoma",
+     "aliases": [
+      "Schistosomiasis",
+      "Katayama fever",
+      "Acute schistosomiasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Katayama syndrome causes fever, cough and pulmonary infiltrates."
+    },
+    {
+     "canonicalAnswer": "Wuchereria bancrofti",
+     "aliases": [
+      "Tropical pulmonary eosinophilia",
+      "Brugia malayi",
+      "Lymphatic filariasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Tropical pulmonary eosinophilia: nocturnal wheeze, very high IgE; responds to DEC."
+    },
+    {
+     "canonicalAnswer": "Toxocara",
+     "aliases": [
+      "Toxocara canis",
+      "Toxocariasis",
+      "Visceral larva migrans"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Dog roundworm larvae wander through liver and lungs in children."
+    },
+    {
+     "canonicalAnswer": "Paragonimus",
+     "aliases": [
+      "Paragonimus uterobilateralis",
+      "Paragonimus africanus",
+      "Lung fluke",
+      "Paragonimiasis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Lung fluke from undercooked crabs; endemic foci in south-eastern Nigeria and Cameroon.",
+     "darkHorseNote": "A lung fluke often misdiagnosed as smear-negative TB in Nigeria."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Enterobius vermicularis",
+     "aliases": [
+      "Threadworm",
+      "Pinworm"
+     ],
+     "explanation": "Has no tissue migratory phase and rarely causes eosinophilia."
+    },
+    {
+     "answer": "Taenia saginata",
+     "aliases": [
+      "Beef tapeworm"
+     ],
+     "explanation": "Remains in the gut lumen with no lung migration."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Worms",
+     "prompt": "Which worm? Name the helminth."
+    },
+    {
+     "term": "Filaria",
+     "prompt": "Which filarial worm?"
+    }
+   ],
+   "hint": "Larvae that travel through the lungs.",
+   "explanation": "Pulmonary eosinophilia arises from larval migration (Ascaris, hookworm, Strongyloides), early schistosomiasis, filarial immune reactions or adult lung flukes.",
+   "references": [
+    {
+     "title": "Manson's Tropical Diseases"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PARA-0002",
+   "question": "Name a human parasite transmitted by an arthropod vector.",
+   "specialty": "Microbiology",
+   "subspecialty": "Parasitology",
+   "tags": [
+    "Vector-borne disease",
+    "Arthropods"
+   ],
+   "questionType": "Associations",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Plasmodium",
+     "aliases": [
+      "Malaria",
+      "Plasmodium falciparum"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Transmitted by female Anopheles mosquitoes."
+    },
+    {
+     "canonicalAnswer": "Onchocerca volvulus",
+     "aliases": [
+      "Onchocerciasis",
+      "River blindness",
+      "Onchocerca"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Simulium blackflies breeding in fast-flowing rivers; treated with ivermectin."
+    },
+    {
+     "canonicalAnswer": "Wuchereria bancrofti",
+     "aliases": [
+      "Lymphatic filariasis",
+      "Elephantiasis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Transmitted by Culex, Anopheles and Aedes mosquitoes."
+    },
+    {
+     "canonicalAnswer": "Leishmania",
+     "aliases": [
+      "Leishmaniasis",
+      "Kala-azar"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Phlebotomine sandflies."
+    },
+    {
+     "canonicalAnswer": "Trypanosoma brucei gambiense",
+     "aliases": [
+      "African trypanosomiasis",
+      "Sleeping sickness",
+      "Trypanosoma brucei"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Tsetse fly (Glossina); foci persist in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Loa loa",
+     "aliases": [
+      "Loiasis",
+      "African eye worm"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Chrysops deer flies; caution with ivermectin at high microfilarial loads."
+    },
+    {
+     "canonicalAnswer": "Trypanosoma cruzi",
+     "aliases": [
+      "Chagas disease",
+      "American trypanosomiasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Triatomine (reduviid) bugs in Latin America."
+    },
+    {
+     "canonicalAnswer": "Babesia",
+     "aliases": [
+      "Babesiosis",
+      "Babesia microti"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Ixodes ticks; severe in asplenic patients."
+    },
+    {
+     "canonicalAnswer": "Mansonella perstans",
+     "aliases": [
+      "Mansonella",
+      "Mansonelliasis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Culicoides biting midges; very common in West and Central Africa."
+    },
+    {
+     "canonicalAnswer": "Dracunculus medinensis",
+     "aliases": [
+      "Guinea worm",
+      "Dracunculiasis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Larvae develop in Cyclops copepods swallowed in drinking water.",
+     "darkHorseNote": "The arthropod is swallowed, not biting; Nigeria was certified free of transmission in 2013."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Schistosoma",
+     "aliases": [
+      "Schistosomiasis"
+     ],
+     "explanation": "Intermediate host is a freshwater snail, a mollusc not an arthropod."
+    },
+    {
+     "answer": "Ascaris lumbricoides",
+     "aliases": [
+      "Ascaris"
+     ],
+     "explanation": "Faeco-oral transmission of eggs."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Worm",
+     "prompt": "Which worm?"
+    },
+    {
+     "term": "Trypanosome",
+     "prompt": "Which Trypanosoma species?"
+    }
+   ],
+   "hint": "Mosquitoes, flies, bugs, ticks and copepods.",
+   "explanation": "Arthropod-borne parasites dominate tropical disease in Nigeria; vector control is central to malaria, onchocerciasis and filariasis programmes.",
+   "references": [
+    {
+     "title": "Manson's Tropical Diseases"
+    },
+    {
+     "title": "WHO Guidelines for malaria"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PARA-0004",
+   "question": "Name a protozoan that causes diarrhoea in humans.",
+   "specialty": "Microbiology",
+   "subspecialty": "Parasitology",
+   "tags": [
+    "Protozoa",
+    "Diarrhoea"
+   ],
+   "questionType": "Aetiology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Giardia lamblia",
+     "aliases": [
+      "Giardia",
+      "Giardia intestinalis",
+      "Giardia duodenalis",
+      "Giardiasis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Greasy foul diarrhoea and malabsorption; pear-shaped trophozoites."
+    },
+    {
+     "canonicalAnswer": "Entamoeba histolytica",
+     "aliases": [
+      "Amoebiasis",
+      "Amoebic dysentery"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Invasive colitis with flask-shaped ulcers."
+    },
+    {
+     "canonicalAnswer": "Cryptosporidium",
+     "aliases": [
+      "Cryptosporidium parvum",
+      "Cryptosporidiosis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Severe chronic diarrhoea in HIV and malnourished children; modified acid-fast oocysts."
+    },
+    {
+     "canonicalAnswer": "Cystoisospora belli",
+     "aliases": [
+      "Isospora belli",
+      "Isosporiasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Chronic diarrhoea in HIV; treat with co-trimoxazole."
+    },
+    {
+     "canonicalAnswer": "Cyclospora cayetanensis",
+     "aliases": [
+      "Cyclospora"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Food-borne outbreaks from fresh produce; autofluorescent oocysts."
+    },
+    {
+     "canonicalAnswer": "Balantidium coli",
+     "aliases": [
+      "Balantidiasis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Ciliate pathogen linked to pigs."
+    },
+    {
+     "canonicalAnswer": "Blastocystis",
+     "aliases": [
+      "Blastocystis hominis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Pathogenicity debated; occasionally treated when no other cause found."
+    },
+    {
+     "canonicalAnswer": "Sarcocystis",
+     "aliases": [
+      "Sarcocystis hominis",
+      "Sarcocystosis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Intestinal sarcocystosis from undercooked beef or pork."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Microsporidia",
+     "aliases": [
+      "Enterocytozoon bieneusi"
+     ],
+     "explanation": "Cause diarrhoea in HIV but are now classified as fungi."
+    },
+    {
+     "answer": "Trichomonas vaginalis",
+     "aliases": [
+      "Trichomonas"
+     ],
+     "explanation": "A flagellate causing genital infection, not diarrhoea."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Amoeba",
+     "prompt": "Which amoeba?"
+    },
+    {
+     "term": "Coccidia",
+     "prompt": "Which coccidian parasite?"
+    }
+   ],
+   "hint": "Flagellates, amoebae, coccidia and a ciliate.",
+   "explanation": "Intestinal protozoa spread faeco-orally; coccidian parasites are important in HIV, and stool microscopy needs special stains.",
+   "references": [
+    {
+     "title": "Manson's Tropical Diseases"
+    },
+    {
+     "title": "Sherris Medical Microbiology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0001",
+   "question": "Name a drug that can cause hyperprolactinaemia.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "Hyperprolactinaemia",
+    "Dopamine"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Haloperidol",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Potent D2 blockade in the tuberoinfundibular pathway removes dopamine inhibition of prolactin."
+    },
+    {
+     "canonicalAnswer": "Metoclopramide",
+     "aliases": [
+      "Maxolon",
+      "Reglan"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "D2 antagonist antiemetic; galactorrhoea is recognised."
+    },
+    {
+     "canonicalAnswer": "Risperidone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Among the atypicals, most likely to raise prolactin."
+    },
+    {
+     "canonicalAnswer": "Chlorpromazine",
+     "aliases": [
+      "Largactil"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Typical phenothiazine antipsychotic."
+    },
+    {
+     "canonicalAnswer": "Domperidone",
+     "aliases": [
+      "Motilium"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Acts on the pituitary, which lies outside the blood-brain barrier."
+    },
+    {
+     "canonicalAnswer": "Amisulpride",
+     "aliases": [
+      "Sulpiride"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Substituted benzamides cause marked hyperprolactinaemia."
+    },
+    {
+     "canonicalAnswer": "Methyldopa",
+     "aliases": [
+      "Aldomet"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Depletes central dopamine; used widely in pregnancy in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Opioids",
+     "aliases": [
+      "Morphine",
+      "Methadone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Opioids stimulate prolactin release."
+    },
+    {
+     "canonicalAnswer": "Verapamil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "The calcium channel blocker most associated with hyperprolactinaemia."
+    },
+    {
+     "canonicalAnswer": "Selective serotonin reuptake inhibitors",
+     "aliases": [
+      "SSRIs",
+      "Fluoxetine",
+      "Paroxetine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Serotonergic stimulation of prolactin release."
+    },
+    {
+     "canonicalAnswer": "Tricyclic antidepressants",
+     "aliases": [
+      "TCAs",
+      "Clomipramine",
+      "Amitriptyline"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Recognised cause, particularly clomipramine."
+    },
+    {
+     "canonicalAnswer": "Cimetidine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "High-dose IV H2 antagonist raises prolactin."
+    },
+    {
+     "canonicalAnswer": "Reserpine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Depletes monoamines including dopamine."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Bromocriptine",
+     "aliases": [],
+     "explanation": "A dopamine agonist that lowers prolactin."
+    },
+    {
+     "answer": "Cabergoline",
+     "aliases": [],
+     "explanation": "Dopamine agonist used to treat prolactinoma."
+    },
+    {
+     "answer": "Aripiprazole",
+     "aliases": [],
+     "explanation": "D2 partial agonist; often lowers prolactin."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antipsychotics",
+     "prompt": "Which antipsychotic?"
+    },
+    {
+     "term": "Antiemetics",
+     "prompt": "Which antiemetic?"
+    }
+   ],
+   "hint": "Anything that blocks or depletes dopamine.",
+   "explanation": "Dopamine tonically inhibits prolactin; drugs that antagonise D2 receptors or deplete dopamine cause galactorrhoea, amenorrhoea and sexual dysfunction.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Rang & Dale's Pharmacology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0002",
+   "question": "Name a drug that is ototoxic.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "Ototoxicity",
+    "Hearing loss"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Gentamicin",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Aminoglycosides damage cochlear and vestibular hair cells; monitor levels."
+    },
+    {
+     "canonicalAnswer": "Streptomycin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Predominantly vestibulotoxic; used historically and in some TB regimens."
+    },
+    {
+     "canonicalAnswer": "Furosemide",
+     "aliases": [
+      "Frusemide",
+      "Lasix"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Rapid high-dose IV loop diuretic causes reversible or permanent deafness."
+    },
+    {
+     "canonicalAnswer": "Cisplatin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Dose-related high-frequency sensorineural loss, especially in children."
+    },
+    {
+     "canonicalAnswer": "Amikacin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Ototoxicity is a major limitation in MDR-TB treatment, prompting injectable-free regimens."
+    },
+    {
+     "canonicalAnswer": "Aspirin",
+     "aliases": [
+      "Salicylates",
+      "Acetylsalicylic acid"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Reversible tinnitus and hearing loss at high doses."
+    },
+    {
+     "canonicalAnswer": "Quinine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Cinchonism with tinnitus and high-tone hearing loss."
+    },
+    {
+     "canonicalAnswer": "Vancomycin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Ototoxicity reported, especially combined with aminoglycosides."
+    },
+    {
+     "canonicalAnswer": "Erythromycin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Reversible deafness with high-dose IV use."
+    },
+    {
+     "canonicalAnswer": "Chloroquine",
+     "aliases": [
+      "Hydroxychloroquine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Rare sensorineural hearing loss reported."
+    },
+    {
+     "canonicalAnswer": "Capreomycin",
+     "aliases": [
+      "Kanamycin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Second-line injectable TB agents with significant ototoxicity."
+    },
+    {
+     "canonicalAnswer": "Carboplatin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Less ototoxic than cisplatin but still recognised."
+    },
+    {
+     "canonicalAnswer": "Deferoxamine",
+     "aliases": [
+      "Desferrioxamine"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "High-dose iron chelation causes sensorineural hearing loss."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Penicillin",
+     "aliases": [
+      "Benzylpenicillin",
+      "Amoxicillin"
+     ],
+     "explanation": "Beta-lactams are not considered ototoxic."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Aminoglycosides",
+     "prompt": "Which aminoglycoside?"
+    },
+    {
+     "term": "Loop diuretics",
+     "prompt": "Which loop diuretic?"
+    }
+   ],
+   "hint": "Aminoglycosides, loop diuretics, platinum, salicylates.",
+   "explanation": "Ototoxicity is often irreversible; risk rises with renal impairment, high peak levels and combinations of ototoxic drugs.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "WHO consolidated guidelines on tuberculosis"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0003",
+   "question": "Name a drug that can cause gynaecomastia.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "Gynaecomastia"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Spironolactone",
+     "aliases": [
+      "Aldactone"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Anti-androgenic action at the androgen receptor; eplerenone avoids this."
+    },
+    {
+     "canonicalAnswer": "Digoxin",
+     "aliases": [
+      "Lanoxin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Oestrogen-like structure; a classic exam association."
+    },
+    {
+     "canonicalAnswer": "Cimetidine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Anti-androgen effect; less with ranitidine."
+    },
+    {
+     "canonicalAnswer": "Finasteride",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "5-alpha-reductase inhibitor reduces DHT."
+    },
+    {
+     "canonicalAnswer": "Bicalutamide",
+     "aliases": [
+      "Flutamide",
+      "Cyproterone acetate",
+      "Cyproterone"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Anti-androgens for prostate cancer commonly cause gynaecomastia."
+    },
+    {
+     "canonicalAnswer": "Goserelin",
+     "aliases": [
+      "GnRH agonists",
+      "Leuprorelin",
+      "Leuprolide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Androgen deprivation therapy shifts oestrogen-androgen balance."
+    },
+    {
+     "canonicalAnswer": "Ketoconazole",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhibits testosterone synthesis."
+    },
+    {
+     "canonicalAnswer": "Anabolic steroids",
+     "aliases": [
+      "Testosterone",
+      "Androgens"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Aromatised to oestrogens; common in bodybuilders."
+    },
+    {
+     "canonicalAnswer": "Oestrogens",
+     "aliases": [
+      "Diethylstilbestrol",
+      "Stilboestrol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Direct oestrogenic stimulation of breast tissue."
+    },
+    {
+     "canonicalAnswer": "Isoniazid",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "A recognised but uncommon effect of anti-TB treatment."
+    },
+    {
+     "canonicalAnswer": "Metronidazole",
+     "aliases": [
+      "Flagyl"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Occasional reports with prolonged use."
+    },
+    {
+     "canonicalAnswer": "Cannabis",
+     "aliases": [
+      "Marijuana"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Associated with gynaecomastia, though evidence is mixed."
+    },
+    {
+     "canonicalAnswer": "Efavirenz",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Efavirenz-associated gynaecomastia often resolves after switching ART."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Tamoxifen",
+     "aliases": [],
+     "explanation": "An oestrogen receptor modulator used to treat gynaecomastia."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Anti-androgens",
+     "prompt": "Which anti-androgen?"
+    },
+    {
+     "term": "Hormones",
+     "prompt": "Which hormone?"
+    }
+   ],
+   "hint": "Anti-androgens, oestrogens and enzyme effects.",
+   "explanation": "Gynaecomastia reflects a raised oestrogen-to-androgen ratio; always take a drug history including ART and anabolic steroids.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0004",
+   "question": "Name a drug that is a recognised cause of Stevens–Johnson syndrome or toxic epidermal necrolysis.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "Stevens-Johnson syndrome",
+    "Skin reactions"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Co-trimoxazole",
+     "aliases": [
+      "Trimethoprim-sulfamethoxazole",
+      "Septrin",
+      "Bactrim",
+      "Sulfamethoxazole"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Sulfonamide antibiotics are among the commonest culprits, notably in HIV."
+    },
+    {
+     "canonicalAnswer": "Carbamazepine",
+     "aliases": [
+      "Tegretol"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Strongly linked to HLA-B*15:02 in South-East Asians."
+    },
+    {
+     "canonicalAnswer": "Nevirapine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Severe rash and SJS in the first weeks; a lead-in dose is used."
+    },
+    {
+     "canonicalAnswer": "Phenytoin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Aromatic anticonvulsant with high SJS risk."
+    },
+    {
+     "canonicalAnswer": "Lamotrigine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Risk rises with rapid titration and valproate co-prescription."
+    },
+    {
+     "canonicalAnswer": "Allopurinol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "HLA-B*58:01 increases risk; a leading cause in many registries."
+    },
+    {
+     "canonicalAnswer": "Sulfadoxine-pyrimethamine",
+     "aliases": [
+      "Fansidar",
+      "SP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Used for IPTp; avoid in women taking co-trimoxazole."
+    },
+    {
+     "canonicalAnswer": "Phenobarbital",
+     "aliases": [
+      "Phenobarbitone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Aromatic anticonvulsant with cross-reactivity."
+    },
+    {
+     "canonicalAnswer": "Oxicam NSAIDs",
+     "aliases": [
+      "Piroxicam",
+      "Meloxicam"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Oxicam NSAIDs carry the highest NSAID risk."
+    },
+    {
+     "canonicalAnswer": "Sulfasalazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Sulfonamide component causes severe skin reactions."
+    },
+    {
+     "canonicalAnswer": "Modafinil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Serious rashes reported, especially in children."
+    },
+    {
+     "canonicalAnswer": "Thiacetazone",
+     "aliases": [
+      "Thioacetazone"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "An old cheap anti-TB drug causing fatal SJS in HIV-positive Africans; withdrawn.",
+     "darkHorseNote": "A lesson from the African TB/HIV epidemic that shaped WHO policy."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Abacavir",
+     "aliases": [],
+     "explanation": "Causes an HLA-B*57:01 hypersensitivity syndrome, not classically SJS."
+    },
+    {
+     "answer": "Paracetamol",
+     "aliases": [
+      "Acetaminophen"
+     ],
+     "explanation": "Extremely rare cause; not a classic culprit."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antiepileptics",
+     "prompt": "Which antiepileptic?"
+    },
+    {
+     "term": "Sulfonamides",
+     "prompt": "Which sulfonamide?"
+    },
+    {
+     "term": "NSAIDs",
+     "prompt": "Which NSAID?"
+    }
+   ],
+   "hint": "Sulfonamides, aromatic anticonvulsants, allopurinol, NNRTIs.",
+   "explanation": "SJS/TEN is a T-cell-mediated reaction usually within 8 weeks of a new drug; stop the culprit immediately.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Kumar & Clark's Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0005",
+   "question": "Name a drug or substance that induces hepatic cytochrome P450 enzymes.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Drug interactions",
+   "tags": [
+    "Cytochrome P450",
+    "Enzyme induction"
+   ],
+   "questionType": "Mechanism",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Rifampicin",
+     "aliases": [
+      "Rifampin"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "The most potent inducer in clinical use; major ART and contraceptive interactions."
+    },
+    {
+     "canonicalAnswer": "Carbamazepine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Induces its own metabolism (autoinduction)."
+    },
+    {
+     "canonicalAnswer": "Phenytoin",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Induces CYP3A4 and CYP2C enzymes."
+    },
+    {
+     "canonicalAnswer": "Phenobarbital",
+     "aliases": [
+      "Phenobarbitone"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Classic barbiturate inducer."
+    },
+    {
+     "canonicalAnswer": "St John's wort",
+     "aliases": [
+      "Hypericum perforatum",
+      "Hypericum"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Herbal CYP3A4 and P-glycoprotein inducer; reduces contraceptive efficacy."
+    },
+    {
+     "canonicalAnswer": "Chronic alcohol use",
+     "aliases": [
+      "Alcohol",
+      "Chronic alcohol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Induces CYP2E1, increasing paracetamol toxicity."
+    },
+    {
+     "canonicalAnswer": "Griseofulvin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Antifungal enzyme inducer reducing warfarin and pill efficacy."
+    },
+    {
+     "canonicalAnswer": "Efavirenz",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Induces CYP3A4 and 2B6; reduces implant contraceptive levels."
+    },
+    {
+     "canonicalAnswer": "Nevirapine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Induces CYP3A4 and 2B6."
+    },
+    {
+     "canonicalAnswer": "Rifabutin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Weaker inducer than rifampicin; preferred with protease inhibitors."
+    },
+    {
+     "canonicalAnswer": "Cigarette smoking",
+     "aliases": [
+      "Smoking",
+      "Tobacco smoke"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Polycyclic hydrocarbons induce CYP1A2, lowering theophylline and clozapine levels."
+    },
+    {
+     "canonicalAnswer": "Primidone",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Metabolised to phenobarbital."
+    },
+    {
+     "canonicalAnswer": "Modafinil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Modest CYP3A4 induction; reduces contraceptive efficacy."
+    },
+    {
+     "canonicalAnswer": "Apalutamide",
+     "aliases": [
+      "Enzalutamide"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Next-generation anti-androgens are strong CYP3A4 inducers."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Isoniazid",
+     "aliases": [],
+     "explanation": "Primarily an enzyme inhibitor."
+    },
+    {
+     "answer": "Sodium valproate",
+     "aliases": [
+      "Valproate",
+      "Valproic acid"
+     ],
+     "explanation": "An enzyme inhibitor."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antiepileptics",
+     "prompt": "Which antiepileptic?"
+    },
+    {
+     "term": "Antiretrovirals",
+     "prompt": "Which antiretroviral?"
+    }
+   ],
+   "hint": "Mnemonic CRAPGPS: carbamazepine, rifampicin, alcohol, phenytoin, griseofulvin, phenobarbital, sulfonylureas.",
+   "explanation": "Inducers increase enzyme synthesis over days to weeks, lowering levels of co-administered drugs such as warfarin, contraceptives and antiretrovirals.",
+   "references": [
+    {
+     "title": "Stockley's Drug Interactions"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0006",
+   "question": "Name a drug or substance that inhibits hepatic cytochrome P450 enzymes.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Drug interactions",
+   "tags": [
+    "Cytochrome P450",
+    "Enzyme inhibition"
+   ],
+   "questionType": "Mechanism",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Clarithromycin",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Potent CYP3A4 inhibitor; dangerous with statins and colchicine."
+    },
+    {
+     "canonicalAnswer": "Erythromycin",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "CYP3A4 inhibitor; QT and statin interactions."
+    },
+    {
+     "canonicalAnswer": "Fluconazole",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C9, 2C19 and 3A4; raises warfarin effect."
+    },
+    {
+     "canonicalAnswer": "Ketoconazole",
+     "aliases": [
+      "Itraconazole"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Strong CYP3A4 inhibitors."
+    },
+    {
+     "canonicalAnswer": "Ritonavir",
+     "aliases": [
+      "Cobicistat"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Used as a pharmacokinetic booster for protease inhibitors."
+    },
+    {
+     "canonicalAnswer": "Sodium valproate",
+     "aliases": [
+      "Valproate",
+      "Valproic acid"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Inhibits glucuronidation and CYP2C9; doubles lamotrigine levels."
+    },
+    {
+     "canonicalAnswer": "Isoniazid",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C19 and 3A4; raises phenytoin levels."
+    },
+    {
+     "canonicalAnswer": "Grapefruit juice",
+     "aliases": [
+      "Grapefruit"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Inhibits intestinal CYP3A4."
+    },
+    {
+     "canonicalAnswer": "Cimetidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Non-selective CYP inhibitor; ranitidine lacks this."
+    },
+    {
+     "canonicalAnswer": "Amiodarone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C9 and 3A4; potentiates warfarin and digoxin."
+    },
+    {
+     "canonicalAnswer": "Ciprofloxacin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP1A2; raises theophylline levels."
+    },
+    {
+     "canonicalAnswer": "Metronidazole",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C9; potentiates warfarin."
+    },
+    {
+     "canonicalAnswer": "Omeprazole",
+     "aliases": [
+      "Esomeprazole"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C19; reduces clopidogrel activation."
+    },
+    {
+     "canonicalAnswer": "Diltiazem",
+     "aliases": [
+      "Verapamil"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Non-dihydropyridine calcium channel blockers inhibit CYP3A4."
+    },
+    {
+     "canonicalAnswer": "Fluoxetine",
+     "aliases": [
+      "Paroxetine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Potent CYP2D6 inhibitors; reduce tamoxifen and codeine activation."
+    },
+    {
+     "canonicalAnswer": "Disulfiram",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Inhibits aldehyde dehydrogenase and CYP2E1."
+    },
+    {
+     "canonicalAnswer": "Acute alcohol intoxication",
+     "aliases": [
+      "Acute alcohol",
+      "Binge drinking"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Acute alcohol inhibits metabolism, whereas chronic use induces."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Rifampicin",
+     "aliases": [
+      "Rifampin"
+     ],
+     "explanation": "A potent inducer, not an inhibitor."
+    },
+    {
+     "answer": "Carbamazepine",
+     "aliases": [],
+     "explanation": "An inducer."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Macrolides",
+     "prompt": "Which macrolide?"
+    },
+    {
+     "term": "Azoles",
+     "prompt": "Which azole?"
+    }
+   ],
+   "hint": "Macrolides, azoles, boosters and grapefruit.",
+   "explanation": "Inhibition is rapid and raises levels of co-administered drugs, causing toxicity with narrow therapeutic index drugs.",
+   "references": [
+    {
+     "title": "Stockley's Drug Interactions"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0007",
+   "question": "A woman on warfarin for a mechanical mitral valve has an INR of 7 after a course of antimicrobials. Name an antimicrobial likely to have caused this.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Drug interactions",
+   "tags": [
+    "Warfarin",
+    "Antimicrobials"
+   ],
+   "questionType": "Clinical scenario",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Metronidazole",
+     "aliases": [
+      "Flagyl"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP2C9 metabolism of S-warfarin."
+    },
+    {
+     "canonicalAnswer": "Co-trimoxazole",
+     "aliases": [
+      "Trimethoprim-sulfamethoxazole",
+      "Septrin",
+      "Bactrim"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Sulfamethoxazole inhibits CYP2C9 and displaces warfarin from albumin."
+    },
+    {
+     "canonicalAnswer": "Fluconazole",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Potent CYP2C9 inhibitor."
+    },
+    {
+     "canonicalAnswer": "Clarithromycin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "CYP3A4 inhibition raises R-warfarin levels."
+    },
+    {
+     "canonicalAnswer": "Erythromycin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "CYP3A4 inhibition."
+    },
+    {
+     "canonicalAnswer": "Ciprofloxacin",
+     "aliases": [
+      "Levofloxacin",
+      "Ofloxacin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Fluoroquinolones raise INR by CYP1A2 inhibition and gut flora effects."
+    },
+    {
+     "canonicalAnswer": "Miconazole",
+     "aliases": [
+      "Miconazole oral gel",
+      "Daktarin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Even topical oral gel is absorbed enough to raise INR markedly."
+    },
+    {
+     "canonicalAnswer": "Voriconazole",
+     "aliases": [
+      "Itraconazole"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Azole CYP inhibition."
+    },
+    {
+     "canonicalAnswer": "Isoniazid",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Inhibits CYP enzymes, though rifampicin co-therapy usually dominates."
+    },
+    {
+     "canonicalAnswer": "Doxycycline",
+     "aliases": [
+      "Tetracycline"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Reported INR rises, possibly via vitamin K-producing gut flora."
+    },
+    {
+     "canonicalAnswer": "Cefoperazone",
+     "aliases": [
+      "Cefamandole",
+      "Cefotetan"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "N-methylthiotetrazole side chain inhibits vitamin K epoxide reductase.",
+     "darkHorseNote": "A beta-lactam side chain that behaves like warfarin itself."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Rifampicin",
+     "aliases": [
+      "Rifampin"
+     ],
+     "explanation": "Enzyme induction lowers the INR."
+    },
+    {
+     "answer": "Griseofulvin",
+     "aliases": [],
+     "explanation": "Induction lowers warfarin effect."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antifungals",
+     "prompt": "Which antifungal?"
+    },
+    {
+     "term": "Macrolides",
+     "prompt": "Which macrolide?"
+    },
+    {
+     "term": "Antibiotics",
+     "prompt": "Which antibiotic?"
+    }
+   ],
+   "hint": "CYP2C9 inhibitors and gut flora.",
+   "explanation": "Most antimicrobials can raise INR through enzyme inhibition, reduced vitamin K from gut flora or illness itself; check INR within days of starting them.",
+   "references": [
+    {
+     "title": "Stockley's Drug Interactions"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0008",
+   "question": "Name a partner drug combined with an artemisinin derivative in an artemisinin-based combination therapy (ACT).",
+   "specialty": "Pharmacology",
+   "subspecialty": "Antimalarials",
+   "tags": [
+    "Malaria",
+    "ACT"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Lumefantrine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Artemether-lumefantrine is first-line for uncomplicated malaria in Nigeria; take with fatty food."
+    },
+    {
+     "canonicalAnswer": "Amodiaquine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Artesunate-amodiaquine is an alternative first-line ACT in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Mefloquine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Artesunate-mefloquine; neuropsychiatric effects limit use."
+    },
+    {
+     "canonicalAnswer": "Piperaquine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Dihydroartemisinin-piperaquine; long half-life gives post-treatment prophylaxis."
+    },
+    {
+     "canonicalAnswer": "Sulfadoxine-pyrimethamine",
+     "aliases": [
+      "SP",
+      "Fansidar"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Artesunate plus SP; limited by SP resistance in Africa."
+    },
+    {
+     "canonicalAnswer": "Pyronaridine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Pyronaridine-artesunate, a newer WHO-recommended ACT."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Dihydroartemisinin",
+     "aliases": [
+      "DHA",
+      "Artemether",
+      "Artesunate"
+     ],
+     "explanation": "These are the artemisinin components, not the partner drugs."
+    },
+    {
+     "answer": "Chloroquine",
+     "aliases": [],
+     "explanation": "Not used in ACTs for falciparum because of widespread resistance."
+    }
+   ],
+   "hint": "The long-acting half of the pair.",
+   "explanation": "Artemisinins rapidly reduce parasite load while the longer-acting partner clears residual parasites and protects against resistance.",
+   "references": [
+    {
+     "title": "WHO Guidelines for malaria"
+    },
+    {
+     "title": "National Guidelines for Diagnosis and Treatment of Malaria (Nigeria)"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO and Nigeria national malaria guidelines"
+  },
+  {
+   "id": "PHAR-0009",
+   "question": "A child is receiving intravenous quinine for severe malaria. Name an adverse effect of quinine.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Antimalarials",
+   "tags": [
+    "Quinine",
+    "Adverse effects"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Hypoglycaemia",
+     "aliases": [
+      "Low blood sugar",
+      "Low blood glucose"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Quinine stimulates insulin release; worse in pregnancy and children."
+    },
+    {
+     "canonicalAnswer": "Cinchonism",
+     "aliases": [
+      "Tinnitus",
+      "Hearing loss",
+      "Deafness"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Tinnitus, deafness, headache, nausea and blurred vision."
+    },
+    {
+     "canonicalAnswer": "QT prolongation",
+     "aliases": [
+      "Long QT",
+      "Arrhythmias"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Cardiotoxicity; rapid infusion is dangerous."
+    },
+    {
+     "canonicalAnswer": "Hypotension",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Rapid IV injection causes hypotension; always infuse slowly."
+    },
+    {
+     "canonicalAnswer": "Thrombocytopenia",
+     "aliases": [
+      "Immune thrombocytopenia",
+      "Quinine-induced thrombocytopenia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Drug-dependent antiplatelet antibodies."
+    },
+    {
+     "canonicalAnswer": "Visual loss",
+     "aliases": [
+      "Blindness",
+      "Quinine amblyopia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Retinal toxicity in overdose."
+    },
+    {
+     "canonicalAnswer": "Thrombotic microangiopathy",
+     "aliases": [
+      "Haemolytic uraemic syndrome",
+      "HUS",
+      "TTP"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Quinine-induced TMA from drug-dependent antibodies."
+    },
+    {
+     "canonicalAnswer": "Hepatitis",
+     "aliases": [
+      "Granulomatous hepatitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Hypersensitivity hepatitis is reported."
+    },
+    {
+     "canonicalAnswer": "Blackwater fever",
+     "aliases": [
+      "Massive intravascular haemolysis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Haemoglobinuria from massive haemolysis classically linked to quinine use."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Hyperglycaemia",
+     "aliases": [],
+     "explanation": "Quinine causes hypoglycaemia, not hyperglycaemia."
+    },
+    {
+     "answer": "Neutrophilia",
+     "aliases": [],
+     "explanation": "Not a recognised effect."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Cardiac effects",
+     "prompt": "Which cardiac effect?"
+    },
+    {
+     "term": "Ear toxicity",
+     "prompt": "Name the syndrome."
+    }
+   ],
+   "hint": "Check the glucose.",
+   "explanation": "WHO prefers IV artesunate to quinine for severe malaria because of lower mortality and fewer adverse effects; quinine remains in use where artesunate is unavailable.",
+   "references": [
+    {
+     "title": "WHO Guidelines for malaria"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO"
+  },
+  {
+   "id": "PHAR-0010",
+   "question": "Name an adverse effect of efavirenz.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Antiretrovirals",
+   "tags": [
+    "HIV",
+    "Efavirenz"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Vivid dreams",
+     "aliases": [
+      "Abnormal dreams",
+      "Nightmares"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Common early CNS effect; dosing at bedtime helps."
+    },
+    {
+     "canonicalAnswer": "Dizziness",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Common in the first weeks."
+    },
+    {
+     "canonicalAnswer": "Insomnia",
+     "aliases": [
+      "Sleep disturbance"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Part of early neuropsychiatric toxicity."
+    },
+    {
+     "canonicalAnswer": "Depression",
+     "aliases": [
+      "Suicidal ideation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Mood disorder and suicidality reported."
+    },
+    {
+     "canonicalAnswer": "Rash",
+     "aliases": [
+      "Skin rash"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Usually mild; less severe than with nevirapine."
+    },
+    {
+     "canonicalAnswer": "Psychosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Higher risk with prior psychiatric illness."
+    },
+    {
+     "canonicalAnswer": "Hepatotoxicity",
+     "aliases": [
+      "Hepatitis",
+      "Drug-induced liver injury"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Raised transaminases; rarely fulminant liver failure."
+    },
+    {
+     "canonicalAnswer": "Gynaecomastia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Recognised and often resolves on switching."
+    },
+    {
+     "canonicalAnswer": "Dyslipidaemia",
+     "aliases": [
+      "Hypercholesterolaemia",
+      "Raised cholesterol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Raises total and LDL cholesterol."
+    },
+    {
+     "canonicalAnswer": "Late-onset cerebellar ataxia",
+     "aliases": [
+      "Ataxia",
+      "Encephalopathy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Seen in CYP2B6 slow metabolisers, common in African populations."
+    },
+    {
+     "canonicalAnswer": "QT prolongation",
+     "aliases": [
+      "Long QT"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Dose-related, especially in slow metabolisers."
+    },
+    {
+     "canonicalAnswer": "False-positive cannabinoid urine test",
+     "aliases": [
+      "False-positive cannabis test",
+      "False-positive benzodiazepine test"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Efavirenz cross-reacts with some urine immunoassays.",
+     "darkHorseNote": "A drug side effect that can trigger an unjust drug-misuse accusation."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Peripheral neuropathy",
+     "aliases": [],
+     "explanation": "Typical of older NRTIs such as stavudine, not efavirenz."
+    },
+    {
+     "answer": "Anaemia",
+     "aliases": [],
+     "explanation": "More typical of zidovudine."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Neuropsychiatric effects",
+     "prompt": "Which neuropsychiatric effect?"
+    }
+   ],
+   "hint": "Mostly brain, sometimes liver and breast.",
+   "explanation": "Efavirenz neuropsychiatric effects are more common in CYP2B6 slow metabolisers; WHO now prefers dolutegravir-based first-line ART.",
+   "references": [
+    {
+     "title": "WHO consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO"
+  },
+  {
+   "id": "PHAR-0011",
+   "question": "A Nigerian man on ART is diagnosed with pulmonary TB and starts rifampicin. Name an antiretroviral whose levels are significantly reduced by rifampicin.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Antiretrovirals",
+   "tags": [
+    "HIV",
+    "Tuberculosis",
+    "Drug interactions"
+   ],
+   "questionType": "Clinical scenario",
+   "difficulty": "Advanced",
+   "answers": [
+    {
+     "canonicalAnswer": "Dolutegravir",
+     "aliases": [
+      "DTG"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Levels fall markedly; give 50 mg twice daily during and for two weeks after rifampicin."
+    },
+    {
+     "canonicalAnswer": "Lopinavir/ritonavir",
+     "aliases": [
+      "Lopinavir",
+      "Kaletra",
+      "LPV/r"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Requires super-boosting or double dosing."
+    },
+    {
+     "canonicalAnswer": "Atazanavir",
+     "aliases": [
+      "Atazanavir/ritonavir"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Co-administration with rifampicin is not recommended."
+    },
+    {
+     "canonicalAnswer": "Darunavir",
+     "aliases": [
+      "Darunavir/ritonavir"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Co-administration with rifampicin is not recommended."
+    },
+    {
+     "canonicalAnswer": "Nevirapine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Levels fall; also additive hepatotoxicity."
+    },
+    {
+     "canonicalAnswer": "Raltegravir",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Dose doubled to 800 mg twice daily with rifampicin."
+    },
+    {
+     "canonicalAnswer": "Rilpivirine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Contraindicated with rifampicin."
+    },
+    {
+     "canonicalAnswer": "Bictegravir",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Contraindicated with rifampicin."
+    },
+    {
+     "canonicalAnswer": "Tenofovir alafenamide",
+     "aliases": [
+      "TAF"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Not recommended with rifampicin; TDF is unaffected."
+    },
+    {
+     "canonicalAnswer": "Doravirine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Dose increase needed; generally avoided."
+    },
+    {
+     "canonicalAnswer": "Cabotegravir",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Long-acting injectable whose levels are critically reduced by rifampicin."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Tenofovir disoproxil fumarate",
+     "aliases": [
+      "TDF",
+      "Tenofovir disoproxil"
+     ],
+     "explanation": "Not significantly affected by rifampicin."
+    },
+    {
+     "answer": "Efavirenz",
+     "aliases": [],
+     "explanation": "Standard 600 mg dose is generally used with rifampicin."
+    },
+    {
+     "answer": "Lamivudine",
+     "aliases": [
+      "3TC"
+     ],
+     "explanation": "Renally excreted; no meaningful interaction."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Protease inhibitors",
+     "prompt": "Which protease inhibitor?"
+    },
+    {
+     "term": "Integrase inhibitors",
+     "prompt": "Which integrase inhibitor?"
+    }
+   ],
+   "hint": "Integrase and protease inhibitors are hit hardest.",
+   "explanation": "Rifampicin induces CYP3A4, UGT1A1 and P-glycoprotein; rifabutin is an alternative with protease inhibitors.",
+   "references": [
+    {
+     "title": "WHO consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring"
+    },
+    {
+     "title": "WHO consolidated guidelines on tuberculosis"
+    },
+    {
+     "title": "Liverpool HIV Drug Interactions database"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO"
+  },
+  {
+   "id": "PHAR-0013",
+   "question": "Name an anti-tuberculosis drug that can cause hepatotoxicity.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Anti-tuberculosis drugs",
+   "tags": [
+    "Hepatotoxicity",
+    "Tuberculosis"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Isoniazid",
+     "aliases": [
+      "INH"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Commonest cause of anti-TB drug-induced liver injury."
+    },
+    {
+     "canonicalAnswer": "Rifampicin",
+     "aliases": [
+      "Rifampin"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Causes cholestatic hepatitis and potentiates isoniazid toxicity."
+    },
+    {
+     "canonicalAnswer": "Pyrazinamide",
+     "aliases": [
+      "PZA"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Dose-related and often the most hepatotoxic first-line agent."
+    },
+    {
+     "canonicalAnswer": "Ethionamide",
+     "aliases": [
+      "Prothionamide",
+      "Protionamide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Second-line thioamide with hepatotoxicity and hypothyroidism."
+    },
+    {
+     "canonicalAnswer": "Bedaquiline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Hepatotoxicity and QT prolongation in MDR-TB regimens."
+    },
+    {
+     "canonicalAnswer": "Para-aminosalicylic acid",
+     "aliases": [
+      "PAS",
+      "Aminosalicylic acid"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Hepatitis, often with hypersensitivity."
+    },
+    {
+     "canonicalAnswer": "Rifapentine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Used in TB preventive therapy (3HP); hepatotoxicity reported."
+    },
+    {
+     "canonicalAnswer": "Pretomanid",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Part of BPaL regimen; hepatic adverse effects common."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Ethambutol",
+     "aliases": [],
+     "explanation": "Causes optic neuritis; not significantly hepatotoxic."
+    },
+    {
+     "answer": "Streptomycin",
+     "aliases": [],
+     "explanation": "Ototoxic and nephrotoxic but not hepatotoxic."
+    }
+   ],
+   "hint": "Three of the four first-line drugs.",
+   "explanation": "Drug-induced liver injury is the main reason for interrupting TB treatment; stop hepatotoxic drugs if ALT exceeds 5 times normal (or 3 times with symptoms).",
+   "references": [
+    {
+     "title": "WHO consolidated guidelines on tuberculosis"
+    },
+    {
+     "title": "British National Formulary"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null,
+   "jurisdiction": "WHO"
+  },
+  {
+   "id": "PHAR-0014",
+   "question": "Name a drug contraindicated in pregnancy because it is teratogenic.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Prescribing",
+   "tags": [
+    "Pregnancy",
+    "Teratogens"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "Sodium valproate",
+     "aliases": [
+      "Valproate",
+      "Valproic acid",
+      "Epilim"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Neural tube defects and neurodevelopmental disorders."
+    },
+    {
+     "canonicalAnswer": "Warfarin",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Fetal warfarin syndrome with nasal hypoplasia and stippled epiphyses."
+    },
+    {
+     "canonicalAnswer": "Isotretinoin",
+     "aliases": [
+      "Roaccutane",
+      "Accutane"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Craniofacial, cardiac and CNS malformations."
+    },
+    {
+     "canonicalAnswer": "ACE inhibitors",
+     "aliases": [
+      "Lisinopril",
+      "Ramipril",
+      "Enalapril",
+      "Captopril"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Fetal renal dysgenesis and oligohydramnios."
+    },
+    {
+     "canonicalAnswer": "Methotrexate",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Folate antagonist causing miscarriage and malformations."
+    },
+    {
+     "canonicalAnswer": "Thalidomide",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Phocomelia."
+    },
+    {
+     "canonicalAnswer": "Tetracyclines",
+     "aliases": [
+      "Doxycycline",
+      "Tetracycline"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Tooth discolouration and bone growth effects."
+    },
+    {
+     "canonicalAnswer": "Lithium",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Associated with Ebstein anomaly."
+    },
+    {
+     "canonicalAnswer": "Phenytoin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Fetal hydantoin syndrome."
+    },
+    {
+     "canonicalAnswer": "Carbamazepine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Neural tube defects."
+    },
+    {
+     "canonicalAnswer": "Misoprostol",
+     "aliases": [
+      "Cytotec"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Möbius syndrome and limb defects when used in failed abortion."
+    },
+    {
+     "canonicalAnswer": "Mycophenolate mofetil",
+     "aliases": [
+      "Mycophenolate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Ear and facial malformations."
+    },
+    {
+     "canonicalAnswer": "Angiotensin receptor blockers",
+     "aliases": [
+      "ARBs",
+      "Losartan",
+      "Candesartan"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Same fetotoxicity as ACE inhibitors."
+    },
+    {
+     "canonicalAnswer": "Leflunomide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Requires a washout procedure before conception."
+    },
+    {
+     "canonicalAnswer": "Diethylstilbestrol",
+     "aliases": [
+      "DES",
+      "Stilboestrol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Vaginal clear cell adenocarcinoma in daughters."
+    },
+    {
+     "canonicalAnswer": "Primaquine",
+     "aliases": [
+      "Tafenoquine"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Contraindicated because fetal G6PD status cannot be known, risking fetal haemolysis.",
+     "darkHorseNote": "Avoided for the fetus's red cells rather than malformation."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Methyldopa",
+     "aliases": [],
+     "explanation": "Widely used and considered safe for hypertension in pregnancy."
+    },
+    {
+     "answer": "Paracetamol",
+     "aliases": [
+      "Acetaminophen"
+     ],
+     "explanation": "Generally regarded as the analgesic of choice in pregnancy."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antiepileptics",
+     "prompt": "Which antiepileptic?"
+    },
+    {
+     "term": "Antihypertensives",
+     "prompt": "Which antihypertensive class?"
+    }
+   ],
+   "hint": "Antiepileptics, retinoids, anticoagulants and RAAS blockers.",
+   "explanation": "Organogenesis (weeks 3–8) is the most vulnerable period; always assess pregnancy potential before prescribing.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0015",
+   "question": "Name a drug, food or chemical that can precipitate haemolysis in G6PD deficiency.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "G6PD deficiency",
+    "Haemolysis",
+    "Nigeria"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Intermediate",
+   "answers": [
+    {
+     "canonicalAnswer": "Primaquine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Oxidant 8-aminoquinoline; test G6PD before radical cure."
+    },
+    {
+     "canonicalAnswer": "Fava beans",
+     "aliases": [
+      "Broad beans",
+      "Favism"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Vicine and convicine cause favism."
+    },
+    {
+     "canonicalAnswer": "Dapsone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Oxidant stress; also causes methaemoglobinaemia."
+    },
+    {
+     "canonicalAnswer": "Co-trimoxazole",
+     "aliases": [
+      "Sulfamethoxazole",
+      "Sulfonamides",
+      "Septrin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Sulfonamides are classic precipitants."
+    },
+    {
+     "canonicalAnswer": "Nitrofurantoin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Avoid in G6PD deficiency and neonates."
+    },
+    {
+     "canonicalAnswer": "Rasburicase",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Generates hydrogen peroxide; contraindicated."
+    },
+    {
+     "canonicalAnswer": "Methylene blue",
+     "aliases": [
+      "Methylthioninium chloride"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Ineffective and haemolytic in G6PD deficiency."
+    },
+    {
+     "canonicalAnswer": "Ciprofloxacin",
+     "aliases": [
+      "Quinolones"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Quinolones are cautioned."
+    },
+    {
+     "canonicalAnswer": "Naphthalene",
+     "aliases": [
+      "Mothballs"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Mothball exposure causes haemolysis, including neonatal exposure via clothing."
+    },
+    {
+     "canonicalAnswer": "Tafenoquine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Long half-life 8-aminoquinoline; quantitative G6PD test required."
+    },
+    {
+     "canonicalAnswer": "Sulfadoxine-pyrimethamine",
+     "aliases": [
+      "Fansidar"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Sulfonamide component carries haemolysis risk."
+    },
+    {
+     "canonicalAnswer": "Henna",
+     "aliases": [
+      "Lawsone"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "Lawsone in henna can trigger neonatal haemolysis.",
+     "darkHorseNote": "A cultural cosmetic implicated in neonatal haemolysis in G6PD-deficient infants."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Paracetamol",
+     "aliases": [
+      "Acetaminophen"
+     ],
+     "explanation": "Safe at therapeutic doses in G6PD deficiency."
+    },
+    {
+     "answer": "Artemether-lumefantrine",
+     "aliases": [
+      "Coartem"
+     ],
+     "explanation": "Not classically associated with G6PD haemolysis."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Antimalarials",
+     "prompt": "Which antimalarial?"
+    },
+    {
+     "term": "Antibiotics",
+     "prompt": "Which antibiotic?"
+    }
+   ],
+   "hint": "Oxidant drugs, beans and mothballs.",
+   "explanation": "G6PD deficiency is common in Nigeria; oxidant exposure causes acute intravascular haemolysis with Heinz bodies and bite cells.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Hoffbrand's Essential Haematology"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  },
+  {
+   "id": "PHAR-0016",
+   "question": "Name a drug that can cause hyperkalaemia.",
+   "specialty": "Pharmacology",
+   "subspecialty": "Adverse drug reactions",
+   "tags": [
+    "Hyperkalaemia",
+    "Electrolytes"
+   ],
+   "questionType": "Pharmacology",
+   "difficulty": "Basic",
+   "answers": [
+    {
+     "canonicalAnswer": "ACE inhibitors",
+     "aliases": [
+      "Lisinopril",
+      "Ramipril",
+      "Enalapril"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Reduce aldosterone secretion."
+    },
+    {
+     "canonicalAnswer": "Spironolactone",
+     "aliases": [
+      "Eplerenone"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false,
+     "explanation": "Aldosterone antagonists."
+    },
+    {
+     "canonicalAnswer": "Angiotensin receptor blockers",
+     "aliases": [
+      "ARBs",
+      "Losartan",
+      "Candesartan"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Reduce aldosterone."
+    },
+    {
+     "canonicalAnswer": "Amiloride",
+     "aliases": [
+      "Triamterene"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Block ENaC in the collecting duct."
+    },
+    {
+     "canonicalAnswer": "Potassium supplements",
+     "aliases": [
+      "Potassium chloride",
+      "Sando-K"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Direct potassium load."
+    },
+    {
+     "canonicalAnswer": "NSAIDs",
+     "aliases": [
+      "Ibuprofen",
+      "Diclofenac",
+      "Non-steroidal anti-inflammatory drugs"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false,
+     "explanation": "Reduce renin and GFR."
+    },
+    {
+     "canonicalAnswer": "Trimethoprim",
+     "aliases": [
+      "Co-trimoxazole"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Amiloride-like ENaC blockade, especially at high doses."
+    },
+    {
+     "canonicalAnswer": "Heparin",
+     "aliases": [
+      "Unfractionated heparin",
+      "Low molecular weight heparin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Suppresses aldosterone synthesis."
+    },
+    {
+     "canonicalAnswer": "Suxamethonium",
+     "aliases": [
+      "Succinylcholine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Depolarisation releases potassium; dangerous in burns and denervation."
+    },
+    {
+     "canonicalAnswer": "Ciclosporin",
+     "aliases": [
+      "Cyclosporine",
+      "Tacrolimus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Calcineurin inhibitors cause hyperkalaemic RTA."
+    },
+    {
+     "canonicalAnswer": "Digoxin toxicity",
+     "aliases": [
+      "Digoxin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Na/K-ATPase inhibition shifts potassium out of cells."
+    },
+    {
+     "canonicalAnswer": "Beta-blockers",
+     "aliases": [
+      "Propranolol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Non-selective blockade reduces cellular potassium uptake."
+    },
+    {
+     "canonicalAnswer": "Pentamidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Blocks ENaC like trimethoprim; used for PCP."
+    },
+    {
+     "canonicalAnswer": "Drospirenone",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Spironolactone-derived progestogen in some oral contraceptives."
+    }
+   ],
+   "incorrectAnswers": [
+    {
+     "answer": "Furosemide",
+     "aliases": [
+      "Frusemide"
+     ],
+     "explanation": "Loop diuretics cause hypokalaemia."
+    },
+    {
+     "answer": "Salbutamol",
+     "aliases": [
+      "Albuterol"
+     ],
+     "explanation": "Drives potassium into cells; used to treat hyperkalaemia."
+    }
+   ],
+   "vagueAnswers": [
+    {
+     "term": "Diuretics",
+     "prompt": "Which diuretic?"
+    },
+    {
+     "term": "Antibiotics",
+     "prompt": "Which antibiotic?"
+    }
+   ],
+   "hint": "RAAS blockade, ENaC blockade and cell shifts.",
+   "explanation": "Drug-induced hyperkalaemia is most dangerous in CKD, diabetes and elderly patients on combinations such as ACE inhibitor plus spironolactone.",
+   "references": [
+    {
+     "title": "British National Formulary"
+    },
+    {
+     "title": "Oxford Handbook of Clinical Medicine"
+    }
+   ],
+   "reviewStatus": "Unreviewed",
+   "lastReviewed": null
+  }
+ ]
+}

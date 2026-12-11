@@ -1,0 +1,271 @@
+/**
+ * Central app state: loads user data from IndexedDB, exposes the merged
+ * question bank and persistence-backed actions to every screen.
+ */
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import type { Question } from '../engine/types.ts';
+import { SPECIALTIES } from '../engine/types.ts';
+import { buildLexicon, type Lexicon } from '../engine/match.ts';
+import { toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
+import { updateSrs } from '../engine/srs.ts';
+import { dailySet } from '../engine/selection.ts';
+import { addDays, dateKey } from '../engine/dates.ts';
+import { getStore, requestPersistence, type Store } from '../storage/db.ts';
+import {
+  emptyData, loadActiveGame, loadSettings, makeBackup, migrate, saveActiveGame, saveSettings,
+  type Backup, type NotebookEntry, type Settings, type UserData,
+} from '../storage/model.ts';
+import { BUILT_IN, mergeBank } from '../data/bank.ts';
+
+const KV_KEYS = ['dailySets', 'notebook', 'customQuestions', 'srs', 'meta'] as const;
+type KVKey = (typeof KV_KEYS)[number];
+
+export interface AppApi {
+  ready: boolean;
+  storageKind: string;
+  data: UserData;
+  settings: Settings;
+  bank: Question[];
+  qmap: Map<string, Question>;
+  lexicon: Lexicon;
+  specialtiesInBank: string[];
+  today: string;
+  tzDate: (ms: number) => string;
+  activeGame: GameState | null;
+  setActiveGame: (g: GameState | null) => void;
+  recordGame: (g: GameState) => Promise<GameRecord>;
+  ensureDailySet: (date: string) => string[];
+  officialDaily: (date: string) => GameRecord | undefined;
+  updateSettings: (patch: Partial<Settings>) => void;
+  addNote: (e: Omit<NotebookEntry, 'id' | 'createdAt'>) => NotebookEntry;
+  updateNote: (id: string, patch: Partial<NotebookEntry>) => void;
+  removeNote: (id: string) => void;
+  upsertQuestions: (qs: Question[]) => Promise<void>;
+  removeCustomQuestion: (id: string) => Promise<void>;
+  exportBackup: () => Backup;
+  restoreBackup: (b: Backup) => Promise<void>;
+  resetPractice: () => Promise<void>;
+  resetAll: () => Promise<void>;
+  markBackedUp: () => void;
+  recordMini: (game: string, score: number) => void;
+}
+
+const Ctx = createContext<AppApi | null>(null);
+
+export function useApp(): AppApi {
+  const c = useContext(Ctx);
+  if (!c) throw new Error('useApp outside provider');
+  return c;
+}
+
+export function AppProvider({ children }: { children: React.ReactNode }) {
+  const [ready, setReady] = useState(false);
+  const [data, setData] = useState<UserData>(() => emptyData());
+  const [settings, setSettings] = useState<Settings>(() => loadSettings());
+  const [activeGame, setActive] = useState<GameState | null>(() => loadActiveGame());
+  const [now, setNow] = useState(() => Date.now());
+  const storeRef = useRef<Store | null>(null);
+  const dataRef = useRef(data);
+  dataRef.current = data;
+
+  // Load persisted data once.
+  useEffect(() => {
+    (async () => {
+      const store = await getStore();
+      storeRef.current = store;
+      const loaded: any = {};
+      for (const k of KV_KEYS) loaded[k] = await store.getKV(k);
+      const schemaVersion = await store.getKV<number>('schemaVersion');
+      const games = await store.allGames<GameRecord>();
+      const base = emptyData();
+      const merged = migrate({
+        schemaVersion: schemaVersion ?? base.schemaVersion,
+        games: games.sort((a, b) => a.createdAt - b.createdAt),
+        dailySets: loaded.dailySets ?? {},
+        notebook: loaded.notebook ?? [],
+        customQuestions: loaded.customQuestions ?? [],
+        srs: loaded.srs ?? {},
+        meta: loaded.meta ?? base.meta,
+      });
+      if (!loaded.meta) await store.setKV('meta', merged.meta);
+      await store.setKV('schemaVersion', merged.schemaVersion);
+      setData(merged);
+      setReady(true);
+      requestPersistence();
+    })();
+  }, []);
+
+  // Keep "today" fresh across midnight.
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 30000);
+    const vis = () => setNow(Date.now());
+    document.addEventListener('visibilitychange', vis);
+    return () => {
+      clearInterval(t);
+      document.removeEventListener('visibilitychange', vis);
+    };
+  }, []);
+
+  const tz = settings.timezone;
+  const today = dateKey(now, tz);
+  const tzDate = useCallback((ms: number) => dateKey(ms, tz), [tz]);
+
+  const persistKV = useCallback((key: KVKey, value: unknown) => {
+    storeRef.current?.setKV(key, value).catch((e) => console.error('save failed', key, e));
+  }, []);
+
+  const patchData = useCallback(
+    (fn: (d: UserData) => Partial<UserData>) => {
+      const patch = fn(dataRef.current);
+      const next = { ...dataRef.current, ...patch };
+      dataRef.current = next;
+      setData(next);
+      for (const k of Object.keys(patch) as (keyof UserData)[]) {
+        if ((KV_KEYS as readonly string[]).includes(k)) persistKV(k as KVKey, next[k]);
+      }
+      return next;
+    },
+    [persistKV],
+  );
+
+  const bank = useMemo(() => mergeBank(data.customQuestions), [data.customQuestions]);
+  const qmap = useMemo(() => new Map(bank.map((q) => [q.id, q])), [bank]);
+  const lexicon = useMemo(() => buildLexicon(bank), [bank]);
+  const specialtiesInBank = useMemo(() => SPECIALTIES.filter((s) => bank.some((q) => q.specialty === s && q.reviewStatus !== 'Disabled')), [bank]);
+
+  const setActiveGame = useCallback((g: GameState | null) => {
+    saveActiveGame(g);
+    setActive(g);
+  }, []);
+
+  const recordGame = useCallback(
+    async (g: GameState) => {
+      const rec = toRecord(g);
+      await storeRef.current?.putGame(rec);
+      patchData((d) => {
+        const srs = { ...d.srs };
+        for (const r of rec.runs) {
+          if (r.startedAt == null && r.attempts.length === 0 && rec.config.mode === 'zen') continue;
+          if (!runCounts(r) && r.status === 'correct') continue;
+          srs[r.qid] = updateSrs(srs[r.qid], { correct: r.status === 'correct', tier: r.tier }, rec.finishedAt ?? Date.now());
+        }
+        return { games: [...d.games.filter((x) => x.id !== rec.id), rec], srs };
+      });
+      return rec;
+    },
+    [patchData],
+  );
+
+  const ensureDailySet = useCallback(
+    (date: string) => {
+      const existing = dataRef.current.dailySets[date];
+      if (existing?.length) return existing;
+      const recent = new Set<string>();
+      for (let i = 1; i <= 60; i++) for (const id of dataRef.current.dailySets[addDays(date, -i)] ?? []) recent.add(id);
+      const ids = dailySet(date, BUILT_IN.questions.concat(dataRef.current.customQuestions.filter((q) => !BUILT_IN.questions.some((b) => b.id === q.id))).filter((q) => (qmap.get(q.id) ?? q).reviewStatus !== 'Disabled').map((q) => qmap.get(q.id) ?? q), recent);
+      if (ids.length) patchData((d) => ({ dailySets: { ...d.dailySets, [date]: ids } }));
+      return ids;
+    },
+    [patchData, qmap],
+  );
+
+  const officialDaily = useCallback(
+    (date: string) => data.games.find((g) => g.config.mode === 'daily' && g.config.official && g.config.date === date),
+    [data.games],
+  );
+
+  const updateSettings = useCallback((patch: Partial<Settings>) => {
+    setSettings((s) => {
+      const next = { ...s, ...patch, sound: { ...s.sound, ...(patch.sound ?? {}) } };
+      saveSettings(next);
+      return next;
+    });
+  }, []);
+
+  const addNote = useCallback(
+    (e: Omit<NotebookEntry, 'id' | 'createdAt'>) => {
+      const entry: NotebookEntry = { ...e, id: `n-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`, createdAt: Date.now() };
+      patchData((d) => ({ notebook: [entry, ...d.notebook] }));
+      return entry;
+    },
+    [patchData],
+  );
+  const updateNote = useCallback(
+    (id: string, patch: Partial<NotebookEntry>) => patchData((d) => ({ notebook: d.notebook.map((n) => (n.id === id ? { ...n, ...patch, updatedAt: Date.now() } : n)) })),
+    [patchData],
+  );
+  const removeNote = useCallback((id: string) => patchData((d) => ({ notebook: d.notebook.filter((n) => n.id !== id) })), [patchData]);
+
+  const upsertQuestions = useCallback(
+    async (qs: Question[]) => {
+      patchData((d) => {
+        const byId = new Map(d.customQuestions.map((q) => [q.id, q]));
+        for (const q of qs) byId.set(q.id, q);
+        return { customQuestions: [...byId.values()] };
+      });
+    },
+    [patchData],
+  );
+  const removeCustomQuestion = useCallback(
+    async (id: string) => patchData((d) => ({ customQuestions: d.customQuestions.filter((q) => q.id !== id) })) && undefined,
+    [patchData],
+  );
+
+  const exportBackup = useCallback(() => makeBackup(dataRef.current, settings, activeGame), [settings, activeGame]);
+
+  const writeAll = useCallback(async (d: UserData) => {
+    const store = storeRef.current!;
+    await store.clearAll();
+    for (const g of d.games) await store.putGame(g);
+    for (const k of KV_KEYS) await store.setKV(k, d[k]);
+    await store.setKV('schemaVersion', d.schemaVersion);
+  }, []);
+
+  const restoreBackup = useCallback(
+    async (b: Backup) => {
+      const d = migrate(b.data);
+      await writeAll(d);
+      dataRef.current = d;
+      setData(d);
+      saveSettings(b.settings);
+      setSettings(b.settings);
+      setActiveGame(b.activeGame ?? null);
+    },
+    [writeAll, setActiveGame],
+  );
+
+  const resetPractice = useCallback(async () => {
+    const keep = dataRef.current.games.filter((g) => g.config.mode === 'daily' && g.config.official);
+    const store = storeRef.current!;
+    for (const g of dataRef.current.games) if (!keep.includes(g)) await store.deleteGame(g.id);
+    patchData(() => ({ games: keep }));
+  }, [patchData]);
+
+  const resetAll = useCallback(async () => {
+    const d = emptyData();
+    await writeAll(d);
+    dataRef.current = d;
+    setData(d);
+    setActiveGame(null);
+  }, [writeAll, setActiveGame]);
+
+  const markBackedUp = useCallback(() => patchData((d) => ({ meta: { ...d.meta, lastBackupAt: Date.now() } })), [patchData]);
+
+  const recordMini = useCallback(
+    (game: string, score: number) =>
+      patchData((d) => {
+        const m = { ...(d.meta.minigames ?? {}) };
+        const prev = m[game] ?? { played: 0, best: 0, total: 0, lastPlayed: 0 };
+        m[game] = { played: prev.played + 1, best: Math.max(prev.best, score), total: prev.total + score, lastPlayed: Date.now() };
+        return { meta: { ...d.meta, minigames: m } };
+      }),
+    [patchData],
+  );
+
+  const api: AppApi = {
+    ready, storageKind: storeRef.current?.kind ?? 'loading', data, settings, bank, qmap, lexicon, specialtiesInBank, today, tzDate,
+    activeGame, setActiveGame, recordGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
+    upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, recordMini,
+  };
+  return <Ctx.Provider value={api}>{children}</Ctx.Provider>;
+}

@@ -1,0 +1,118 @@
+/**
+ * Core data types for MedSafari.
+ * The question bank schema here is the single source of truth: the
+ * build-time validator (scripts/validate-questions.ts), the in-app importer
+ * and the game engine all use these types.
+ */
+
+export const TIERS = ['Student', 'Foundation', 'Registrar', 'Consultant', 'Professor'] as const;
+export type Tier = (typeof TIERS)[number];
+
+export const TIER_POINTS: Record<Tier, number> = {
+  Student: 10,
+  Foundation: 25,
+  Registrar: 50,
+  Consultant: 75,
+  Professor: 100,
+};
+
+export const DIFFICULTIES = ['Basic', 'Intermediate', 'Advanced'] as const;
+export type Difficulty = (typeof DIFFICULTIES)[number];
+
+export const REVIEW_STATUSES = ['Unreviewed', 'Needs correction', 'Reviewed', 'Disabled'] as const;
+export type ReviewStatus = (typeof REVIEW_STATUSES)[number];
+
+export const QUESTION_TYPES = [
+  'Aetiology',
+  'Clinical features',
+  'Complications',
+  'Associations',
+  'Pharmacology',
+  'Anatomy',
+  'Investigations',
+  'Clinical scenario',
+  'Management',
+  'Classification',
+  'Mechanism',
+  'Other',
+] as const;
+export type QuestionType = (typeof QUESTION_TYPES)[number];
+
+/** Broad specialties used for filtering and statistics. */
+export const SPECIALTIES = [
+  'Anatomy',
+  'Physiology',
+  'Biochemistry & Genetics',
+  'Pathology',
+  'Microbiology',
+  'Pharmacology',
+  'Internal Medicine',
+  'Surgery',
+  'Paediatrics',
+  'Obstetrics & Gynaecology',
+  'Psychiatry',
+  'Ophthalmology',
+  'Otorhinolaryngology',
+  'Anaesthesia & Critical Care',
+  'Emergency Medicine',
+  'Community Medicine',
+  'Forensic Medicine & Ethics',
+  'Radiology',
+] as const;
+export type Specialty = (typeof SPECIALTIES)[number];
+
+export interface Answer {
+  canonicalAnswer: string;
+  aliases: string[];
+  tier: Tier;
+  points: number;
+  darkHorse: boolean;
+  explanation: string;
+  /** Why this Dark Horse answer is interesting (only when darkHorse is true). */
+  darkHorseNote?: string;
+}
+
+export interface IncorrectAnswer {
+  answer: string;
+  aliases?: string[];
+  explanation: string;
+}
+
+/** An answer that is too vague: the player is asked to be more specific. */
+export interface VagueAnswer {
+  term: string;
+  aliases?: string[];
+  prompt: string;
+}
+
+export interface Reference {
+  title: string;
+  url?: string;
+  note?: string;
+}
+
+export interface Question {
+  id: string;
+  question: string;
+  specialty: Specialty;
+  subspecialty: string;
+  tags: string[];
+  questionType: QuestionType;
+  difficulty: Difficulty;
+  answers: Answer[];
+  incorrectAnswers: IncorrectAnswer[];
+  vagueAnswers?: VagueAnswer[];
+  hint?: string;
+  explanation: string;
+  references: Reference[];
+  reviewStatus: ReviewStatus;
+  lastReviewed?: string | null;
+  /** Jurisdiction note where guidance differs by country. */
+  jurisdiction?: string;
+}
+
+export interface QuestionBankFile {
+  bank: string;
+  version: number;
+  questions: Question[];
+}

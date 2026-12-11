@@ -1,0 +1,91 @@
+import { describe, expect, it } from 'vitest';
+import { matchAnswer, buildLexicon } from '../src/engine/match.ts';
+import { HTN, OTHER } from './fixtures.ts';
+
+const lex = buildLexicon([HTN, OTHER]);
+const m = (s: string) => matchAnswer(s, HTN, lex);
+const accepted = (s: string) => {
+  const r = m(s);
+  return r.kind === 'accepted' ? HTN.answers[r.answerIndex].canonicalAnswer : `(${r.kind})`;
+};
+
+describe('answer matching', () => {
+  it('matches exact terms and case/whitespace', () => {
+    expect(accepted('Chronic kidney disease')).toBe('Chronic kidney disease');
+    expect(accepted('  chronic   KIDNEY disease ')).toBe('Chronic kidney disease');
+  });
+  it('matches abbreviations and synonyms', () => {
+    expect(accepted('ckd')).toBe('Chronic kidney disease');
+    expect(accepted('SLE')).toBe('Systemic lupus erythematosus');
+    expect(accepted("Conn's syndrome")).toBe('Primary aldosteronism');
+    expect(accepted('conns syndrome')).toBe('Primary aldosteronism');
+    expect(accepted('T1DM')).toBe('Type 1 diabetes mellitus');
+  });
+  it('handles British/American spelling', () => {
+    expect(accepted('Pheochromocytoma')).toBe('Phaeochromocytoma');
+    expect(accepted('iron deficiency anemia')).toBe('Iron deficiency anaemia');
+    expect(accepted('iron-deficiency anaemia')).toBe('Iron deficiency anaemia');
+  });
+  it('handles possessives, plurals and word order', () => {
+    expect(accepted('Graves disease')).toBe("Graves' disease");
+    expect(accepted('graves')).toBe("Graves' disease");
+    expect(accepted('Cushing syndrome')).toBe("Cushing's syndrome");
+    expect(accepted('Diabetes mellitus type 1')).toBe('Type 1 diabetes mellitus');
+    expect(accepted('type I diabetes mellitus')).toBe('Type 1 diabetes mellitus');
+    expect(accepted('aortic coarctation')).toBe('(unrecognized)');
+    expect(accepted('coarctation of aorta')).toBe('Coarctation of the aorta');
+    expect(accepted('Liddles syndrome')).toBe('Liddle syndrome');
+  });
+  it('tolerates minor typos', () => {
+    expect(accepted('phaeochromocytma')).toBe('Phaeochromocytoma');
+    expect(accepted('renal artery stenossi')).toBe('Renal artery stenosis');
+    expect(accepted('primary aldosteronsim')).toBe('Primary aldosteronism');
+  });
+  it('does not equate medically distinct look-alikes', () => {
+    expect(accepted('hypothyroidism')).toBe('(unrecognized)');
+    expect(accepted('Type 2 diabetes mellitus')).not.toBe('Type 1 diabetes mellitus');
+    expect(accepted('diabetes insipidus')).toBe('(unrecognized)');
+    expect(accepted('CKS')).toBe('(unrecognized)');
+  });
+  it('asks for clarification when ambiguous', () => {
+    const r = m('hyperparathyroidism');
+    expect(r.kind).toBe('ambiguous');
+    if (r.kind === 'ambiguous') expect(r.options.length).toBe(2);
+  });
+  it('asks for specificity when vague', () => {
+    expect(m('kidney disease').kind).toBe('vague');
+    expect(m('anaemia').kind).toBe('vague');
+  });
+  it('reports known incorrect answers', () => {
+    expect(m('essential hypertension').kind).toBe('incorrect');
+  });
+  it('detects multiple answers', () => {
+    expect(m('CKD, SLE').kind).toBe('multiple');
+    expect(m('phaeochromocytoma or liddle syndrome').kind).toBe('multiple');
+  });
+  it('handles empty and very long input', () => {
+    expect(m('   ').kind).toBe('empty');
+    expect(m('?!').kind).toBe('empty');
+    expect(m('x'.repeat(500)).kind).toBe('tooLong');
+  });
+  it('marks unknown answers unrecognised, not wrong', () => {
+    expect(m('banana').kind).toBe('unrecognized');
+  });
+});
+
+describe('single-letter distinctions', () => {
+  const Q = { ...HTN, id: 'TEST-0009', answers: [
+    { ...HTN.answers[0], canonicalAnswer: 'Kerley A lines', aliases: [] },
+    { ...HTN.answers[1], canonicalAnswer: 'Kerley B lines', aliases: [] },
+    { ...HTN.answers[2], canonicalAnswer: 'Hepatitis A', aliases: ['HAV'] },
+  ], incorrectAnswers: [], vagueAnswers: [] };
+  it('keeps A/B distinct and ignores a leading article', () => {
+    const r = matchAnswer('Kerley lines', Q);
+    expect(r.kind).toBe('ambiguous');
+    const b = matchAnswer('kerly b lines', Q);
+    expect(b.kind === 'accepted' && b.answerIndex).toBe(1);
+    const a = matchAnswer('a hepatitis A', Q);
+    expect(a.kind === 'accepted' && a.answerIndex).toBe(2);
+    expect(matchAnswer('Hepatitis B', Q).kind).not.toBe('accepted');
+  });
+});

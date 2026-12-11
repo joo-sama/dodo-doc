@@ -1,0 +1,142 @@
+/**
+ * Question selection: daily (deterministic), mixed/random, specialty,
+ * revision (spaced repetition) and survival (rising difficulty).
+ * Never fabricates questions: it only picks from the supplied pool.
+ */
+import type { Difficulty, Question } from './types.ts';
+import { hashString, mulberry32, shuffle } from './random.ts';
+
+export interface QuestionHistory {
+  /** qid -> last time seen (ms) */
+  lastSeen: Record<string, number>;
+  /** qid -> times seen */
+  seenCount: Record<string, number>;
+}
+
+export const DIFFICULTY_RANK: Record<Difficulty, number> = { Basic: 0, Intermediate: 1, Advanced: 2 };
+
+export function isPlayable(q: Question): boolean {
+  return q.reviewStatus !== 'Disabled' && q.answers.length > 0;
+}
+
+/**
+ * Greedy diverse pick: walks the ordered candidate list and prefers questions
+ * whose specialty, subspecialty and leading tag have not appeared yet. Relaxes
+ * the constraints progressively if the pool is too small.
+ */
+export function pickDiverse(ordered: Question[], n: number): Question[] {
+  const chosen: Question[] = [];
+  const used = new Set<string>();
+  const levels: ((q: Question) => string[])[] = [
+    (q) => [`s:${q.specialty}`, `ss:${q.subspecialty}`, ...q.tags.slice(0, 1).map((t) => `t:${t.toLowerCase()}`)],
+    (q) => [`ss:${q.subspecialty}`, ...q.tags.slice(0, 1).map((t) => `t:${t.toLowerCase()}`)],
+    (q) => q.tags.slice(0, 1).map((t) => `t:${t.toLowerCase()}`),
+    () => [],
+  ];
+  for (const keysOf of levels) {
+    for (const q of ordered) {
+      if (chosen.length >= n) break;
+      if (chosen.includes(q)) continue;
+      const keys = keysOf(q);
+      if (keys.some((k) => used.has(k))) continue;
+      chosen.push(q);
+      for (const k of [`s:${q.specialty}`, `ss:${q.subspecialty}`, ...q.tags.slice(0, 1).map((t) => `t:${t.toLowerCase()}`)]) used.add(k);
+    }
+    if (chosen.length >= n) break;
+  }
+  return chosen;
+}
+
+/** Daily difficulty pattern for 7 questions: gentle start, harder finish. */
+const DAILY_PATTERN: Difficulty[] = ['Basic', 'Basic', 'Intermediate', 'Intermediate', 'Intermediate', 'Advanced', 'Advanced'];
+
+/**
+ * Deterministic daily set. Same date + same pool => same questions.
+ * `exclude` (ids used on recent days) is honoured when the pool allows.
+ * Callers persist the result so later imports can't change a past day.
+ */
+export function dailySet(date: string, pool: Question[], exclude: Set<string> = new Set(), n = 7): string[] {
+  const playable = pool.filter(isPlayable).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  const rnd = mulberry32(hashString(`medsafari:${date}`));
+  const fresh = playable.filter((q) => !exclude.has(q.id));
+  const base = fresh.length >= n * 3 ? fresh : playable;
+  const shuffled = shuffle(base, rnd);
+  const picked: Question[] = [];
+  const used = new Set<string>();
+  for (const level of DAILY_PATTERN.slice(0, n)) {
+    const candidates = shuffled.filter((q) => !picked.includes(q));
+    const want = candidates.find((q) => q.difficulty === level && !used.has(q.specialty) && !used.has(`ss:${q.subspecialty}`))
+      ?? candidates.find((q) => !used.has(q.specialty))
+      ?? candidates[0];
+    if (!want) break;
+    picked.push(want);
+    used.add(want.specialty);
+    used.add(`ss:${want.subspecialty}`);
+  }
+  return picked.map((q) => q.id);
+}
+
+/**
+ * Order a pool so unseen questions come first, then the least recently seen.
+ * A little randomness keeps games fresh.
+ */
+export function freshnessOrder(pool: Question[], history: QuestionHistory, now: number, rnd: () => number = Math.random): Question[] {
+  return shuffle(pool, rnd)
+    .map((q) => {
+      const last = history.lastSeen[q.id];
+      const ageDays = last == null ? 9999 : (now - last) / 86400000;
+      const score = (last == null ? 1e6 : ageDays * 10) + rnd() * 20;
+      return { q, score };
+    })
+    .sort((a, b) => b.score - a.score)
+    .map((x) => x.q);
+}
+
+export interface SelectionOptions {
+  count: number;
+  specialties?: string[];
+  difficulty?: Difficulty | 'Mixed';
+  excludeIds?: Set<string>;
+}
+
+export interface SelectionResult {
+  ids: string[];
+  /** Set when the pool was smaller than requested. */
+  shortfall?: { requested: number; available: number };
+}
+
+export function selectQuestions(pool: Question[], history: QuestionHistory, opts: SelectionOptions, now = Date.now()): SelectionResult {
+  let candidates = pool.filter(isPlayable);
+  if (opts.specialties?.length) {
+    const set = new Set(opts.specialties);
+    candidates = candidates.filter((q) => set.has(q.specialty) || set.has(q.subspecialty));
+  }
+  if (opts.excludeIds) candidates = candidates.filter((q) => !opts.excludeIds!.has(q.id));
+  let ordered = freshnessOrder(candidates, history, now);
+  if (opts.difficulty && opts.difficulty !== 'Mixed') {
+    const target = DIFFICULTY_RANK[opts.difficulty];
+    // Exact difficulty first, adjacent levels after.
+    ordered = [
+      ...ordered.filter((q) => DIFFICULTY_RANK[q.difficulty] === target),
+      ...ordered.filter((q) => Math.abs(DIFFICULTY_RANK[q.difficulty] - target) === 1),
+    ];
+  }
+  const picked = pickDiverse(ordered, opts.count);
+  const res: SelectionResult = { ids: picked.map((q) => q.id) };
+  if (picked.length < opts.count) res.shortfall = { requested: opts.count, available: picked.length };
+  return res;
+}
+
+/** Survival: next question with difficulty rising as the streak grows. */
+export function survivalNext(pool: Question[], history: QuestionHistory, used: Set<string>, answeredCount: number, now = Date.now()): string | null {
+  const target: Difficulty = answeredCount < 4 ? 'Basic' : answeredCount < 10 ? 'Intermediate' : 'Advanced';
+  const candidates = pool.filter((q) => isPlayable(q) && !used.has(q.id));
+  if (!candidates.length) return null;
+  const ordered = freshnessOrder(candidates, history, now);
+  const rank = DIFFICULTY_RANK[target];
+  const pick =
+    ordered.find((q) => DIFFICULTY_RANK[q.difficulty] === rank) ??
+    ordered.find((q) => Math.abs(DIFFICULTY_RANK[q.difficulty] - rank) === 1) ??
+    ordered[0];
+  return pick.id;
+}

@@ -1,0 +1,4834 @@
+{
+  "bank": "Pathology and microbiology II",
+  "version": 1,
+  "questions": [
+    {
+      "id": "PATH-0101",
+      "question": "Name a morphological type (pattern) of necrosis.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Necrosis",
+        "Cell injury"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Coagulative necrosis",
+          "aliases": [
+            "Coagulative"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Ischaemic death of most solid organs with cell outlines preserved."
+        },
+        {
+          "canonicalAnswer": "Liquefactive necrosis",
+          "aliases": [
+            "Colliquative necrosis",
+            "Liquefaction necrosis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Enzymatic digestion to a fluid mass, typical of brain infarction and abscesses."
+        },
+        {
+          "canonicalAnswer": "Caseous necrosis",
+          "aliases": [
+            "Caseation"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Cheese-like necrosis seen in tuberculosis and some fungal infections."
+        },
+        {
+          "canonicalAnswer": "Fat necrosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Lipase-mediated saponification, as in acute pancreatitis or breast trauma."
+        },
+        {
+          "canonicalAnswer": "Fibrinoid necrosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Fibrin-like deposition in vessel walls in malignant hypertension and vasculitis."
+        },
+        {
+          "canonicalAnswer": "Gangrenous necrosis",
+          "aliases": [
+            "Gangrene"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Coagulative (dry) or superimposed liquefactive (wet) necrosis, usually of a limb."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Apoptosis",
+          "aliases": [],
+          "explanation": "Apoptosis is programmed cell death, not a morphological pattern of necrosis."
+        }
+      ],
+      "hint": "Think of the appearance under the microscope and the organ involved.",
+      "explanation": "Patterns of necrosis reflect the tissue and the type of injury, and help point to the cause.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0102",
+      "question": "Name a tumour suppressor gene.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Neoplasia",
+        "Genetics"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "TP53",
+          "aliases": [
+            "p53",
+            "TP53 gene"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Guardian of the genome; inactivated in Li-Fraumeni syndrome and most cancers."
+        },
+        {
+          "canonicalAnswer": "RB1",
+          "aliases": [
+            "Rb",
+            "Retinoblastoma gene",
+            "RB"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Controls the G1-S checkpoint; germline loss causes retinoblastoma."
+        },
+        {
+          "canonicalAnswer": "APC",
+          "aliases": [
+            "Adenomatous polyposis coli"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Wnt pathway regulator mutated in familial adenomatous polyposis."
+        },
+        {
+          "canonicalAnswer": "BRCA1",
+          "aliases": [
+            "BRCA 1"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "DNA repair gene; germline mutation raises breast and ovarian cancer risk."
+        },
+        {
+          "canonicalAnswer": "BRCA2",
+          "aliases": [
+            "BRCA 2"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "DNA repair; breast, ovarian, pancreatic and prostate cancer risk."
+        },
+        {
+          "canonicalAnswer": "VHL",
+          "aliases": [
+            "Von Hippel-Lindau gene"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Loss causes von Hippel-Lindau syndrome with renal cell carcinoma and haemangioblastomas."
+        },
+        {
+          "canonicalAnswer": "PTEN",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Lipid phosphatase antagonising PI3K-AKT; lost in Cowden syndrome."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "RAS",
+          "aliases": [
+            "KRAS"
+          ],
+          "explanation": "RAS is a proto-oncogene, not a tumour suppressor."
+        },
+        {
+          "answer": "MYC",
+          "aliases": [],
+          "explanation": "MYC is an oncogene that promotes proliferation."
+        }
+      ],
+      "hint": "Loss of both alleles (\"two hits\") removes a brake on the cell cycle.",
+      "explanation": "Tumour suppressor genes restrain cell division or repair DNA; both alleles must be lost for cancer to develop.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0103",
+      "question": "Name a proto-oncogene or oncogene implicated in human cancer.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Neoplasia",
+        "Genetics"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "RAS",
+          "aliases": [
+            "KRAS",
+            "HRAS",
+            "NRAS"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "GTPase driving proliferation; mutated in colorectal, pancreatic and lung cancer."
+        },
+        {
+          "canonicalAnswer": "MYC",
+          "aliases": [
+            "c-MYC"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Transcription factor; translocated t(8;14) in Burkitt lymphoma."
+        },
+        {
+          "canonicalAnswer": "HER2",
+          "aliases": [
+            "ERBB2",
+            "Neu"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Growth factor receptor amplified in some breast and gastric cancers."
+        },
+        {
+          "canonicalAnswer": "BCR-ABL",
+          "aliases": [
+            "BCR-ABL1",
+            "Philadelphia chromosome fusion"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Fusion tyrosine kinase of chronic myeloid leukaemia, targeted by imatinib."
+        },
+        {
+          "canonicalAnswer": "BRAF",
+          "aliases": [
+            "BRAF V600E"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Kinase; V600E mutation in melanoma and hairy cell leukaemia."
+        },
+        {
+          "canonicalAnswer": "EGFR",
+          "aliases": [
+            "Epidermal growth factor receptor"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Mutated in non-small-cell lung cancer; targeted by tyrosine kinase inhibitors."
+        },
+        {
+          "canonicalAnswer": "BCL2",
+          "aliases": [
+            "BCL-2"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Anti-apoptotic gene, t(14;18) in follicular lymphoma, blocking cell death."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "TP53",
+          "aliases": [
+            "p53"
+          ],
+          "explanation": "TP53 is a tumour suppressor, not an oncogene."
+        }
+      ],
+      "hint": "These normally promote growth; a gain-of-function mutation makes them overactive.",
+      "explanation": "Oncogenes are mutated or amplified proto-oncogenes that drive uncontrolled proliferation.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0104",
+      "question": "Name a type of amyloidosis or the precursor protein deposited.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Amyloidosis",
+        "Protein deposition"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "AL amyloidosis",
+          "aliases": [
+            "Primary amyloidosis",
+            "Light chain amyloidosis",
+            "AL amyloid"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Immunoglobulin light chains, associated with plasma cell dyscrasias such as myeloma."
+        },
+        {
+          "canonicalAnswer": "AA amyloidosis",
+          "aliases": [
+            "Secondary amyloidosis",
+            "Reactive amyloidosis",
+            "Serum amyloid A"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Serum amyloid A deposition driven by chronic inflammation or infection."
+        },
+        {
+          "canonicalAnswer": "ATTR amyloidosis",
+          "aliases": [
+            "Transthyretin amyloidosis",
+            "Transthyretin amyloid"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Transthyretin deposition, hereditary or senile (wild-type) cardiac amyloid."
+        },
+        {
+          "canonicalAnswer": "Beta-amyloid (Alzheimer)",
+          "aliases": [
+            "Beta-amyloid",
+            "A-beta amyloid"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Amyloid-beta plaques of Alzheimer disease."
+        },
+        {
+          "canonicalAnswer": "Dialysis-related amyloidosis",
+          "aliases": [
+            "Beta-2 microglobulin amyloidosis",
+            "Abeta2M"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Beta-2 microglobulin accumulates in long-term haemodialysis, causing carpal tunnel syndrome."
+        },
+        {
+          "canonicalAnswer": "Islet amyloid polypeptide",
+          "aliases": [
+            "IAPP amyloid",
+            "Amylin amyloid",
+            "AIAPP"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Islet amyloid polypeptide (amylin) deposits in pancreatic islets in type 2 diabetes.",
+          "explanation": "Amylin co-secreted with insulin aggregates in the islets in type 2 diabetes."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haemosiderin",
+          "aliases": [],
+          "explanation": "Haemosiderin is an iron-storage pigment, not an amyloid protein."
+        }
+      ],
+      "hint": "Named by the precursor protein (A followed by its abbreviation).",
+      "explanation": "Amyloidosis is classified by the fibril protein deposited; AL and AA are the commonest systemic forms.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0105",
+      "question": "Name an example of metaplasia (the tissue and the change).",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Metaplasia",
+        "Cell adaptation"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Barrett oesophagus",
+          "aliases": [
+            "Barrett's oesophagus",
+            "Barrett esophagus"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Squamous to columnar (intestinal) metaplasia from chronic acid reflux."
+        },
+        {
+          "canonicalAnswer": "Squamous metaplasia of the bronchus",
+          "aliases": [
+            "Bronchial squamous metaplasia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Ciliated respiratory epithelium becomes squamous in smokers."
+        },
+        {
+          "canonicalAnswer": "Intestinal metaplasia of the stomach",
+          "aliases": [
+            "Gastric intestinal metaplasia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Gastric mucosa becomes intestinal-type with chronic Helicobacter pylori gastritis."
+        },
+        {
+          "canonicalAnswer": "Squamous metaplasia of the cervix",
+          "aliases": [
+            "Cervical squamous metaplasia",
+            "Transformation zone metaplasia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Columnar endocervical epithelium becomes squamous at the transformation zone."
+        },
+        {
+          "canonicalAnswer": "Osseous metaplasia",
+          "aliases": [
+            "Osteoid metaplasia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Formation of bone in soft tissue, for example myositis ossificans."
+        },
+        {
+          "canonicalAnswer": "Squamous metaplasia of the bladder",
+          "aliases": [
+            "Bladder squamous metaplasia",
+            "Urothelial squamous metaplasia"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Seen with chronic Schistosoma haematobium infection and predisposes to squamous cell bladder cancer, a key Nigerian association.",
+          "explanation": "Chronic bladder irritation drives squamous change, classically from schistosomiasis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Dysplasia",
+          "aliases": [],
+          "explanation": "Dysplasia is disordered pre-malignant growth, not a reversible change of cell type."
+        }
+      ],
+      "hint": "One mature cell type is replaced by another in response to stress.",
+      "explanation": "Metaplasia is a reversible replacement of one differentiated cell type by another, often a sign of chronic irritation.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0106",
+      "question": "Name a chemical mediator of acute inflammation.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Inflammation"
+      ],
+      "questionType": "Mechanism",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Histamine",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Mast cell-derived; causes vasodilatation and increased vascular permeability."
+        },
+        {
+          "canonicalAnswer": "Bradykinin",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Kinin causing vasodilatation, pain and increased permeability."
+        },
+        {
+          "canonicalAnswer": "Prostaglandins",
+          "aliases": [
+            "Prostaglandin"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Cyclo-oxygenase products causing vasodilatation, pain and fever."
+        },
+        {
+          "canonicalAnswer": "Leukotrienes",
+          "aliases": [
+            "Leukotriene"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Lipoxygenase products; LTB4 is chemotactic, the cysteinyl ones increase permeability."
+        },
+        {
+          "canonicalAnswer": "C5a",
+          "aliases": [
+            "C3a",
+            "Complement anaphylatoxins"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Anaphylatoxins causing mast cell degranulation and neutrophil chemotaxis."
+        },
+        {
+          "canonicalAnswer": "Tumour necrosis factor alpha",
+          "aliases": [
+            "TNF-alpha",
+            "TNF"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Cytokine driving endothelial activation and the acute-phase response."
+        },
+        {
+          "canonicalAnswer": "Platelet-activating factor",
+          "aliases": [
+            "PAF"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Phospholipid mediator causing bronchoconstriction, vasodilatation and platelet aggregation."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Insulin",
+          "aliases": [],
+          "explanation": "Insulin is a metabolic hormone, not an inflammatory mediator."
+        }
+      ],
+      "hint": "Vasoactive amines, kinins, arachidonic acid products and cytokines.",
+      "explanation": "Acute inflammation is driven by preformed and newly synthesised mediators from plasma and cells.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0107",
+      "question": "Name a chronic condition that can cause secondary (AA) amyloidosis.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Amyloidosis"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Rheumatoid arthritis",
+          "aliases": [
+            "RA"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Chronic inflammation raises serum amyloid A deposition."
+        },
+        {
+          "canonicalAnswer": "Tuberculosis",
+          "aliases": [
+            "TB"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Chronic infection, important in Nigeria, drives reactive amyloid."
+        },
+        {
+          "canonicalAnswer": "Chronic osteomyelitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Long-standing suppuration is a classic cause."
+        },
+        {
+          "canonicalAnswer": "Bronchiectasis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Chronic pulmonary suppuration sustains serum amyloid A."
+        },
+        {
+          "canonicalAnswer": "Inflammatory bowel disease",
+          "aliases": [
+            "Crohn disease",
+            "Ulcerative colitis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Chronic gut inflammation can lead to reactive amyloid."
+        },
+        {
+          "canonicalAnswer": "Leprosy",
+          "aliases": [
+            "Hansen disease"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Chronic mycobacterial infection relevant in endemic regions."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Multiple myeloma",
+          "aliases": [],
+          "explanation": "Myeloma causes AL (light-chain), not AA, amyloidosis."
+        }
+      ],
+      "hint": "Think long-standing infection or inflammation.",
+      "explanation": "Secondary amyloidosis follows sustained production of serum amyloid A in chronic inflammatory or infective disease.",
+      "references": [
+        {
+          "title": "Kumar & Clark's Clinical Medicine"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PATH-0108",
+      "question": "Name a biochemical mechanism or target of cell injury.",
+      "specialty": "Pathology",
+      "subspecialty": "General Pathology",
+      "tags": [
+        "Cell injury"
+      ],
+      "questionType": "Mechanism",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "ATP depletion",
+          "aliases": [
+            "Energy depletion",
+            "Mitochondrial ATP loss"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Failure of the Na/K-ATPase causes cellular swelling."
+        },
+        {
+          "canonicalAnswer": "Reactive oxygen species",
+          "aliases": [
+            "Free radicals",
+            "Oxidative stress",
+            "ROS"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Free radicals peroxidise lipids, proteins and DNA."
+        },
+        {
+          "canonicalAnswer": "Increased intracellular calcium",
+          "aliases": [
+            "Calcium influx",
+            "Calcium overload"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Activates phospholipases, proteases and endonucleases."
+        },
+        {
+          "canonicalAnswer": "Mitochondrial damage",
+          "aliases": [
+            "Mitochondrial permeability transition"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Loss of membrane potential and cytochrome c release."
+        },
+        {
+          "canonicalAnswer": "Membrane damage",
+          "aliases": [
+            "Plasma membrane damage"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Loss of membrane integrity is a hallmark of irreversible injury."
+        },
+        {
+          "canonicalAnswer": "DNA damage",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Unrepaired DNA damage triggers apoptosis."
+        },
+        {
+          "canonicalAnswer": "Protein misfolding",
+          "aliases": [
+            "Unfolded protein response",
+            "ER stress"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Accumulated misfolded proteins stress the endoplasmic reticulum."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Apoptosis",
+          "aliases": [],
+          "explanation": "Apoptosis is a form of cell death, not itself a biochemical mechanism of injury."
+        }
+      ],
+      "hint": "Think energy, calcium, free radicals and membranes.",
+      "explanation": "Cell injury converges on a few targets: energy supply, membranes, calcium homeostasis and macromolecular integrity.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0101",
+      "question": "Name an eponymous cell or body characteristic of a specific disease on histology.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Histopathology",
+        "Eponyms"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Reed-Sternberg cell",
+          "aliases": [
+            "Reed Sternberg cell",
+            "RS cell"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Binucleate owl-eye cell diagnostic of Hodgkin lymphoma."
+        },
+        {
+          "canonicalAnswer": "Aschoff body",
+          "aliases": [
+            "Aschoff nodule"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Granuloma of rheumatic carditis."
+        },
+        {
+          "canonicalAnswer": "Councilman body",
+          "aliases": [
+            "Apoptotic hepatocyte"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Apoptotic hepatocyte in viral hepatitis and yellow fever."
+        },
+        {
+          "canonicalAnswer": "Negri body",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Cytoplasmic inclusion of rabies in neurones."
+        },
+        {
+          "canonicalAnswer": "Anitschkow cell",
+          "aliases": [
+            "Caterpillar cell"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Caterpillar-nucleus macrophage within Aschoff bodies of rheumatic fever."
+        },
+        {
+          "canonicalAnswer": "Touton giant cell",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Multinucleate cell seen in xanthomas and fat necrosis."
+        },
+        {
+          "canonicalAnswer": "Warthin-Finkeldey cell",
+          "aliases": [
+            "Warthin Finkeldey cell"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Multinucleate giant cell seen in measles and reactive lymphoid tissue, a clue in measles pneumonia.",
+          "explanation": "Multinucleate giant cell of measles infection."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Signet ring cell",
+          "aliases": [],
+          "explanation": "A feature of mucin-producing adenocarcinoma, not an eponymous disease-specific body."
+        }
+      ],
+      "hint": "Owls, caterpillars and rheumatic hearts.",
+      "explanation": "Several named cells or bodies are near-diagnostic of specific diseases on microscopy.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0102",
+      "question": "Name a special histological stain and what it demonstrates.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Histopathology",
+        "Stains"
+      ],
+      "questionType": "Investigations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Congo red",
+          "aliases": [
+            "Congo-red stain"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Stains amyloid, showing apple-green birefringence under polarised light."
+        },
+        {
+          "canonicalAnswer": "Ziehl-Neelsen stain",
+          "aliases": [
+            "ZN stain",
+            "Acid-fast stain",
+            "Ziehl Neelsen"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Stains acid-fast bacilli such as Mycobacterium tuberculosis red."
+        },
+        {
+          "canonicalAnswer": "Periodic acid-Schiff",
+          "aliases": [
+            "PAS stain",
+            "PAS"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Stains glycogen, basement membranes and fungi magenta."
+        },
+        {
+          "canonicalAnswer": "Prussian blue",
+          "aliases": [
+            "Perls stain",
+            "Perls Prussian blue"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Demonstrates iron (haemosiderin)."
+        },
+        {
+          "canonicalAnswer": "Masson trichrome",
+          "aliases": [
+            "Trichrome stain"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Highlights collagen and fibrosis."
+        },
+        {
+          "canonicalAnswer": "Gomori methenamine silver",
+          "aliases": [
+            "GMS stain",
+            "Silver stain"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Stains fungi and Pneumocystis."
+        },
+        {
+          "canonicalAnswer": "Reticulin stain",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Outlines the reticulin framework, used in liver and marrow."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haematoxylin and eosin",
+          "aliases": [
+            "H&E"
+          ],
+          "explanation": "H&E is the routine stain, not a special stain for one substance."
+        }
+      ],
+      "hint": "Amyloid, acid-fast bacilli, iron and fungi each have their own stain.",
+      "explanation": "Special stains highlight specific tissue components or organisms that routine H&E does not show well.",
+      "references": [
+        {
+          "title": "Muir's Textbook of Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0103",
+      "question": "Name a histological feature that suggests malignancy.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Neoplasia",
+        "Histopathology"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Nuclear pleomorphism",
+          "aliases": [
+            "Pleomorphism",
+            "Nuclear atypia"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Variation in nuclear size and shape."
+        },
+        {
+          "canonicalAnswer": "Increased mitotic activity",
+          "aliases": [
+            "Increased mitoses",
+            "High mitotic rate"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Frequent and abnormal mitotic figures."
+        },
+        {
+          "canonicalAnswer": "Invasion",
+          "aliases": [
+            "Tissue invasion",
+            "Stromal invasion",
+            "Basement membrane invasion"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Breach of the basement membrane into surrounding tissue."
+        },
+        {
+          "canonicalAnswer": "Tumour necrosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Outgrowth of blood supply causes central necrosis."
+        },
+        {
+          "canonicalAnswer": "High nuclear-to-cytoplasmic ratio",
+          "aliases": [
+            "High N:C ratio",
+            "Raised nucleocytoplasmic ratio"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Enlarged nuclei relative to cytoplasm."
+        },
+        {
+          "canonicalAnswer": "Loss of polarity",
+          "aliases": [
+            "Loss of cell polarity",
+            "Disorganised architecture"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Disordered cell arrangement and architecture."
+        },
+        {
+          "canonicalAnswer": "Hyperchromatic nuclei",
+          "aliases": [
+            "Hyperchromasia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Dark, DNA-dense nuclei."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Apoptosis",
+          "aliases": [],
+          "explanation": "Apoptosis occurs in normal and malignant tissue and is not itself a criterion of malignancy."
+        }
+      ],
+      "hint": "Think nuclei, mitoses and invasion.",
+      "explanation": "Malignancy is judged on cytological atypia, mitotic activity and, critically, invasion.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0104",
+      "question": "Name a histological type of thyroid carcinoma.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Neoplasia",
+        "Thyroid"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Papillary carcinoma",
+          "aliases": [
+            "Papillary thyroid carcinoma",
+            "PTC"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Commonest; Orphan-Annie nuclei and psammoma bodies, spreads via lymphatics."
+        },
+        {
+          "canonicalAnswer": "Follicular carcinoma",
+          "aliases": [
+            "Follicular thyroid carcinoma"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Haematogenous spread; capsular and vascular invasion define it."
+        },
+        {
+          "canonicalAnswer": "Medullary carcinoma",
+          "aliases": [
+            "Medullary thyroid carcinoma",
+            "MTC"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Parafollicular C-cell tumour secreting calcitonin, part of MEN 2."
+        },
+        {
+          "canonicalAnswer": "Anaplastic carcinoma",
+          "aliases": [
+            "Undifferentiated thyroid carcinoma",
+            "Anaplastic thyroid carcinoma"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Aggressive undifferentiated tumour of the elderly."
+        },
+        {
+          "canonicalAnswer": "Hurthle cell carcinoma",
+          "aliases": [
+            "Oncocytic carcinoma",
+            "Hürthle cell carcinoma"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Oxyphil-cell variant of follicular carcinoma."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Phaeochromocytoma",
+          "aliases": [],
+          "explanation": "An adrenal medullary tumour, not a thyroid carcinoma."
+        }
+      ],
+      "hint": "One spreads by lymph, one by blood, one makes calcitonin.",
+      "explanation": "Thyroid carcinomas are classified by cell of origin and differentiation, which guides prognosis and treatment.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0105",
+      "question": "Name a small round blue cell tumour of childhood.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Neoplasia",
+        "Paediatric tumours"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Neuroblastoma",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Adrenal or sympathetic chain tumour with Homer-Wright rosettes."
+        },
+        {
+          "canonicalAnswer": "Ewing sarcoma",
+          "aliases": [
+            "Ewing's sarcoma"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Bone tumour with t(11;22), CD99 positive."
+        },
+        {
+          "canonicalAnswer": "Rhabdomyosarcoma",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Skeletal muscle tumour; embryonal type in children."
+        },
+        {
+          "canonicalAnswer": "Wilms tumour",
+          "aliases": [
+            "Nephroblastoma",
+            "Wilms' tumour"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Childhood renal tumour with a blastemal component."
+        },
+        {
+          "canonicalAnswer": "Medulloblastoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Cerebellar embryonal tumour."
+        },
+        {
+          "canonicalAnswer": "Lymphoblastic lymphoma",
+          "aliases": [
+            "Lymphoblastic leukaemia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Immature lymphoid round-cell tumour."
+        },
+        {
+          "canonicalAnswer": "Desmoplastic small round cell tumour",
+          "aliases": [
+            "DSRCT"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Rare aggressive abdominal tumour of adolescents with an EWSR1-WT1 fusion.",
+          "explanation": "Rare aggressive abdominal small round cell tumour of young people."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Lipoma",
+          "aliases": [],
+          "explanation": "A benign mature fat tumour, not a small round blue cell tumour."
+        }
+      ],
+      "hint": "These share overlapping histology and need immunohistochemistry to separate.",
+      "explanation": "Small round blue cell tumours are a group of paediatric malignancies distinguished by immunohistochemistry and genetics.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HSTP-0106",
+      "question": "Name a viral infection identified by a characteristic inclusion body.",
+      "specialty": "Pathology",
+      "subspecialty": "Histopathology",
+      "tags": [
+        "Histopathology",
+        "Virology"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Rabies",
+          "aliases": [
+            "Negri body rabies",
+            "Rabies Negri bodies"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Cytoplasmic Negri bodies in neurones."
+        },
+        {
+          "canonicalAnswer": "Cytomegalovirus",
+          "aliases": [
+            "CMV",
+            "Owl eye inclusion"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Intranuclear owl's-eye inclusions."
+        },
+        {
+          "canonicalAnswer": "Herpes simplex",
+          "aliases": [
+            "HSV",
+            "Cowdry A inclusion"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Cowdry type A intranuclear inclusions, also seen in varicella-zoster."
+        },
+        {
+          "canonicalAnswer": "Molluscum contagiosum",
+          "aliases": [
+            "Henderson-Paterson bodies",
+            "Molluscum bodies"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Large cytoplasmic Henderson-Paterson inclusions."
+        },
+        {
+          "canonicalAnswer": "Smallpox",
+          "aliases": [
+            "Guarnieri body",
+            "Variola"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Cytoplasmic Guarnieri inclusions of poxvirus."
+        },
+        {
+          "canonicalAnswer": "Subacute sclerosing panencephalitis",
+          "aliases": [
+            "SSPE"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Late measles complication with neuronal intranuclear inclusions."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Tuberculosis",
+          "aliases": [],
+          "explanation": "TB is bacterial; its hallmark is caseating granulomas, not viral inclusion bodies."
+        }
+      ],
+      "hint": "Rabies, CMV and herpes each leave a signature inclusion.",
+      "explanation": "Several viruses produce distinctive intranuclear or intracytoplasmic inclusions on histology.",
+      "references": [
+        {
+          "title": "Robbins Basic Pathology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0101",
+      "question": "Name a cause of a markedly raised serum alkaline phosphatase (ALP).",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Liver function tests",
+        "Bone"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Bone metastases",
+          "aliases": [
+            "Bony metastases",
+            "Metastatic bone disease"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Increased osteoblastic activity raises bone ALP."
+        },
+        {
+          "canonicalAnswer": "Biliary obstruction",
+          "aliases": [
+            "Cholestasis",
+            "Obstructive jaundice",
+            "Bile duct obstruction"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Canalicular enzyme induction in cholestasis."
+        },
+        {
+          "canonicalAnswer": "Paget disease of bone",
+          "aliases": [
+            "Paget's disease of bone"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Very high ALP from greatly increased bone turnover."
+        },
+        {
+          "canonicalAnswer": "Osteomalacia",
+          "aliases": [
+            "Rickets",
+            "Vitamin D deficiency"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Defective mineralisation raises ALP."
+        },
+        {
+          "canonicalAnswer": "Pregnancy",
+          "aliases": [
+            "Third trimester pregnancy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Placental ALP isoenzyme raises the level physiologically."
+        },
+        {
+          "canonicalAnswer": "Primary biliary cholangitis",
+          "aliases": [
+            "PBC",
+            "Primary biliary cirrhosis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Chronic cholestatic liver disease."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haemolysis",
+          "aliases": [],
+          "explanation": "Haemolysis raises LDH and bilirubin, not characteristically ALP."
+        }
+      ],
+      "hint": "Think bone and biliary, the two main sources.",
+      "explanation": "A high ALP points to bone or biliary pathology; GGT helps confirm a hepatobiliary source.",
+      "references": [
+        {
+          "title": "Clinical Biochemistry (Lecture Notes)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0102",
+      "question": "Name a cause of hypokalaemia.",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Electrolytes",
+        "Potassium"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Diuretics",
+          "aliases": [
+            "Loop diuretics",
+            "Thiazide diuretics",
+            "Frusemide",
+            "Furosemide",
+            "Bendroflumethiazide"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Increased distal sodium delivery drives kaliuresis."
+        },
+        {
+          "canonicalAnswer": "Vomiting",
+          "aliases": [
+            "Protracted vomiting"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Gastrointestinal loss plus metabolic alkalosis."
+        },
+        {
+          "canonicalAnswer": "Diarrhoea",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Direct gastrointestinal potassium loss."
+        },
+        {
+          "canonicalAnswer": "Primary hyperaldosteronism",
+          "aliases": [
+            "Conn syndrome",
+            "Conn's syndrome"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Aldosterone excess drives renal potassium loss with hypertension."
+        },
+        {
+          "canonicalAnswer": "Insulin or refeeding",
+          "aliases": [
+            "Insulin treatment",
+            "Refeeding syndrome"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Shifts potassium into cells."
+        },
+        {
+          "canonicalAnswer": "Renal tubular acidosis",
+          "aliases": [
+            "RTA",
+            "Distal renal tubular acidosis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Tubular potassium wasting."
+        },
+        {
+          "canonicalAnswer": "Gitelman syndrome",
+          "aliases": [
+            "Gitelman's syndrome"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Inherited thiazide-like tubular defect causing hypokalaemia, hypomagnesaemia and hypocalciuria in a normotensive adult.",
+          "explanation": "Inherited distal tubular transport defect causing chronic hypokalaemia."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Addison disease",
+          "aliases": [],
+          "explanation": "Adrenal insufficiency causes hyperkalaemia, not hypokalaemia."
+        }
+      ],
+      "hint": "Think losses (gut, kidney) and shifts into cells.",
+      "explanation": "Hypokalaemia arises from reduced intake, gastrointestinal or renal loss, or redistribution into cells.",
+      "references": [
+        {
+          "title": "Oxford Handbook of Clinical Medicine"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0103",
+      "question": "Name a cause of hypophosphataemia.",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Electrolytes",
+        "Phosphate"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Refeeding syndrome",
+          "aliases": [
+            "Refeeding"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Carbohydrate-driven insulin release shifts phosphate into cells."
+        },
+        {
+          "canonicalAnswer": "Diabetic ketoacidosis treatment",
+          "aliases": [
+            "DKA treatment",
+            "Insulin therapy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Insulin drives phosphate intracellularly during treatment."
+        },
+        {
+          "canonicalAnswer": "Alcohol excess",
+          "aliases": [
+            "Alcoholism",
+            "Chronic alcohol use"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Poor intake plus renal phosphate wasting."
+        },
+        {
+          "canonicalAnswer": "Primary hyperparathyroidism",
+          "aliases": [
+            "Hyperparathyroidism"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Parathyroid hormone promotes renal phosphate loss."
+        },
+        {
+          "canonicalAnswer": "Respiratory alkalosis",
+          "aliases": [
+            "Hyperventilation"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Intracellular shift of phosphate with a rising pH."
+        },
+        {
+          "canonicalAnswer": "Vitamin D deficiency",
+          "aliases": [
+            "Osteomalacia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Reduced intestinal phosphate absorption."
+        },
+        {
+          "canonicalAnswer": "Oncogenic osteomalacia",
+          "aliases": [
+            "Tumour-induced osteomalacia",
+            "FGF23-secreting tumour"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "A mesenchymal tumour secretes FGF23, causing renal phosphate wasting and osteomalacia that resolves on tumour removal.",
+          "explanation": "An FGF23-secreting tumour drives renal phosphate wasting."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Chronic kidney disease",
+          "aliases": [
+            "CKD"
+          ],
+          "explanation": "Advanced renal failure typically causes hyperphosphataemia, not hypophosphataemia."
+        }
+      ],
+      "hint": "Think intracellular shifts, renal wasting and poor absorption.",
+      "explanation": "Hypophosphataemia arises from redistribution into cells, renal phosphate wasting or reduced intake and absorption.",
+      "references": [
+        {
+          "title": "Clinical Biochemistry (Lecture Notes)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0104",
+      "question": "Name a cause of a cholestatic (obstructive) liver function test pattern.",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Liver function tests",
+        "Cholestasis"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Common bile duct stone",
+          "aliases": [
+            "Choledocholithiasis",
+            "Gallstone in the bile duct"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Mechanical obstruction raises ALP and bilirubin."
+        },
+        {
+          "canonicalAnswer": "Carcinoma of the head of the pancreas",
+          "aliases": [
+            "Pancreatic head cancer"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Compresses the distal bile duct."
+        },
+        {
+          "canonicalAnswer": "Primary biliary cholangitis",
+          "aliases": [
+            "PBC",
+            "Primary biliary cirrhosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Autoimmune small-duct destruction, anti-mitochondrial antibody positive."
+        },
+        {
+          "canonicalAnswer": "Primary sclerosing cholangitis",
+          "aliases": [
+            "PSC"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Multifocal bile duct strictures, linked to ulcerative colitis."
+        },
+        {
+          "canonicalAnswer": "Drug-induced cholestasis",
+          "aliases": [
+            "Flucloxacillin cholestasis",
+            "Co-amoxiclav cholestasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "For example flucloxacillin or co-amoxiclav."
+        },
+        {
+          "canonicalAnswer": "Cholangiocarcinoma",
+          "aliases": [
+            "Bile duct cancer"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Malignant biliary obstruction."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Gilbert syndrome",
+          "aliases": [],
+          "explanation": "Causes isolated unconjugated hyperbilirubinaemia with a normal ALP, not a cholestatic pattern."
+        }
+      ],
+      "hint": "ALP and GGT rise more than the transaminases, so think duct obstruction.",
+      "explanation": "A cholestatic pattern shows disproportionate ALP and GGT rise and points to intra- or extra-hepatic obstruction.",
+      "references": [
+        {
+          "title": "Kumar & Clark's Clinical Medicine"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0105",
+      "question": "Name a cause of a raised serum creatine kinase (CK).",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Muscle",
+        "Enzymes"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Rhabdomyolysis",
+          "aliases": [
+            "Muscle breakdown"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Massive release from damaged muscle, risking acute kidney injury."
+        },
+        {
+          "canonicalAnswer": "Myocardial infarction",
+          "aliases": [
+            "MI",
+            "Heart attack"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "The CK-MB isoenzyme rises after myocardial injury."
+        },
+        {
+          "canonicalAnswer": "Intense exercise",
+          "aliases": [
+            "Vigorous exercise",
+            "Strenuous exercise"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A transient physiological rise."
+        },
+        {
+          "canonicalAnswer": "Statin-induced myopathy",
+          "aliases": [
+            "Statin myopathy",
+            "Statins"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Drug-induced muscle injury."
+        },
+        {
+          "canonicalAnswer": "Hypothyroidism",
+          "aliases": [
+            "Myxoedema"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Reduced clearance and an associated myopathy raise CK."
+        },
+        {
+          "canonicalAnswer": "Polymyositis",
+          "aliases": [
+            "Dermatomyositis",
+            "Inflammatory myopathy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Autoimmune muscle inflammation."
+        },
+        {
+          "canonicalAnswer": "Muscular dystrophy",
+          "aliases": [
+            "Duchenne muscular dystrophy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Very high CK from ongoing muscle fibre destruction."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Cholestasis",
+          "aliases": [],
+          "explanation": "Cholestasis raises ALP, not CK."
+        }
+      ],
+      "hint": "Think muscle, heart and thyroid.",
+      "explanation": "Creatine kinase rises with skeletal or cardiac muscle injury and in some endocrine and inflammatory states.",
+      "references": [
+        {
+          "title": "Clinical Biochemistry (Lecture Notes)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0106",
+      "question": "Name a serum tumour marker and a cancer it is associated with.",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Tumour markers",
+        "Neoplasia"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "CA 125",
+          "aliases": [
+            "CA-125",
+            "Cancer antigen 125"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Raised in epithelial ovarian cancer."
+        },
+        {
+          "canonicalAnswer": "Prostate-specific antigen",
+          "aliases": [
+            "PSA",
+            "Prostate specific antigen"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Prostate cancer and benign prostatic enlargement."
+        },
+        {
+          "canonicalAnswer": "Carcinoembryonic antigen",
+          "aliases": [
+            "CEA"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Monitors colorectal cancer."
+        },
+        {
+          "canonicalAnswer": "CA 19-9",
+          "aliases": [
+            "CA19-9",
+            "Cancer antigen 19-9"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Pancreatic and biliary cancers."
+        },
+        {
+          "canonicalAnswer": "Beta-hCG",
+          "aliases": [
+            "Human chorionic gonadotrophin",
+            "Beta hCG"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Gestational trophoblastic disease and germ cell tumours."
+        },
+        {
+          "canonicalAnswer": "CA 15-3",
+          "aliases": [
+            "CA15-3"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Used in breast cancer monitoring."
+        },
+        {
+          "canonicalAnswer": "Calcitonin",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Secreted by parafollicular C-cell medullary thyroid carcinoma and used to screen MEN 2 families.",
+          "explanation": "Marker of medullary thyroid carcinoma."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Troponin",
+          "aliases": [],
+          "explanation": "A marker of myocardial injury, not a tumour marker."
+        }
+      ],
+      "hint": "Match the antigen to the organ (125, 19-9, PSA, CEA).",
+      "explanation": "Tumour markers are mostly used to monitor known cancers rather than to diagnose them.",
+      "references": [
+        {
+          "title": "Clinical Biochemistry (Lecture Notes)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "CHEM-0107",
+      "question": "Name a cause of hypomagnesaemia.",
+      "specialty": "Pathology",
+      "subspecialty": "Chemical Pathology",
+      "tags": [
+        "Electrolytes",
+        "Magnesium"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Chronic diarrhoea",
+          "aliases": [
+            "Diarrhoea",
+            "Malabsorption"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Gastrointestinal magnesium loss."
+        },
+        {
+          "canonicalAnswer": "Alcohol excess",
+          "aliases": [
+            "Alcoholism",
+            "Chronic alcohol use"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Poor intake plus renal magnesium wasting."
+        },
+        {
+          "canonicalAnswer": "Loop and thiazide diuretics",
+          "aliases": [
+            "Loop diuretics",
+            "Thiazide diuretics",
+            "Frusemide",
+            "Furosemide"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Renal magnesium wasting."
+        },
+        {
+          "canonicalAnswer": "Proton pump inhibitors",
+          "aliases": [
+            "PPIs",
+            "Omeprazole"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Reduced intestinal magnesium absorption with long-term use."
+        },
+        {
+          "canonicalAnswer": "Aminoglycosides",
+          "aliases": [
+            "Gentamicin"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Tubular toxicity causing renal wasting."
+        },
+        {
+          "canonicalAnswer": "Refeeding syndrome",
+          "aliases": [
+            "Refeeding"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Intracellular shift during carbohydrate refeeding."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Oliguric acute kidney injury",
+          "aliases": [],
+          "explanation": "Renal failure tends to retain magnesium, causing hypermagnesaemia."
+        }
+      ],
+      "hint": "Gut losses, alcohol and drugs.",
+      "explanation": "Hypomagnesaemia results from reduced intake or absorption and renal or gastrointestinal losses; it often accompanies hypokalaemia and hypocalcaemia.",
+      "references": [
+        {
+          "title": "Oxford Handbook of Clinical Medicine"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HLAB-0101",
+      "question": "Name a cause of target cells (codocytes) on a blood film.",
+      "specialty": "Pathology",
+      "subspecialty": "Haematology",
+      "tags": [
+        "Blood film",
+        "Red cells"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Liver disease",
+          "aliases": [
+            "Chronic liver disease",
+            "Obstructive jaundice"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Excess red cell membrane cholesterol creates target cells."
+        },
+        {
+          "canonicalAnswer": "Thalassaemia",
+          "aliases": [
+            "Beta thalassaemia",
+            "Thalassaemia trait"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Imbalanced globin synthesis."
+        },
+        {
+          "canonicalAnswer": "Iron deficiency anaemia",
+          "aliases": [
+            "Iron deficiency"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Reduced haemoglobin content."
+        },
+        {
+          "canonicalAnswer": "Haemoglobin C disease",
+          "aliases": [
+            "HbC disease",
+            "Hb C"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "An abnormal haemoglobin, relevant in West Africa."
+        },
+        {
+          "canonicalAnswer": "Hyposplenism",
+          "aliases": [
+            "Post-splenectomy",
+            "Asplenia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Loss of splenic membrane remodelling."
+        },
+        {
+          "canonicalAnswer": "Sickle cell disease",
+          "aliases": [
+            "HbSS"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Target cells accompany sickle forms."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Vitamin B12 deficiency",
+          "aliases": [],
+          "explanation": "Causes macro-ovalocytes and hypersegmented neutrophils, not target cells."
+        }
+      ],
+      "hint": "Think liver, haemoglobinopathy and iron.",
+      "explanation": "Target cells have a central stain surrounded by a pale ring and reflect an altered surface-to-volume ratio.",
+      "references": [
+        {
+          "title": "Hoffbrand's Essential Haematology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HLAB-0102",
+      "question": "Name a cause of a leucoerythroblastic blood film (nucleated red cells and immature white cells).",
+      "specialty": "Pathology",
+      "subspecialty": "Haematology",
+      "tags": [
+        "Blood film",
+        "Bone marrow"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Bone marrow infiltration by cancer",
+          "aliases": [
+            "Marrow metastases",
+            "Marrow infiltration"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Metastatic tumour displaces normal haematopoiesis."
+        },
+        {
+          "canonicalAnswer": "Myelofibrosis",
+          "aliases": [
+            "Primary myelofibrosis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Marrow fibrosis forces extramedullary haematopoiesis."
+        },
+        {
+          "canonicalAnswer": "Severe sepsis",
+          "aliases": [
+            "Severe infection"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A marked marrow stress response."
+        },
+        {
+          "canonicalAnswer": "Severe haemorrhage or haemolysis",
+          "aliases": [
+            "Acute haemorrhage",
+            "Severe haemolysis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Marked marrow stimulation spills immature cells."
+        },
+        {
+          "canonicalAnswer": "Leukaemia",
+          "aliases": [
+            "Acute leukaemia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Marrow replacement by blasts."
+        },
+        {
+          "canonicalAnswer": "Miliary tuberculosis",
+          "aliases": [
+            "Disseminated TB"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Granulomatous marrow infiltration, relevant in Nigeria."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Iron deficiency anaemia",
+          "aliases": [],
+          "explanation": "Gives a microcytic film without a leucoerythroblastic picture."
+        }
+      ],
+      "hint": "Something is crowding out or severely stressing the marrow.",
+      "explanation": "A leucoerythroblastic film reflects marrow infiltration, fibrosis or severe stress.",
+      "references": [
+        {
+          "title": "Hoffbrand's Essential Haematology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HLAB-0103",
+      "question": "Name a condition that produces schistocytes (red cell fragments) on a blood film.",
+      "specialty": "Pathology",
+      "subspecialty": "Haematology",
+      "tags": [
+        "Blood film",
+        "Haemolysis"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Disseminated intravascular coagulation",
+          "aliases": [
+            "DIC"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Fibrin strands shear red cells."
+        },
+        {
+          "canonicalAnswer": "Haemolytic uraemic syndrome",
+          "aliases": [
+            "HUS"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Microangiopathy with renal failure, often after E. coli O157."
+        },
+        {
+          "canonicalAnswer": "Thrombotic thrombocytopenic purpura",
+          "aliases": [
+            "TTP"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "ADAMTS13 deficiency causes platelet microthrombi."
+        },
+        {
+          "canonicalAnswer": "Mechanical heart valve",
+          "aliases": [
+            "Prosthetic valve haemolysis",
+            "Prosthetic heart valve"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Mechanical red cell destruction."
+        },
+        {
+          "canonicalAnswer": "Pre-eclampsia or HELLP syndrome",
+          "aliases": [
+            "HELLP syndrome",
+            "Pre-eclampsia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Microangiopathic haemolysis in pregnancy."
+        },
+        {
+          "canonicalAnswer": "Malignant hypertension",
+          "aliases": [
+            "Accelerated hypertension"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Severe vascular damage shears red cells."
+        },
+        {
+          "canonicalAnswer": "Atypical haemolytic uraemic syndrome",
+          "aliases": [
+            "Atypical HUS",
+            "Complement-mediated HUS"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Complement dysregulation causes recurrent microangiopathy without a diarrhoeal prodrome, treatable with eculizumab.",
+          "explanation": "Complement-mediated microangiopathy without a diarrhoeal trigger."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Hereditary spherocytosis",
+          "aliases": [],
+          "explanation": "Produces spherocytes, not schistocytes."
+        }
+      ],
+      "hint": "Red cells are being physically sheared, so think microangiopathy or valves.",
+      "explanation": "Schistocytes indicate mechanical red cell fragmentation, the hallmark of microangiopathic haemolysis.",
+      "references": [
+        {
+          "title": "Hoffbrand's Essential Haematology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HLAB-0104",
+      "question": "Name a cause of a prolonged prothrombin time (PT/INR).",
+      "specialty": "Pathology",
+      "subspecialty": "Haematology",
+      "tags": [
+        "Coagulation",
+        "Clotting tests"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Warfarin therapy",
+          "aliases": [
+            "Warfarin",
+            "Vitamin K antagonist"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Inhibits the vitamin K-dependent factors."
+        },
+        {
+          "canonicalAnswer": "Liver disease",
+          "aliases": [
+            "Chronic liver disease",
+            "Hepatic failure"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Impaired synthesis of clotting factors."
+        },
+        {
+          "canonicalAnswer": "Vitamin K deficiency",
+          "aliases": [
+            "Vitamin K deficiency bleeding"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Reduces factors II, VII, IX and X."
+        },
+        {
+          "canonicalAnswer": "Disseminated intravascular coagulation",
+          "aliases": [
+            "DIC"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Consumption of clotting factors prolongs PT and APTT."
+        },
+        {
+          "canonicalAnswer": "Factor VII deficiency",
+          "aliases": [
+            "Factor 7 deficiency"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Isolated extrinsic defect prolonging PT with a normal APTT."
+        },
+        {
+          "canonicalAnswer": "Direct factor Xa inhibitor",
+          "aliases": [
+            "DOAC",
+            "Rivaroxaban"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Can variably prolong the PT."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haemophilia A",
+          "aliases": [],
+          "explanation": "Factor VIII deficiency prolongs the APTT with a normal PT."
+        }
+      ],
+      "hint": "Think of the extrinsic pathway and vitamin K-dependent factors.",
+      "explanation": "The PT tests the extrinsic and common pathways and is prolonged by warfarin, vitamin K deficiency and liver disease.",
+      "references": [
+        {
+          "title": "Hoffbrand's Essential Haematology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "HLAB-0105",
+      "question": "Name a cause of pancytopenia.",
+      "specialty": "Pathology",
+      "subspecialty": "Haematology",
+      "tags": [
+        "Bone marrow",
+        "Cytopenia"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Aplastic anaemia",
+          "aliases": [
+            "Bone marrow aplasia",
+            "Marrow failure"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Hypoplasia of all marrow lineages."
+        },
+        {
+          "canonicalAnswer": "Acute leukaemia",
+          "aliases": [
+            "Leukaemia",
+            "Acute myeloid leukaemia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Marrow replacement by blasts."
+        },
+        {
+          "canonicalAnswer": "Megaloblastic anaemia",
+          "aliases": [
+            "B12 deficiency",
+            "Folate deficiency",
+            "Vitamin B12 deficiency"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Ineffective haematopoiesis of all lineages."
+        },
+        {
+          "canonicalAnswer": "Hypersplenism",
+          "aliases": [
+            "Splenic sequestration",
+            "Splenomegaly"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Pooling and destruction of cells in the spleen."
+        },
+        {
+          "canonicalAnswer": "Myelodysplastic syndrome",
+          "aliases": [
+            "MDS",
+            "Myelodysplasia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Dysplastic, ineffective haematopoiesis."
+        },
+        {
+          "canonicalAnswer": "Marrow infiltration",
+          "aliases": [
+            "Myelofibrosis",
+            "Marrow metastases"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Crowding out of normal haematopoiesis."
+        },
+        {
+          "canonicalAnswer": "Paroxysmal nocturnal haemoglobinuria",
+          "aliases": [
+            "PNH"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "A clonal GPI-anchor defect causing pancytopenia, intravascular haemolysis and thrombosis.",
+          "explanation": "Acquired clonal disorder with pancytopenia and haemolysis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Polycythaemia vera",
+          "aliases": [],
+          "explanation": "Causes raised cell counts, the opposite of pancytopenia."
+        }
+      ],
+      "hint": "Either the marrow fails, is replaced, or cells are destroyed peripherally.",
+      "explanation": "Pancytopenia arises from marrow failure, marrow replacement or peripheral destruction and pooling.",
+      "references": [
+        {
+          "title": "Hoffbrand's Essential Haematology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0101",
+      "question": "Name a disease or reaction mediated mainly by type IV (delayed, cell-mediated) hypersensitivity.",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Hypersensitivity",
+        "Immunology"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Tuberculin (Mantoux) reaction",
+          "aliases": [
+            "Mantoux reaction",
+            "Tuberculin skin test"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "T cell-mediated induration at 48-72 hours."
+        },
+        {
+          "canonicalAnswer": "Contact dermatitis",
+          "aliases": [
+            "Allergic contact dermatitis",
+            "Nickel dermatitis"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "T cell response to haptens."
+        },
+        {
+          "canonicalAnswer": "Type 1 diabetes mellitus",
+          "aliases": [
+            "Type I diabetes",
+            "T1DM"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "T cell destruction of pancreatic beta cells."
+        },
+        {
+          "canonicalAnswer": "Granulomatous reactions",
+          "aliases": [
+            "Granuloma formation",
+            "Sarcoidosis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Chronic T cell and macrophage response, as in tuberculosis."
+        },
+        {
+          "canonicalAnswer": "Transplant rejection",
+          "aliases": [
+            "Acute transplant rejection",
+            "Allograft rejection"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "T cell-mediated graft rejection."
+        },
+        {
+          "canonicalAnswer": "Multiple sclerosis",
+          "aliases": [
+            "MS"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "T cell-mediated central nervous system demyelination."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Anaphylaxis",
+          "aliases": [],
+          "explanation": "Anaphylaxis is IgE-mediated type I hypersensitivity."
+        }
+      ],
+      "hint": "No antibody, just T cells and macrophages, delayed over days.",
+      "explanation": "Type IV reactions are cell-mediated and delayed, driven by sensitised T cells rather than antibody.",
+      "references": [
+        {
+          "title": "Roitt's Essential Immunology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0102",
+      "question": "Name a disease or reaction mediated by type I (immediate, IgE-mediated) hypersensitivity.",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Hypersensitivity",
+        "Allergy"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Basic",
+      "answers": [
+        {
+          "canonicalAnswer": "Anaphylaxis",
+          "aliases": [
+            "Anaphylactic shock"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "IgE-triggered mast cell degranulation."
+        },
+        {
+          "canonicalAnswer": "Allergic rhinitis",
+          "aliases": [
+            "Hay fever"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Seasonal IgE response to pollen."
+        },
+        {
+          "canonicalAnswer": "Atopic asthma",
+          "aliases": [
+            "Allergic asthma",
+            "Extrinsic asthma"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "IgE-mediated airway inflammation."
+        },
+        {
+          "canonicalAnswer": "Food allergy",
+          "aliases": [
+            "Peanut allergy",
+            "Nut allergy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Immediate IgE reaction to food allergens."
+        },
+        {
+          "canonicalAnswer": "Allergic urticaria",
+          "aliases": [
+            "Acute urticaria",
+            "Allergic angioedema"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Histamine-driven weals and angioedema."
+        },
+        {
+          "canonicalAnswer": "Allergic conjunctivitis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "IgE response at the conjunctiva."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haemolytic disease of the newborn",
+          "aliases": [],
+          "explanation": "This is antibody-mediated type II hypersensitivity."
+        }
+      ],
+      "hint": "Immediate, within minutes, with mast cells and histamine.",
+      "explanation": "Type I hypersensitivity is immediate IgE-mediated mast cell degranulation.",
+      "references": [
+        {
+          "title": "Roitt's Essential Immunology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0103",
+      "question": "Name a primary (inherited) immunodeficiency.",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Immunodeficiency",
+        "Immunology"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "X-linked agammaglobulinaemia",
+          "aliases": [
+            "Bruton agammaglobulinaemia",
+            "XLA",
+            "Bruton's agammaglobulinaemia"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "BTK defect, with absent B cells and antibodies."
+        },
+        {
+          "canonicalAnswer": "Severe combined immunodeficiency",
+          "aliases": [
+            "SCID"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Absent T (and B) cell function presenting in infancy."
+        },
+        {
+          "canonicalAnswer": "DiGeorge syndrome",
+          "aliases": [
+            "22q11 deletion"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Thymic aplasia with absent T cells."
+        },
+        {
+          "canonicalAnswer": "Chronic granulomatous disease",
+          "aliases": [
+            "CGD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "NADPH oxidase defect with catalase-positive infections."
+        },
+        {
+          "canonicalAnswer": "Common variable immunodeficiency",
+          "aliases": [
+            "CVID"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Low immunoglobulins with recurrent infection in adults."
+        },
+        {
+          "canonicalAnswer": "Wiskott-Aldrich syndrome",
+          "aliases": [
+            "Wiskott Aldrich syndrome"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Eczema, thrombocytopenia and immunodeficiency."
+        },
+        {
+          "canonicalAnswer": "Leukocyte adhesion deficiency",
+          "aliases": [
+            "LAD"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Defective integrin (CD18) stops neutrophils leaving vessels, causing delayed cord separation and infections without pus.",
+          "explanation": "Defective leukocyte adhesion molecules impair neutrophil migration."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "HIV/AIDS",
+          "aliases": [],
+          "explanation": "An acquired (secondary), not a primary, immunodeficiency."
+        }
+      ],
+      "hint": "Grouped by B cell, T cell, phagocyte or complement defects.",
+      "explanation": "Primary immunodeficiencies are inherited defects of a specific immune component, classified by the arm affected.",
+      "references": [
+        {
+          "title": "Roitt's Essential Immunology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0104",
+      "question": "Name an autoantibody and the disease it is associated with (other than SLE).",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Autoantibodies",
+        "Autoimmunity"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Anti-CCP (rheumatoid arthritis)",
+          "aliases": [
+            "Anti-cyclic citrullinated peptide",
+            "ACPA",
+            "Anti-CCP antibody"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Specific for rheumatoid arthritis."
+        },
+        {
+          "canonicalAnswer": "Anti-TPO (Hashimoto thyroiditis)",
+          "aliases": [
+            "Anti-thyroid peroxidase",
+            "Antithyroid peroxidase antibody"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Autoimmune hypothyroidism."
+        },
+        {
+          "canonicalAnswer": "Anti-mitochondrial antibody (PBC)",
+          "aliases": [
+            "AMA",
+            "Antimitochondrial antibody"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Primary biliary cholangitis."
+        },
+        {
+          "canonicalAnswer": "Anti-acetylcholine receptor (myasthenia gravis)",
+          "aliases": [
+            "Anti-AChR",
+            "Acetylcholine receptor antibody"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Myasthenia gravis."
+        },
+        {
+          "canonicalAnswer": "Anti-GBM (Goodpasture)",
+          "aliases": [
+            "Anti-glomerular basement membrane",
+            "Goodpasture antibody"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Pulmonary-renal syndrome."
+        },
+        {
+          "canonicalAnswer": "Anti-Scl-70 (systemic sclerosis)",
+          "aliases": [
+            "Anti-topoisomerase I",
+            "Scl-70 antibody"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Diffuse cutaneous systemic sclerosis."
+        },
+        {
+          "canonicalAnswer": "Anti-NMDA receptor antibody",
+          "aliases": [
+            "Anti-NMDAR antibody"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Causes autoimmune encephalitis with psychosis and seizures, often with an underlying ovarian teratoma.",
+          "explanation": "Autoimmune encephalitis antibody."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Anti-dsDNA antibody",
+          "aliases": [],
+          "explanation": "This is specific for SLE, which the question excludes."
+        }
+      ],
+      "hint": "Match the antibody to its target organ.",
+      "explanation": "Specific autoantibodies help diagnose organ-specific and systemic autoimmune diseases.",
+      "references": [
+        {
+          "title": "Kumar & Clark's Clinical Medicine"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0105",
+      "question": "Name a disease associated with a specific complement deficiency.",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Complement",
+        "Immunodeficiency"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Recurrent Neisseria infection (terminal complement)",
+          "aliases": [
+            "Meningococcal infection",
+            "Terminal complement deficiency",
+            "C5-C9 deficiency"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Membrane attack complex (C5-9) defects impair killing of Neisseria."
+        },
+        {
+          "canonicalAnswer": "Hereditary angioedema (C1 inhibitor deficiency)",
+          "aliases": [
+            "C1 esterase inhibitor deficiency",
+            "C1-INH deficiency"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Uncontrolled bradykinin causes recurrent angioedema."
+        },
+        {
+          "canonicalAnswer": "SLE-like disease (early classical pathway)",
+          "aliases": [
+            "C1q deficiency",
+            "C4 deficiency",
+            "C2 deficiency"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Early classical pathway defects impair immune complex clearance."
+        },
+        {
+          "canonicalAnswer": "Recurrent pyogenic infection (C3 deficiency)",
+          "aliases": [
+            "C3 deficiency"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Severe susceptibility to encapsulated bacteria."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Haemophilia",
+          "aliases": [],
+          "explanation": "A clotting factor, not a complement, deficiency."
+        }
+      ],
+      "hint": "Terminal complement meets Neisseria; C1 inhibitor meets angioedema.",
+      "explanation": "Different complement defects predispose to characteristic infections or immune complex disease.",
+      "references": [
+        {
+          "title": "Roitt's Essential Immunology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "IMMU-0106",
+      "question": "Name a cytokine and one of its biological actions.",
+      "specialty": "Pathology",
+      "subspecialty": "Immunology",
+      "tags": [
+        "Cytokines",
+        "Immunology"
+      ],
+      "questionType": "Mechanism",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Tumour necrosis factor alpha",
+          "aliases": [
+            "TNF-alpha",
+            "TNF"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Drives inflammation and cachexia; blocked by anti-TNF drugs."
+        },
+        {
+          "canonicalAnswer": "Interleukin-1",
+          "aliases": [
+            "IL-1"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "An endogenous pyrogen causing fever."
+        },
+        {
+          "canonicalAnswer": "Interleukin-6",
+          "aliases": [
+            "IL-6"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Drives the hepatic acute-phase response."
+        },
+        {
+          "canonicalAnswer": "Interferon-gamma",
+          "aliases": [
+            "IFN-gamma",
+            "Interferon gamma"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Activates macrophages; key in granuloma formation."
+        },
+        {
+          "canonicalAnswer": "Interleukin-2",
+          "aliases": [
+            "IL-2"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A T cell growth factor."
+        },
+        {
+          "canonicalAnswer": "Interleukin-5",
+          "aliases": [
+            "IL-5"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Stimulates eosinophil production."
+        },
+        {
+          "canonicalAnswer": "Transforming growth factor beta",
+          "aliases": [
+            "TGF-beta",
+            "TGF beta"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Immunosuppressive and pro-fibrotic."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Histamine",
+          "aliases": [],
+          "explanation": "A vasoactive amine, not a cytokine."
+        }
+      ],
+      "hint": "Interleukins, interferons and tumour necrosis factor.",
+      "explanation": "Cytokines are signalling proteins coordinating inflammation and the immune response.",
+      "references": [
+        {
+          "title": "Roitt's Essential Immunology"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0101",
+      "question": "Name a selective or special culture medium and an organism it is used to isolate.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Culture media",
+        "Laboratory"
+      ],
+      "questionType": "Investigations",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "MacConkey agar",
+          "aliases": [
+            "MacConkey's agar"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Differentiates lactose fermenters among Gram-negative bacilli."
+        },
+        {
+          "canonicalAnswer": "Löwenstein-Jensen medium",
+          "aliases": [
+            "LJ medium",
+            "Lowenstein-Jensen medium"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Grows Mycobacterium tuberculosis."
+        },
+        {
+          "canonicalAnswer": "Thayer-Martin agar",
+          "aliases": [
+            "Thayer Martin agar",
+            "Modified Thayer-Martin"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Selective chocolate agar for Neisseria gonorrhoeae."
+        },
+        {
+          "canonicalAnswer": "TCBS agar",
+          "aliases": [
+            "Thiosulphate citrate bile salts sucrose agar"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Grows Vibrio cholerae as yellow colonies."
+        },
+        {
+          "canonicalAnswer": "Sabouraud agar",
+          "aliases": [
+            "Sabouraud dextrose agar"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Isolates fungi and dermatophytes."
+        },
+        {
+          "canonicalAnswer": "Bordet-Gengou medium",
+          "aliases": [
+            "Bordet Gengou medium"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Grows Bordetella pertussis."
+        },
+        {
+          "canonicalAnswer": "Buffered charcoal yeast extract agar",
+          "aliases": [
+            "BCYE agar"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Specialised medium for Legionella."
+        }
+      ],
+      "incorrectAnswers": [],
+      "vagueAnswers": [
+        {
+          "term": "Blood agar",
+          "prompt": "Blood agar is a general enrichment medium. Name a selective or special medium and its target organism."
+        }
+      ],
+      "hint": "Each fastidious organism tends to have its own agar.",
+      "explanation": "Selective and special media exploit nutrient needs or inhibitors to isolate particular pathogens.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0102",
+      "question": "Name a bacterial virulence factor.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Virulence",
+        "Pathogenesis"
+      ],
+      "questionType": "Mechanism",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Capsule",
+          "aliases": [
+            "Polysaccharide capsule"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Resists phagocytosis, as in pneumococcus."
+        },
+        {
+          "canonicalAnswer": "Exotoxin",
+          "aliases": [
+            "Toxin secretion"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Secreted proteins that damage host cells."
+        },
+        {
+          "canonicalAnswer": "Endotoxin",
+          "aliases": [
+            "LPS",
+            "Lipopolysaccharide"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Gram-negative outer membrane component triggering septic shock."
+        },
+        {
+          "canonicalAnswer": "Pili",
+          "aliases": [
+            "Fimbriae",
+            "Adhesins"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Mediate adhesion to host cells."
+        },
+        {
+          "canonicalAnswer": "Coagulase",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Staphylococcus aureus enzyme forming a protective fibrin coat."
+        },
+        {
+          "canonicalAnswer": "IgA protease",
+          "aliases": [
+            "IgA1 protease"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Cleaves mucosal IgA, aiding colonisation."
+        },
+        {
+          "canonicalAnswer": "Biofilm",
+          "aliases": [
+            "Biofilm formation"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Protects organisms on devices and tissues."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Gram stain reaction",
+          "aliases": [],
+          "explanation": "A laboratory property, not a virulence factor."
+        }
+      ],
+      "hint": "Think adhesion, invasion, immune evasion and toxins.",
+      "explanation": "Virulence factors help organisms adhere, invade, evade immunity and cause damage.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0103",
+      "question": "Name a zoonotic infection and its animal source.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Zoonoses",
+        "Public health"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Rabies (dogs)",
+          "aliases": [
+            "Rabies"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Transmitted by the bite of an infected dog, important in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Brucellosis (cattle or goats)",
+          "aliases": [
+            "Brucella",
+            "Undulant fever"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "From unpasteurised milk or livestock contact."
+        },
+        {
+          "canonicalAnswer": "Leptospirosis (rodents)",
+          "aliases": [
+            "Leptospira",
+            "Weil's disease",
+            "Weil disease"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Rat urine-contaminated water."
+        },
+        {
+          "canonicalAnswer": "Anthrax (herbivores)",
+          "aliases": [
+            "Bacillus anthracis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "From cattle, sheep and their hides."
+        },
+        {
+          "canonicalAnswer": "Toxoplasmosis (cats)",
+          "aliases": [
+            "Toxoplasma"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Cat faeces and undercooked meat."
+        },
+        {
+          "canonicalAnswer": "Bovine tuberculosis (cattle)",
+          "aliases": [
+            "Mycobacterium bovis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Unpasteurised milk, relevant in pastoral Nigeria."
+        },
+        {
+          "canonicalAnswer": "Mpox (rodents)",
+          "aliases": [
+            "Monkeypox"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "An orthopoxvirus endemic in Nigeria with rodents as the likely reservoir, causing fever and a vesiculopustular rash.",
+          "explanation": "Orthopoxvirus zoonosis with a rodent reservoir."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Measles",
+          "aliases": [],
+          "explanation": "A human-only infection with no animal reservoir."
+        }
+      ],
+      "hint": "Dogs, rodents, cattle and cats each carry one.",
+      "explanation": "Zoonoses are transmitted from animals to humans by bite, contact, ingestion or vectors.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0104",
+      "question": "Name an organism that commonly causes urinary tract infection.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Urinary tract infection",
+        "Bacteriology"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Basic",
+      "answers": [
+        {
+          "canonicalAnswer": "Escherichia coli",
+          "aliases": [
+            "E coli",
+            "E. coli"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "The commonest uropathogen, with adhesive fimbriae."
+        },
+        {
+          "canonicalAnswer": "Klebsiella pneumoniae",
+          "aliases": [
+            "Klebsiella"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Gram-negative, more common in catheterised patients."
+        },
+        {
+          "canonicalAnswer": "Proteus mirabilis",
+          "aliases": [
+            "Proteus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Urease producer causing struvite stones and alkaline urine."
+        },
+        {
+          "canonicalAnswer": "Staphylococcus saprophyticus",
+          "aliases": [
+            "Staph saprophyticus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "UTI in young sexually active women."
+        },
+        {
+          "canonicalAnswer": "Enterococcus faecalis",
+          "aliases": [
+            "Enterococcus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Common in hospital and catheter-related infection."
+        },
+        {
+          "canonicalAnswer": "Pseudomonas aeruginosa",
+          "aliases": [
+            "Pseudomonas"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Catheter-associated and complicated UTI."
+        },
+        {
+          "canonicalAnswer": "Adenovirus",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "A viral cause of haemorrhagic cystitis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Streptococcus pyogenes",
+          "aliases": [],
+          "explanation": "A cause of pharyngitis and skin infection, not a typical uropathogen."
+        }
+      ],
+      "hint": "Mostly Gram-negative gut flora; remember the urease producer.",
+      "explanation": "Most UTIs are caused by faecal Gram-negative bacilli, led by Escherichia coli.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0105",
+      "question": "Name an obligate or facultative intracellular bacterium of medical importance.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Bacteriology",
+        "Intracellular organisms"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Mycobacterium tuberculosis",
+          "aliases": [
+            "M tuberculosis",
+            "TB bacillus"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Survives within macrophages."
+        },
+        {
+          "canonicalAnswer": "Chlamydia trachomatis",
+          "aliases": [
+            "Chlamydia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Obligate intracellular; causes trachoma and genital infection."
+        },
+        {
+          "canonicalAnswer": "Rickettsia",
+          "aliases": [
+            "Rickettsiae",
+            "Rickettsia rickettsii"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Obligate intracellular, arthropod-borne typhus and spotted fevers."
+        },
+        {
+          "canonicalAnswer": "Salmonella Typhi",
+          "aliases": [
+            "Salmonella typhi"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Facultative intracellular, survives in macrophages."
+        },
+        {
+          "canonicalAnswer": "Brucella",
+          "aliases": [
+            "Brucella species"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Facultative intracellular organism."
+        },
+        {
+          "canonicalAnswer": "Coxiella burnetii",
+          "aliases": [
+            "Q fever organism"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Obligate intracellular cause of Q fever."
+        },
+        {
+          "canonicalAnswer": "Listeria monocytogenes",
+          "aliases": [
+            "Listeria"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Facultative intracellular, spreads cell to cell."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Streptococcus pneumoniae",
+          "aliases": [],
+          "explanation": "An extracellular encapsulated pathogen."
+        }
+      ],
+      "hint": "These hide inside macrophages or epithelial cells.",
+      "explanation": "Intracellular bacteria evade antibody and require cell-mediated immunity for control.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0106",
+      "question": "Name a spore-forming bacterium of medical importance.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Bacteriology",
+        "Spores"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Clostridium tetani",
+          "aliases": [
+            "C tetani",
+            "Tetanus bacillus"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Soil spores cause tetanus, important in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Clostridioides difficile",
+          "aliases": [
+            "Clostridium difficile",
+            "C diff",
+            "C. difficile"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Antibiotic-associated colitis; spores resist alcohol gel."
+        },
+        {
+          "canonicalAnswer": "Bacillus anthracis",
+          "aliases": [
+            "Anthrax bacillus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Spore-forming cause of anthrax."
+        },
+        {
+          "canonicalAnswer": "Clostridium perfringens",
+          "aliases": [
+            "C perfringens"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Gas gangrene and food poisoning."
+        },
+        {
+          "canonicalAnswer": "Clostridium botulinum",
+          "aliases": [
+            "C botulinum"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Botulinum toxin from improperly preserved foods."
+        },
+        {
+          "canonicalAnswer": "Bacillus cereus",
+          "aliases": [
+            "B cereus"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Reheated-rice food poisoning."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Staphylococcus aureus",
+          "aliases": [],
+          "explanation": "A non-spore-forming coccus."
+        }
+      ],
+      "hint": "Think the Clostridium and Bacillus genera.",
+      "explanation": "Endospores let these Gram-positive bacilli survive heat, drying and disinfectants.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0107",
+      "question": "Name a bacterial cause of food poisoning (food-borne gastroenteritis).",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Food poisoning",
+        "Gastroenteritis"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Staphylococcus aureus",
+          "aliases": [
+            "Staph aureus"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Preformed enterotoxin causes vomiting within hours."
+        },
+        {
+          "canonicalAnswer": "Non-typhoidal Salmonella",
+          "aliases": [
+            "Salmonella enteritidis",
+            "Salmonella"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Poultry and eggs, 12-48 hour incubation."
+        },
+        {
+          "canonicalAnswer": "Campylobacter jejuni",
+          "aliases": [
+            "Campylobacter"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "The commonest bacterial diarrhoea; poultry and milk."
+        },
+        {
+          "canonicalAnswer": "Bacillus cereus",
+          "aliases": [
+            "B cereus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Reheated rice; emetic and diarrhoeal forms."
+        },
+        {
+          "canonicalAnswer": "Clostridium perfringens",
+          "aliases": [
+            "C perfringens"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Reheated meat dishes."
+        },
+        {
+          "canonicalAnswer": "Vibrio cholerae",
+          "aliases": [
+            "Cholera"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Contaminated water causing profuse watery diarrhoea, epidemic in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Listeria monocytogenes",
+          "aliases": [
+            "Listeria"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Soft cheeses and deli meats; risky in pregnancy."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Rotavirus",
+          "aliases": [],
+          "explanation": "A major cause of food- and water-borne diarrhoea, but a virus, not a bacterium."
+        }
+      ],
+      "hint": "A short incubation suggests a preformed toxin.",
+      "explanation": "Bacterial food poisoning results from preformed toxins or infection; incubation time hints at the cause.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0108",
+      "question": "Name a DNA virus pathogenic to humans.",
+      "specialty": "Microbiology",
+      "subspecialty": "Virology",
+      "tags": [
+        "Virology",
+        "DNA viruses"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Herpes simplex virus",
+          "aliases": [
+            "HSV"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "A double-stranded DNA herpesvirus."
+        },
+        {
+          "canonicalAnswer": "Hepatitis B virus",
+          "aliases": [
+            "HBV"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "A partially double-stranded DNA hepadnavirus."
+        },
+        {
+          "canonicalAnswer": "Human papillomavirus",
+          "aliases": [
+            "HPV"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A DNA papillomavirus causing warts and cervical cancer."
+        },
+        {
+          "canonicalAnswer": "Varicella-zoster virus",
+          "aliases": [
+            "VZV",
+            "Chickenpox virus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A herpesvirus causing chickenpox and shingles."
+        },
+        {
+          "canonicalAnswer": "Cytomegalovirus",
+          "aliases": [
+            "CMV"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A betaherpesvirus."
+        },
+        {
+          "canonicalAnswer": "Epstein-Barr virus",
+          "aliases": [
+            "EBV"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A gammaherpesvirus linked to Burkitt lymphoma."
+        },
+        {
+          "canonicalAnswer": "Adenovirus",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "A DNA virus causing respiratory and eye infection."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "HIV",
+          "aliases": [],
+          "explanation": "A retrovirus, which is an RNA virus."
+        }
+      ],
+      "hint": "Herpesviruses, hepadnavirus and papillomavirus are DNA viruses.",
+      "explanation": "DNA viruses include the herpesviruses, hepadnaviruses, papillomaviruses, adenoviruses and poxviruses.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0109",
+      "question": "Name an arbovirus (arthropod-borne virus) that infects humans.",
+      "specialty": "Microbiology",
+      "subspecialty": "Virology",
+      "tags": [
+        "Virology",
+        "Arboviruses"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Yellow fever virus",
+          "aliases": [
+            "Yellow fever"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "An Aedes-borne flavivirus, re-emerging in Nigeria, vaccine-preventable."
+        },
+        {
+          "canonicalAnswer": "Dengue virus",
+          "aliases": [
+            "Dengue"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "An Aedes aegypti-borne flavivirus."
+        },
+        {
+          "canonicalAnswer": "Zika virus",
+          "aliases": [
+            "Zika"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "An Aedes-borne flavivirus causing congenital microcephaly."
+        },
+        {
+          "canonicalAnswer": "Chikungunya virus",
+          "aliases": [
+            "Chikungunya"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "An Aedes-borne alphavirus with severe arthralgia."
+        },
+        {
+          "canonicalAnswer": "West Nile virus",
+          "aliases": [
+            "West Nile"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A Culex-borne flavivirus causing encephalitis."
+        },
+        {
+          "canonicalAnswer": "O'nyong-nyong virus",
+          "aliases": [
+            "Onyong-nyong virus"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "An Anopheles-transmitted alphavirus of East and Central Africa, unusually spread by the malaria mosquito.",
+          "explanation": "An African alphavirus causing fever and polyarthritis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Lassa virus",
+          "aliases": [
+            "Lassa fever"
+          ],
+          "explanation": "Lassa fever is rodent-borne (an arenavirus), not transmitted by arthropods."
+        }
+      ],
+      "hint": "Mostly flaviviruses spread by Aedes mosquitoes.",
+      "explanation": "Arboviruses are transmitted by arthropods, chiefly mosquitoes and ticks, and include many flaviviruses.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0110",
+      "question": "Name a sexually transmitted infection that typically causes urethral discharge rather than ulceration.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Sexually transmitted infections",
+        "Urethritis"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Gonorrhoea",
+          "aliases": [
+            "Neisseria gonorrhoeae",
+            "Gonococcal urethritis"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Purulent discharge from Gram-negative diplococci."
+        },
+        {
+          "canonicalAnswer": "Chlamydia",
+          "aliases": [
+            "Chlamydia trachomatis",
+            "Non-gonococcal urethritis"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "The commonest non-gonococcal urethritis."
+        },
+        {
+          "canonicalAnswer": "Trichomoniasis",
+          "aliases": [
+            "Trichomonas vaginalis",
+            "Trichomonas"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A flagellate protozoan causing frothy discharge."
+        },
+        {
+          "canonicalAnswer": "Mycoplasma genitalium",
+          "aliases": [
+            "M genitalium"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "An increasingly recognised cause of persistent urethritis."
+        },
+        {
+          "canonicalAnswer": "Ureaplasma urealyticum",
+          "aliases": [
+            "Ureaplasma"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Associated with non-gonococcal urethritis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Syphilis",
+          "aliases": [],
+          "explanation": "Primary syphilis causes a painless ulcer (chancre), not urethral discharge."
+        }
+      ],
+      "hint": "Gonococcal and non-gonococcal causes.",
+      "explanation": "Urethral discharge is classically gonococcal or non-gonococcal, the latter chiefly chlamydial.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0111",
+      "question": "Name a mechanism by which bacteria resist antibiotics.",
+      "specialty": "Microbiology",
+      "subspecialty": "Microbiology",
+      "tags": [
+        "Antimicrobial resistance",
+        "Pharmacology"
+      ],
+      "questionType": "Mechanism",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Beta-lactamase production",
+          "aliases": [
+            "Penicillinase",
+            "Beta lactamase"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Enzymatic destruction of the drug."
+        },
+        {
+          "canonicalAnswer": "Altered target site",
+          "aliases": [
+            "Target modification",
+            "Penicillin-binding protein alteration"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "For example PBP2a in MRSA."
+        },
+        {
+          "canonicalAnswer": "Extended-spectrum beta-lactamase",
+          "aliases": [
+            "ESBL"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Hydrolyses most beta-lactams."
+        },
+        {
+          "canonicalAnswer": "Efflux pumps",
+          "aliases": [
+            "Drug efflux"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Actively expel the antibiotic."
+        },
+        {
+          "canonicalAnswer": "Reduced permeability",
+          "aliases": [
+            "Decreased uptake",
+            "Porin loss"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Loss of porins limits drug entry."
+        },
+        {
+          "canonicalAnswer": "Ribosomal methylation",
+          "aliases": [
+            "Target methylation",
+            "erm gene"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Confers macrolide resistance."
+        },
+        {
+          "canonicalAnswer": "Vancomycin target substitution",
+          "aliases": [
+            "D-Ala-D-Lac substitution",
+            "vanA resistance"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "The vanA operon replaces the vancomycin binding terminus, eliminating its affinity and producing VRE.",
+          "explanation": "Altered peptidoglycan terminus abolishes vancomycin binding."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Taking antibiotics with food",
+          "aliases": [],
+          "explanation": "A pharmacokinetic issue, not a bacterial resistance mechanism."
+        }
+      ],
+      "hint": "Destroy it, change the target, keep it out, or pump it out.",
+      "explanation": "Bacteria resist antibiotics by enzymatic inactivation, target alteration, reduced uptake or efflux.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "MICR-0112",
+      "question": "Name a fungus that causes systemic or deep (invasive) mycosis.",
+      "specialty": "Microbiology",
+      "subspecialty": "Mycology",
+      "tags": [
+        "Mycology",
+        "Fungal infection"
+      ],
+      "questionType": "Aetiology",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Candida albicans",
+          "aliases": [
+            "Candida"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Invasive candidiasis in immunocompromised and ICU patients."
+        },
+        {
+          "canonicalAnswer": "Cryptococcus neoformans",
+          "aliases": [
+            "Cryptococcus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Meningitis in advanced HIV, important in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Aspergillus fumigatus",
+          "aliases": [
+            "Aspergillus",
+            "Invasive aspergillosis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Invasive pulmonary disease in neutropenia."
+        },
+        {
+          "canonicalAnswer": "Histoplasma capsulatum",
+          "aliases": [
+            "Histoplasmosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "A dimorphic fungus; African histoplasmosis occurs in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Pneumocystis jirovecii",
+          "aliases": [
+            "Pneumocystis",
+            "PCP",
+            "Pneumocystis carinii"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Opportunistic pneumonia in HIV."
+        },
+        {
+          "canonicalAnswer": "Mucor",
+          "aliases": [
+            "Mucormycosis",
+            "Rhizopus",
+            "Zygomycosis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Angioinvasive in diabetics and the immunosuppressed."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Dermatophyte",
+          "aliases": [
+            "Tinea"
+          ],
+          "explanation": "Causes superficial skin infection, not systemic mycosis."
+        }
+      ],
+      "hint": "Think HIV-related and neutropenia-related fungi.",
+      "explanation": "Deep mycoses are mostly opportunistic and important in HIV, neutropenia and diabetes.",
+      "references": [
+        {
+          "title": "Medical Microbiology (Greenwood)"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0101",
+      "question": "Name a filarial (tissue) nematode of medical importance in sub-Saharan Africa.",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Filariasis"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Onchocerca volvulus",
+          "aliases": [
+            "Onchocerciasis",
+            "River blindness worm"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Blackfly-borne; causes river blindness."
+        },
+        {
+          "canonicalAnswer": "Wuchereria bancrofti",
+          "aliases": [
+            "Bancroftian filariasis",
+            "Lymphatic filariasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Mosquito-borne lymphatic filariasis causing elephantiasis."
+        },
+        {
+          "canonicalAnswer": "Loa loa",
+          "aliases": [
+            "African eye worm"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Mango-fly (Chrysops) borne; causes Calabar swellings."
+        },
+        {
+          "canonicalAnswer": "Mansonella perstans",
+          "aliases": [
+            "Mansonella"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Midge-borne, often asymptomatic microfilaraemia."
+        },
+        {
+          "canonicalAnswer": "Dracunculus medinensis",
+          "aliases": [
+            "Guinea worm",
+            "Dracunculiasis"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Guinea worm, a tissue nematode acquired from copepods in drinking water, now almost eradicated from Nigeria.",
+          "explanation": "A tissue nematode emerging through the skin, from contaminated water."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Ascaris lumbricoides",
+          "aliases": [],
+          "explanation": "An intestinal, not a filarial or tissue, nematode."
+        }
+      ],
+      "hint": "Think river blindness, elephantiasis and the African eye worm.",
+      "explanation": "Filarial and tissue nematodes are a major cause of morbidity in endemic African regions.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0102",
+      "question": "Name a soil-transmitted helminth (geohelminth).",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Helminths"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Ascaris lumbricoides",
+          "aliases": [
+            "Ascaris",
+            "Roundworm"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Faecal-oral; a large roundworm that can cause obstruction."
+        },
+        {
+          "canonicalAnswer": "Hookworm",
+          "aliases": [
+            "Necator americanus",
+            "Ancylostoma duodenale"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Larvae penetrate skin and cause iron-deficiency anaemia."
+        },
+        {
+          "canonicalAnswer": "Trichuris trichiura",
+          "aliases": [
+            "Whipworm"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Causes colitis and rectal prolapse in heavy infection."
+        },
+        {
+          "canonicalAnswer": "Strongyloides stercoralis",
+          "aliases": [
+            "Strongyloides"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Autoinfection; hyperinfection in immunosuppression."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Enterobius vermicularis",
+          "aliases": [
+            "Pinworm"
+          ],
+          "explanation": "Pinworm is transmitted directly by eggs, not through soil maturation."
+        }
+      ],
+      "hint": "Transmitted through contaminated soil: roundworm, hookworm and whipworm.",
+      "explanation": "Geohelminths need a soil phase to become infective and are controlled by sanitation and mass deworming.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0103",
+      "question": "Name a trematode (fluke) that infects humans.",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Trematodes"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Schistosoma haematobium",
+          "aliases": [
+            "Urinary schistosomiasis",
+            "Bilharzia"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "A bladder fluke causing haematuria in Nigeria."
+        },
+        {
+          "canonicalAnswer": "Schistosoma mansoni",
+          "aliases": [
+            "Intestinal schistosomiasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Causes intestinal and hepatic schistosomiasis."
+        },
+        {
+          "canonicalAnswer": "Fasciola hepatica",
+          "aliases": [
+            "Liver fluke",
+            "Fascioliasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A sheep liver fluke acquired from watercress."
+        },
+        {
+          "canonicalAnswer": "Clonorchis sinensis",
+          "aliases": [
+            "Chinese liver fluke"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "From raw fish; raises cholangiocarcinoma risk."
+        },
+        {
+          "canonicalAnswer": "Paragonimus",
+          "aliases": [
+            "Lung fluke",
+            "Paragonimiasis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "A lung fluke that can mimic tuberculosis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Taenia solium",
+          "aliases": [],
+          "explanation": "A cestode (tapeworm), not a fluke."
+        }
+      ],
+      "hint": "Schistosomes plus liver and lung flukes.",
+      "explanation": "Trematodes are flatworm flukes; schistosomes are the most important in Nigeria.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0104",
+      "question": "Name a cestode (tapeworm) that infects humans.",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Cestodes"
+      ],
+      "questionType": "Classification",
+      "difficulty": "Advanced",
+      "answers": [
+        {
+          "canonicalAnswer": "Taenia saginata",
+          "aliases": [
+            "Beef tapeworm"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "From undercooked beef; cattle are the intermediate host."
+        },
+        {
+          "canonicalAnswer": "Taenia solium",
+          "aliases": [
+            "Pork tapeworm"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Pigs are intermediate hosts; its eggs cause cysticercosis."
+        },
+        {
+          "canonicalAnswer": "Echinococcus granulosus",
+          "aliases": [
+            "Hydatid tapeworm",
+            "Dog tapeworm"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Dogs are definitive hosts; causes hydatid cysts."
+        },
+        {
+          "canonicalAnswer": "Hymenolepis nana",
+          "aliases": [
+            "Dwarf tapeworm"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "The commonest tapeworm, spread faecal-orally."
+        },
+        {
+          "canonicalAnswer": "Diphyllobothrium latum",
+          "aliases": [
+            "Fish tapeworm"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "From raw fish; can cause B12 deficiency."
+        },
+        {
+          "canonicalAnswer": "Neurocysticercosis",
+          "aliases": [
+            "Cysticercosis"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Ingesting Taenia solium eggs seeds the brain with cysts, a leading cause of acquired epilepsy in endemic regions.",
+          "explanation": "Larval Taenia solium infection of the brain."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Schistosoma mansoni",
+          "aliases": [],
+          "explanation": "A trematode, not a cestode."
+        }
+      ],
+      "hint": "Beef, pork and fish tapeworms, plus the hydatid dog tapeworm.",
+      "explanation": "Cestodes are segmented tapeworms acquired from undercooked meat, fish or contaminated food.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0105",
+      "question": "Name an insect vector and a parasitic disease it transmits.",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Vectors"
+      ],
+      "questionType": "Associations",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Anopheles mosquito (malaria)",
+          "aliases": [
+            "Anopheles",
+            "Female Anopheles mosquito"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Transmits Plasmodium species."
+        },
+        {
+          "canonicalAnswer": "Tsetse fly (African trypanosomiasis)",
+          "aliases": [
+            "Glossina",
+            "Tsetse fly"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Transmits sleeping sickness."
+        },
+        {
+          "canonicalAnswer": "Blackfly (onchocerciasis)",
+          "aliases": [
+            "Simulium",
+            "Black fly"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Simulium breeds in fast rivers and transmits river blindness."
+        },
+        {
+          "canonicalAnswer": "Sandfly (leishmaniasis)",
+          "aliases": [
+            "Phlebotomus",
+            "Sand fly"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Transmits Leishmania."
+        },
+        {
+          "canonicalAnswer": "Chrysops (loiasis)",
+          "aliases": [
+            "Mango fly",
+            "Deer fly"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Transmits Loa loa."
+        },
+        {
+          "canonicalAnswer": "Triatomine bug (Chagas disease)",
+          "aliases": [
+            "Reduviid bug",
+            "Kissing bug"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "The kissing bug transmits Trypanosoma cruzi in the Americas, a vector not found in Africa.",
+          "explanation": "Transmits American trypanosomiasis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Housefly",
+          "aliases": [
+            "Musca domestica"
+          ],
+          "explanation": "A mechanical carrier of enteric pathogens, not a biological vector of a parasite."
+        }
+      ],
+      "hint": "Mosquito, tsetse, blackfly and sandfly.",
+      "explanation": "Many parasites depend on a specific arthropod vector, which shapes their geographical distribution.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    },
+    {
+      "id": "PARA-0106",
+      "question": "Name a clinical feature or complication of intestinal amoebiasis (Entamoeba histolytica).",
+      "specialty": "Microbiology",
+      "subspecialty": "Parasitology",
+      "tags": [
+        "Parasitology",
+        "Amoebiasis"
+      ],
+      "questionType": "Clinical features",
+      "difficulty": "Intermediate",
+      "answers": [
+        {
+          "canonicalAnswer": "Amoebic dysentery",
+          "aliases": [
+            "Bloody diarrhoea",
+            "Dysentery"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false,
+          "explanation": "Bloody diarrhoea from flask-shaped colonic ulcers."
+        },
+        {
+          "canonicalAnswer": "Amoebic liver abscess",
+          "aliases": [
+            "Liver abscess",
+            "Hepatic amoebiasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Anchovy-sauce pus, usually in the right lobe."
+        },
+        {
+          "canonicalAnswer": "Tenesmus",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "From rectal inflammation."
+        },
+        {
+          "canonicalAnswer": "Colonic perforation",
+          "aliases": [
+            "Bowel perforation"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Severe ulceration can perforate."
+        },
+        {
+          "canonicalAnswer": "Amoeboma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "An inflammatory colonic mass mimicking carcinoma."
+        },
+        {
+          "canonicalAnswer": "Amoebic brain abscess",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "A rare cerebral complication of invasive amoebiasis."
+        }
+      ],
+      "incorrectAnswers": [
+        {
+          "answer": "Rose spots",
+          "aliases": [],
+          "explanation": "A feature of typhoid fever, not amoebiasis."
+        }
+      ],
+      "hint": "Think colon (dysentery, perforation) and liver abscess.",
+      "explanation": "Entamoeba histolytica invades the colon and can spread to the liver and, rarely, beyond.",
+      "references": [
+        {
+          "title": "Manson's Tropical Diseases"
+        }
+      ],
+      "reviewStatus": "Unreviewed",
+      "lastReviewed": null
+    }
+  ]
+}
