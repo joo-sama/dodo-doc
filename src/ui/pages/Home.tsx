@@ -112,9 +112,8 @@ export function HomePage() {
           </div>
         </div>
         <div className="lp-strip">
-          <span>7 questions – 30s each</span>
           <span>{online.status === 'in' ? `Dr ${name}` : <button className="link-btn" onClick={() => navigate('/account')}>Guest</button>}</span>
-          <span>{formatDateKey(today, { day: 'numeric', month: 'short' })}</span>
+          <span>{formatDateKey(today, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
         </div>
       </header>
 
