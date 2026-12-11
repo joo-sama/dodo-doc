@@ -23,7 +23,7 @@ function base(api: AppApi, over: Partial<GameConfig> & Pick<GameConfig, 'mode'>)
   return {
     official: false,
     timeLimit: 30,
-    explanations: 'immediate',
+    explanations: 'end',
     allowPause: false,
     allowHints: false,
     allowReveal: false,
@@ -50,7 +50,7 @@ export function launchDaily(api: AppApi, date = api.today): LaunchResult {
 export function launchUnlimited(api: AppApi): LaunchResult {
   const s = api.settings;
   const sel = selectQuestions(api.bank, historyOf(api), { count: 7, difficulty: 'Mixed' });
-  return launch(api, base(api, { mode: 'unlimited', timeLimit: s.timeLimit || 30, explanations: s.explanations, allowPause: s.allowPause, label: 'Unlimited Play' }), sel.ids);
+  return launch(api, base(api, { mode: 'unlimited', timeLimit: s.timeLimit || 30, explanations: 'end', allowPause: s.allowPause, label: 'Unlimited Play' }), sel.ids);
 }
 
 export interface SpecialtyOptions {
@@ -97,7 +97,7 @@ export function revisionCandidates(api: AppApi, count = 7) {
 export function launchRevision(api: AppApi, count = 7): LaunchResult {
   const { ids } = revisionCandidates(api, count);
   if (!ids.length) return { ok: false, message: 'Nothing to revise yet. Play a few games first, or bookmark questions.' };
-  return launch(api, base(api, { mode: 'revision', timeLimit: api.settings.timeLimit || 30, explanations: 'immediate', allowPause: true, label: 'Revision' }), ids);
+  return launch(api, base(api, { mode: 'revision', timeLimit: api.settings.timeLimit || 30, explanations: 'end', allowPause: true, label: 'Revision' }), ids);
 }
 
 /** Practise an explicit list of questions (missed questions, notebook items). */

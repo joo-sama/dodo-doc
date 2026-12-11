@@ -13,7 +13,6 @@ export function SpecialtyPage() {
   const [count, setCount] = useState(7);
   const [difficulty, setDifficulty] = useState<Difficulty | 'Mixed'>(settings.difficulty);
   const [timeLimit, setTimeLimit] = useState<number | null>(settings.timeLimit);
-  const [delayed, setDelayed] = useState(settings.explanations === 'end');
   const [sub, setSub] = useState<string | null>(null);
 
   const counts = useMemo(() => {
@@ -27,7 +26,7 @@ export function SpecialtyPage() {
     return [...m.entries()].sort((a, b) => b[1] - a[1]);
   }, [bank, chosen]);
 
-  const opts: SpecialtyOptions = { specialties: sub ? [sub] : chosen, count, difficulty, timeLimit, explanations: delayed ? 'end' : 'immediate' };
+  const opts: SpecialtyOptions = { specialties: sub ? [sub] : chosen, count, difficulty, timeLimit, explanations: 'end' };
   const preview = previewSpecialty(api, opts);
   const available = preview.ids.length;
 
@@ -70,9 +69,6 @@ export function SpecialtyPage() {
       <Seg label="Difficulty" value={difficulty} onChange={setDifficulty} options={(['Mixed', 'Basic', 'Intermediate', 'Advanced'] as const).map((d) => ({ value: d, label: d }))} />
       <div className="section-title">Time per question</div>
       <Seg label="Time per question" value={timeLimit ?? 0} onChange={(v) => setTimeLimit(v === 0 ? null : v)} options={[{ value: 15, label: '15s' }, { value: 30, label: '30s' }, { value: 45, label: '45s' }, { value: 60, label: '60s' }, { value: 0, label: 'Off' }]} />
-      <div className="card flat mt" style={{ padding: '2px 14px' }}>
-        <Switch checked={delayed} onChange={setDelayed} label="Explanations at the end" hint="Show a short result after each question and the full explanations on the results screen." />
-      </div>
 
       <div className="mt-lg">
         {preview.shortfall ? (

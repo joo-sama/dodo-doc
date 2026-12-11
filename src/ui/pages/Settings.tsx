@@ -68,8 +68,6 @@ export function SettingsPage() {
           <p className="small muted">Pre-selected in the Specialty Challenge.</p>
         </details>
         <div>
-          <Switch checked={s.autoAdvance} onChange={(v) => set({ autoAdvance: v })} label="Auto-advance after a correct answer" hint="Moves on after 2.5 seconds (not after the last question)." />
-          <Switch checked={s.explanations === 'end'} onChange={(v) => set({ explanations: v ? 'end' : 'immediate' })} label="Delay explanations to the end" hint="Unlimited Play shows full explanations on the results screen instead." />
           <Switch checked={s.allowPause} onChange={(v) => set({ allowPause: v })} label="Allow pausing in practice modes" hint="Never available in the official daily challenge." />
           <Switch checked={s.hints} onChange={(v) => set({ hints: v })} label="Hints in Zen Mode" hint="Answers given after a hint don't count towards achievements." />
         </div>

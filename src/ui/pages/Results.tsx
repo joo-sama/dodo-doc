@@ -132,7 +132,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
       <div className="stack mt">
         <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>
         <div className="grid2">
-          <button className="btn" onClick={() => navigate(`/review/${g.id}/0`)}>Review answers</button>
+          <button className="btn" onClick={() => navigate(`/review/${g.id}/0`)}>Review all answers</button>
           <button className="btn" disabled={!missed.length} onClick={() => start((a) => launchPractice(a, missed, 'Missed questions'))}>Practise missed</button>
           <button className="btn" onClick={() => navigate('/stable')}>The Stable</button>
           <button className="btn" onClick={() => navigate('/')}>Home</button>

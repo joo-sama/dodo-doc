@@ -10,7 +10,7 @@ import type { MatchResult } from '../../engine/match.ts';
 import { MAX_INPUT_LENGTH } from '../../engine/match.ts';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
-import { CarrotCount, useConfirm, useSpell, useToast } from '../components.tsx';
+import { CarrotCount, TierBadge, useConfirm, useSpell, useToast } from '../components.tsx';
 import { FeedbackView } from '../Feedback.tsx';
 import { play, unlockAudio } from '../sound.ts';
 import { nextSurvivalId } from '../launch.ts';
@@ -439,19 +439,24 @@ function ZenPanel({ game, q }: { game: GameState; q: Question }) {
   );
 }
 
+/**
+ * Between questions: a brief result flash, then straight on to the next question.
+ * No answers or explanations here; the full review is on the results screen.
+ */
 function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
   const api = useApp();
-  const { setActiveGame, settings } = api;
+  const { setActiveGame } = api;
+  const spell = useSpell();
   const run = game.runs[game.index];
-  const compact = game.config.explanations === 'end';
-  const isLast = game.config.mode === 'survival' ? (game.livesLeft ?? 0) <= 0 : game.index >= game.runs.length - 1;
-  const btnRef = useRef<HTMLButtonElement>(null);
-  useEffect(() => {
-    btnRef.current?.focus({ preventScroll: true });
-    window.scrollTo(0, 0);
-  }, [game.index]);
+  const ok = run.status === 'correct';
+  const mine = ok && run.answerIndex != null ? q.answers[run.answerIndex] : null;
+  const isSurvival = game.config.mode === 'survival';
+  const lostLife = isSurvival && !ok;
+  const done = useRef(false);
 
   const next = useCallback(() => {
+    if (done.current) return;
+    done.current = true;
     let g = game;
     if (g.config.mode === 'survival' && (g.livesLeft ?? 0) > 0 && g.index >= g.runs.length - 1) {
       const id = nextSurvivalId(api, g);
@@ -465,24 +470,30 @@ function FeedbackStep({ game, q }: { game: GameState; q: Question }) {
   }, [game, api, setActiveGame]);
 
   useEffect(() => {
-    if (!settings.autoAdvance || run.status !== 'correct' || isLast) return;
-    const t = window.setTimeout(next, 2500);
+    window.scrollTo(0, 0);
+    const ms = mine?.darkHorse ? 2200 : lostLife ? 1600 : 1100;
+    const t = window.setTimeout(next, ms);
     return () => window.clearTimeout(t);
-  }, [settings.autoAdvance, run.status, isLast, next]);
+  }, [next, mine, lostLife]);
+
+  const label = ok ? (mine?.darkHorse ? 'Dark Horse!' : 'Correct') : run.status === 'expired' ? "Time's up" : run.status === 'skipped' ? 'Skipped' : 'No carrots';
 
   return (
-    <div className="anim-fade">
-      {game.config.mode === 'survival' && run.status !== 'correct' && (
-        <p className="small center" style={{ color: 'var(--danger)', fontWeight: 600 }}>
-          {(game.livesLeft ?? 0) > 0 ? `You lost a life. ${game.livesLeft} left.` : 'Out of lives!'}
-        </p>
+    <button type="button" className={`flash ${ok ? 'ok' : 'no'} anim-pop`} onClick={next} aria-live="assertive" aria-label={`${label}. Tap to continue`}>
+      <span className="flash-mark" aria-hidden="true">{ok ? '✓' : '✗'}</span>
+      <span className="flash-label">{label}</span>
+      {ok && mine && (
+        <span className="row" style={{ justifyContent: 'center' }}>
+          <CarrotCount n={run.points} size={22} /> <TierBadge tier={mine.tier} />
+        </span>
       )}
-      <FeedbackView q={q} run={run} revealDarkHorse={false} compact={compact} />
-      <div className="sticky-bottom">
-        <button ref={btnRef} className="btn primary block" onClick={next}>
-          {isLast ? 'See results' : `Next question${game.config.mode === 'survival' ? '' : ` (${game.index + 2}/${game.runs.length})`}`}
-        </button>
-      </div>
-    </div>
+      {ok && run.answerText && mine && <span className="small muted">{spell(mine.canonicalAnswer)}</span>}
+      {lostLife && (
+        <span className="small" style={{ color: 'var(--danger)', fontWeight: 600 }}>
+          {(game.livesLeft ?? 0) > 0 ? `Life lost. ${game.livesLeft} left.` : 'Out of lives!'}
+        </span>
+      )}
+      <span className="small muted mt">Tap to continue</span>
+    </button>
   );
 }
