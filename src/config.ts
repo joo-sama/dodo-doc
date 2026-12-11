@@ -7,7 +7,7 @@
  * storage namespace, and changing it hides your existing progress.
  */
 export const APP = {
-  name: 'Hoot',
+  name: 'Fledge',
   tagline: 'Daily medical trivia',
   storageKey: 'medsafari',
   /** The first date offered in the Archive. */

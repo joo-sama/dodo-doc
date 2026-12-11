@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
-import { AnimalArt, OwlLogo } from '../Animals.tsx';
+import { AnimalArt, AppLogo } from '../Animals.tsx';
 import { ABOUT, CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
 import { addDays, formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
@@ -99,7 +99,7 @@ export function HomePage() {
       <header className="card lp-head">
         <div className="spread">
           <div className="brand">
-            <OwlLogo size={44} />
+            <AppLogo size={44} />
             <div>
               <div className="brand-name">{APP.name}</div>
               <div className="brand-date">{APP.tagline}</div>

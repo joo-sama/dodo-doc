@@ -1,4 +1,4 @@
-# Hoot now lives on Netlify (https://playhoot.netlify.app), which builds from `main`.
+# Fledge now lives on Netlify (https://playfledge.netlify.app), which builds from `main`.
 # This workflow checks every push (validate, test, build) and keeps publishing the old
 # GitHub Pages address, where the app shows a "Dodo Doc has moved" banner so players can
 # carry their guest progress over (log in there, or export a backup).

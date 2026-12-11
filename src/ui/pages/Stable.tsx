@@ -123,7 +123,7 @@ export function StablePage({ focus }: { focus?: string }) {
             </>
           )}
         </div>
-        <p className="center mt"><button className="link-btn" onClick={() => navigate('/')}>← Back to Hoot</button></p>
+        <p className="center mt"><button className="link-btn" onClick={() => navigate('/')}>← Back to Fledge</button></p>
       </Section>
     </div>
   );

@@ -1,4 +1,4 @@
-# Writing questions for Hoot
+# Writing questions for Fledge
 
 This guide is for anyone adding questions, including another AI you ask to write a batch.
 You can paste the whole file into a chat with any AI and ask for questions "in this format".

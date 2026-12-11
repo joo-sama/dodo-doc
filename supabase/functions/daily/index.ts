@@ -1,5 +1,5 @@
 /**
- * Hoot `daily` edge function.
+ * Fledge `daily` edge function.
  *
  *   POST { action: 'set', date }            -> { date, qids }   the official questions for a day (anyone)
  *   POST { action: 'submit', date, runs }   -> verified score    (logged-in players, once per day)
@@ -19,7 +19,7 @@ type DailyIndexEntry = { id: string; category: string };
 type DailyClaim = { qid: string; answerIndex?: number | null; text?: string; chosen?: boolean };
 
 // Where the question files are published. The old address is a fallback while the site is renamed.
-const SITES = [Deno.env.get('DODO_SITE_URL'), 'https://playhoot.netlify.app', 'https://dodo-doc.netlify.app']
+const SITES = [Deno.env.get('DODO_SITE_URL'), 'https://playfledge.netlify.app', 'https://playhoot.netlify.app']
   .filter((u): u is string => !!u)
   .map((u) => u.replace(/\/$/, ''));
 async function siteFetch(path: string, init?: RequestInit): Promise<Response> {

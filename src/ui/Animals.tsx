@@ -1,7 +1,7 @@
 /**
  * Original bird illustrations, drawn with simple SVG shapes so they stay tiny
  * and crisp. The ladder runs Chicken, Duck, Goose, Swan and Black Swan.
- * The owl is Hoot's logo. Each sits in a round badge.
+ * Fledge's logo is a young bird taking off. Each sits in a round badge.
  */
 import React from 'react';
 import type { AnimalId, RewardId } from '../engine/scoring.ts';
@@ -61,43 +61,33 @@ function Chicken() {
   );
 }
 
-/** The owl: Hoot's logo, not one of the score birds. */
-function Owl() {
+/** Fledge's logo: a young bird lifting off from its nest. */
+function Fledgling() {
   return (
     <g>
       <g fill="#d9a24a" opacity="0.9">
-        <circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="30" cy="84" r="1" /><circle cx="170" cy="128" r="1.2" /><circle cx="154" cy="30" r="1" /><circle cx="172" cy="82" r="1.3" />
+        <circle cx="38" cy="46" r="1.6" /><circle cx="62" cy="28" r="1.1" /><circle cx="30" cy="84" r="1" /><circle cx="170" cy="128" r="1.2" /><circle cx="160" cy="34" r="1" /><circle cx="174" cy="82" r="1.3" />
       </g>
-      {/* Branch */}
-      <path d="M40 162 C70 158 130 158 166 164" stroke="#7a5a3a" strokeWidth="6" strokeLinecap="round" fill="none" />
-      {/* Ear tufts */}
-      <path d="M64 74 L66 40 L88 62 Z" fill="#8b6a4a" />
-      <path d="M136 74 L134 40 L112 62 Z" fill="#8b6a4a" />
+      {/* Nest */}
+      <ellipse cx="100" cy="160" rx="42" ry="12" fill="#8b6a4a" />
+      <path d="M62 156 C80 150 120 150 138 156 M66 164 C86 158 114 158 134 164 M72 152 l12 10 M96 150 l-8 12 M118 151 l10 11" stroke="#6e5238" strokeWidth="3" strokeLinecap="round" fill="none" />
+      {/* Lift-off lines */}
+      <path d="M88 136 C92 130 92 124 88 118 M104 140 C108 132 108 126 104 120" stroke="#f3d27a" strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.6" />
+      {/* Far wing */}
+      <path d="M104 86 C108 58 122 40 138 34 C132 56 122 76 108 94 Z" fill="#c9922f" />
+      {/* Tail */}
+      <path d="M80 102 L58 112 L66 98 Z" fill="#d9a24a" />
       {/* Body */}
-      <ellipse cx="100" cy="108" rx="46" ry="52" fill="#8b6a4a" />
-      {/* Wings */}
-      <path d="M56 100 C46 120 52 146 70 156 C66 136 64 118 66 102 Z" fill="#6e5238" />
-      <path d="M144 100 C154 120 148 146 130 156 C134 136 136 118 134 102 Z" fill="#6e5238" />
-      {/* Belly with chevrons */}
-      <ellipse cx="100" cy="128" rx="28" ry="30" fill="#d9c4a0" />
-      <g stroke="#a88b63" strokeWidth="2.4" strokeLinecap="round" fill="none">
-        <path d="M86 114 l4 4 l4 -4 M106 114 l4 4 l4 -4 M96 128 l4 4 l4 -4 M84 140 l4 4 l4 -4 M108 140 l4 4 l4 -4" />
-      </g>
-      {/* Facial discs and eyes */}
-      <circle cx="82" cy="84" r="19" fill="#f1e3c4" />
-      <circle cx="118" cy="84" r="19" fill="#f1e3c4" />
-      <circle cx="82" cy="84" r="11" fill="#f3d27a" />
-      <circle cx="118" cy="84" r="11" fill="#f3d27a" />
-      <circle cx="83" cy="85" r="5.5" fill="#1f2433" />
-      <circle cx="117" cy="85" r="5.5" fill="#1f2433" />
-      <circle cx="85" cy="82.5" r="1.8" fill="#fff" />
-      <circle cx="119" cy="82.5" r="1.8" fill="#fff" />
-      {/* Beak */}
-      <path d="M95 96 L105 96 L100 108 Z" fill="#d9a24a" />
-      {/* Feet */}
-      <g stroke="#d9a24a" strokeWidth="3.4" strokeLinecap="round">
-        <path d="M86 156 l-4 6 M90 156 l0 7 M94 156 l4 6 M106 156 l-4 6 M110 156 l0 7 M114 156 l4 6" />
-      </g>
+      <ellipse cx="98" cy="96" rx="24" ry="18" fill="#f3d27a" />
+      <ellipse cx="104" cy="102" rx="13" ry="9" fill="#fbe9b0" />
+      {/* Near wing, raised */}
+      <path d="M94 90 C76 62 56 52 40 54 C52 66 64 84 88 102 Z" fill="#e8b33c" />
+      <path d="M86 84 C74 70 62 62 52 60 M80 92 C70 80 60 72 50 68" stroke="#c9922f" strokeWidth="2" strokeLinecap="round" fill="none" />
+      {/* Head */}
+      <circle cx="120" cy="78" r="14" fill="#f3d27a" />
+      <path d="M132 74 L146 70 L134 82 Z" fill="#e8873a" />
+      <circle cx="124" cy="75" r="3" fill="#1f2433" />
+      <circle cx="125" cy="74" r="1" fill="#fff" />
     </g>
   );
 }
@@ -196,14 +186,14 @@ export function Seed({ size = 16 }: { size?: number }) {
 /** Kept for compatibility with older imports. */
 export const Carrot = Seed;
 
-/** Hoot's logo: the owl on a night badge. */
-export function OwlLogo({ size = 44 }: { size?: number }) {
+/** Fledge's logo on a night badge. */
+export function AppLogo({ size = 44 }: { size?: number }) {
   return (
     <svg viewBox="0 0 200 200" width={size} height={size} aria-hidden="true">
       <circle cx="100" cy="100" r="96" fill="#1f2433" />
       <circle cx="100" cy="100" r="95" fill="none" stroke="#d9a24a" strokeWidth="2" />
       <ellipse cx="100" cy="172" rx="56" ry="6" fill="#000" opacity="0.35" />
-      <Owl />
+      <Fledgling />
     </svg>
   );
 }

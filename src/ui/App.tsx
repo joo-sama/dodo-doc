@@ -56,7 +56,7 @@ export function App() {
       <main className={`main ${inGame ? 'game-main' : ''}`} id="main">
         {!inGame && location.hostname.endsWith('github.io') && (
           <div className="card small" style={{ marginBottom: 12, borderColor: 'var(--carrot)' }}>
-            <strong>This game is now Hoot, at <a href="https://playhoot.netlify.app/">playhoot.netlify.app</a>.</strong>{' '}
+            <strong>This game is now Fledge, at <a href="https://playfledge.netlify.app/">playfledge.netlify.app</a>.</strong>{' '}
             To bring your progress from this old address, <a href="#/account">log in or create an account</a> here first
             (it uploads everything), then log in on the new site. Or use Settings → Export backup, then Import backup there.
           </div>

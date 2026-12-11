@@ -1,4 +1,4 @@
-# Hoot
+# Fledge
 
 A personal daily medical trivia game. Each day announces four categories and asks seven broad
 questions ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but

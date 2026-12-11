@@ -41,7 +41,7 @@ function SignInForm() {
       if (mode === 'up') {
         const r = await online.signUp(email.trim(), password, name);
         if (r.needsConfirm) setSent(true);
-        else toast('Welcome to Hoot!');
+        else toast('Welcome to Fledge!');
       } else {
         await online.signIn(email.trim(), password);
         toast('Logged in');
@@ -211,9 +211,9 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
   const group = groups?.find((g) => g.id === gid);
   const invite = group ? `${location.origin}${location.pathname}#/join/${group.invite_code}` : '';
   const share = async () => {
-    const text = `Join my Hoot group "${group!.name}": ${invite} (code ${group!.invite_code})`;
+    const text = `Join my Fledge group "${group!.name}": ${invite} (code ${group!.invite_code})`;
     try {
-      if (navigator.share) await navigator.share({ title: 'Hoot', text, url: invite });
+      if (navigator.share) await navigator.share({ title: 'Fledge', text, url: invite });
       else { await navigator.clipboard.writeText(text); toast('Invite copied'); }
     } catch { /* cancelled */ }
   };
