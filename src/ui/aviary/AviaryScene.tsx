@@ -14,16 +14,20 @@ const H = 108;
 const GROUND_TOP = 56;
 const POND = { cx: 162, cy: 88, rx: 22, ry: 8 };
 
-const HOME: Record<AnimalId, [number, number]> = {
-  chicken: [44, 98],
-  kiwi: [84, 92],
-  ostrich: [112, 74],
-  peacock: [66, 76],
-  dodo: [130, 102],
-};
+/** Where each bird in a field stands (feet position), in the order birds arrive. */
+export const SLOTS: [number, number][] = [
+  [44, 98], [84, 92], [112, 74], [66, 76], [130, 102],
+  [22, 92], [100, 106], [148, 68], [86, 66], [62, 106],
+  [40, 80], [124, 88],
+];
+/** The most birds one field holds before a new field opens. */
+export const FIELD_CAPACITY = 8;
+
+export interface FieldBird { key: string; id: AnimalId }
 const SPEED: Record<AnimalId, number> = { chicken: 26, kiwi: 22, ostrich: 36, peacock: 24, dodo: 18 };
 
 interface Bird {
+  key: string;
   id: AnimalId;
   x: number;
   y: number;
@@ -42,16 +46,17 @@ interface Seed { key: number; x: number; y: number; t: number }
 interface Heart { x: number; y: number; t: number }
 
 export interface AviarySceneProps {
-  owned: AnimalId[];
-  sick: AnimalId | null;
+  birds: FieldBird[];
+  /** Key of the bird that is unwell, if it is in this field. */
+  sick: string | null;
   onSickTap: () => void;
   onFed: () => void;
   /** Change this number to make the given bird celebrate (e.g. after a cure). */
-  celebrate?: { id: AnimalId; n: number } | null;
+  celebrate?: { key: string; n: number } | null;
   reducedMotion?: boolean;
 }
 
-export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedMotion }: AviarySceneProps) {
+export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedMotion }: AviarySceneProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const props = useRef({ sick, onSickTap, onFed, reducedMotion });
   props.current = { sick, onSickTap, onFed, reducedMotion };
@@ -61,18 +66,18 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
   // Keep the bird list in step with what's owned, preserving positions.
   if (!world.current) world.current = { birds: [], seeds: [], hearts: [], seedKey: 0 };
   const w = world.current;
-  const ownedKey = owned.join(',');
+  const ownedKey = birds.map((b) => b.key + b.id).join(',');
   useEffect(() => {
-    const keep = new Map(w.birds.map((b) => [b.id, b]));
-    w.birds = owned.map((id, i) => keep.get(id) ?? {
-      id, x: HOME[id][0], y: HOME[id][1], facing: i % 2 ? -1 : 1, state: 'idle', tx: 0, ty: 0, t: 0, frame: 0, frameT: 0, turnAt: 3 + i * 1.7,
+    const keep = new Map(w.birds.map((b) => [b.key, b]));
+    w.birds = birds.map(({ key, id }, i) => keep.get(key) ?? {
+      key, id, x: SLOTS[i % SLOTS.length][0], y: SLOTS[i % SLOTS.length][1], facing: i % 2 ? -1 : 1, state: 'idle', tx: 0, ty: 0, t: 0, frame: 0, frameT: 0, turnAt: 3 + i * 1.7,
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ownedKey]);
 
   useEffect(() => {
     if (!celebrate) return;
-    const b = w.birds.find((x) => x.id === celebrate.id);
+    const b = w.birds.find((x) => x.key === celebrate.key);
     if (b) for (let i = 0; i < 3; i++) w.hearts.push({ x: b.x + (i - 1) * 7, y: b.y - spriteOf(b.id).h - 2, t: -i * 0.25 });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [celebrate?.n]);
@@ -123,7 +128,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
             w.hearts.push({ x: b.x, y: b.y - spriteOf(b.id).h - 2, t: 0 });
             props.current.onFed();
           }
-        } else if (!rm && b.id !== sickId) {
+        } else if (!rm && b.key !== sickId) {
           // Idle life: the odd turn of the head, nothing more.
           b.turnAt -= dt;
           if (b.turnAt <= 0) { b.facing = b.facing === 1 ? -1 : 1; b.turnAt = 4 + ((b.x * 7 + clock) % 5); }
@@ -135,7 +140,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
 
       // Draw.
       g.drawImage(bg, 0, 0);
-      if (!rm) drawClouds(g, clock);
+      if (!rm) { drawClouds(g, clock); drawRipples(g, clock); }
       for (const s of w.seeds) {
         const fall = Math.min(1, s.t / 0.25);
         const y = Math.round(s.y - 10 * (1 - fall));
@@ -148,7 +153,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
       const order = [...w.birds].sort((a, b) => a.y - b.y);
       for (const b of order) {
         const sp = spriteOf(b.id);
-        const isSick = b.id === sickId;
+        const isSick = b.key === sickId;
         const flip = b.facing === -1 ? 1 : 0;
         const img = isSick ? sp.sick[flip] : sp.frames[b.frame][flip];
         const bob = b.state === 'peck' ? (Math.floor(b.t / 0.14) % 2) : isSick ? 1 : 0;
@@ -189,7 +194,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
     for (const b of [...w.birds].sort((a, c) => c.y - a.y)) {
       const sp = spriteOf(b.id);
       if (px >= b.x - sp.w / 2 - 2 && px <= b.x + sp.w / 2 + 2 && py >= b.y - sp.h - 2 && py <= b.y + 2) {
-        if (b.id === sickId) props.current.onSickTap();
+        if (b.key === sickId) props.current.onSickTap();
         else w.hearts.push({ x: b.x, y: b.y - sp.h - 2, t: 0 });
         return;
       }
@@ -200,7 +205,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
     if (((x - POND.cx) / (POND.rx + 3)) ** 2 + ((y - POND.cy) / (POND.ry + 3)) ** 2 < 1) x = POND.cx - POND.rx - 6;
     const key = ++w.seedKey;
     w.seeds.push({ key, x, y, t: 0 });
-    const free = w.birds.filter((b) => b.id !== sickId && b.state === 'idle');
+    const free = w.birds.filter((b) => b.key !== sickId && b.state === 'idle');
     if (!free.length) return;
     const b = free.reduce((best, c) => (Math.hypot(c.x - x, c.y - y) < Math.hypot(best.x - x, best.y - y) ? c : best));
     const sp = spriteOf(b.id);
@@ -220,7 +225,7 @@ export function AviaryScene({ owned, sick, onSickTap, onFed, celebrate, reducedM
       className="aviary-canvas"
       onPointerDown={onPointer}
       role="img"
-      aria-label={owned.length ? `Your aviary with ${owned.length} bird${owned.length === 1 ? '' : 's'}. Tap the grass to scatter seeds.` : 'Your empty aviary'}
+      aria-label={birds.length ? `A field with ${birds.length} bird${birds.length === 1 ? '' : 's'}. Tap the grass to scatter seeds.` : 'An empty field'}
     />
   );
 }
@@ -283,9 +288,11 @@ function drawBackground(): HTMLCanvasElement {
       g.fillRect(POND.cx + x, POND.cy + y, 1, 1);
     }
   }
-  g.fillStyle = '#d8f0f8';
-  g.fillRect(POND.cx - 10, POND.cy - 3, 6, 1);
-  g.fillRect(POND.cx + 4, POND.cy + 2, 4, 1);
+  if (typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    g.fillStyle = '#d8f0f8';
+    g.fillRect(POND.cx - 10, POND.cy - 3, 6, 1);
+    g.fillRect(POND.cx + 4, POND.cy + 2, 4, 1);
+  }
   // Feeder trough.
   g.fillStyle = '#8a5e34';
   g.fillRect(10, 68, 22, 5);
@@ -309,4 +316,30 @@ function drawClouds(g: CanvasRenderingContext2D, t: number) {
   };
   cloud(20, 14);
   cloud(120, 22);
+}
+
+/** Gentle movement on the pond: drifting glints and a ring that spreads and fades. */
+function drawRipples(g: CanvasRenderingContext2D, t: number) {
+  const { cx, cy, rx, ry } = POND;
+  // Glints drift side to side.
+  g.fillStyle = '#e6f6fb';
+  const a = Math.round(Math.sin(t * 0.9) * 3);
+  const b = Math.round(Math.sin(t * 0.7 + 2) * 3);
+  g.fillRect(cx - 10 + a, cy - 3, 6, 1);
+  g.fillRect(cx + 4 + b, cy + 2, 4, 1);
+  g.fillRect(cx - 2 - b, cy + 5, 3, 1);
+  // Two rings, out of step, each growing for 3 s.
+  for (const [ox, oy, phase] of [[-6, 0, 0], [7, 1, 1.5]] as const) {
+    const p = ((t + phase) % 3) / 3;
+    const r = 1 + p * 9;
+    g.globalAlpha = 0.75 * (1 - p);
+    g.fillStyle = '#c7e8f4';
+    for (let k = 0; k < 28; k++) {
+      const ang = (k / 28) * Math.PI * 2;
+      const x = Math.round(cx + ox + Math.cos(ang) * r);
+      const y = Math.round(cy + oy + Math.sin(ang) * r * 0.4);
+      if (((x - cx) / (rx - 1)) ** 2 + ((y - cy) / (ry - 1)) ** 2 < 1) g.fillRect(x, y, 1, 1);
+    }
+    g.globalAlpha = 1;
+  }
 }

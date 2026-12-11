@@ -24,12 +24,16 @@ join a **friends leaderboard** for the daily challenge.
     locked). Only a day's challenge played on that day adds a bird to the aviary.
   - Zen: untimed, with hints and reveal.
   - Survival: three lives, rising difficulty.
-- **Home aviary:** a pixel-art yard with every bird you've earned. Tap the grass to scatter
-  seeds and feed them. On some days a bird falls sick: **Call the vet** to get a short clinical
-  case with four options, and the right answer cures it (180 original cases in `src/data/vet/`).
+- **Home aviary:** a pixel-art yard with every daily bird you've earned, 8 to a field. When a
+  field fills up a new one opens: swipe across to see it. Tap the grass to scatter seeds and feed
+  them; the pond ripples. On some days a bird falls sick: **Call the vet** for a case vignette
+  told about your bird ("Your kiwi (picture a 19-year-old student) has…") with four options; the
+  right answer cures it (154 usable cases in `src/data/vet/`).
+- **Zen** is for learning: no timer, hints allowed, and no seeds or birds.
 - **Daily themes:** each day draws four categories (shown in advance) from 360 broad
   "Name a…" prompts with 100–500 accepted answers each, from obvious to rare.
-- **Mini-games:** Stitch, Odds, Clinical Triads, Connections and Clinical Detective.
+- **Mini-games:** Missing Word, Ballpark, Clinical Triads, Connections and Clinical Detective.
+  Five rounds each, the same puzzles for everyone, once a day per game (up to 50 seeds each).
 - **Answer recognition:** handles abbreviations, synonyms, British and American spelling,
   possessives, plurals, word order and typos. It guards against look-alike terms
   (hyper/hypo, mellitus/insipidus…), asks "Did you mean…?" when your answer is ambiguous, and

@@ -122,32 +122,26 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
   );
 }
 
+/** Every accepted answer, grouped by tier and laid out side by side (same style as the end-of-game sheets). */
 function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShown: boolean }) {
   const spell = useSpell();
   const groups = [...TIERS].reverse().map((t) => ({ t, items: q.answers.map((a, i) => ({ a, i })).filter(({ a }) => a.tier === t) })).filter((g) => g.items.length);
   return (
-    <details className="disclose card flat" open={false}>
+    <details className="disclose card flat">
       <summary>All {q.answers.length} accepted answers</summary>
       {groups.map(({ t, items }) => (
-        <div key={t} className="tier-group">
-          <h4><TierBadge tier={t as Tier} /> <span className="muted">{TIER_POINTS[t as Tier]} seeds</span></h4>
-          <ul className="answer-list">
+        <div key={t} className="sheet-tier">
+          <span className={`tier-chip tf-${t}`}>{t} · {TIER_POINTS[t as Tier]}</span>
+          <div className="sheet-answers">
             {items.map(({ a, i }) => {
+              const mine = run.answerIndex === i && run.status === 'correct';
               return (
-                <li key={i} className={run.answerIndex === i && run.status === 'correct' ? 'mine' : ''}>
-                  <div className="spread">
-                    <strong>
-                      {spell(a.canonicalAnswer)}
-                      {a.darkHorse && dhShown && <span className="pill" style={{ marginLeft: 6, background: '#1f2433', color: '#e8b968' }}>Rare answer</span>}
-                      {run.answerIndex === i && run.status === 'correct' && <span className="sr-only"> (your answer)</span>}
-                    </strong>
-                  </div>
-                  {a.aliases.length > 0 && <div className="tiny faint">Also: {a.aliases.join(', ')}</div>}
-                  {a.explanation && <div className="small muted">{spell(a.explanation)}</div>}
-                </li>
+                <span key={i} className={`sheet-a ${mine ? 'mine' : ''}`} title={a.aliases.length ? `Also: ${a.aliases.join(', ')}` : undefined}>
+                  {spell(a.canonicalAnswer)}{a.darkHorse && dhShown ? ' ✦' : ''}{mine && <span className="sr-only"> (your answer)</span>}
+                </span>
               );
             })}
-          </ul>
+          </div>
         </div>
       ))}
     </details>

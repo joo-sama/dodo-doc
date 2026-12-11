@@ -84,14 +84,18 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         ) : isSurvival ? (
           <><div style={{ fontSize: 48 }} aria-hidden>♥</div><h2>Survival over</h2><p className="muted small">You answered {s.correct} question{s.correct === 1 ? '' : 's'} correctly.</p></>
         ) : g.config.mode === 'zen' ? (
-          <><AnimalArt id="ostrich" size={110} /><h2>Zen session complete</h2><p className="muted small">Zen games are for learning and don't award birds.</p></>
+          <><AnimalArt id="ostrich" size={110} /><h2>Zen session complete</h2><p className="muted small">Zen is for learning, so it doesn’t award seeds or birds.</p></>
         ) : (
           <><span className="no-bird"><AnimalArt id="chicken" size={120} title="" /></span><h2>No bird this time</h2><p className="muted small">{EGG.message}</p></>
         )}
-        <div className="mt">
-          <span className="big-score">{s.total}</span>
-          <span className="muted"> / {isSurvival ? '∞' : s.max} seeds</span>
-        </div>
+        {g.config.mode === 'zen' ? (
+          <div className="mt"><span className="big-score">{s.correct}</span><span className="muted"> / {g.runs.length} correct · no seeds in Zen</span></div>
+        ) : (
+          <div className="mt">
+            <span className="big-score">{s.total}</span>
+            <span className="muted"> / {isSurvival ? '∞' : s.max} seeds</span>
+          </div>
+        )}
         {!isStandard && !isSurvival && g.config.mode !== 'zen' && (
           <div className="small muted">Normalised to the 700 scale: <strong>{s.normalized}</strong> / 700</div>
         )}
@@ -128,7 +132,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
                 <span className="ar-q">{q ? spell(q.question) : 'Question no longer available'}</span>
                 <span className="ar-a">{a ? spell(a.canonicalAnswer) : <span className="muted">{r.status === 'expired' ? 'Time up' : r.status === 'revealed' ? 'Revealed' : 'Skipped'}</span>}{r.darkHorse && r.status === 'correct' && <span className="rare-tag">✦ Rare</span>}</span>
               </span>
-              {a ? <span className={`tier-chip tf-${a.tier}`}>{a.tier} · {r.points}</span> : <span className="tier-chip miss">0</span>}
+              {a ? <span className={`tier-chip tf-${a.tier}`}>{a.tier}{g.config.mode === 'zen' ? '' : ` · ${r.points}`}</span> : <span className="tier-chip miss">0</span>}
             </button>
           );
         })}

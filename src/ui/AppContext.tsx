@@ -49,7 +49,8 @@ export interface AppApi {
   resetPractice: () => Promise<void>;
   resetAll: () => Promise<void>;
   markBackedUp: () => void;
-  recordMini: (game: string, score: number) => void;
+  /** Save a mini-game's progress for the day (seeds per round finished so far). */
+  saveMiniDay: (game: string, date: string, scores: number[], done: boolean) => void;
   updateAviary: (fn: (a: AviaryState) => Partial<AviaryState>) => void;
   /** Replace everything in this browser (used by account sync; not uploaded again). */
   replaceData: (d: UserData, settings?: Settings) => Promise<void>;
@@ -305,12 +306,18 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const markBackedUp = useCallback(() => patchData((d) => ({ meta: { ...d.meta, lastBackupAt: Date.now() } })), [patchData]);
 
-  const recordMini = useCallback(
-    (game: string, score: number) =>
+  const saveMiniDay = useCallback(
+    (game: string, date: string, scores: number[], done: boolean) =>
       patchData((d) => {
         const m = { ...(d.meta.minigames ?? {}) };
         const prev = m[game] ?? { played: 0, best: 0, total: 0, lastPlayed: 0 };
-        m[game] = { played: prev.played + 1, best: Math.max(prev.best, score), total: prev.total + score, lastPlayed: Date.now() };
+        const sum = scores.reduce((a, b) => a + b, 0);
+        const finishing = done && !(prev.day?.date === date && prev.day.done);
+        m[game] = {
+          ...prev,
+          day: { date, scores, done },
+          ...(finishing ? { played: prev.played + 1, best: Math.max(prev.best, sum), total: prev.total + sum, lastPlayed: Date.now() } : {}),
+        };
         return { meta: { ...d.meta, minigames: m } };
       }),
     [patchData],
@@ -328,7 +335,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const api: AppApi = {
     ready, storageKind: storeRef.current?.kind ?? 'loading', data, settings, bank, qmap, lexicon, specialtiesInBank, today, tzDate,
     activeGame, setActiveGame, recordGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
-    upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, recordMini, updateAviary,
+    upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, saveMiniDay, updateAviary,
     replaceData, adoptDailySet,
   };
   return <Ctx.Provider value={api}>{children}</Ctx.Provider>;

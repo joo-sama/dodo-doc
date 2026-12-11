@@ -201,7 +201,8 @@ function accept(s: GameState, run: QuestionRun, q: Question, answerIndex: number
   run.answerIndex = answerIndex;
   run.answerText = text;
   run.tier = ans.tier;
-  run.points = TIER_POINTS[ans.tier];
+  // Zen is for learning: answers count as correct but earn no seeds.
+  run.points = s.config.mode === 'zen' ? 0 : TIER_POINTS[ans.tier];
   run.darkHorse = !!ans.darkHorse;
   stopClock(run, now);
   run.responseMs = run.activeMs;

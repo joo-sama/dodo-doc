@@ -14,8 +14,9 @@ import { TierSquares, article } from '../GameBits.tsx';
 import { APP } from '../../config.ts';
 import { launchDaily, launchSurvival, launchZen, openZen, type LaunchResult } from '../launch.ts';
 import { DayList, pastDays } from './Archive.tsx';
+import { useMinisLeft } from './MiniGames.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
-import { AviaryScene } from '../aviary/AviaryScene.tsx';
+import { AviaryFields } from '../aviary/AviaryFields.tsx';
 import { VetVisit } from '../aviary/VetVisit.tsx';
 import { countsForAviary, sickBirdFor } from '../../engine/aviary.ts';
 import type { AnimalId } from '../../engine/scoring.ts';
@@ -51,6 +52,7 @@ export function HomePage() {
   const online = useOnline();
   const toast = useToast();
   const acts = useAccountActions();
+  const minisLeft = useMinisLeft();
   const done = officialDaily(today);
   const posted = online.submissions[today];
   const stats = generalStats(data.games, today);
@@ -60,7 +62,7 @@ export function HomePage() {
   const dailyInProgress = resumable && activeGame!.config.official && activeGame!.config.date === today;
   const [dailyIds, setDailyIds] = useState<string[]>([]);
   const [vetOpen, setVetOpen] = useState(false);
-  const [celebrate, setCelebrate] = useState<{ id: AnimalId; n: number } | null>(null);
+  const [celebrate, setCelebrate] = useState<{ key: string; n: number } | null>(null);
   const { updateAviary } = api;
   useEffect(() => {
     if (ready) setDailyIds(api.ensureDailySet(today));
@@ -81,6 +83,9 @@ export function HomePage() {
 
   const owned = ANIMALS.map((a) => a.id).filter((id) => counts.get(id)) as AnimalId[];
   const sick = sickBirdFor(today, owned);
+  // Every daily bird lives in the aviary, oldest first.
+  const flock = data.games.filter(countsForAviary).sort((a, b) => (a.config.date ?? '').localeCompare(b.config.date ?? '')).map((g) => ({ key: g.id, id: g.summary.animal as AnimalId }));
+  const sickKey = sick ? [...flock].reverse().find((b) => b.id === sick)?.key ?? null : null;
   const curedToday = (data.meta.aviary?.cured ?? []).includes(today);
   const sickNow = !!sick && !curedToday;
   const reduced = settings.reducedMotion === 'on' || (settings.reducedMotion === 'system' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -147,17 +152,15 @@ export function HomePage() {
           <strong id="aviary-h">Your aviary</strong>
           <span className="pill carrot" title="Current daily streak"><Icon name="flame" size={14} /> {stats.currentStreak}-day streak</span>
         </div>
-        <div className="aviary-frame">
-          <AviaryScene
-            owned={owned}
-            sick={sickNow ? sick : null}
-            onSickTap={() => setVetOpen(true)}
-            onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
-            celebrate={celebrate}
-            reducedMotion={reduced}
-          />
-          {!owned.length && <div className="aviary-empty">Empty for now. Score 30 seeds in a game to earn your first chicken.</div>}
-        </div>
+        <AviaryFields
+          birds={flock}
+          sick={sickNow ? sickKey : null}
+          onSickTap={() => setVetOpen(true)}
+          onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
+          celebrate={celebrate}
+          reducedMotion={reduced}
+          empty={<div className="aviary-empty">Empty for now. Score 30 seeds in today’s challenge to earn your first chicken.</div>}
+        />
         {sickNow && sick ? (
           <div className="vet-banner">
             <span>🤒 Your {animalInfo(sick).name.toLowerCase()} is feeling unwell.</span>
@@ -172,7 +175,7 @@ export function HomePage() {
         )}
       </section>
       {vetOpen && sick && (
-        <VetVisit bird={sick} open onClose={() => setVetOpen(false)} onCured={() => setCelebrate({ id: sick, n: Date.now() })} />
+        <VetVisit bird={sick} open onClose={() => setVetOpen(false)} onCured={() => sickKey && setCelebrate({ key: sickKey, n: Date.now() })} />
       )}
 
       <Section n={1} title="Today’s challenge" right={`Next in ${hms}`}>
@@ -223,7 +226,8 @@ export function HomePage() {
             <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
               <strong>Mini-games</strong>
-              <span className="small muted" style={{ display: 'block' }}>Stitch, Odds, Clinical Triads and more quick games</span>
+              <span className="small muted" style={{ display: 'block' }}>Missing Word, Ballpark, Clinical Triads, Connections, Clinical Detective</span>
+              <span className="small" style={{ display: 'block', color: 'var(--carrot)', fontWeight: 600 }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
             </span>
             <Icon name="play" />
           </button>

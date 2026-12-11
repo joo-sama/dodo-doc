@@ -72,7 +72,9 @@ export function mergeMeta(a: Meta, b: Meta): Meta {
   const mg: NonNullable<Meta['minigames']> = { ...(b.minigames ?? {}) };
   for (const [k, v] of Object.entries(a.minigames ?? {})) {
     const w = mg[k];
-    mg[k] = w ? { played: Math.max(v.played, w.played), best: Math.max(v.best, w.best), total: Math.max(v.total, w.total), lastPlayed: Math.max(v.lastPlayed, w.lastPlayed) } : v;
+    // Today's progress: the later day wins, then the one with more rounds played.
+    const day = !v.day ? w?.day : !w?.day ? v.day : v.day.date !== w.day.date ? (v.day.date > w.day.date ? v.day : w.day) : v.day.scores.length >= w.day.scores.length ? v.day : w.day;
+    mg[k] = w ? { played: Math.max(v.played, w.played), best: Math.max(v.best, w.best), total: Math.max(v.total, w.total), lastPlayed: Math.max(v.lastPlayed, w.lastPlayed), ...(day ? { day } : {}) } : v;
   }
   const av = { ...EMPTY_AVIARY, ...(a.aviary ?? {}) };
   const bv = { ...EMPTY_AVIARY, ...(b.aviary ?? {}) };

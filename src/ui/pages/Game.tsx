@@ -126,7 +126,7 @@ function GameTop({ game }: { game: GameState }) {
             ))}
           </span>
         ) : null}
-        {!showTrack && <CarrotCount n={total} size={18} />}
+        {!showTrack && (game.config.mode === 'zen' ? <span className="pill">{game.runs.filter((r) => r.status === 'correct').length} correct</span> : <CarrotCount n={total} size={18} />)}
         {game.config.mode === 'zen' && (
           <button className="btn sm" onClick={() => setActiveGame(finishGame(game, Date.now()))}>Finish</button>
         )}

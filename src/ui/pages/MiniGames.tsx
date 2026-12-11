@@ -1,41 +1,62 @@
-/** Mini-games: Stitch, Odds, Clinical Triads, Connections, Clinical Detective. */
-import React, { useMemo, useRef, useState } from 'react';
+/** Mini-games: Missing Word, Ballpark, Clinical Triads, Connections, Clinical Detective. Once a day each. */
+import React, { useEffect, useMemo, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { CarrotCount, PageHead, useSpell } from '../components.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { MINIGAMES } from '../../data/minigames.ts';
 import { matchAnswer } from '../../engine/match.ts';
-import { shuffle } from '../../engine/random.ts';
+import { dailyChance, dailyPick, MINI_ROUNDS, MINI_SEED_DIVISOR } from '../../engine/minigames.ts';
+import { msUntilMidnight } from '../../engine/dates.ts';
+import { APP } from '../../config.ts';
 import type { Question } from '../../engine/types.ts';
 import { play } from '../sound.ts';
 
-const GAMES = [
-  { id: 'stitch', name: 'Stitch', desc: 'Find the one word that completes every term.', icon: 'puzzle', count: () => MINIGAMES.stitch.length },
-  { id: 'odds', name: 'Odds', desc: 'Estimate a number. Closer earns more.', icon: 'target', count: () => MINIGAMES.odds.length },
-  { id: 'triads', name: 'Clinical Triads', desc: 'Recall the components, or name the triad.', icon: 'sparkle', count: () => MINIGAMES.triads.length },
-  { id: 'connections', name: 'Connections', desc: 'What links these terms?', icon: 'list', count: () => MINIGAMES.connections.length },
-  { id: 'detective', name: 'Clinical Detective', desc: 'Diagnose from as few clues as possible.', icon: 'search', count: () => MINIGAMES.detective.length },
+export const GAMES = [
+  { id: 'stitch', name: 'Missing Word', desc: 'One word completes every term. Find it.', icon: 'puzzle' },
+  { id: 'odds', name: 'Ballpark', desc: 'Estimate a number. The closer, the more seeds.', icon: 'target' },
+  { id: 'triads', name: 'Clinical Triads', desc: 'Recall the components, or name the triad.', icon: 'sparkle' },
+  { id: 'connections', name: 'Connections', desc: 'What links these terms?', icon: 'list' },
+  { id: 'detective', name: 'Clinical Detective', desc: 'Diagnose from as few clues as possible.', icon: 'search' },
 ];
 
+/** How many of today's mini-games are still to finish. */
+export function useMinisLeft() {
+  const { data, today } = useApp();
+  return GAMES.filter((g) => !(data.meta.minigames?.[g.id]?.day?.date === today && data.meta.minigames?.[g.id]?.day?.done)).length;
+}
+
+function useCountdown() {
+  const { settings } = useApp();
+  const [now, setNow] = useState(Date.now());
+  useEffect(() => { const t = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(t); }, []);
+  const left = msUntilMidnight(now, settings.timezone);
+  return [left / 3600000, (left / 60000) % 60, (left / 1000) % 60].map((v) => String(Math.floor(v)).padStart(2, '0')).join(':');
+}
+
 export function MiniHub() {
-  const { data } = useApp();
+  const { data, today } = useApp();
   const recs = data.meta.minigames ?? {};
+  const next = useCountdown();
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Quick side games. Five rounds each, scored out of 500 seeds. They're separate from your main statistics.</p>
+      <p className="small muted">Five quick rounds each, new every day: everyone gets the same puzzles. Each game can be played once a day. New puzzles in {next}.</p>
       <div className="stack">
-        {GAMES.map((g) => (
-          <button key={g.id} className="card card-link row" onClick={() => navigate(`/mini/${g.id}`)}>
-            <span className="mode-icon" style={{ width: 40, height: 40, borderRadius: 12, display: 'grid', placeItems: 'center', background: 'var(--surface-2)', color: 'var(--green)', flex: 'none' }}><Icon name={g.icon} /></span>
-            <span style={{ flex: 1 }}>
-              <strong>{g.name}</strong>
-              <span className="small muted" style={{ display: 'block' }}>{g.desc}</span>
-              <span className="tiny faint">{g.count()} puzzles{recs[g.id] ? ` · played ${recs[g.id].played} · best ${recs[g.id].best}` : ''}</span>
-            </span>
-          </button>
-        ))}
+        {GAMES.map((g) => {
+          const day = recs[g.id]?.day?.date === today ? recs[g.id]!.day! : null;
+          const sum = day ? day.scores.reduce((a, b) => a + b, 0) : 0;
+          return (
+            <button key={g.id} className="card card-link row" style={{ display: 'flex' }} onClick={() => navigate(`/mini/${g.id}`)}>
+              <span className="mode-icon" style={{ width: 40, height: 40, borderRadius: 12, display: 'grid', placeItems: 'center', background: 'var(--surface-2)', color: 'var(--green)', flex: 'none' }}><Icon name={g.icon} /></span>
+              <span style={{ flex: 1 }}>
+                <strong>{g.name}</strong>
+                <span className="small muted" style={{ display: 'block' }}>{g.desc}</span>
+              </span>
+              {day?.done ? <span className="pill green">✓ {sum}</span> : day ? <span className="pill carrot">{day.scores.length}/{MINI_ROUNDS}</span> : <span className="pill">Play</span>}
+            </button>
+          );
+        })}
       </div>
     </div>
   );
@@ -50,38 +71,44 @@ function asQuestion(id: string, answers: { term: string; aliases: string[] }[]):
   };
 }
 
-const ROUNDS = 5;
-
-function useSession<T>(items: T[]) {
-  const [order] = useState(() => shuffle(items).slice(0, Math.min(ROUNDS, items.length)));
-  const [i, setI] = useState(0);
-  const [scores, setScores] = useState<number[]>([]);
-  return { order, i, item: order[i], scores, finish: (n: number) => setScores((s) => [...s, n]), next: () => setI((x) => x + 1), done: i >= order.length };
+/** Today's puzzles for one game, with progress saved after every round (so leaving doesn't reset it). */
+function useSession<T>(items: T[], gameId: string) {
+  const { data, today, saveMiniDay } = useApp();
+  const order = useMemo(() => dailyPick(items, gameId, today, APP.archiveStart), [items, gameId, today]);
+  const saved = data.meta.minigames?.[gameId]?.day;
+  const start = saved?.date === today ? saved.scores : [];
+  const [scores, setScores] = useState<number[]>(start);
+  const [i, setI] = useState(start.length);
+  return {
+    order, i, item: order[i], scores, done: i >= order.length,
+    /** Record a round scored 0-100; it is saved as seeds (0-10). */
+    finish: (n: number) => {
+      const next = [...scores, Math.round(n / MINI_SEED_DIVISOR)];
+      setScores(next);
+      saveMiniDay(gameId, today, next, next.length >= order.length);
+    },
+    next: () => setI((x) => x + 1),
+  };
 }
 
-function Shell({ title, children, scores, total, done, onAgain, gameId }: { title: string; children: React.ReactNode; scores: number[]; total: number; done: boolean; onAgain: () => void; gameId: string }) {
-  const { recordMini, settings } = useApp();
-  const recorded = useRef(false);
+function Shell({ title, children, scores, total, done }: { title: string; children: React.ReactNode; scores: number[]; total: number; done: boolean }) {
+  const { settings } = useApp();
+  const next = useCountdown();
   const sum = scores.reduce((a, b) => a + b, 0);
-  if (done && !recorded.current) {
-    recorded.current = true;
-    setTimeout(() => {
-      recordMini(gameId, sum);
-      play('reward', settings);
-    }, 0);
-  }
+  useEffect(() => { if (done) play('reward', settings); }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div>
       <PageHead title={title} back="/mini" right={<CarrotCount n={sum} />} />
       {!done && <div className="small muted" style={{ marginBottom: 8 }}>Round {Math.min(scores.length + 1, total)} of {total}</div>}
       {done ? (
         <div className="card center anim-pop">
-          <h2>Finished</h2>
+          <h2>Done for today</h2>
           <div className="big-score">{sum}</div>
-          <p className="muted">out of {total * 100} seeds</p>
+          <p className="muted">out of {total * (100 / MINI_SEED_DIVISOR)} seeds</p>
+          <p className="small muted">New puzzles in {next}.</p>
           <div className="grid2">
-            <button className="btn primary" onClick={onAgain}>Play again</button>
-            <button className="btn" onClick={() => navigate('/mini')}>Mini-games</button>
+            <button className="btn primary" onClick={() => navigate('/mini')}>Other mini-games</button>
+            <button className="btn" onClick={() => navigate('/')}>Home</button>
           </div>
         </div>
       ) : (
@@ -110,7 +137,7 @@ function Reveal({ ok, points, answer, explanation, extra, onNext }: { ok: boolea
           <div className="small muted">{ok ? 'Correct' : 'Answer'}</div>
           <strong>{spell(answer)}</strong>
         </div>
-        <CarrotCount n={points} size={20} />
+        <CarrotCount n={Math.round(points / MINI_SEED_DIVISOR)} size={20} />
       </div>
       <p className="small" style={{ margin: 0 }}>{spell(explanation)}</p>
       {extra}
@@ -120,14 +147,12 @@ function Reveal({ ok, points, answer, explanation, extra, onNext }: { ok: boolea
 }
 
 export function MiniGame({ id }: { id: string }) {
-  const [key, setKey] = useState(0);
-  const again = () => setKey((k) => k + 1);
   switch (id) {
-    case 'stitch': return <Stitch key={key} onAgain={again} />;
-    case 'odds': return <Odds key={key} onAgain={again} />;
-    case 'triads': return <Triads key={key} onAgain={again} />;
-    case 'connections': return <Connections key={key} onAgain={again} />;
-    case 'detective': return <Detective key={key} onAgain={again} />;
+    case 'stitch': return <Stitch />;
+    case 'odds': return <Odds />;
+    case 'triads': return <Triads />;
+    case 'connections': return <Connections />;
+    case 'detective': return <Detective />;
     default: return <p>Unknown game.</p>;
   }
 }
@@ -137,8 +162,8 @@ function Attempts({ list }: { list: string[] }) {
   return <ul className="attempts">{list.map((a, i) => <li key={i} className="attempt incorrect"><span className="a-icon" aria-hidden>✗</span><span>{a}</span></li>)}</ul>;
 }
 
-function Stitch({ onAgain }: { onAgain: () => void }) {
-  const s = useSession(MINIGAMES.stitch);
+function Stitch() {
+  const s = useSession(MINIGAMES.stitch, 'stitch');
   const spell = useSpell();
   const { lexicon } = useApp();
   const [wrong, setWrong] = useState<string[]>([]);
@@ -157,7 +182,7 @@ function Stitch({ onAgain }: { onAgain: () => void }) {
     setResult({ ok, pts });
   };
   return (
-    <Shell title="Stitch" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="stitch">
+    <Shell title="Missing Word" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           <p className="small muted" style={{ marginTop: 0 }}>One word completes all of these. 3 tries.</p>
@@ -172,8 +197,8 @@ function Stitch({ onAgain }: { onAgain: () => void }) {
   );
 }
 
-function Odds({ onAgain }: { onAgain: () => void }) {
-  const s = useSession(MINIGAMES.odds);
+function Odds() {
+  const s = useSession(MINIGAMES.odds, 'odds');
   const spell = useSpell();
   const [val, setVal] = useState<number | null>(null);
   const [res, setRes] = useState<{ pts: number; guess: number } | null>(null);
@@ -186,7 +211,7 @@ function Odds({ onAgain }: { onAgain: () => void }) {
   };
   const current = val ?? Math.round((it?.min + it?.max) / 2);
   return (
-    <Shell title="Odds" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="odds">
+    <Shell title="Ballpark" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           <p className="q-text" style={{ fontSize: '1.15rem' }}>{spell(it.question)}</p>
@@ -213,16 +238,16 @@ function Odds({ onAgain }: { onAgain: () => void }) {
   );
 }
 
-function Triads({ onAgain }: { onAgain: () => void }) {
-  const s = useSession(MINIGAMES.triads);
+function Triads() {
+  const s = useSession(MINIGAMES.triads, 'triads');
   const spell = useSpell();
   const { lexicon } = useApp();
-  const [mode] = useState(() => MINIGAMES.triads.map(() => (Math.random() < 0.6 ? 'recall' : 'name')));
+  const { today } = useApp();
   const [found, setFound] = useState<number[]>([]);
   const [wrong, setWrong] = useState<string[]>([]);
   const [res, setRes] = useState<{ ok: boolean; pts: number } | null>(null);
   const it = s.item;
-  const m = mode[s.i];
+  const m = it && dailyChance(it.id, today) < 0.6 ? 'recall' : 'name';
   const compQ = useMemo(() => it && asQuestion(it.id, it.components.map((c) => ({ term: c.term, aliases: c.aliases }))), [it]);
   const nameQ = useMemo(() => it && asQuestion(it.id + 'n', [{ term: it.name, aliases: [...it.nameAliases, it.condition] }]), [it]);
   const n = it?.components.length ?? 3;
@@ -250,7 +275,7 @@ function Triads({ onAgain }: { onAgain: () => void }) {
     }
   };
   return (
-    <Shell title="Clinical Triads" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="triads">
+    <Shell title="Clinical Triads" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           {m === 'recall' ? (
@@ -277,8 +302,8 @@ function Triads({ onAgain }: { onAgain: () => void }) {
   );
 }
 
-function Connections({ onAgain }: { onAgain: () => void }) {
-  const s = useSession(MINIGAMES.connections);
+function Connections() {
+  const s = useSession(MINIGAMES.connections, 'connections');
   const spell = useSpell();
   const { lexicon } = useApp();
   const [wrong, setWrong] = useState<string[]>([]);
@@ -287,7 +312,7 @@ function Connections({ onAgain }: { onAgain: () => void }) {
   const q = useMemo(() => it && asQuestion(it.id, [{ term: it.answer, aliases: it.aliases }]), [it]);
   const end = (ok: boolean) => setRes({ ok, pts: ok ? [100, 60, 30][wrong.length] ?? 0 : 0 });
   return (
-    <Shell title="Connections" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="connections">
+    <Shell title="Connections" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           <p className="small muted" style={{ marginTop: 0 }}>What connects these? 3 tries.</p>
@@ -302,8 +327,8 @@ function Connections({ onAgain }: { onAgain: () => void }) {
   );
 }
 
-function Detective({ onAgain }: { onAgain: () => void }) {
-  const s = useSession(MINIGAMES.detective);
+function Detective() {
+  const s = useSession(MINIGAMES.detective, 'detective');
   const spell = useSpell();
   const { lexicon } = useApp();
   const [shown, setShown] = useState(1);
@@ -317,7 +342,7 @@ function Detective({ onAgain }: { onAgain: () => void }) {
     else setShown(shown + 1);
   };
   return (
-    <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done} onAgain={onAgain} gameId="detective">
+    <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 100 seeds, and each extra clue costs 20. A wrong guess reveals the next clue.</p>

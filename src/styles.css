@@ -410,7 +410,7 @@ button.sq { cursor: pointer; }
 
 /* Home aviary scene */
 .aviary-card { padding-bottom: 12px; }
-.aviary-frame { position: relative; margin-top: 10px; border-radius: 12px; overflow: hidden; border: 3px solid #8a6a46; background: #86c46a; }
+.aviary-frame { position: relative; margin-top: 0; border-radius: 12px; overflow: hidden; border: 3px solid #8a6a46; background: #86c46a; }
 .aviary-canvas { display: block; width: 100%; height: auto; aspect-ratio: 192 / 108; image-rendering: pixelated; image-rendering: crisp-edges; touch-action: manipulation; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .aviary-empty { position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 82%; text-align: center; background: rgba(255, 250, 238, 0.92); color: #3d3326; border: 2px solid #8a6a46; border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; font-weight: 600; }
 .aviary-tip { margin-top: 8px; }
@@ -481,3 +481,10 @@ button.sq { cursor: pointer; }
 .day-bird { width: 36px; flex: none; padding-top: 2px; }
 .lp-strip { background: var(--carrot-soft); }
 .disclaimer + .disclaimer { margin-top: 8px; }
+.aviary-strip { display: flex; gap: 10px; margin-top: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.aviary-strip::-webkit-scrollbar { display: none; }
+.aviary-page { flex: 0 0 100%; scroll-snap-align: center; }
+.aviary-dots { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px; }
+.aviary-dots button { width: 8px; height: 8px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
+.aviary-dots button.on { background: var(--carrot); width: 18px; border-radius: 4px; }
+.aviary-dots-label { font: 600 0.7rem ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-left: 6px; }
