@@ -40261,7 +40261,13 @@
         },
         {
           "canonicalAnswer": "Unstable lie",
-          "aliases": [],
+          "aliases": [
+            "Transverse lie",
+            "Oblique lie",
+            "Abnormal lie",
+            "Malpresentation",
+            "Shoulder presentation"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false

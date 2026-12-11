@@ -29,7 +29,7 @@ join a **friends leaderboard** for the daily challenge.
 - **Daily themes:** each day draws four categories (shown in advance) from 360 broad
   "Name a…" questions with 100–500 accepted answers each, from obvious to rare.
 - **Mini-games:** Missing Word, Ballpark, Clinical Triads, Connections and Clinical Detective.
-  Three rounds each, the same puzzles for everyone, once a day per game (up to 15 seeds each).
+  Three rounds each, the same puzzles for everyone, once a day per game (1 seed per round).
 - **Answer recognition:** handles abbreviations, synonyms, British and American spelling,
   possessives, plurals, word order and typos. It guards against look-alike terms
   (hyper/hypo, mellitus/insipidus…), asks "Did you mean…?" when your answer is ambiguous, and

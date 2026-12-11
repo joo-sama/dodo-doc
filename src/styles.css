@@ -334,6 +334,8 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
 .track-bird { position: absolute; bottom: 2px; transform: translateX(-50%); transition: transform 0.3s, filter 0.3s, opacity 0.3s; filter: grayscale(1); opacity: 0.4; line-height: 0; }
 .track-bird.got { filter: none; opacity: 1; }
 .track-bird.current { transform: translateX(-50%) scale(1.18); }
+.track-bird.end { transform: translateX(-100%); transform-origin: right bottom; }
+.track-bird.end.current { transform: translateX(-100%) scale(1.18); }
 .track-bar { position: relative; height: 16px; border-radius: 999px; background: var(--surface-2); border: 1.5px solid var(--line); overflow: hidden; }
 .track-bar .seg { position: absolute; top: 0; bottom: 0; border-right: 2px solid var(--surface); transition: width 0.5s ease; }
 .track-bar .tick { position: absolute; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--text); opacity: 0.35; }

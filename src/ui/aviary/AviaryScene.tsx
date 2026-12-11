@@ -53,15 +53,23 @@ export interface AviarySceneProps {
   reducedMotion?: boolean;
 }
 
+type World = { id: string; birds: Bird[]; seeds: Seed[]; hearts: Heart[]; seedKey: number; clock: number; wall: number };
+/** Field state kept across screens, keyed by the field's first bird. */
+const WORLDS = new Map<string, World>();
+
 export function AviaryScene({ birds, onFed, celebrate, reducedMotion }: AviarySceneProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const props = useRef({ onFed, reducedMotion });
   props.current = { onFed, reducedMotion };
-  const world = useRef<{ birds: Bird[]; seeds: Seed[]; hearts: Heart[]; seedKey: number } | null>(null);
+  const world = useRef<World | null>(null);
   const baked = useRef<Partial<Record<AnimalId, BakedSprite>>>({});
 
-  // Keep the bird list in step with what's owned, preserving positions.
-  if (!world.current) world.current = { birds: [], seeds: [], hearts: [], seedKey: 0 };
+  // The field lives on between screens: leaving and coming back picks up where the birds were.
+  const fieldId = birds[0]?.key ?? 'empty';
+  if (!world.current || world.current.id !== fieldId) {
+    world.current = WORLDS.get(fieldId) ?? { id: fieldId, birds: [], seeds: [], hearts: [], seedKey: 0, clock: 0, wall: Date.now() };
+    WORLDS.set(fieldId, world.current);
+  }
   const w = world.current;
   const ownedKey = birds.map((b) => b.key + b.id).join(',');
   useEffect(() => {
@@ -90,13 +98,12 @@ export function AviaryScene({ birds, onFed, celebrate, reducedMotion }: AviarySc
     const heart = bakeSimple(HEART, { r: '#e0475b' });
     const bg = drawBackground();
     let last = performance.now();
-    let clock = 0;
     let raf = 0;
 
-    const tick = (now: number) => {
-      const dt = Math.min(0.05, (now - last) / 1000);
-      last = now;
-      clock += dt;
+    const update = (dt: number) => {
+      w.clock += dt;
+      w.wall = Date.now();
+      const clock = w.clock;
       const { reducedMotion: rm } = props.current;
 
       // Update birds.
@@ -133,6 +140,18 @@ export function AviaryScene({ birds, onFed, celebrate, reducedMotion }: AviarySc
       for (const s of w.seeds) s.t += dt;
       for (const h of w.hearts) h.t += dt;
       w.hearts = w.hearts.filter((h) => h.t < 1.2);
+    };
+
+    // Catch up on the time spent on other screens (up to a minute).
+    let away = Math.min(60, (Date.now() - w.wall) / 1000);
+    while (away > 0) { update(Math.min(0.05, away)); away -= 0.05; }
+
+    const tick = (now: number) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      update(dt);
+      const clock = w.clock;
+      const { reducedMotion: rm } = props.current;
 
       // Draw.
       g.drawImage(bg, 0, 0);
@@ -174,7 +193,7 @@ export function AviaryScene({ birds, onFed, celebrate, reducedMotion }: AviarySc
     document.addEventListener('visibilitychange', onVis);
     return () => { cancelAnimationFrame(raf); document.removeEventListener('visibilitychange', onVis); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [fieldId]);
 
   function onPointer(e: React.PointerEvent<HTMLCanvasElement>) {
     const r = e.currentTarget.getBoundingClientRect();

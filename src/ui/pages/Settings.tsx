@@ -49,7 +49,7 @@ export function SettingsBody() {
     <div>
       <div className="card stack">
         <label className="field"><span>Appearance</span>
-          <Seg label="Appearance" value={s.theme} onChange={(v) => set({ theme: v })} options={[{ value: 'system', label: 'Automatic' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
+          <Seg label="Appearance" value={s.theme} onChange={(v) => set({ theme: v, themeChosen: true })} options={[{ value: 'system', label: 'Automatic' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
         </label>
         <p className="small muted" style={{ margin: 0 }}>Automatic follows your phone.</p>
       </div>

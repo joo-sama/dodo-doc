@@ -83,19 +83,6 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
             {q.jurisdiction && <p className="small muted" style={{ margin: '6px 0 0' }}>Guideline context: {q.jurisdiction}</p>}
           </div>
           <AllAnswers q={q} run={run} dhShown={dhShown} />
-          {q.incorrectAnswers.length > 0 && (
-            <details className="disclose card flat">
-              <summary>Common wrong answers</summary>
-              <ul className="answer-list">
-                {q.incorrectAnswers.map((w, i) => (
-                  <li key={i}>
-                    <strong>{spell(w.answer)}</strong>
-                    <div className="small muted">{spell(w.explanation)}</div>
-                  </li>
-                ))}
-              </ul>
-            </details>
-          )}
           {q.references.length > 0 && (
             <div className="small faint">
               References: {q.references.map((r, i) => (

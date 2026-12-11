@@ -4,13 +4,11 @@ import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { AnimalArt, AppLogo } from '../Animals.tsx';
-import { ABOUT, CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
-import { addDays, formatDateKey } from '../../engine/dates.ts';
+import { ABOUT, DISCLAIMER, useToast } from '../components.tsx';
+import { formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
-import { animalInfo } from '../../engine/scoring.ts';
 import { categoriesOf } from '../../engine/selection.ts';
 import { msUntilMidnight } from '../../engine/dates.ts';
-import { TierSquares, article } from '../GameBits.tsx';
 import { APP } from '../../config.ts';
 import { launchDaily, type LaunchResult } from '../launch.ts';
 import { DayList, pastDays } from './Archive.tsx';
@@ -52,7 +50,6 @@ export function HomePage() {
   const acts = useAccountActions();
   const minisLeft = useMinisLeft();
   const done = officialDaily(today);
-  const posted = online.submissions[today];
   const stats = generalStats(data.games, today);
   const birds = data.games.filter(countsForAviary).length;
   const resumable = activeGame && activeGame.phase !== 'done';
@@ -78,7 +75,7 @@ export function HomePage() {
     .map((g) => ({ key: g.id, id: g.summary.animal as AnimalId }));
   const reduced = settings.reducedMotion === 'on' || (settings.reducedMotion === 'system' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
-  const name = online.status === 'in' ? online.displayName || 'Doctor' : 'Guest';
+  const name = online.status === 'in' ? online.displayName || 'Player' : 'Guest';
   const recentDays = pastDays(today, 4);
   const allPast = pastDays(today).length;
   const shareAviary = async () => {
@@ -112,7 +109,7 @@ export function HomePage() {
           </div>
         </div>
         <div className="lp-strip">
-          <span>{online.status === 'in' ? `Dr ${name}` : <button className="link-btn" onClick={() => navigate('/account')}>Guest</button>}</span>
+          <span>{online.status === 'in' ? name : <button className="link-btn" onClick={() => navigate('/account')}>Guest</button>}</span>
           <span>{formatDateKey(today, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
         </div>
       </header>
@@ -155,19 +152,6 @@ export function HomePage() {
           )}
           {done ? (
             <>
-              <div className="row" style={{ margin: '12px 0 10px' }}>
-                {done.summary.animal ? <AnimalArt id={done.summary.animal} size={64} /> : <span className="no-bird"><AnimalArt id="chicken" size={64} title="" /></span>}
-                <div>
-                  <div style={{ fontFamily: 'var(--serif)', fontSize: '1.8rem', fontWeight: 700 }}>{done.summary.total}<span style={{ fontSize: '1rem', opacity: 0.7 }}> seeds</span></div>
-                  <div className="small" style={{ opacity: 0.85 }}>{done.summary.animal ? `You raised ${article(animalInfo(done.summary.animal).name)}` : 'No bird today'}</div>
-                </div>
-              </div>
-              <TierSquares game={done} qmap={qmap} big />
-              {online.status === 'in' && (
-                <div className="small" style={{ opacity: 0.85, marginTop: 8 }}>
-                  {posted?.state === 'posted' ? `✓ On the friends leaderboard${posted.rejected ? ` (${posted.rejected} answer${posted.rejected === 1 ? '' : 's'} not accepted by the server)` : ''}` : posted?.state === 'refused' ? `Not on the leaderboard: ${posted.message}` : 'Posting to the friends leaderboard…'}
-                </div>
-              )}
               <div className="row mt wrap">
                 <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results →</button>
                 <button className="btn on-hero-ghost" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>
@@ -229,7 +213,6 @@ export function HomePage() {
             <>
               <span>Signed in as <strong>{name}</strong></span>
               <button className="link-btn" onClick={acts.logOut}>Log out</button>
-              <button className="link-btn danger-text" onClick={acts.deleteAccount}>Delete account</button>
             </>
           ) : (
             <>

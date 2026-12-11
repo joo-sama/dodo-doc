@@ -265,6 +265,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       setData(d);
       if (s) {
         const next = { ...DEFAULT_SETTINGS, ...s, sound: { ...DEFAULT_SETTINGS.sound, ...(s.sound ?? {}) } };
+        if (!next.themeChosen) next.theme = 'light';
         saveSettings(next);
         setSettings(next);
       }

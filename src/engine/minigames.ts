@@ -3,12 +3,10 @@ import { hashString, mulberry32, shuffle } from './random.ts';
 import { daysBetween } from './dates.ts';
 
 export const MINI_ROUNDS = 3;
-/** Rounds are scored 0-100 internally, then divided by this: at most 5 seeds a round. */
-export const MINI_SEED_DIVISOR = 20;
 
 export interface MiniDay {
   date: string;
-  /** Seeds per finished round. */
+  /** Seeds per finished round: 1 if won, else 0. */
   scores: number[];
   done: boolean;
 }

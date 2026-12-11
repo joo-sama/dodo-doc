@@ -6,7 +6,7 @@ import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { MINIGAMES } from '../../data/minigames.ts';
 import { matchAnswer } from '../../engine/match.ts';
-import { dailyChance, dailyPick, MINI_ROUNDS, MINI_SEED_DIVISOR } from '../../engine/minigames.ts';
+import { dailyChance, dailyPick, MINI_ROUNDS } from '../../engine/minigames.ts';
 import { msUntilMidnight } from '../../engine/dates.ts';
 import { APP } from '../../config.ts';
 import type { Question } from '../../engine/types.ts';
@@ -14,7 +14,7 @@ import { play } from '../sound.ts';
 
 export const GAMES = [
   { id: 'stitch', name: 'Missing Word', desc: 'One word completes every term. Find it.', icon: 'puzzle' },
-  { id: 'odds', name: 'Ballpark', desc: 'Estimate a number. The closer, the more seeds.', icon: 'target' },
+  { id: 'odds', name: 'Ballpark', desc: 'Estimate a number. Get close to earn the seed.', icon: 'target' },
   { id: 'triads', name: 'Clinical Triads', desc: 'Recall the components, or name the triad.', icon: 'sparkle' },
   { id: 'connections', name: 'Connections', desc: 'What links these terms?', icon: 'list' },
   { id: 'detective', name: 'Clinical Detective', desc: 'Diagnose from as few clues as possible.', icon: 'search' },
@@ -41,7 +41,7 @@ export function MiniHub() {
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Three quick rounds each, up to 5 seeds a round. New every day, and everyone gets the same puzzles. Each game can be played once a day. New puzzles in {next}.</p>
+      <p className="small muted">Three rounds each, 1 seed per round. New puzzles in {next}.</p>
       <div className="stack">
         {GAMES.map((g) => {
           const day = recs[g.id]?.day?.date === today ? recs[g.id]!.day! : null;
@@ -81,9 +81,9 @@ function useSession<T>(items: T[], gameId: string) {
   const [i, setI] = useState(start.length);
   return {
     order, i, item: order[i], scores, done: i >= order.length,
-    /** Record a round scored 0-100; it is saved as seeds (0-5). */
-    finish: (n: number) => {
-      const next = [...scores, Math.round(n / MINI_SEED_DIVISOR)];
+    /** Record a round: 1 seed if it was won, else 0. */
+    finish: (r: { ok: boolean }) => {
+      const next = [...scores, r.ok ? 1 : 0];
       setScores(next);
       saveMiniDay(gameId, today, next, next.length >= order.length);
     },
@@ -104,7 +104,7 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
         <div className="card center anim-pop">
           <h2>Done for today</h2>
           <div className="big-score">{sum}</div>
-          <p className="muted">out of {total * (100 / MINI_SEED_DIVISOR)} seeds</p>
+          <p className="muted">out of {total} seeds</p>
           <p className="small muted">New puzzles in {next}.</p>
           <div className="grid2">
             <button className="btn primary" onClick={() => navigate('/mini')}>Other mini-games</button>
@@ -137,7 +137,7 @@ function Reveal({ ok, points, answer, explanation, extra, onNext }: { ok: boolea
           <div className="small muted">{ok ? 'Correct' : 'Answer'}</div>
           <strong>{spell(answer)}</strong>
         </div>
-        <CarrotCount n={Math.round(points / MINI_SEED_DIVISOR)} size={20} />
+        <CarrotCount n={ok ? 1 : 0} size={20} />
       </div>
       <p className="small" style={{ margin: 0 }}>{spell(explanation)}</p>
       {extra}
@@ -190,7 +190,7 @@ function Stitch() {
           {!result && <GuessBox onGuess={guess} />}
           <Attempts list={wrong} />
           {!result && <button className="btn sm ghost mt" onClick={() => end(false)}>Give up</button>}
-          {result && <Reveal ok={result.ok} points={result.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(result.pts); s.next(); setWrong([]); setResult(null); }} />}
+          {result && <Reveal ok={result.ok} points={result.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(result); s.next(); setWrong([]); setResult(null); }} />}
         </div>
       )}
     </Shell>
@@ -203,12 +203,9 @@ function Odds() {
   const [val, setVal] = useState<number | null>(null);
   const [res, setRes] = useState<{ pts: number; guess: number } | null>(null);
   const it = s.item;
-  const score = (g: number) => {
-    const d = Math.abs(g - it.answer);
-    if (d <= it.tolerance) return 100;
-    const zero = Math.max(it.tolerance * 4, (it.max - it.min) / 4);
-    return Math.max(0, Math.round((100 * (1 - (d - it.tolerance) / zero)) / 5) * 5);
-  };
+  /** Within this distance of the answer wins the seed. */
+  const closeBy = it ? Math.round((it.tolerance + Math.max(it.tolerance * 4, (it.max - it.min) / 4) / 2) * 10) / 10 : 0;
+  const score = (g: number) => (Math.abs(g - it.answer) <= closeBy ? 100 : 0);
   const current = val ?? Math.round((it?.min + it?.max) / 2);
   return (
     <Shell title="Ballpark" scores={s.scores} total={s.order.length} done={s.done}>
@@ -224,12 +221,12 @@ function Odds() {
             </div>
           ) : (
             <Reveal
-              ok={res.pts === 100}
+              ok={res.pts > 0}
               points={res.pts}
               answer={`${it.answer} ${it.unit}`}
               explanation={it.context}
-              extra={<p className="small muted" style={{ margin: 0 }}>You said {res.guess} {it.unit}. Full marks within ±{it.tolerance}. Source: {it.source}</p>}
-              onNext={() => { s.finish(res.pts); s.next(); setVal(null); setRes(null); }}
+              extra={<p className="small muted" style={{ margin: 0 }}>You said {res.guess} {it.unit}. Anything within ±{closeBy} wins the seed. Source: {it.source}</p>}
+              onNext={() => { s.finish({ ok: res.pts > 0 }); s.next(); setVal(null); setRes(null); }}
             />
           )}
         </div>
@@ -295,7 +292,7 @@ function Triads() {
           {!res && <GuessBox onGuess={guess} />}
           <Attempts list={wrong} />
           {!res && <button className="btn sm ghost mt" onClick={() => finish(found, false)}>Give up</button>}
-          {res && <Reveal ok={res.ok} points={res.pts} answer={`${it.name}: ${it.condition}`} explanation={it.explanation} extra={<p className="small muted" style={{ margin: 0 }}>{it.components.map((c) => c.term).join(' – ')}</p>} onNext={() => { s.finish(res.pts); s.next(); setFound([]); setWrong([]); setRes(null); }} />}
+          {res && <Reveal ok={res.ok} points={res.pts} answer={`${it.name}: ${it.condition}`} explanation={it.explanation} extra={<p className="small muted" style={{ margin: 0 }}>{it.components.map((c) => c.term).join(' – ')}</p>} onNext={() => { s.finish(res); s.next(); setFound([]); setWrong([]); setRes(null); }} />}
         </div>
       )}
     </Shell>
@@ -320,7 +317,7 @@ function Connections() {
           {!res && <GuessBox onGuess={(t) => { const r = matchAnswer(t, q!, lexicon); if (r.kind === 'accepted') end(true); else { const w = [...wrong, t]; setWrong(w); if (w.length >= 3) setRes({ ok: false, pts: 0 }); } }} />}
           <Attempts list={wrong} />
           {!res && <button className="btn sm ghost mt" onClick={() => end(false)}>Give up</button>}
-          {res && <Reveal ok={res.ok} points={res.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(res.pts); s.next(); setWrong([]); setRes(null); }} />}
+          {res && <Reveal ok={res.ok} points={res.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(res); s.next(); setWrong([]); setRes(null); }} />}
         </div>
       )}
     </Shell>
@@ -345,14 +342,14 @@ function Detective() {
     <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
-          <p className="small muted" style={{ marginTop: 0 }}>A diagnosis on clue 1 earns 5 seeds, and each extra clue costs 1. A wrong guess reveals the next clue.</p>
+          <p className="small muted" style={{ marginTop: 0 }}>Name the diagnosis before the clues run out. A wrong guess reveals the next clue.</p>
           <ol className="stack" style={{ paddingLeft: 20 }}>
             {it.clues.slice(0, res ? it.clues.length : shown).map((c, i) => <li key={i} className="anim-fade">{spell(c)}</li>)}
           </ol>
           {!res && <GuessBox placeholder="Diagnosis…" onGuess={(t) => { const r = matchAnswer(t, q!, lexicon); if (r.kind === 'accepted') setRes({ ok: true, pts: ptsFor(shown) }); else { setWrong([...wrong, t]); more(); } }} />}
           <Attempts list={wrong} />
           {!res && <button className="btn sm mt" onClick={more}>{shown >= it.clues.length ? 'Give up' : `Next clue (${shown + 1}/${it.clues.length})`}</button>}
-          {res && <Reveal ok={res.ok} points={res.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(res.pts); s.next(); setShown(1); setWrong([]); setRes(null); }} />}
+          {res && <Reveal ok={res.ok} points={res.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(res); s.next(); setShown(1); setWrong([]); setRes(null); }} />}
         </div>
       )}
     </Shell>

@@ -28505,6 +28505,16 @@
      "answer": "Hip osteoarthritis",
      "aliases": [],
      "explanation": "Can mimic back pain, but it is a joint disease of the hip."
+    },
+    {
+     "answer": "Guillain-Barré syndrome",
+     "aliases": [
+      "Guillain Barre syndrome",
+      "GBS",
+      "Acute inflammatory demyelinating polyneuropathy",
+      "AIDP"
+     ],
+     "explanation": "Guillain-Barré affects the peripheral nerves and nerve roots, not the spinal cord itself."
     }
    ],
    "vagueAnswers": [

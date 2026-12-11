@@ -58,6 +58,8 @@ export interface Settings {
   allowPause: boolean;
   hints: boolean;
   theme: 'system' | 'light' | 'dark';
+  /** Set once the player picks a theme; until then the app stays light. */
+  themeChosen?: boolean;
   textSize: 'small' | 'medium' | 'large' | 'xlarge';
   reducedMotion: 'system' | 'on' | 'off';
   sound: { correct: boolean; incorrect: boolean; countdown: boolean; reward: boolean; muted: boolean };
@@ -74,7 +76,7 @@ export const DEFAULT_SETTINGS: Settings = {
   explanations: 'immediate',
   allowPause: true,
   hints: true,
-  theme: 'system',
+  theme: 'light',
   textSize: 'medium',
   reducedMotion: 'system',
   sound: { correct: true, incorrect: true, countdown: true, reward: true, muted: false },
@@ -134,7 +136,10 @@ export function loadSettings(): Settings {
     const raw = localStorage.getItem(`${APP.storageKey}:settings`);
     if (!raw) return DEFAULT_SETTINGS;
     const s = JSON.parse(raw);
-    return { ...DEFAULT_SETTINGS, ...s, sound: { ...DEFAULT_SETTINGS.sound, ...(s.sound ?? {}) } };
+    const merged = { ...DEFAULT_SETTINGS, ...s, sound: { ...DEFAULT_SETTINGS.sound, ...(s.sound ?? {}) } };
+    // Light until the player chooses otherwise in settings.
+    if (!merged.themeChosen) merged.theme = 'light';
+    return merged;
   } catch {
     return DEFAULT_SETTINGS;
   }

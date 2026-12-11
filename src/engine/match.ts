@@ -238,7 +238,7 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
   }
   // Known incorrect answers (exact).
   for (const w of q.incorrectAnswers) {
-    if ([w.answer, ...(w.aliases ?? [])].some((t) => normalize(t) === key)) return { kind: 'incorrect', incorrect: w };
+    if ([w.answer, ...(w.aliases ?? [])].some((t) => normalize(t) === key || (lKey === key && looseKey(contentTokens(t)) === key))) return { kind: 'incorrect', incorrect: w };
   }
   // Vague answers.
   for (const v of q.vagueAnswers ?? []) {
@@ -273,7 +273,8 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
       // Short distinguishing tokens ("Kerley B lines", "type A") must match exactly.
       if (e.tokens.some((t) => t.length === 1 && !toks.includes(t)) || toks.some((t) => t.length === 1 && !e.tokens.includes(t))) continue;
       if (contrastConflict(key, e.key)) continue;
-      const d = Math.min(osaDistance(key, e.key, th), osaDistance(cKey, e.compact, th));
+      // Also compare without generic words, so "guillian barre" finds "Guillain-Barré syndrome".
+      const d = Math.min(osaDistance(key, e.key, th), osaDistance(cKey, e.compact, th), e.loose !== e.key ? osaDistance(lKey, e.loose, th) : Infinity);
       if (d > th) continue;
       if (d < best) {
         best = d;
@@ -304,7 +305,13 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
     }
   }
 
-  // Layer 6: unrecognised.
+  // Layer 6: near misses. Offer "Did you mean ...?" and let the player pick.
+  if (!knownElsewhere) {
+    const near = suggestions(key, cKey, lKey, toks, entries);
+    if (near.length) return ambiguous(near, q);
+  }
+
+  // Layer 7: unrecognised.
   return {
     kind: 'unrecognized',
     knownTerm: knownElsewhere,
@@ -321,6 +328,41 @@ function ambiguous(idx: number[], q: Question): MatchResult {
       ? `Did you mean ${names[0]}?`
       : `Did you mean ${names.slice(0, -1).join(', ')} or ${names[names.length - 1]}?`;
   return { kind: 'ambiguous', options: idx, message };
+}
+
+/** Up to three answers a little further off than the fuzzy limit allows (one more edit). */
+function suggestions(key: string, cKey: string, lKey: string, toks: string[], entries: Entry[]): number[] {
+  if (key.length < 4) return [];
+  const scored: { d: number; i: number }[] = [];
+  for (const e of entries) {
+    // Skip true acronyms (all capitals) but allow short words such as "Twins".
+    if (e.abbreviation && !/[a-z]/.test(e.term)) continue;
+    if (digits(e.key) !== digits(key)) continue;
+    if (e.tokens.some((t) => t.length === 1 && !toks.includes(t)) || toks.some((t) => t.length === 1 && !e.tokens.includes(t))) continue;
+    if (contrastConflict(key, e.key)) continue;
+    const lim = fuzzyThreshold(Math.min(key.length, e.key.length)) + 1;
+    const d = Math.min(
+      osaDistance(key, e.key, lim),
+      osaDistance(cKey, e.compact, lim),
+      e.loose !== e.key ? osaDistance(lKey, e.loose, lim) : Infinity,
+    );
+    if (d <= lim) { scored.push({ d, i: e.answerIndex }); continue; }
+    // Sounds-alike: same consonants in the same order ("gulian bare" ~ "Guillain-Barré").
+    // Same word stem ("stammer" ~ "Stammering", "smoker" ~ "Smoking").
+    if (toks.length === 1 && e.tokens.length === 1 && key.length >= 5) {
+      const stem = key.slice(0, Math.max(4, key.length - 2));
+      if (e.key.startsWith(stem)) { scored.push({ d: lim + 1, i: e.answerIndex }); continue; }
+    }
+    const a = skeleton(lKey), b = skeleton(e.loose);
+    if (a.length >= 4 && (a === b || (a.length >= 6 && osaDistance(a, b, 1) <= 1))) scored.push({ d: lim + 1, i: e.answerIndex });
+  }
+  scored.sort((a, b) => a.d - b.d);
+  return uniq(scored.map((s) => s.i)).slice(0, 3);
+}
+
+/** Consonant outline of a phrase: vowels and spaces dropped, doubled letters collapsed. */
+function skeleton(s: string): string {
+  return s.replace(/[aeiouy\s]/g, '').replace(/(.)\1+/g, '$1');
 }
 
 function uniq(a: number[]): number[] {

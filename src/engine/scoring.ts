@@ -37,7 +37,7 @@ export const DARK_HORSE: AnimalInfo = {
 };
 
 /** Shown when the score stays under the first bird (30 seeds). */
-export const EGG = { name: 'No bird', message: 'No bird this time. Reach 30 seeds for a chicken.' };
+export const EGG = { name: 'No bird', message: 'Reach 30 seeds for a chicken.' };
 
 export function pointsForTier(tier: Tier): number {
   return TIER_POINTS[tier];

@@ -75,17 +75,21 @@ export function Seg<T extends string | number>({ value, options, onChange, label
 
 export function Modal({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
+  // Keep the latest onClose without re-running the focus effect: re-focusing the
+  // dialog on every keystroke closed the phone keyboard while typing.
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
   useEffect(() => {
     if (!open) return;
     const prev = document.activeElement as HTMLElement | null;
     ref.current?.focus();
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && closeRef.current();
     window.addEventListener('keydown', onKey);
     return () => {
       window.removeEventListener('keydown', onKey);
       prev?.focus?.();
     };
-  }, [open, onClose]);
+  }, [open]);
   if (!open) return null;
   return (
     <div className="backdrop" onClick={onClose}>
@@ -201,7 +205,7 @@ export function pct(x: number): string {
 }
 
 export const ABOUT =
-  'Fledged is a free daily medical trivia game for healthcare professionals, with no ads or tracking. Questions are drafted with AI help, so flag anything doubtful.';
+  'Fledged is a free daily quiz for anyone who works or studies in healthcare. There are no adverts and nothing tracks you. AI helped write the questions, so a few may be wrong: if one looks off, flag it from the question’s review page.';
 
 export const DISCLAIMER =
-  'This application is intended for medical trivia and educational revision. It is not a substitute for verified medical literature, professional clinical judgment or clinical guidelines.';
+  'Fledged is a game for fun and revision. Answers and explanations can be incomplete or out of date, so check current guidelines and use your own clinical judgement before acting on anything you read here.';

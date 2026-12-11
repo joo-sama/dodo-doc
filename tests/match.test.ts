@@ -89,3 +89,18 @@ describe('single-letter distinctions', () => {
     expect(matchAnswer('Hepatitis B', Q).kind).not.toBe('accepted');
   });
 });
+
+describe('near misses', () => {
+  it('accepts misspellings that drop the generic word', () => {
+    expect(accepted('cushings syndrom')).toBe("Cushing's syndrome");
+    expect(accepted('cushing')).toBe("Cushing's syndrome");
+  });
+  it('offers "Did you mean" for answers just past the spelling limit', () => {
+    const r = m('fiochromocytomma');
+    expect(r.kind).toBe('ambiguous');
+    if (r.kind === 'ambiguous') expect(HTN.answers[r.options[0]].canonicalAnswer).toBe('Phaeochromocytoma');
+  });
+  it('does not suggest across meaning-changing pairs', () => {
+    expect(m('hypothyroidsm').kind).not.toBe('accepted');
+  });
+});

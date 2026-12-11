@@ -8,8 +8,8 @@ import type { GameState, QuestionRun } from '../engine/game.ts';
 import type { Question, Tier } from '../engine/types.ts';
 import { AnimalArt, Seed } from './Animals.tsx';
 
-/** Piecewise scale so the early birds aren't crammed together at the left. */
-const STOPS: [number, number][] = [[0, 0], [30, 9], [80, 25], [160, 44], [250, 63], [340, 82], [700, 100]];
+/** Piecewise scale: birds evenly spaced, the Black Swan (480+) at the far right end. */
+const STOPS: [number, number][] = [[0, 0], [30, 8], [110, 31], [220, 54], [340, 77], [480, 100], [700, 100]];
 export function trackPos(score: number): number {
   const s = Math.max(0, Math.min(700, score));
   for (let i = 1; i < STOPS.length; i++) {
@@ -57,14 +57,14 @@ export function ScoreTrack({ game, qmap, upTo }: { game: GameState; qmap: Map<st
     <div className="track" aria-label={`${score} seeds${next ? `, ${next.min - score} to ${article(next.name)}` : ''}`}>
       <div className="track-birds" aria-hidden="true">
         {ANIMALS.map((a) => (
-          <span key={a.id} className={`track-bird ${score >= a.min ? 'got' : ''} ${have?.id === a.id ? 'current' : ''}`} style={{ left: `${trackPos(a.min)}%` }}>
+          <span key={a.id} className={`track-bird ${score >= a.min ? 'got' : ''} ${have?.id === a.id ? 'current' : ''} ${trackPos(a.min) >= 100 ? 'end' : ''}`} style={{ left: `${trackPos(a.min)}%` }}>
             <AnimalArt id={a.id} size={34} title="" />
           </span>
         ))}
       </div>
       <div className="track-bar" aria-hidden="true">
         {segs}
-        {ANIMALS.map((a) => <i key={a.id} className="tick" style={{ left: `${trackPos(a.min)}%` }} />)}
+        {ANIMALS.filter((a) => trackPos(a.min) < 100).map((a) => <i key={a.id} className="tick" style={{ left: `${trackPos(a.min)}%` }} />)}
       </div>
       <div className="track-foot">
         <span className="seeds"><Seed size={16} /> {score}</span>

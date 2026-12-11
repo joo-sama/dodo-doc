@@ -5,7 +5,6 @@ import { AnimalArt, Seed } from '../Animals.tsx';
 import { PageHead, fmtMs, pct, useSpell, useToast } from '../components.tsx';
 import { animalInfo, EGG, nextAnimal } from '../../engine/scoring.ts';
 import { TierSquares, article, tierOfRun } from '../GameBits.tsx';
-import { normalize } from '../../engine/normalize.ts';
 import { generalStats } from '../../engine/stats.ts';
 import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
@@ -15,7 +14,7 @@ import { launchDaily, launchPractice, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
 import { APP } from '../../config.ts';
-import { TIERS, TIER_LABELS, TIER_POINTS, type Difficulty } from '../../engine/types.ts';
+import { TIER_LABELS } from '../../engine/types.ts';
 
 export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const api = useApp();
@@ -129,8 +128,6 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         <div className="tile"><div className="v">{fmtMs(s.avgResponseMs)}</div><div className="l">Avg time</div></div>
       </div>
 
-      <AnswerSheets g={g} />
-
       <div className="stack mt">
         {canAgain && <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>}
         <div className="grid2">
@@ -139,56 +136,6 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         </div>
       </div>
     </div>
-  );
-}
-
-/** Every accepted answer for the game's questions, searchable. */
-function AnswerSheets({ g }: { g: GameRecord }) {
-  const { qmap } = useApp();
-  const spell = useSpell();
-  const [query, setQuery] = useState('');
-  const nq = normalize(query);
-  return (
-    <>
-      <div className="section-title">Full answer sheets</div>
-      <div className="card">
-        <label htmlFor="sheet-search" className="small" style={{ fontWeight: 700 }}>Was your answer on the sheet?</label>
-        <input id="sheet-search" className="input mt-sm" placeholder="Search the answers" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" autoCapitalize="off" spellCheck={false} />
-      </div>
-      <div className="sheets mt-sm">
-        {g.runs.map((r, i) => {
-          const q = qmap.get(r.qid);
-          if (!q) return null;
-          const hits = (a: { canonicalAnswer: string; aliases: string[] }) => !nq || [a.canonicalAnswer, ...a.aliases].some((t) => normalize(t).includes(nq));
-          const shown = q.answers.map((a, idx) => ({ a, idx })).filter(({ a }) => hits(a));
-          if (nq && !shown.length) return null;
-          return (
-            <details key={i} className="sheet" open={!!nq}>
-              <summary><span className="ar-num">{i + 1}</span><span>{spell(q.question)}</span><span className="small muted">{q.answers.length}</span></summary>
-              {TIERS.slice().reverse().map((t) => {
-                const list = shown.filter(({ a }) => a.tier === t);
-                if (!list.length) return null;
-                return (
-                  <div key={t} className="sheet-tier">
-                    <span className={`tier-chip tf-${t}`}>{TIER_LABELS[t]} – {TIER_POINTS[t]}</span>
-                    <div className="sheet-answers">
-                      {list.map(({ a, idx }) => (
-                        <span key={idx} className={`sheet-a ${r.answerIndex === idx && r.status === 'correct' ? 'mine' : ''}`}>
-                          {spell(a.canonicalAnswer)}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                );
-              })}
-            </details>
-          );
-        })}
-        {nq && !g.runs.some((r) => qmap.get(r.qid)?.answers.some((a) => [a.canonicalAnswer, ...a.aliases].some((t) => normalize(t).includes(nq)))) && (
-          <p className="small muted center">No answer on these sheets matches “{query}”. If you think it should count, flag it from the question’s review page.</p>
-        )}
-      </div>
-    </>
   );
 }
 
