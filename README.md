@@ -23,14 +23,9 @@ join a **friends leaderboard** for the daily challenge.
   - Daily Challenge: four announced categories, one official attempt, streaks. Always 30 seconds.
   - Past days: the last 30 days, free to play, with each day's categories shown (and tomorrow's,
     locked). Only a day's challenge played on that day adds a bird to the aviary.
-  - Zen: untimed, with hints and reveal.
-  - Survival: three lives, rising difficulty.
 - **Home aviary:** a pixel-art yard with every daily bird you've earned, 8 to a field. When a
   field fills up a new one opens: swipe across to see it. Tap the grass to scatter seeds and feed
-  them; the pond ripples. On some days a bird falls sick: **Call the vet** for a case vignette
-  told about your bird ("Your kiwi (picture a 19-year-old student) has…") with four options; the
-  right answer cures it (154 usable cases in `src/data/vet/`).
-- **Zen** is for learning: no timer, hints allowed, and no seeds or birds.
+  them; the pond ripples.
 - **Daily themes:** each day draws four categories (shown in advance) from 360 broad
   "Name a…" prompts with 100–500 accepted answers each, from obvious to rare.
 - **Mini-games:** Missing Word, Ballpark, Clinical Triads, Connections and Clinical Detective.
@@ -42,7 +37,7 @@ join a **friends leaderboard** for the daily challenge.
 - **Friends:** create a group, share its invite code or link, and compare each day's score,
   bird, 7-day total and streak. Leaderboard scores are re-checked on the server from the
   answers typed, so they can't be made up.
-- **The Aviary,** with collection milestones and achievements.
+- **My aviary:** your numbers, the bird register, recent days, profile and settings.
 - **Flags:** "Flag an issue" on any question sends it to the project's database
   (`question_flags` table in Supabase, readable only from the dashboard).
 - **Settings:** sound on/off, backup and restore, reset.

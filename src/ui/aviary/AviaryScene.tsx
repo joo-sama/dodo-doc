@@ -1,13 +1,12 @@
 /**
  * The home-screen aviary: a small pixel-art yard with every bird you've
  * earned. Tap the grass to scatter seeds — the nearest bird walks over,
- * pecks and shows a heart. Birds otherwise stay put. A sick bird looks
- * droopy with a thermometer; tapping it calls the vet.
+ * pecks and shows a heart. Birds otherwise stay put.
  */
 import React, { useEffect, useRef } from 'react';
 import type { AnimalId } from '../../engine/scoring.ts';
 import { mulberry32 } from '../../engine/random.ts';
-import { SPRITES, HEART, THERMO, bake, bakeSimple, type BakedSprite } from './sprites.ts';
+import { SPRITES, HEART, bake, bakeSimple, type BakedSprite } from './sprites.ts';
 
 const W = 192;
 const H = 108;
@@ -48,18 +47,16 @@ interface Heart { x: number; y: number; t: number }
 export interface AviarySceneProps {
   birds: FieldBird[];
   /** Key of the bird that is unwell, if it is in this field. */
-  sick: string | null;
-  onSickTap: () => void;
   onFed: () => void;
-  /** Change this number to make the given bird celebrate (e.g. after a cure). */
+  /** Change this number to make the given bird celebrate (e.g. when it arrives). */
   celebrate?: { key: string; n: number } | null;
   reducedMotion?: boolean;
 }
 
-export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedMotion }: AviarySceneProps) {
+export function AviaryScene({ birds, onFed, celebrate, reducedMotion }: AviarySceneProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const props = useRef({ sick, onSickTap, onFed, reducedMotion });
-  props.current = { sick, onSickTap, onFed, reducedMotion };
+  const props = useRef({ onFed, reducedMotion });
+  props.current = { onFed, reducedMotion };
   const world = useRef<{ birds: Bird[]; seeds: Seed[]; hearts: Heart[]; seedKey: number } | null>(null);
   const baked = useRef<Partial<Record<AnimalId, BakedSprite>>>({});
 
@@ -91,7 +88,6 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
     const g = cv.getContext('2d')!;
     g.imageSmoothingEnabled = false;
     const heart = bakeSimple(HEART, { r: '#e0475b' });
-    const thermo = bakeSimple(THERMO, { w: '#ffffff', r: '#d6362d' });
     const bg = drawBackground();
     let last = performance.now();
     let clock = 0;
@@ -101,7 +97,7 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       clock += dt;
-      const { sick: sickId, reducedMotion: rm } = props.current;
+      const { reducedMotion: rm } = props.current;
 
       // Update birds.
       for (const b of w.birds) {
@@ -128,7 +124,7 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
             w.hearts.push({ x: b.x, y: b.y - spriteOf(b.id).h - 2, t: 0 });
             props.current.onFed();
           }
-        } else if (!rm && b.key !== sickId) {
+        } else if (!rm) {
           // Idle life: the odd turn of the head, nothing more.
           b.turnAt -= dt;
           if (b.turnAt <= 0) { b.facing = b.facing === 1 ? -1 : 1; b.turnAt = 4 + ((b.x * 7 + clock) % 5); }
@@ -153,19 +149,14 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
       const order = [...w.birds].sort((a, b) => a.y - b.y);
       for (const b of order) {
         const sp = spriteOf(b.id);
-        const isSick = b.key === sickId;
         const flip = b.facing === -1 ? 1 : 0;
-        const img = isSick ? sp.sick[flip] : sp.frames[b.frame][flip];
-        const bob = b.state === 'peck' ? (Math.floor(b.t / 0.14) % 2) : isSick ? 1 : 0;
+        const img = sp.frames[b.frame][flip];
+        const bob = b.state === 'peck' ? (Math.floor(b.t / 0.14) % 2) : 0;
         const x = Math.round(b.x - sp.w / 2);
         const y = Math.round(b.y - sp.h) + bob;
         g.fillStyle = 'rgba(0,0,0,0.16)';
         g.fillRect(x + 2, Math.round(b.y), sp.w - 4, 1);
         g.drawImage(img, x, y);
-        if (isSick) {
-          const blink = rm || Math.floor(clock * 2) % 2 === 0;
-          if (blink) g.drawImage(thermo, Math.round(b.x) - 1, y - 9);
-        }
       }
       for (const h of w.hearts) {
         if (h.t < 0) continue;
@@ -189,13 +180,11 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
     const r = e.currentTarget.getBoundingClientRect();
     const px = ((e.clientX - r.left) / r.width) * W;
     const py = ((e.clientY - r.top) / r.height) * H;
-    const { sick: sickId } = props.current;
     // Tapped a bird?
     for (const b of [...w.birds].sort((a, c) => c.y - a.y)) {
       const sp = spriteOf(b.id);
       if (px >= b.x - sp.w / 2 - 2 && px <= b.x + sp.w / 2 + 2 && py >= b.y - sp.h - 2 && py <= b.y + 2) {
-        if (b.key === sickId) props.current.onSickTap();
-        else w.hearts.push({ x: b.x, y: b.y - sp.h - 2, t: 0 });
+        w.hearts.push({ x: b.x, y: b.y - sp.h - 2, t: 0 });
         return;
       }
     }
@@ -205,7 +194,7 @@ export function AviaryScene({ birds, sick, onSickTap, onFed, celebrate, reducedM
     if (((x - POND.cx) / (POND.rx + 3)) ** 2 + ((y - POND.cy) / (POND.ry + 3)) ** 2 < 1) x = POND.cx - POND.rx - 6;
     const key = ++w.seedKey;
     w.seeds.push({ key, x, y, t: 0 });
-    const free = w.birds.filter((b) => b.key !== sickId && b.state === 'idle');
+    const free = w.birds.filter((b) => b.state === 'idle');
     if (!free.length) return;
     const b = free.reduce((best, c) => (Math.hypot(c.x - x, c.y - y) < Math.hypot(best.x - x, best.y - y) ? c : best));
     const sp = spriteOf(b.id);

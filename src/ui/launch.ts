@@ -57,16 +57,6 @@ export function launchDaily(api: AppApi, date = api.today): LaunchResult {
   return launch(api, base(api, { mode, official, date, label: official ? 'Daily Challenge' : date === api.today ? 'Daily Challenge (practice replay)' : `Archive · ${date}` }), ids);
 }
 
-export function launchZen(api: AppApi, specialties: string[] = [], count = 10): LaunchResult {
-  const sel = selectQuestions(api.bank, historyOf(api), { count, specialties });
-  return launch(api, base(api, { mode: 'zen', timeLimit: null, allowHints: api.settings.hints, allowReveal: true, label: 'Zen Mode' }), sel.ids);
-}
-
-export function launchSurvival(api: AppApi): LaunchResult {
-  const id = survivalNext(api.bank, historyOf(api), new Set(), 0);
-  return launch(api, base(api, { mode: 'survival', lives: 3, label: 'Survival' }), id ? [id] : []);
-}
-
 export function nextSurvivalId(api: AppApi, g: GameState): string | null {
   const used = new Set(g.runs.map((r) => r.qid));
   const answered = g.runs.filter((r) => r.status === 'correct').length;

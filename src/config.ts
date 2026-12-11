@@ -13,6 +13,9 @@ export const APP = {
   /** The first date offered in the Archive. */
   archiveStart: '2026-12-01',
   version: '1.0.0',
+  author: 'Khadija Suleiman',
+  /** The author's LinkedIn profile. Leave empty to show the name without a link. */
+  authorUrl: '',
 };
 
 /**

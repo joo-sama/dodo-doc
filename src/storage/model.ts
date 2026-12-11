@@ -33,7 +33,7 @@ export interface Meta {
   seenAchievements?: string[];
   /** Mini-game records: game id -> stats. */
   minigames?: Record<string, { played: number; best: number; total: number; lastPlayed: number; day?: { date: string; scores: number[]; done: boolean } }>;
-  /** Home-screen aviary: feeding and vet visits. */
+  /** Home-screen aviary: feeding counts. */
   aviary?: AviaryState;
 }
 

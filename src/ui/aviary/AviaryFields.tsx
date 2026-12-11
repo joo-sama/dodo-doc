@@ -7,8 +7,6 @@ import { AviaryScene, FIELD_CAPACITY, type FieldBird } from './AviaryScene.tsx';
 
 export interface AviaryFieldsProps {
   birds: FieldBird[];
-  sick: string | null;
-  onSickTap: () => void;
   onFed: () => void;
   celebrate?: { key: string; n: number } | null;
   reducedMotion?: boolean;
@@ -22,7 +20,7 @@ export function fieldsOf<T>(birds: T[], capacity = FIELD_CAPACITY): T[][] {
   return out.length ? out : [[]];
 }
 
-export function AviaryFields({ birds, sick, onSickTap, onFed, celebrate, reducedMotion, capacity = FIELD_CAPACITY, empty }: AviaryFieldsProps) {
+export function AviaryFields({ birds, onFed, celebrate, reducedMotion, capacity = FIELD_CAPACITY, empty }: AviaryFieldsProps) {
   const fields = fieldsOf(birds, capacity);
   const strip = useRef<HTMLDivElement>(null);
   const [at, setAt] = useState(0);
@@ -42,8 +40,6 @@ export function AviaryFields({ birds, sick, onSickTap, onFed, celebrate, reduced
           <div key={i} className="aviary-frame aviary-page" aria-label={`Field ${i + 1} of ${fields.length}`}>
             <AviaryScene
               birds={f}
-              sick={sick && f.some((b) => b.key === sick) ? sick : null}
-              onSickTap={onSickTap}
               onFed={onFed}
               celebrate={celebrate && f.some((b) => b.key === celebrate.key) ? celebrate : null}
               reducedMotion={reducedMotion}

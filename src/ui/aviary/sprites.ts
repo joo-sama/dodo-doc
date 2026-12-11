@@ -213,7 +213,6 @@ const MOA: SpriteDef = {
 export const SPRITES: Record<AnimalId, SpriteDef> = { chicken: CHICKEN, kiwi: KIWI, ostrich: OSTRICH, peacock: PEACOCK, dodo: DODO, cassowary: CASSOWARY, moa: MOA };
 
 export const HEART = ['.rr.rr.', 'rrrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...'];
-export const THERMO = ['.w.', 'wrw', 'w.w', 'wrw', 'wrw', 'rrr', 'rrr'];
 
 function mix(hex: string, to: string, t: number): string {
   const a = parseInt(hex.slice(1), 16);
@@ -227,7 +226,6 @@ export interface BakedSprite {
   h: number;
   /** [frame][flipped] canvases: frame 0/1 = walk cycle. */
   frames: HTMLCanvasElement[][];
-  sick: HTMLCanvasElement[];
 }
 
 function paint(rows: string[], pal: Record<string, string>, flip: boolean, tint?: string): HTMLCanvasElement {
@@ -252,8 +250,7 @@ export function bake(def: SpriteDef): BakedSprite {
   const pad = (r: string) => r.padEnd(w, '.');
   const rows = (i: 0 | 1) => [...def.body.map(pad), ...def.legs[i].map(pad)];
   const frames = [0, 1].map((i) => [paint(rows(i as 0 | 1), def.pal, false), paint(rows(i as 0 | 1), def.pal, true)]);
-  const sick = [paint(rows(0), def.pal, false, '#9bb36a'), paint(rows(0), def.pal, true, '#9bb36a')];
-  return { w, h: rows(0).length, frames, sick };
+  return { w, h: rows(0).length, frames };
 }
 
 export function bakeSimple(rows: string[], pal: Record<string, string>): HTMLCanvasElement {

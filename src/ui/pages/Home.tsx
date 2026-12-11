@@ -6,19 +6,17 @@ import { AnimalArt } from '../Animals.tsx';
 import { ABOUT, CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
 import { addDays, formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
-import { computeAchievements } from '../../engine/achievements.ts';
-import { ANIMALS, animalInfo } from '../../engine/scoring.ts';
+import { animalInfo } from '../../engine/scoring.ts';
 import { categoriesOf } from '../../engine/selection.ts';
 import { msUntilMidnight } from '../../engine/dates.ts';
 import { TierSquares, article } from '../GameBits.tsx';
 import { APP } from '../../config.ts';
-import { launchDaily, launchSurvival, launchZen, openZen, type LaunchResult } from '../launch.ts';
+import { launchDaily, type LaunchResult } from '../launch.ts';
 import { DayList, pastDays } from './Archive.tsx';
 import { useMinisLeft } from './MiniGames.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
 import { AviaryFields } from '../aviary/AviaryFields.tsx';
-import { VetVisit } from '../aviary/VetVisit.tsx';
-import { countsForAviary, sickBirdFor } from '../../engine/aviary.ts';
+import { countsForAviary } from '../../engine/aviary.ts';
 import type { AnimalId } from '../../engine/scoring.ts';
 import { useOnline, type BoardRow, type Group } from '../../online/OnlineContext.tsx';
 import { useAccountActions } from './Account.tsx';
@@ -26,7 +24,7 @@ import { useAccountActions } from './Account.tsx';
 export function useStart() {
   const api = useApp();
   const toast = useToast();
-  return (fn: (a: typeof api) => LaunchResult, zen = false) => {
+  return (fn: (a: typeof api) => LaunchResult) => {
     if (api.activeGame && api.activeGame.phase !== 'done') {
       if (api.activeGame.config.official) {
         toast('Finish your official daily first. It is already under way.');
@@ -40,7 +38,6 @@ export function useStart() {
       toast(r.message);
       return;
     }
-    if (zen) api.setActiveGame(openZen(r.game));
     navigate('/game');
   };
 }
@@ -57,12 +54,9 @@ export function HomePage() {
   const posted = online.submissions[today];
   const stats = generalStats(data.games, today);
   const birds = data.games.filter(countsForAviary).length;
-  const ach = computeAchievements(data.games, qmap, data.meta.aviary).filter((a) => a.unlockedAt).sort((a, b) => b.unlockedAt! - a.unlockedAt!)[0];
   const resumable = activeGame && activeGame.phase !== 'done';
   const dailyInProgress = resumable && activeGame!.config.official && activeGame!.config.date === today;
   const [dailyIds, setDailyIds] = useState<string[]>([]);
-  const [vetOpen, setVetOpen] = useState(false);
-  const [celebrate, setCelebrate] = useState<{ key: string; n: number } | null>(null);
   const { updateAviary } = api;
   useEffect(() => {
     if (ready) setDailyIds(api.ensureDailySet(today));
@@ -76,13 +70,6 @@ export function HomePage() {
   }, []);
   const left = msUntilMidnight(now, settings.timezone);
   const hms = [left / 3600000, (left / 60000) % 60, (left / 1000) % 60].map((v) => String(Math.floor(v)).padStart(2, '0')).join(':');
-  const counts = new Map<string, number>();
-  for (const g of data.games) {
-    if (countsForAviary(g)) counts.set(g.summary.animal!, (counts.get(g.summary.animal!) ?? 0) + 1);
-  }
-
-  const owned = ANIMALS.map((a) => a.id).filter((id) => counts.get(id)) as AnimalId[];
-  const sick = sickBirdFor(today, owned);
   // Every daily bird lives in the aviary, oldest first.
   // A moa also moves in on any day with a rare ✦ answer.
   const flock = data.games
@@ -92,9 +79,6 @@ export function HomePage() {
       ...(g.summary.animal ? [{ key: g.id, id: g.summary.animal as AnimalId }] : []),
       ...(g.summary.darkHorse ? [{ key: `${g.id}:moa`, id: 'moa' as AnimalId }] : []),
     ]);
-  const sickKey = sick ? [...flock].reverse().find((b) => b.id === sick)?.key ?? null : null;
-  const curedToday = (data.meta.aviary?.cured ?? []).includes(today);
-  const sickNow = !!sick && !curedToday;
   const reduced = settings.reducedMotion === 'on' || (settings.reducedMotion === 'system' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   const name = online.status === 'in' ? online.displayName || 'Doctor' : 'Guest';
@@ -129,9 +113,6 @@ export function HomePage() {
             </div>
           </div>
           <div className="row" style={{ gap: 2 }}>
-            <button className="icon-btn" onClick={() => navigate('/account')} aria-label={online.status === 'in' ? 'Account' : 'Log in'} title={online.status === 'in' ? name : 'Log in'}>
-              <Icon name="user" />
-            </button>
             <button className="icon-btn" onClick={() => navigate('/settings')} aria-label="Settings">
               <Icon name="settings" />
             </button>
@@ -161,29 +142,16 @@ export function HomePage() {
         </div>
         <AviaryFields
           birds={flock}
-          sick={sickNow ? sickKey : null}
-          onSickTap={() => setVetOpen(true)}
           onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
-          celebrate={celebrate}
           reducedMotion={reduced}
           empty={<div className="aviary-empty">Empty for now. Score 30 seeds in today’s challenge to earn your first chicken.</div>}
         />
-        {sickNow && sick ? (
-          <div className="vet-banner">
-            <span>🤒 Your {animalInfo(sick).name.toLowerCase()} is feeling unwell.</span>
-            <button className="btn sm primary" onClick={() => setVetOpen(true)}>Call the vet</button>
-          </div>
-        ) : (
-          <div className="lp-aviary-foot">
-            <span>{sick && curedToday ? `💚 ${animalInfo(sick).name} is better` : owned.length ? 'Tap the grass to feed' : 'No birds yet'}</span>
-            <span>{birds} bird{birds === 1 ? '' : 's'}</span>
-            <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
-          </div>
-        )}
+        <div className="lp-aviary-foot">
+          <span>{flock.length ? 'Tap the grass to feed' : 'No birds yet'}</span>
+          <span>{birds} bird{birds === 1 ? '' : 's'}</span>
+          <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
+        </div>
       </section>
-      {vetOpen && sick && (
-        <VetVisit bird={sick} open onClose={() => setVetOpen(false)} onCured={() => sickKey && setCelebrate({ key: sickKey, n: Date.now() })} />
-      )}
 
       <Section n={1} title="Today’s challenge" right={`Next in ${hms}`}>
         <div className="card hero">
@@ -238,8 +206,6 @@ export function HomePage() {
             </span>
             <Icon name="play" />
           </button>
-          <ModeCard icon="leaf" title="Zen" sub="No timer, hints allowed. Just learning" onClick={() => start((a) => launchZen(a), true)} />
-          <ModeCard icon="heart" title="Survival" sub="Three lives. How far can you go?" onClick={() => start(launchSurvival)} />
         </div>
       </Section>
 
@@ -281,7 +247,7 @@ export function HomePage() {
             <li>Each day there are seven prompts, such as “a cause of clubbing”. You get 30 seconds for each.</li>
             <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
             <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+), dodo (340+) or, on an exceptional day, a cassowary (500+). Give a one-in-a-million answer and a moa moves in too.</li>
-            <li>Play every day to keep your streak. Past days (up to 30 back) and the extra modes are free, but only the day’s own challenge earns a bird.</li>
+            <li>Play every day to keep your streak. Past days (up to 30 back) and mini-games are free, but only the day’s own challenge earns a bird.</li>
             <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
           </ol>
         </details>
@@ -301,6 +267,10 @@ export function HomePage() {
         </div>
         <p className="disclaimer">{DISCLAIMER}</p>
         <p className="disclaimer"><strong>About.</strong> {ABOUT}</p>
+        <p className="disclaimer lp-credit">
+          Built by<br />
+          {APP.authorUrl ? <a href={APP.authorUrl} target="_blank" rel="noopener noreferrer">{APP.author}</a> : <span className="lp-credit-name">{APP.author}</span>}
+        </p>
       </footer>
     </div>
   );
@@ -414,15 +384,5 @@ function FriendsSection() {
         </div>
       )}
     </Section>
-  );
-}
-
-function ModeCard({ icon, title, sub, onClick }: { icon: string; title: string; sub: string; onClick: () => void }) {
-  return (
-    <button className="card card-link mode-card" onClick={onClick}>
-      <span className="mode-icon"><Icon name={icon} size={20} /></span>
-      <strong>{title}</strong>
-      <span className="small muted">{sub}</span>
-    </button>
   );
 }

@@ -501,3 +501,5 @@ button.sq { cursor: pointer; }
 .recent-day { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; }
 .recent-day .pill { font-size: 0.68rem; }
 details.card > summary { cursor: pointer; }
+.lp-credit a, .lp-credit-name { color: var(--muted); font-weight: 600; }
+.lp-credit a { text-decoration: underline; text-underline-offset: 3px; }

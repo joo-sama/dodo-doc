@@ -11,7 +11,6 @@ import { formatDateKey } from '../../engine/dates.ts';
 import { APP } from '../../config.ts';
 import { AnimalArt } from '../Animals.tsx';
 import { ANIMALS, animalInfo } from '../../engine/scoring.ts';
-import { computeAchievements } from '../../engine/achievements.ts';
 import { navigate } from '../router.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 
@@ -28,7 +27,6 @@ export function StablePage({ focus }: { focus?: string }) {
       return { id, info: ANIMALS.find((a) => a.id === id)!, total: games.length, first: games[0]?.finishedAt, firstGame: games[0] };
     });
   }, [data.games]);
-  const ach = useMemo(() => computeAchievements(data.games, qmap, data.meta.aviary), [data.games, qmap, data.meta.aviary]);
   const fmt = (t?: number) => (t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
   const dhAnswers = data.games.flatMap((g) => g.runs.filter((r) => r.darkHorse && r.status === 'correct').map((r) => ({ g, r })));
 
@@ -113,26 +111,6 @@ export function StablePage({ focus }: { focus?: string }) {
             </ul>
           </details>
         )}
-        <details className="card mt-sm">
-          <summary><strong>Achievements · {ach.filter((a) => a.unlockedAt).length}/{ach.length}</strong></summary>
-          <div style={{ padding: '2px 0' }}>
-            {ach.map((a) => (
-              <div key={a.id} className={`ach ${a.unlockedAt ? '' : 'locked'}`}>
-                <div className="ach-icon" aria-hidden>{a.icon}</div>
-                <div style={{ flex: 1 }}>
-                  <strong>{a.name}</strong>
-                  <div className="small muted">{a.description}</div>
-                  {!a.unlockedAt && a.progress && (
-                    <div className="bar carrot" style={{ marginTop: 6 }} aria-label={`${a.progress.value} of ${a.progress.target}`}>
-                      <div style={{ width: `${(a.progress.value / a.progress.target) * 100}%` }} />
-                    </div>
-                  )}
-                </div>
-                <div className="tiny muted nowrap">{a.unlockedAt ? fmt(a.unlockedAt) : 'Locked'}</div>
-              </div>
-            ))}
-          </div>
-        </details>
       </Section>
 
       <Section n={3} title="Recent days" right={recentDays.length ? `Last ${recentDays.length}` : undefined}>

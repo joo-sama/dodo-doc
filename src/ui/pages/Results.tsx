@@ -11,7 +11,7 @@ import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
 import { Icon } from '../Icons.tsx';
 import { play } from '../sound.ts';
-import { launchDaily, launchPractice, launchSurvival, launchZen, oldestPlayable } from '../launch.ts';
+import { launchDaily, launchPractice, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
 import { APP } from '../../config.ts';
@@ -53,13 +53,8 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   };
 
   const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
-  const canAgain = replayable(g.config.mode) || g.config.mode === 'survival' || g.config.mode === 'zen';
-  const again = () => {
-    const m = g.config.mode;
-    if (m === 'survival') start(launchSurvival);
-    else if (m === 'zen') start((a) => launchZen(a), true);
-    else start((a) => launchDaily(a, g.config.date));
-  };
+  const canAgain = replayable(g.config.mode);
+  const again = () => start((a) => launchDaily(a, g.config.date));
   const keeps = countsForAviary(g);
   const copy = async () => {
     const t = shareText();
