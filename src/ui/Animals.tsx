@@ -1,7 +1,7 @@
 /**
  * Original bird illustrations, drawn with simple SVG shapes so they stay tiny
  * and crisp. The ladder runs Chicken, Duck, Goose, Swan and Black Swan.
- * Fledge's logo is a young bird taking off. Each sits in a round badge.
+ * Fledged's logo is a young bird taking off. Each sits in a round badge.
  */
 import React from 'react';
 import type { AnimalId, RewardId } from '../engine/scoring.ts';
@@ -61,7 +61,7 @@ function Chicken() {
   );
 }
 
-/** Fledge's logo: a young bird soaring up from its nest on a branch, in a light sky. */
+/** Fledged's logo: a young bird soaring up from its nest on a branch, in a light sky. */
 function Fledgling() {
   return (
     <g>
@@ -82,9 +82,9 @@ function Fledgling() {
       <path d="M48 150 C50 164 86 166 90 152 Z" fill="#a07a4f" />
       <path d="M46 150 C58 144 80 144 92 150 M52 156 l10 -6 M66 158 l6 -8 M80 156 l-6 -7" stroke="#7a5a3a" strokeWidth="2.5" strokeLinecap="round" fill="none" />
       {/* Flight path */}
-      <path d="M74 140 C84 118 100 104 116 96" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeDasharray="2 7" fill="none" />
+      <path d="M72 140 C78 128 88 118 100 112" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeDasharray="2 7" fill="none" />
       {/* The bird, wings up, rising to the right */}
-      <g transform="rotate(-18 132 82)">
+      <g transform="translate(-14 18) rotate(-18 132 82)">
         <path d="M134 74 C138 50 150 36 164 32 C158 52 150 70 138 82 Z" fill="#e8b33c" />
         <path d="M114 88 L98 96 L104 84 Z" fill="#e8b33c" />
         <ellipse cx="128" cy="84" rx="19" ry="13" fill="#f3d27a" />
@@ -193,7 +193,7 @@ export function Seed({ size = 16 }: { size?: number }) {
 /** Kept for compatibility with older imports. */
 export const Carrot = Seed;
 
-/** Fledge's logo on a light-sky badge. */
+/** Fledged's logo on a light-sky badge. */
 export function AppLogo({ size = 44 }: { size?: number }) {
   return (
     <svg viewBox="0 0 200 200" width={size} height={size} aria-hidden="true">

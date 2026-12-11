@@ -1,5 +1,5 @@
 /**
- * Core data types for Fledge.
+ * Core data types for Fledged.
  * The question bank schema here is the single source of truth: the
  * build-time validator (scripts/validate-questions.ts), the in-app importer
  * and the game engine all use these types.

@@ -197,7 +197,7 @@ export function checkBackup(text: string): BackupCheck {
   } catch {
     return { ok: false, error: 'This file is not valid JSON.' };
   }
-  if (!b || b.kind !== 'backup' || typeof b.data !== 'object') return { ok: false, error: 'This is not a Fledge backup file.' };
+  if (!b || b.kind !== 'backup' || typeof b.data !== 'object') return { ok: false, error: 'This is not a Fledged backup file.' };
   if (b.app !== APP.storageKey) return { ok: false, error: `Backup is from a different app ("${b.app}").` };
   if (Number(b.schemaVersion) > SCHEMA_VERSION) return { ok: false, error: 'Backup was made by a newer version of the app. Update first.' };
   const d = b.data;

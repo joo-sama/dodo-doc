@@ -1,6 +1,6 @@
 # Architecture
 
-Fledge is a React + TypeScript website built with Vite and hosted on Netlify. Questions ship as
+Fledged is a React + TypeScript website built with Vite and hosted on Netlify. Questions ship as
 JSON inside the build, and player data is kept in the browser (IndexedDB, with a localStorage
 fallback). A small free Supabase project adds the optional online layer: login, synced progress
 and the friends leaderboard. Guests never need it.
