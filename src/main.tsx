@@ -1,6 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/nunito';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/fraunces';
 import './styles.css';
 import { AppProvider } from './ui/AppContext.tsx';
 import { OverlayProvider } from './ui/components.tsx';
