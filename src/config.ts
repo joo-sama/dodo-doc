@@ -15,7 +15,7 @@ export const APP = {
   version: '1.0.0',
   author: 'Khadija Suleiman',
   /** The author's LinkedIn profile. Leave empty to show the name without a link. */
-  authorUrl: '',
+  authorUrl: 'https://www.linkedin.com/in/khadija-suleiman-514929208',
 };
 
 /**
