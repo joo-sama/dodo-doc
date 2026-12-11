@@ -7,7 +7,7 @@ Aviary: Chicken (30+), Kiwi (80+), Ostrich (160+), Peacock (250+) or Dodo (340+)
 seeds there is no bird. Very rare answers are marked ✦ and score the full 100 seeds.
 
 It's a free website with no ads. Play as a **guest** and everything is saved in your own browser,
-or **log in** (optional, free) to keep your streak, birds and notebook safe across devices and
+or **log in** (optional, free) to keep your streak, birds and progress safe across devices and
 join a **friends leaderboard** for the daily challenge.
 
 > This application is intended for medical trivia and educational revision. It is not a substitute
@@ -15,14 +15,15 @@ join a **friends leaderboard** for the daily challenge.
 
 ## What's inside
 
+- **One landing page:** everything is on a single scrolling page (aviary, today's challenge,
+  friends board, more games, past days, recent birds, account). Tapping something opens it,
+  and every page has a Back button. Light or dark follows the phone.
 - **Game modes:**
-  - Daily Challenge: four announced categories, deterministic, one official attempt, streaks.
-  - Unlimited Play.
-  - Specialty Challenge: 5–30 questions by daily category or specialty, choice of difficulty and timer.
-  - Revision: spaced repetition.
+  - Daily Challenge: four announced categories, one official attempt, streaks. Always 30 seconds.
+  - Past days: the last 30 days, free to play, with each day's categories shown (and tomorrow's,
+    locked). Only a day's challenge played on that day adds a bird to the aviary.
   - Zen: untimed, with hints and reveal.
   - Survival: three lives, rising difficulty.
-  - Archive: every past daily, free.
 - **Home aviary:** a pixel-art yard with every bird you've earned. Tap the grass to scatter
   seeds and feed them. On some days a bird falls sick: **Call the vet** to get a short clinical
   case with four options, and the right answer cures it (180 original cases in `src/data/vet/`).
@@ -36,13 +37,10 @@ join a **friends leaderboard** for the daily challenge.
 - **Friends:** create a group, share its invite code or link, and compare each day's score,
   bird, 7-day total and streak. Leaderboard scores are re-checked on the server from the
   answers typed, so they can't be made up.
-- **Learning tools:**
-  - The Aviary, with collection milestones and achievements.
-  - A statistics dashboard by specialty, with a knowledge profile.
-  - My Notebook: bookmarks, missed questions, facts, Rare answers, notes, flags and a review queue.
-    It exports to Markdown or CSV.
-- **Question bank tools:** a manager to search, edit, disable and review questions. Imports are
-  checked before they're saved. You can export questions and back up or restore your data.
+- **The Aviary,** with collection milestones and achievements.
+- **Flags:** "Flag an issue" on any question sends it to the project's database
+  (`question_flags` table in Supabase, readable only from the dashboard).
+- **Settings:** sound on/off, backup and restore, reset.
 
 ## Quick start (on a computer)
 

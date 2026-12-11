@@ -1,9 +1,10 @@
-/** Post-question feedback: result, explanations, all answers by tier, notebook actions. */
+/** Post-question feedback: result, explanations, all answers by tier, flagging. */
 import React, { useState } from 'react';
 import type { Question, Tier } from '../engine/types.ts';
 import { TIERS, TIER_POINTS } from '../engine/types.ts';
 import type { QuestionRun } from '../engine/game.ts';
 import { useApp } from './AppContext.tsx';
+import { sendFlag } from '../online/flags.ts';
 import { CarrotCount, Modal, TierBadge, useSpell, useToast } from './components.tsx';
 import { Icon } from './Icons.tsx';
 import { AnimalArt } from './Animals.tsx';
@@ -123,10 +124,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
 
 function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShown: boolean }) {
   const spell = useSpell();
-  const { addNote, data, removeNote } = useApp();
-  const toast = useToast();
   const groups = [...TIERS].reverse().map((t) => ({ t, items: q.answers.map((a, i) => ({ a, i })).filter(({ a }) => a.tier === t) })).filter((g) => g.items.length);
-  const factFor = (i: number) => data.notebook.find((n) => n.type === 'fact' && n.qid === q.id && n.answerIndex === i);
   return (
     <details className="disclose card flat" open={false}>
       <summary>All {q.answers.length} accepted answers</summary>
@@ -135,7 +133,6 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
           <h4><TierBadge tier={t as Tier} /> <span className="muted">{TIER_POINTS[t as Tier]} seeds</span></h4>
           <ul className="answer-list">
             {items.map(({ a, i }) => {
-              const saved = factFor(i);
               return (
                 <li key={i} className={run.answerIndex === i && run.status === 'correct' ? 'mine' : ''}>
                   <div className="spread">
@@ -144,20 +141,6 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
                       {a.darkHorse && dhShown && <span className="pill" style={{ marginLeft: 6, background: '#1f2433', color: '#e8b968' }}>Rare answer</span>}
                       {run.answerIndex === i && run.status === 'correct' && <span className="sr-only"> (your answer)</span>}
                     </strong>
-                    <button
-                      className="icon-btn"
-                      style={{ width: 36, height: 36 }}
-                      aria-label={saved ? `Remove ${a.canonicalAnswer} from notebook` : `Save ${a.canonicalAnswer} as an interesting fact`}
-                      onClick={() => {
-                        if (saved) removeNote(saved.id);
-                        else {
-                          addNote({ type: 'fact', qid: q.id, answerIndex: i });
-                          toast('Saved to your notebook');
-                        }
-                      }}
-                    >
-                      <Icon name={saved ? 'bookmarkFill' : 'bookmark'} size={18} />
-                    </button>
                   </div>
                   {a.aliases.length > 0 && <div className="tiny faint">Also: {a.aliases.join(', ')}</div>}
                   {a.explanation && <div className="small muted">{spell(a.explanation)}</div>}
@@ -172,18 +155,14 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
 }
 
 export function QuestionActions({ q, run }: { q: Question; run?: QuestionRun }) {
-  const { data, addNote, removeNote } = useApp();
+  const { data, addNote } = useApp();
   const toast = useToast();
   const [flagOpen, setFlagOpen] = useState(false);
   const [reason, setReason] = useState('Incorrect information');
   const [note, setNote] = useState('');
-  const bm = data.notebook.find((n) => n.type === 'bookmark' && n.qid === q.id);
   const flagged = data.notebook.some((n) => n.type === 'flag' && n.qid === q.id && n.status !== 'resolved');
   return (
     <div className="row wrap">
-      <button className="btn sm" onClick={() => (bm ? removeNote(bm.id) : (addNote({ type: 'bookmark', qid: q.id }), toast('Bookmarked')))} aria-pressed={!!bm}>
-        <Icon name={bm ? 'bookmarkFill' : 'bookmark'} size={18} /> {bm ? 'Bookmarked' : 'Bookmark'}
-      </button>
       <button className="btn sm" onClick={() => setFlagOpen(true)}>
         <Icon name="flag" size={18} /> {flagged ? 'Flagged' : 'Flag an issue'}
       </button>
@@ -202,13 +181,14 @@ export function QuestionActions({ q, run }: { q: Question; run?: QuestionRun }) 
           <button
             className="btn primary block"
             onClick={() => {
-              addNote({ type: 'flag', qid: q.id, reason, note, status: 'open', text: run?.attempts.map((a) => a.text).join(' · ') });
+              const attempt = run?.attempts.map((a) => a.text).join(' · ');
+              addNote({ type: 'flag', qid: q.id, reason, note, status: 'open', text: attempt });
+              void sendFlag({ qid: q.id, reason, note, attempt }).then((ok) => toast(ok ? 'Thanks! Your flag has been sent.' : 'Couldn’t send your flag. Check your connection and try again.'));
               setFlagOpen(false);
               setNote('');
-              toast('Flag saved to your notebook');
             }}
           >
-            Save flag
+            Send flag
           </button>
         </div>
       </Modal>

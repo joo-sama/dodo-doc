@@ -33,3 +33,8 @@ export function nextVetCase<T extends { id: string }>(cases: T[], seen: string[]
   const from = pool.length ? pool : cases;
   return from[Math.floor(rnd() * from.length)];
 }
+
+/** Only the official daily, played on its own day, adds a bird to the aviary. */
+export function countsForAviary(g: { config: { official?: boolean }; summary: { animal?: string | null } }): boolean {
+  return !!g.config.official && !!g.summary.animal;
+}

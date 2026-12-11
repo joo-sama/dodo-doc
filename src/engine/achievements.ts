@@ -51,8 +51,8 @@ export function computeAchievements(gamesIn: GameRecord[], qmap: Map<string, Que
   for (const g of games) {
     const t = g.finishedAt ?? g.createdAt;
     mark('first-game', t);
-    if (g.summary.animal) animals.add(g.summary.animal);
-    if (g.summary.animal === 'dodo') mark('first-zebra', t);
+    if (g.config.official && g.summary.animal) animals.add(g.summary.animal);
+    if (g.config.official && g.summary.animal === 'dodo') mark('first-zebra', t);
     if (g.runs.length === 7 && g.summary.total === 700) mark('perfect', t);
     let survivalCorrect = 0;
     for (const r of g.runs) {

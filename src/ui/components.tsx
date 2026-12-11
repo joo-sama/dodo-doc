@@ -199,5 +199,8 @@ export function pct(x: number): string {
   return `${Math.round(x * 100)}%`;
 }
 
+export const ABOUT =
+  'Dodo Doc is a free daily medical trivia game for healthcare professionals, with no ads or tracking. Questions are drafted with AI help, so flag anything doubtful. Built by Khadija Suleiman.';
+
 export const DISCLAIMER =
   'This application is intended for medical trivia and educational revision. It is not a substitute for verified medical literature, professional clinical judgment or clinical guidelines.';

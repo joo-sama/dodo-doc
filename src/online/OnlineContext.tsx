@@ -204,7 +204,8 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     if (!api.ready) return;
     let cancelled = false;
     (async () => {
-      for (const date of [api.today]) {
+      // Today first, then tomorrow (only its categories are shown, as a preview).
+      for (const date of [api.today, addDays(api.today, 1)]) {
         try {
           const db = supabase();
           const row = await db.from('daily_sets').select('qids').eq('date', date).maybeSingle();

@@ -3,7 +3,7 @@ import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { AnimalArt } from '../Animals.tsx';
-import { CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
+import { ABOUT, CarrotCount, DISCLAIMER, useToast } from '../components.tsx';
 import { addDays, formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
 import { computeAchievements } from '../../engine/achievements.ts';
@@ -12,11 +12,12 @@ import { categoriesOf } from '../../engine/selection.ts';
 import { msUntilMidnight } from '../../engine/dates.ts';
 import { TierSquares, article } from '../GameBits.tsx';
 import { APP } from '../../config.ts';
-import { launchDaily, launchUnlimited, launchSurvival, launchZen, launchRevision, openZen, type LaunchResult } from '../launch.ts';
+import { launchDaily, launchSurvival, launchZen, openZen, type LaunchResult } from '../launch.ts';
+import { DayList, pastDays } from './Archive.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
 import { AviaryScene } from '../aviary/AviaryScene.tsx';
 import { VetVisit } from '../aviary/VetVisit.tsx';
-import { sickBirdFor } from '../../engine/aviary.ts';
+import { countsForAviary, sickBirdFor } from '../../engine/aviary.ts';
 import type { AnimalId } from '../../engine/scoring.ts';
 import { useOnline, type BoardRow, type Group } from '../../online/OnlineContext.tsx';
 import { useAccountActions } from './Account.tsx';
@@ -53,7 +54,7 @@ export function HomePage() {
   const done = officialDaily(today);
   const posted = online.submissions[today];
   const stats = generalStats(data.games, today);
-  const birds = data.games.filter((g) => g.summary.animal).length;
+  const birds = data.games.filter(countsForAviary).length;
   const ach = computeAchievements(data.games, qmap, data.meta.aviary).filter((a) => a.unlockedAt).sort((a, b) => b.unlockedAt! - a.unlockedAt!)[0];
   const resumable = activeGame && activeGame.phase !== 'done';
   const dailyInProgress = resumable && activeGame!.config.official && activeGame!.config.date === today;
@@ -75,7 +76,7 @@ export function HomePage() {
   const hms = [left / 3600000, (left / 60000) % 60, (left / 1000) % 60].map((v) => String(Math.floor(v)).padStart(2, '0')).join(':');
   const counts = new Map<string, number>();
   for (const g of data.games) {
-    if (g.summary.animal) counts.set(g.summary.animal, (counts.get(g.summary.animal) ?? 0) + 1);
+    if (countsForAviary(g)) counts.set(g.summary.animal!, (counts.get(g.summary.animal!) ?? 0) + 1);
   }
 
   const owned = ANIMALS.map((a) => a.id).filter((id) => counts.get(id)) as AnimalId[];
@@ -89,7 +90,8 @@ export function HomePage() {
     .filter((g) => g.config.official && g.config.date && g.config.date < today)
     .sort((x, y) => (y.config.date! < x.config.date! ? -1 : 1))
     .slice(0, 4);
-  const pastDays = [1, 2, 3, 4].map((i) => addDays(today, -i)).filter((d) => d >= APP.archiveStart);
+  const recentDays = pastDays(today, 4);
+  const allPast = pastDays(today).length;
   const shareAviary = async () => {
     const url = `${location.origin}${location.pathname}`;
     const text = `My ${APP.name} aviary: ${birds} bird${birds === 1 ? '' : 's'}, ${stats.currentStreak}-day streak. Daily medical trivia, free:`;
@@ -215,47 +217,25 @@ export function HomePage() {
 
       <FriendsSection />
 
-      <Section n={3} title="More ways to play" right="All free">
+      <Section n={3} title="More ways to play">
         <div className="mode-grid">
-          <button className="card card-link mode-card featured" onClick={() => start(launchUnlimited)}>
-            <span className="mode-icon"><Icon name="infinity" /></span>
+          <button className="card card-link mode-card featured" onClick={() => navigate('/mini')}>
+            <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
-              <strong>Unlimited play</strong>
-              <span className="small muted" style={{ display: 'block' }}>Can’t wait till tomorrow? Fresh 7-question games, as many as you like</span>
+              <strong>Mini-games</strong>
+              <span className="small muted" style={{ display: 'block' }}>Stitch, Odds, Clinical Triads and more quick games</span>
             </span>
             <Icon name="play" />
           </button>
-          <ModeCard icon="puzzle" title="Mini-games" sub="Stitch, Odds, Triads and more" onClick={() => navigate('/mini')} />
-          <ModeCard icon="target" title="Specialty" sub="Pick specialties, length and timer" onClick={() => navigate('/specialty')} />
-          <ModeCard icon="refresh" title="Revision" sub="Missed and due questions" onClick={() => start((a) => launchRevision(a))} />
-          <ModeCard icon="leaf" title="Zen" sub="Untimed, hints, learn freely" onClick={() => start((a) => launchZen(a), true)} />
+          <ModeCard icon="leaf" title="Zen" sub="No timer, hints allowed. Just learning" onClick={() => start((a) => launchZen(a), true)} />
           <ModeCard icon="heart" title="Survival" sub="Three lives. How far can you go?" onClick={() => start(launchSurvival)} />
         </div>
       </Section>
 
-      <Section n={4} title="Past days" right="Every day free">
-        <ul className="list card" style={{ padding: '0 14px' }}>
-          {pastDays.map((d) => {
-            const g = officialDaily(d);
-            return (
-              <li key={d} className="spread">
-                <div className="row" style={{ minWidth: 0 }}>
-                  <div style={{ width: 36, flex: 'none' }}>
-                    {g?.summary.animal ? <AnimalArt id={g.summary.animal} size={32} /> : <div className="lp-empty-bed" />}
-                  </div>
-                  <div style={{ minWidth: 0 }}>
-                    <div style={{ fontWeight: 600 }}>{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'long', day: 'numeric', month: 'short' })}</div>
-                    <div className="small muted">{g ? `${g.summary.total} seeds${g.summary.darkHorse ? ' · ✦' : ''}` : 'Not played'}</div>
-                  </div>
-                </div>
-                {g
-                  ? <button className="btn sm" onClick={() => navigate(`/results/${g.id}`)}>Results</button>
-                  : <button className="btn sm primary" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
-              </li>
-            );
-          })}
-        </ul>
-        <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={18} /> Full archive</button>
+      <Section n={4} title="Past days" right={`Last ${allPast} days free`}>
+        <DayList dates={recentDays} showTomorrow opensIn={hms} />
+        {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={18} /> All past days</button>}
+        <p className="small muted" style={{ marginTop: 8 }}>Past days are free to play, but only a day played on the day adds a bird to your aviary.</p>
       </Section>
 
       <Section n={5} title="Recent birds" right={`${birds} earned`}>
@@ -280,9 +260,7 @@ export function HomePage() {
         </div>
         <div className="lp-links mt">
           <LinkCard icon="stable" title="My aviary" sub={ach ? `Latest: ${ach.icon} ${ach.name}` : 'Birds and achievements'} to="/aviary" />
-          <LinkCard icon="book" title="Notebook" sub="Saved and missed questions" to="/notebook" />
-          <LinkCard icon="chart" title="Stats" sub="Scores by specialty" to="/stats" />
-          <LinkCard icon="settings" title="Settings" sub="Theme, text size, backup" to="/settings" />
+          <LinkCard icon="settings" title="Settings" sub="Sound, backup and reset" to="/settings" />
         </div>
       </Section>
 
@@ -293,14 +271,10 @@ export function HomePage() {
             <li>Each day there are seven prompts, such as “a cause of clubbing”. You get 30 seconds for each.</li>
             <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
             <li>Your total decides the bird you raise that day: chicken (30+), kiwi (80+), ostrich (160+), peacock (250+) or dodo (340+).</li>
-            <li>Play every day to keep your streak. Past days and the extra modes are free but don’t change your daily score.</li>
+            <li>Play every day to keep your streak. Past days (up to 30 back) and the extra modes are free, but only the day’s own challenge earns a bird.</li>
             <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
           </ol>
         </details>
-        <div className="lp-foot-links">
-          <button className="link-btn" onClick={() => navigate('/bank')}>Question bank</button>
-          <button className="link-btn" onClick={() => navigate('/settings')}>Settings &amp; backup</button>
-        </div>
         <div className="lp-foot-links">
           {online.status === 'in' ? (
             <>
@@ -316,9 +290,7 @@ export function HomePage() {
           )}
         </div>
         <p className="disclaimer">{DISCLAIMER}</p>
-        <p className="small muted center">
-          <strong>About.</strong> {APP.name} is a free daily medical trivia game for students and doctors, with no ads or tracking. Questions are original and drafted with AI help; flag anything doubtful.
-        </p>
+        <p className="disclaimer"><strong>About.</strong> {ABOUT}</p>
       </footer>
     </div>
   );
@@ -442,34 +414,5 @@ function ModeCard({ icon, title, sub, onClick }: { icon: string; title: string; 
       <strong>{title}</strong>
       <span className="small muted">{sub}</span>
     </button>
-  );
-}
-
-export function PlayPage() {
-  const start = useStart();
-  return (
-    <div>
-      <h1>Play</h1>
-      <div className="stack">
-        {[
-          { icon: 'calendar', t: 'Daily Challenge', s: 'Seven questions, thirty seconds each, a new set every day.', go: () => start((a) => launchDaily(a)) },
-          { icon: 'infinity', t: 'Unlimited Play', s: 'Standard games with randomised questions, avoiding ones you saw recently.', go: () => start(launchUnlimited) },
-          { icon: 'target', t: 'Specialty Challenge', s: 'Choose specialties or categories, length (5–30), difficulty and timer.', go: () => navigate('/specialty') },
-          { icon: 'refresh', t: 'Revision', s: 'Spaced repetition of missed, skipped, bookmarked and basic-answer questions.', go: () => start((a) => launchRevision(a)) },
-          { icon: 'leaf', t: 'Zen Mode', s: 'No timer, unlimited attempts, hints and reveal. For learning, not scoring.', go: () => start((a) => launchZen(a), true) },
-          { icon: 'heart', t: 'Survival', s: 'Lose a life for each skip or timeout. How far can you go?', go: () => start(launchSurvival) },
-          { icon: 'calendar', t: 'Archive', s: 'Replay or review any past daily challenge.', go: () => navigate('/archive') },
-          { icon: 'puzzle', t: 'Mini-games', s: 'Stitch, Odds, Clinical Triads, Connections and Clinical Detective.', go: () => navigate('/mini') },
-        ].map((m) => (
-          <button key={m.t} className="card card-link row" onClick={m.go}>
-            <span className="mode-icon" style={{ width: 40, height: 40, borderRadius: 12, display: 'grid', placeItems: 'center', background: 'var(--surface-2)', color: 'var(--green)', flex: 'none' }}><Icon name={m.icon} /></span>
-            <span style={{ flex: 1 }}>
-              <strong>{m.t}</strong>
-              <span className="small muted" style={{ display: 'block' }}>{m.s}</span>
-            </span>
-          </button>
-        ))}
-      </div>
-    </div>
   );
 }

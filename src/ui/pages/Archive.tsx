@@ -1,51 +1,101 @@
-import React, { useState } from 'react';
+import React, { useEffect } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { AnimalArt } from '../Animals.tsx';
 import { PageHead } from '../components.tsx';
-import { addDays, daysBetween, formatDateKey } from '../../engine/dates.ts';
-import { APP } from '../../config.ts';
-import { launchDaily } from '../launch.ts';
+import { addDays, formatDateKey } from '../../engine/dates.ts';
+import { categoriesOf } from '../../engine/selection.ts';
+import { launchDaily, oldestPlayable, PAST_DAYS } from '../launch.ts';
 import { useStart } from './Home.tsx';
 
-export function ArchivePage() {
+/** Past days, newest first, back to the oldest playable day. */
+export function pastDays(today: string, limit = PAST_DAYS): string[] {
+  const oldest = oldestPlayable(today);
+  const out: string[] = [];
+  for (let d = addDays(today, -1); d >= oldest && out.length < limit; d = addDays(d, -1)) out.push(d);
+  return out;
+}
+
+/** Makes sure each past day has its question set, so its categories can be previewed. */
+function useDaySets(dates: string[]) {
+  const { ensureDailySet, ready, data } = useApp();
+  const missing = dates.filter((d) => !data.dailySets[d]?.length);
+  useEffect(() => {
+    if (!ready) return;
+    // Oldest first: each day avoids the questions of the days before it.
+    for (const d of [...missing].sort()) ensureDailySet(d);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, missing.join()]);
+}
+
+function Cats({ ids }: { ids?: string[] }) {
+  const { qmap } = useApp();
+  const cats = ids?.length ? categoriesOf(ids, qmap) : [];
+  if (!cats.length) return null;
+  return <div className="day-cats">{cats.join(' · ')}</div>;
+}
+
+/** A list of days with a categories preview: tomorrow (locked), then past days to play or review. */
+export function DayList({ dates, showTomorrow = false, opensIn }: { dates: string[]; showTomorrow?: boolean; opensIn?: string }) {
   const { today, data, officialDaily } = useApp();
   const start = useStart();
-  const [limit, setLimit] = useState(30);
-  const first = [APP.archiveStart, ...Object.keys(data.dailySets)].sort()[0];
-  const total = Math.max(0, daysBetween(first, today)) + 1;
-  const dates = Array.from({ length: Math.min(limit, total) }, (_, i) => addDays(today, -i));
+  useDaySets(dates);
+  const tomorrow = addDays(today, 1);
+  return (
+    <ul className="list card day-list" style={{ padding: '0 14px' }}>
+      {showTomorrow && (
+        <li className="spread day-row locked">
+          <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>
+            <div className="day-bird"><div className="lp-empty-bed" aria-hidden>🔒</div></div>
+            <div style={{ minWidth: 0 }}>
+              <div style={{ fontWeight: 600 }}>Tomorrow · {formatDateKey(tomorrow, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
+              {data.dailySets[tomorrow]?.length ? <Cats ids={data.dailySets[tomorrow]} /> : <div className="day-cats">Categories appear soon</div>}
+            </div>
+          </div>
+          <span className="pill">{opensIn ? `Opens in ${opensIn}` : 'Opens at midnight'}</span>
+        </li>
+      )}
+      {dates.map((d) => {
+        const g = officialDaily(d);
+        const replay = data.games.filter((x) => x.config.date === d && !x.config.official).sort((a, b) => (b.finishedAt ?? 0) - (a.finishedAt ?? 0))[0];
+        const shown = g ?? replay;
+        return (
+          <li key={d} className="spread day-row">
+            <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>
+              <div className="day-bird">
+                {g?.summary.animal ? <AnimalArt id={g.summary.animal} size={32} /> : <div className="lp-empty-bed" />}
+              </div>
+              <div style={{ minWidth: 0 }}>
+                <div style={{ fontWeight: 600 }}>{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
+                <Cats ids={data.dailySets[d]} />
+                <div className="small muted">
+                  {g ? `${g.summary.total} seeds on the day${g.summary.darkHorse ? ' · ✦' : ''}` : replay ? `${replay.summary.total} seeds (played later)` : 'Not played'}
+                </div>
+              </div>
+            </div>
+            <div className="row" style={{ gap: 6, flex: 'none' }}>
+              {shown
+                ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>Results</button>
+                : <button className="btn sm primary" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+export function ArchivePage() {
+  const { today } = useApp();
+  const dates = pastDays(today);
   return (
     <div>
-      <PageHead title="Archive" />
-      <p className="muted small">Every daily challenge, free to replay. Replays never change your original score or streak.</p>
-      <ul className="list card" style={{ padding: '0 14px' }}>
-        {dates.map((d) => {
-          const g = officialDaily(d);
-          const replays = data.games.filter((x) => x.config.date === d && !x.config.official).length;
-          return (
-            <li key={d} className="spread">
-              <div className="row" style={{ minWidth: 0 }}>
-                <div style={{ width: 44, flex: 'none' }}>
-                  {g?.summary.animal ? <AnimalArt id={g.summary.animal} size={40} /> : <div style={{ width: 40, height: 40, borderRadius: 20, border: '1.5px dashed var(--line)' }} />}
-                </div>
-                <div style={{ minWidth: 0 }}>
-                  <div style={{ fontWeight: 600 }}>{d === today ? 'Today' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })}</div>
-                  <div className="small muted">
-                    {g ? `${g.summary.total}/700${g.summary.darkHorse ? ' · ✦ Rare answer' : ''}` : d === today ? 'Not played yet' : 'Not played on the day'}
-                    {replays ? ` · ${replays} replay${replays > 1 ? 's' : ''}` : ''}
-                  </div>
-                </div>
-              </div>
-              <div className="row" style={{ gap: 6, flex: 'none' }}>
-                {g && <button className="btn sm" onClick={() => navigate(`/results/${g.id}`)}>Review</button>}
-                <button className="btn sm primary" onClick={() => start((a) => launchDaily(a, d))}>{g || d !== today ? 'Play' : 'Start'}</button>
-              </div>
-            </li>
-          );
-        })}
-      </ul>
-      {total > limit && <button className="btn block mt" onClick={() => setLimit(limit + 30)}>Show older days</button>}
+      <PageHead title="Past days" />
+      <p className="muted small">
+        Every daily challenge from the last {PAST_DAYS} days is free to play. Birds only join your aviary when you play a day’s challenge on the day itself, so past days are just for fun and practice.
+      </p>
+      <DayList dates={dates} showTomorrow />
+      {!dates.length && <p className="small muted center mt">No past days yet. Come back tomorrow!</p>}
     </div>
   );
 }

@@ -11,7 +11,8 @@ import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
 import { Icon } from '../Icons.tsx';
 import { play } from '../sound.ts';
-import { launchDaily, launchPractice, launchUnlimited, launchSpecialty } from '../launch.ts';
+import { launchDaily, launchPractice, launchSurvival, launchZen, oldestPlayable } from '../launch.ts';
+import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
 import { APP } from '../../config.ts';
 import { TIERS, TIER_POINTS, type Difficulty } from '../../engine/types.ts';
@@ -51,13 +52,15 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
     return `${head}\n${s.total}/${s.max} seeds${a}${dh}\n${squares}`;
   };
 
+  const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
+  const canAgain = replayable(g.config.mode) || g.config.mode === 'survival' || g.config.mode === 'zen';
   const again = () => {
     const m = g.config.mode;
-    if (m === 'daily' || m === 'archive') start((a) => launchDaily(a, g.config.date));
-    else if (m === 'specialty')
-      start((a) => launchSpecialty(a, { specialties: g.config.specialties ?? [], count: g.runs.length, difficulty: (g.config.difficulty as Difficulty | 'Mixed') ?? 'Mixed', timeLimit: g.config.timeLimit, explanations: g.config.explanations }, true));
-    else start(launchUnlimited);
+    if (m === 'survival') start(launchSurvival);
+    else if (m === 'zen') start((a) => launchZen(a), true);
+    else start((a) => launchDaily(a, g.config.date));
   };
+  const keeps = countsForAviary(g);
   const copy = async () => {
     const t = shareText();
     try {
@@ -75,8 +78,8 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
         {animal ? (
           <>
             <div className={fresh ? 'anim-pop' : ''}><AnimalArt id={animal.id} size={156} title={animal.name} /></div>
-            <h2 style={{ marginTop: 10, marginBottom: 4 }} className={fresh ? 'anim-fade' : ''}>You raised {article(animal.name)}</h2>
-            <p className="muted small" style={{ margin: 0 }}>{animal.message}</p>
+            <h2 style={{ marginTop: 10, marginBottom: 4 }} className={fresh ? 'anim-fade' : ''}>{keeps ? `You raised ${article(animal.name)}` : `${animal.name}-level score`}</h2>
+            <p className="muted small" style={{ margin: 0 }}>{keeps ? animal.message : 'Only the day’s own challenge, played on the day, adds a bird to your aviary. This one was for fun.'}</p>
           </>
         ) : isSurvival ? (
           <><div style={{ fontSize: 48 }} aria-hidden>♥</div><h2>Survival over</h2><p className="muted small">You answered {s.correct} question{s.correct === 1 ? '' : 's'} correctly.</p></>
@@ -140,7 +143,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
       <AnswerSheets g={g} />
 
       <div className="stack mt">
-        <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>
+        {canAgain && <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>}
         <div className="grid2">
           <button className="btn" disabled={!missed.length} onClick={() => start((a) => launchPractice(a, missed, 'Missed questions'))}>Practise missed</button>
           <button className="btn" onClick={() => navigate('/')}>Home</button>

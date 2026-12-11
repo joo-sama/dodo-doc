@@ -1,34 +1,32 @@
 import React, { useEffect } from 'react';
 import { useApp } from './AppContext.tsx';
 import { useRoute } from './router.ts';
-import { HomePage, PlayPage } from './pages/Home.tsx';
+import { HomePage } from './pages/Home.tsx';
 import { GamePage } from './pages/Game.tsx';
 import { ResultsPage, ReviewPage } from './pages/Results.tsx';
 import { ArchivePage } from './pages/Archive.tsx';
-import { SpecialtyPage } from './pages/Specialty.tsx';
-import { NotebookPage } from './pages/Notebook.tsx';
 import { StablePage } from './pages/Stable.tsx';
-import { StatsPage } from './pages/Stats.tsx';
 import { SettingsPage } from './pages/Settings.tsx';
-import { BankPage, EditQuestionPage, ImportPage } from './pages/Bank.tsx';
 import { MiniGame, MiniHub } from './pages/MiniGames.tsx';
 import { AccountPage, FriendsPage, JoinPage } from './pages/Account.tsx';
 
 export function App() {
-  const { ready, settings } = useApp();
+  const { ready } = useApp();
   const route = useRoute();
   const [a, b, c] = route.parts;
 
   useEffect(() => {
+    // Appearance follows the phone or computer: light or dark, text size and motion.
     const root = document.documentElement;
-    if (settings.theme === 'system') root.removeAttribute('data-theme');
-    else root.setAttribute('data-theme', settings.theme);
-    root.setAttribute('data-text', settings.textSize);
-    if (settings.reducedMotion === 'system') root.removeAttribute('data-motion');
-    else root.setAttribute('data-motion', settings.reducedMotion);
-    const dark = settings.theme === 'dark' || (settings.theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#151815' : '#f8f4ec');
-  }, [settings.theme, settings.textSize, settings.reducedMotion]);
+    root.removeAttribute('data-theme');
+    root.removeAttribute('data-text');
+    root.removeAttribute('data-motion');
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const paint = () => document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mq.matches ? '#1c1b22' : '#fbf7f9');
+    paint();
+    mq.addEventListener?.('change', paint);
+    return () => mq.removeEventListener?.('change', paint);
+  }, []);
 
   if (!ready) return <div className="main center muted" style={{ paddingTop: '30vh' }}>Loading…</div>;
 
@@ -36,20 +34,13 @@ export function App() {
   let page: React.ReactNode;
   switch (a) {
     case undefined: page = <HomePage />; break;
-    case 'play': page = <PlayPage />; break;
     case 'game': page = <GamePage />; break;
     case 'results': page = <ResultsPage id={b} fresh={route.query.get('new') === '1'} />; break;
     case 'review': page = <ReviewPage id={b} index={Number(c ?? 0)} />; break;
     case 'archive': page = <ArchivePage />; break;
-    case 'specialty': page = <SpecialtyPage />; break;
-    case 'notebook': page = <NotebookPage initialTab={route.query.get('tab') ?? undefined} />; break;
     case 'aviary':
     case 'stable': page = <StablePage />; break;
-    case 'stats': page = <StatsPage />; break;
     case 'settings': page = <SettingsPage />; break;
-    case 'bank':
-      page = b === 'edit' ? <EditQuestionPage key={c} id={decodeURIComponent(c ?? '')} query={route.query} /> : b === 'new' ? <EditQuestionPage key="new" query={route.query} /> : b === 'import' ? <ImportPage /> : <BankPage query={route.query} />;
-      break;
     case 'account': page = <AccountPage />; break;
     case 'friends': page = <FriendsPage initialGroup={route.query.get('g') ?? undefined} />; break;
     case 'join': page = <JoinPage code={decodeURIComponent(b ?? '')} />; break;

@@ -12,6 +12,7 @@ import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { CarrotCount, useConfirm, useSpell, useToast } from '../components.tsx';
 import { FeedbackView } from '../Feedback.tsx';
+import { sendFlag } from '../../online/flags.ts';
 import { play, unlockAudio } from '../sound.ts';
 import { HatchedCard, ScoreTrack, TierSquares, hatchedOn, tierLine } from '../GameBits.tsx';
 import { Seed } from '../Animals.tsx';
@@ -245,8 +246,10 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
 
   const flagUnrecognised = (attemptText: string) => {
     const exists = data.notebook.some((n) => n.type === 'unrecognized' && n.qid === q.id && n.text?.toLowerCase() === attemptText.toLowerCase());
-    if (!exists) addNote({ type: 'unrecognized', qid: q.id, text: attemptText, status: 'open' });
-    toast('Saved to your review queue');
+    if (exists) return toast('Already flagged. Thank you!');
+    addNote({ type: 'unrecognized', qid: q.id, text: attemptText, status: 'open' });
+    void sendFlag({ qid: q.id, reason: 'Missing valid answer', attempt: attemptText });
+    toast('Thanks! We’ll check whether it should count.');
   };
 
   const attempts = run.attempts.slice().reverse();
