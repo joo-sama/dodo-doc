@@ -69,7 +69,7 @@ function AllAnswers({ q, run }: { q: Question; run: QuestionRun; dhShown: boolea
     .filter((g) => g.items.length);
   return (
     <div className="card flat">
-      <h3 style={{ margin: 0 }}>All {q.answers.length} answers</h3>
+      <h3 style={{ margin: 0 }}>All answers</h3>
       <input className="input answer-search" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search answers" aria-label="Search answers" />
       {groups.length === 0 && <p className="small muted" style={{ margin: '8px 0 0' }}>No answers match “{find.trim()}”.</p>}
       {groups.map(({ t, items }) => (

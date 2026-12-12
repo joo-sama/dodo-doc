@@ -13,7 +13,7 @@ import { msUntilMidnight } from '../../engine/dates.ts';
 import { APP } from '../../config.ts';
 import { launchDaily, type LaunchResult } from '../launch.ts';
 import { useShare } from '../share.ts';
-import { DayList, pastDays } from './Archive.tsx';
+import { DayList, DotList, pastDays } from './Archive.tsx';
 import { useMinisLeft } from './MiniGames.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
 import { AviaryFields } from '../aviary/AviaryFields.tsx';
@@ -138,9 +138,7 @@ export function HomePage() {
       <Section n={1} title="Today’s challenge">
         <div className="card hero">
           {themes.length > 0 && (
-            <div className="theme-chips on-hero" aria-label="Today's categories" style={{ marginTop: 0 }}>
-              {themes.map((c) => <span key={c} className="theme-chip">{c}</span>)}
-            </div>
+            <p className="hero-cats" aria-label="Today's categories"><DotList items={themes} /></p>
           )}
           {done ? (
             <>
@@ -168,7 +166,7 @@ export function HomePage() {
             <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
               <strong>Mini-games</strong>
-              <span className="small" style={{ display: 'block', color: 'var(--carrot)', fontWeight: 600 }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
+              <span className="small muted" style={{ display: 'block' }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
             </span>
             <Icon name="play" />
           </button>

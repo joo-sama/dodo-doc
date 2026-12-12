@@ -28,11 +28,16 @@ function useDaySets(dates: string[]) {
   }, [ready, missing.join()]);
 }
 
+/** Words separated by dots; each item (and its dot) stays on one line. */
+export function DotList({ items }: { items: string[] }) {
+  return <>{items.map((c, i) => <React.Fragment key={c}><span className="nowrap">{c}{i < items.length - 1 ? '\u00a0·' : ''}</span>{i < items.length - 1 ? ' ' : ''}</React.Fragment>)}</>;
+}
+
 function Cats({ ids }: { ids?: string[] }) {
   const { qmap } = useApp();
   const cats = ids?.length ? categoriesOf(ids, qmap) : [];
   if (!cats.length) return null;
-  return <div className="day-cats">{cats.join(' – ')}</div>;
+  return <div className="day-cats"><DotList items={cats} /></div>;
 }
 
 /** A list of days with a categories preview: tomorrow (locked), then past days to play or review. */
@@ -48,11 +53,10 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
           <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>
             <div className="day-bird"><div className="lp-empty-bed" aria-hidden>🔒</div></div>
             <div style={{ minWidth: 0 }}>
-              <div style={{ fontWeight: 600 }}>Tomorrow – {formatDateKey(tomorrow, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
-              {data.dailySets[tomorrow]?.length ? <Cats ids={data.dailySets[tomorrow]} /> : <div className="day-cats">Categories appear soon</div>}
+              <div className="day-date">Tomorrow</div>
+              <div className="day-cats">{opensIn ? `Opens in ${opensIn}` : 'Opens at midnight'}</div>
             </div>
           </div>
-          <span className="pill">{opensIn ? `Opens in ${opensIn}` : 'Opens at midnight'}</span>
         </li>
       )}
       {dates.map((d) => {
@@ -66,11 +70,9 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
                 {g?.summary.animal ? <AnimalArt id={g.summary.animal} size={32} /> : <div className="lp-empty-bed" />}
               </div>
               <div style={{ minWidth: 0 }}>
-                <div style={{ fontWeight: 600 }}>{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
+                <div className="day-date">{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
                 <Cats ids={data.dailySets[d]} />
-                <div className="small muted">
-                  {g ? `${g.summary.total} seeds on the day` : replay ? `${replay.summary.total} seeds (played later)` : 'Not played'}
-                </div>
+                {shown && <div className="day-cats">{g ? `${g.summary.total} seeds on the day` : `${replay!.summary.total} seeds (played later)`}</div>}
               </div>
             </div>
             <div className="row" style={{ gap: 6, flex: 'none' }}>
