@@ -13,9 +13,9 @@ export const APP = {
   /** The first date offered in the Archive. */
   archiveStart: '2026-12-01',
   version: '1.0.0',
-  author: 'Khadija Suleiman',
-  /** The author's LinkedIn profile. Leave empty to show the name without a link. */
-  authorUrl: 'https://www.linkedin.com/in/khadija-suleiman-514929208',
+  author: 'Clerked Labs',
+  /** The maker's LinkedIn page. Leave empty to show the name without a link. */
+  authorUrl: 'https://www.linkedin.com/company/clerkedlab/',
 };
 
 /**
