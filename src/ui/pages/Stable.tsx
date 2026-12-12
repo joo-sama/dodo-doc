@@ -54,7 +54,7 @@ export function StablePage({ focus }: { focus?: string }) {
           <Stat label="Streak" v={st.currentStreak} />
           <Stat label="Best score" v={best} />
           <Stat label="Birds" v={birds} />
-          <Stat label="Twale Prof!" v={professor} />
+          <Stat label="Great job, Professor" v={professor} />
         </div>
         <p className="small muted" style={{ marginTop: 6 }}>From the daily challenge, played on the day.</p>
       </Section>

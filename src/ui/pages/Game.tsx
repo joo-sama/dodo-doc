@@ -150,11 +150,11 @@ function Intro({ game }: { game: GameState }) {
         </div>
       )}
       <p className="muted">
-        {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} Q${n === 1 ? '' : 's'}`}
+        {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} cue${n === 1 ? '' : 's'}`}
         {t ? ` – ${t} seconds each` : ' – untimed'}
       </p>
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
-        One answer per question. The rarer your answer, the more seeds it earns. Wrong guesses are free until the time runs out.
+        One answer per cue. The rarer your answer, the more seeds it earns. Wrong guesses are free until the time runs out.
         {game.config.official && ' This is your official attempt for today.'}
       </p>
       <button
@@ -320,7 +320,6 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
                 <span style={{ flex: 1 }}>
                   <span className="a-text">{a.text}</span>{' '}
                   <span className="muted">— {attemptLabel(a.kind)}</span>
-                  {a.kind === 'incorrect' && <AttemptNote q={q} text={a.text} />}
                   {a.kind === 'vague' && <VagueNote q={q} text={a.text} />}
                 </span>
               </li>
@@ -365,7 +364,7 @@ function attemptLabel(kind: string): string {
     case 'chosen':
       return 'accepted';
     case 'incorrect':
-      return 'not correct';
+      return 'not correct for this one';
     case 'unrecognized':
       return 'not on our sheet';
     case 'ambiguous':
@@ -382,16 +381,8 @@ function attemptLabel(kind: string): string {
 function describe(r: MatchResult, text: string): string {
   if (r.kind === 'accepted') return `${text} accepted.`;
   if (r.kind === 'ambiguous' || r.kind === 'vague' || r.kind === 'multiple' || r.kind === 'unrecognized') return `${text}: ${r.message}`;
-  if (r.kind === 'incorrect') return `${text} is not correct. ${r.incorrect.explanation}`;
+  if (r.kind === 'incorrect') return `${text} is not correct for this question.`;
   return '';
-}
-
-function AttemptNote({ q, text }: { q: Question; text: string }) {
-  const spell = useSpell();
-  const { lexicon } = useApp();
-  const r = submitless(q, text, lexicon);
-  if (r?.kind !== 'incorrect') return null;
-  return <div className="small muted" style={{ marginTop: 2 }}>{spell(r.incorrect.explanation)}</div>;
 }
 
 function VagueNote({ q, text }: { q: Question; text: string }) {
