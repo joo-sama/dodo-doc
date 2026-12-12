@@ -5,7 +5,7 @@ import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { AnimalArt, AppLogo } from '../Animals.tsx';
-import { ABOUT, DISCLAIMER, useToast } from '../components.tsx';
+import { ABOUT, DISCLAIMER, Modal, useToast } from '../components.tsx';
 import { formatDateKey } from '../../engine/dates.ts';
 import { generalStats } from '../../engine/stats.ts';
 import { categoriesOf } from '../../engine/selection.ts';
@@ -81,10 +81,8 @@ export function HomePage() {
   const allPast = pastDays(today).length;
   const { share, latestBird } = useShare();
   const shareAviary = () => share(latestBird());
-  const showHowTo = () => {
-    const el = document.getElementById('how-to-play') as HTMLDetailsElement | null;
-    if (el) { el.open = true; el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }); }
-  };
+  const [howTo, setHowTo] = useState(false);
+  const showHowTo = () => setHowTo(true);
 
   return (
     <div className="landing">
@@ -128,20 +126,19 @@ export function HomePage() {
           birds={flock}
           onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
           reducedMotion={reduced}
-          empty={<div className="aviary-empty">Empty for now. Score 30 seeds in today’s challenge to earn your first chicken.</div>}
+          empty={<div className="aviary-empty">No birds yet</div>}
         />
         <div className="lp-aviary-foot">
-          <span>{flock.length ? 'Tap the grass to feed' : 'No birds yet'}</span>
+          <span>{flock.length ? 'Tap the grass to feed' : ''}</span>
           <button className="link-btn" onClick={() => navigate('/aviary')}>{birds} bird{birds === 1 ? '' : 's'} →</button>
           <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
         </div>
       </section>
 
-      <Section n={1} title="Today’s challenge" right={`Next in ${hms}`}>
+      <Section n={1} title="Today’s challenge">
         <div className="card hero">
-          <div className="hero-kicker">{formatDateKey(today, { weekday: 'long', day: 'numeric', month: 'long' })}</div>
           {themes.length > 0 && (
-            <div className="theme-chips on-hero" aria-label="Today's categories" style={{ marginTop: 8 }}>
+            <div className="theme-chips on-hero" aria-label="Today's categories" style={{ marginTop: 0 }}>
               {themes.map((c) => <span key={c} className="theme-chip">{c}</span>)}
             </div>
           )}
@@ -154,17 +151,10 @@ export function HomePage() {
             </>
           ) : (
             <>
-              <p style={{ margin: '12px 0 14px', opacity: 0.9 }}>7 cues, 30 seconds each. Every right answer earns seeds, and the rarer it is, the more you get.</p>
-              <button className="btn on-hero block" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
+              <button className="btn on-hero block" style={{ marginTop: 14 }} onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
                 <Icon name="play" size={18} /> {dailyInProgress ? 'Continue today’s challenge' : 'Play today'}
               </button>
               <button className="link-btn lp-howto" onClick={showHowTo}>How to play</button>
-              {online.status !== 'in' && (
-                <p className="small guest-note">
-                  Playing as a guest: your scores and birds are kept on this device only.{' '}
-                  <button className="link-btn" onClick={() => navigate('/account')}>Log in free</button> to keep them on any device and play with friends.
-                </p>
-              )}
             </>
           )}
         </div>
@@ -178,7 +168,6 @@ export function HomePage() {
             <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
               <strong>Mini-games</strong>
-              <span className="small muted" style={{ display: 'block' }}>Missing Word, Ballpark, Clinical Triads, Connections, Clinical Detective</span>
               <span className="small" style={{ display: 'block', color: 'var(--carrot)', fontWeight: 600 }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
             </span>
             <Icon name="play" />
@@ -189,20 +178,9 @@ export function HomePage() {
       <Section n={4} title="Past days" right={`Last ${allPast} days free`}>
         <DayList dates={recentDays} showTomorrow opensIn={hms} />
         {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={18} /> All past days</button>}
-        <p className="small muted" style={{ marginTop: 8 }}>Past days are free to play, but only a day played on the day adds a bird to your aviary.</p>
       </Section>
 
       <footer className="lp-foot">
-        <details id="how-to-play" className="card">
-          <summary><strong>How to play</strong></summary>
-          <ol className="small">
-            <li>Each day there are seven questions, such as “a cause of clubbing”. You get 30 seconds for each.</li>
-            <li>Type any correct answer. Common answers earn a few seeds; rarer correct answers earn more (up to 100).</li>
-            <li>Your total decides the bird you raise that day: chicken (30+), duck (110+), goose (220+), swan (340+) or, on an exceptional day, a black swan (480+).</li>
-            <li>Play every day to keep your streak. Past days (the last 10) and mini-games are free, but only the day’s own challenge earns a bird.</li>
-            <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
-          </ol>
-        </details>
         <div className="lp-foot-links">
           {online.status === 'in' ? (
             <>
@@ -224,6 +202,15 @@ export function HomePage() {
           {APP.authorUrl ? <a href={APP.authorUrl} target="_blank" rel="noopener noreferrer">{APP.author}</a> : <span className="lp-credit-name">{APP.author}</span>}
         </p>
       </footer>
+      <Modal open={howTo} onClose={() => setHowTo(false)} title="How to play">
+        <ol className="small how-to">
+          <li>Each day there are 7 cues, such as “a cause of clubbing”. You get 30 seconds for each.</li>
+          <li>Type any correct answer. Common answers earn a few seeds; rarer answers earn more (up to 100).</li>
+          <li>Your total decides the bird you raise that day: chicken (30+), duck (110+), goose (220+), swan (340+) or, on an exceptional day, a black swan (480+).</li>
+          <li>Play every day to keep your streak. Past days (the last 10) and mini-games are free, but only the day’s own challenge, played on the day, earns a bird.</li>
+          <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
+        </ol>
+      </Modal>
     </div>
   );
 }
@@ -233,7 +220,6 @@ export function Section({ n, title, right, children }: { n: number; title: strin
   return (
     <section className="lp-sec" aria-labelledby={id}>
       <div className="lp-sec-head">
-        <span className="lp-num" aria-hidden>{n}</span>
         <h2 id={id}>{title}</h2>
         {right && <span className="lp-right">{right}</span>}
       </div>
@@ -277,7 +263,7 @@ function FriendsSection() {
     <Section n={2} title="Friends" right={right}>
       {online.status !== 'in' ? (
         <div className="card stack">
-          <p className="small" style={{ margin: 0 }}>Start a private group, share the invite code and see who scores most on each day’s challenge. Logging in also keeps your streak and birds safe on every device.</p>
+          <p className="small" style={{ margin: 0 }}>Compete with friends in a private group.</p>
           <button className="btn primary block" onClick={() => navigate('/account')}><Icon name="users" size={18} /> Create a free account or log in</button>
         </div>
       ) : error ? (

@@ -205,7 +205,7 @@ export function pct(x: number): string {
 }
 
 export const ABOUT =
-  'Fledged is a free daily quiz for anyone who works or studies in healthcare. There are no adverts and nothing tracks you. AI helped write the questions, so a few may be wrong: if one looks off, flag it from the question’s review page.';
+  'A free daily quiz for anyone in healthcare. No adverts, no tracking. AI helped write the questions, so flag anything that looks off.';
 
 export const DISCLAIMER =
-  'Fledged is a game for fun and revision. Answers and explanations can be incomplete or out of date, so check current guidelines and use your own clinical judgement before acting on anything you read here.';
+  'Fledged is for fun. Answers may be incomplete or out of date; always check current guidelines.';

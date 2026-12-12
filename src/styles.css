@@ -414,7 +414,7 @@ button.sq { cursor: pointer; }
 .aviary-card { padding-bottom: 12px; }
 .aviary-frame { position: relative; margin-top: 0; border-radius: 12px; overflow: hidden; border: 3px solid #8a6a46; background: #86c46a; }
 .aviary-canvas { display: block; width: 100%; height: auto; aspect-ratio: 192 / 108; image-rendering: pixelated; image-rendering: crisp-edges; touch-action: manipulation; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.aviary-empty { position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 82%; text-align: center; background: rgba(255, 250, 238, 0.92); color: #3d3326; border: 2px solid #8a6a46; border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; font-weight: 600; }
+.aviary-empty { position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: auto; white-space: nowrap; text-align: center; background: rgba(255, 250, 238, 0.92); color: #3d3326; border: 2px solid #8a6a46; border-radius: 8px; padding: 8px 10px; font-size: 0.88rem; font-weight: 600; }
 .aviary-tip { margin-top: 8px; }
 .vet-banner { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, #d6362d 10%, var(--card)); border: 1px solid color-mix(in srgb, #d6362d 35%, transparent); font-weight: 600; font-size: 0.92rem; }
 .link-btn { background: none; border: 0; padding: 4px 0; color: var(--muted); cursor: pointer; font: inherit; }
@@ -513,3 +513,5 @@ details.card > summary { cursor: pointer; }
 .answer-search { margin: 10px 0 4px; }
 .privacy ul { padding-left: 18px; margin: 10px 0 0; }
 .privacy li { margin-bottom: 6px; }
+.how-to { padding-left: 20px; margin: 0; }
+.how-to li { margin-bottom: 8px; }
