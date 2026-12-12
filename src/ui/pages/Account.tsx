@@ -83,7 +83,7 @@ function ForgotPassword({ initialEmail, onBack }: { initialEmail: string; onBack
       <PageHead title="Reset your password" />
       {sent ? (
         <div className="card stack">
-          <p className="small">If there’s an account for <strong>{email.trim()}</strong>, we’ve sent it a link to reset your password. Open the link in this browser.</p>
+          <p className="small">If there’s an account for <strong>{email.trim()}</strong>, we’ve sent it a link to reset your password.</p>
           <button className="btn block" onClick={onBack}>Back to log in</button>
         </div>
       ) : (
