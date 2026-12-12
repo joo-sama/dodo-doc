@@ -47,7 +47,7 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
   useDaySets(dates);
   const tomorrow = addDays(today, 1);
   return (
-    <ul className="list card day-list" style={{ padding: '0 14px' }}>
+    <ul className="list card day-list" style={{ padding: '0 16px' }}>
       {showTomorrow && (
         <li className="spread day-row locked">
           <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>

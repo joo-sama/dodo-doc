@@ -158,6 +158,7 @@ function Intro({ game }: { game: GameState }) {
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
         One answer per cue. The rarer your answer, the more seeds it earns. Wrong guesses are free until the time runs out.
         {game.config.official && ' This is your official attempt for today.'}
+        {!game.config.official && (game.config.mode === 'daily' || game.config.mode === 'archive') && ' Just for fun: this doesn’t earn a bird or count towards your streak.'}
       </p>
       <button
         className="btn primary block"

@@ -1,3 +1,4 @@
+import { formatDateKey } from '../engine/dates.ts';
 /** Helpers that build a new game from the current app state. */
 import { createGame, startQuestion, type GameConfig, type GameState } from '../engine/game.ts';
 import { selectQuestions, survivalNext, type QuestionHistory } from '../engine/selection.ts';
@@ -54,7 +55,7 @@ export function launchDaily(api: AppApi, date = api.today): LaunchResult {
   const ids = api.ensureDailySet(date);
   const official = date === api.today && !api.officialDaily(date);
   const mode = date === api.today ? 'daily' : 'archive';
-  return launch(api, base(api, { mode, official, date, label: official ? 'Daily Challenge' : date === api.today ? 'Daily Challenge (practice replay)' : `Archive – ${date}` }), ids);
+  return launch(api, base(api, { mode, official, date, label: official ? 'Daily Challenge' : date === api.today ? 'Today’s challenge (replay)' : formatDateKey(date, { weekday: 'short', day: 'numeric', month: 'short' }) }), ids);
 }
 
 export function nextSurvivalId(api: AppApi, g: GameState): string | null {

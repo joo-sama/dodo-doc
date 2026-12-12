@@ -95,12 +95,23 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
   const { settings } = useApp();
   const next = useCountdown();
   const sum = scores.reduce((a, b) => a + b, 0);
+  const [started, setStarted] = useState(scores.length > 0);
+  const info = GAMES.find((g) => g.name === title);
   useEffect(() => { if (done) play('reward', settings); }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div>
       <PageHead title={title} back="/mini" right={<CarrotCount n={sum} />} />
-      {!done && <div className="small muted" style={{ marginBottom: 8 }}>Round {Math.min(scores.length + 1, total)} of {total}</div>}
-      {done ? (
+      {!done && started && <div className="small muted" style={{ marginBottom: 8 }}>Round {Math.min(scores.length + 1, total)} of {total}</div>}
+      {!done && !started ? (
+        <div className="card center anim-fade" style={{ padding: '28px 18px' }}>
+          <h2>{title}</h2>
+          {info && <p>{info.desc}</p>}
+          <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
+            {total} rounds, 1 seed per round. Just for fun: mini-games don’t earn a bird or count towards your streak.
+          </p>
+          <button className="btn primary block" autoFocus onClick={() => setStarted(true)}>Start</button>
+        </div>
+      ) : done ? (
         <div className="card center anim-pop">
           <h2>Done for today</h2>
           <div className="big-score">{sum}</div>
