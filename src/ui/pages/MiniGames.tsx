@@ -41,7 +41,8 @@ export function MiniHub() {
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Three rounds each, 1 seed per round. New puzzles in {next}.</p>
+      <p className="small muted">Three rounds each, 1 seed per round.</p>
+      <p><span className="hero-timer"><Icon name="clock" size={14} /> New puzzles in {next}</span></p>
       <div className="stack">
         {GAMES.map((g) => {
           const day = recs[g.id]?.day?.date === today ? recs[g.id]!.day! : null;
@@ -53,7 +54,7 @@ export function MiniHub() {
                 <strong>{g.name}</strong>
                 <span className="small muted" style={{ display: 'block' }}>{g.desc}</span>
               </span>
-              {day?.done ? <span className="pill green">✓ {sum}</span> : day ? <span className="pill carrot">{day.scores.length}/{MINI_ROUNDS}</span> : <span className="pill">Play</span>}
+              {day?.done ? <span className="pill green">✓ {sum}</span> : day ? <span className="pill carrot">{day.scores.length}/{MINI_ROUNDS}</span> : <span className="btn sm">Play</span>}
             </button>
           );
         })}
@@ -105,7 +106,7 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
           <h2>Done for today</h2>
           <div className="big-score">{sum}</div>
           <p className="muted">out of {total} seeds</p>
-          <p className="small muted">New puzzles in {next}.</p>
+          <p><span className="hero-timer"><Icon name="clock" size={14} /> New puzzles in {next}</span></p>
           <div className="grid2">
             <button className="btn primary" onClick={() => navigate('/mini')}>Other mini-games</button>
             <button className="btn" onClick={() => navigate('/')}>Home</button>

@@ -128,10 +128,6 @@ function SignedIn() {
           </div>
         </label>
       </div>
-      <button className="card card-link row mt" style={{ display: 'flex' }} onClick={() => navigate('/friends')}>
-        <Icon name="users" />
-        <span style={{ flex: 1 }}><strong>Friends leaderboard</strong><span className="small muted" style={{ display: 'block' }}>Groups, invite codes and today's scores</span></span>
-      </button>
       <div className="stack mt">
         <button className="btn block" onClick={acts.logOut}>Log out</button>
         <button className="btn danger block" onClick={acts.deleteAccount}>Delete my account</button>

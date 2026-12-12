@@ -72,12 +72,11 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
               <div style={{ minWidth: 0 }}>
                 <div className="day-date">{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
                 <Cats ids={data.dailySets[d]} />
-                {shown && <div className="day-cats">{g ? `${g.summary.total} seeds on the day` : `${replay!.summary.total} seeds (played later)`}</div>}
               </div>
             </div>
             <div className="row" style={{ gap: 6, flex: 'none' }}>
               {shown
-                ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>See answers</button>
+                ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>Review</button>
                 : <button className="btn sm" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
             </div>
           </li>

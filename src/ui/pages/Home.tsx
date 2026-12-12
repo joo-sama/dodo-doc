@@ -153,7 +153,6 @@ export function HomePage() {
         </div>
       </Section>
 
-      <FriendsSection />
 
       <Section n={3} title="More ways to play">
         <div className="mode-grid">
@@ -163,7 +162,7 @@ export function HomePage() {
               <strong>Mini-games</strong>
               <span className="small muted" style={{ display: 'block' }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
             </span>
-            <Icon name="play" />
+            <span className="btn sm">Play</span>
           </button>
         </div>
       </Section>
@@ -174,21 +173,13 @@ export function HomePage() {
       </Section>
 
       <footer className="lp-foot">
+        <p className="lp-foot-who">{online.status === 'in' ? <>Signed in as <strong>{name}</strong></> : 'Playing as a guest. Progress stays on this device.'}</p>
         <div className="lp-foot-links">
-          {online.status === 'in' ? (
-            <>
-              <span>Signed in as <strong>{name}</strong></span>
-              <button className="link-btn" onClick={acts.logOut}>Log out</button>
-            </>
-          ) : (
-            <>
-              <span>Playing as a guest. Progress stays on this device.</span>
-              <button className="link-btn" onClick={() => navigate('/account')}>Log in or sign up</button>
-            </>
-          )}
+          {online.status !== 'in' && <button className="link-btn" onClick={() => navigate('/account')}>Log in or sign up</button>}
           <button className="link-btn" onClick={showHowTo}>How to play</button>
           <SendFeedback />
         </div>
+        {online.status === 'in' && <div className="lp-foot-links"><button className="link-btn" onClick={acts.logOut}>Log out</button></div>}
         <p className="disclaimer">{DISCLAIMER}</p>
         <p className="disclaimer"><strong>About.</strong> {ABOUT}</p>
         <p className="disclaimer lp-credit">

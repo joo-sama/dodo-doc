@@ -34,7 +34,6 @@ export function StablePage({ focus }: { focus?: string }) {
   const birds = dailies.filter((g) => g.summary.animal).length;
   const professor = dailies.reduce((n, g) => n + g.runs.filter((r) => r.status === 'correct' && r.tier === 'Professor').length, 0);
   const st = generalStats(data.games, today);
-  const recentDays = [...dailies].sort((x, y) => ((y.config.date ?? '') < (x.config.date ?? '') ? -1 : 1)).slice(0, 6);
 
   const [name, setName] = useState(online.displayName);
   useEffect(() => setName(online.displayName), [online.displayName]);
@@ -53,9 +52,8 @@ export function StablePage({ focus }: { focus?: string }) {
           <Stat label="Streak" v={st.currentStreak} />
           <Stat label="Best score" v={best} />
           <Stat label="Birds" v={birds} />
-          <Stat label="Great job, Professor" v={professor} />
+          <Stat label="Professor answers" v={professor} />
         </div>
-        <p className="small muted" style={{ marginTop: 6 }}>From the daily challenge, played on the day.</p>
       </Section>
 
       <Section n={2} title="Bird register">
@@ -71,19 +69,6 @@ export function StablePage({ focus }: { focus?: string }) {
 
       </Section>
 
-      <Section n={3} title="Recent days" right={recentDays.length ? `Last ${recentDays.length}` : undefined}>
-        {recentDays.length ? (
-          <div className="recent-days">
-            {recentDays.map((g) => (
-              <button key={g.id} className="card card-link recent-day" onClick={() => navigate(`/results/${g.id}`)}>
-                <span className="tiny muted">{formatDateKey(g.config.date!, { weekday: 'short', day: 'numeric', month: 'short' })}</span>
-                {g.summary.animal ? <AnimalArt id={g.summary.animal} size={56} /> : <span className="no-bird"><AnimalArt id="chicken" size={56} title="" /></span>}
-                <span className="pill">{g.summary.total} – {g.summary.animal ? animalInfo(g.summary.animal).name : 'No bird'}</span>
-              </button>
-            ))}
-          </div>
-        ) : <div className="card small">Your daily results will show up here.</div>}
-      </Section>
 
       <Section n={4} title="Account & settings">
         <div className="card stack">
