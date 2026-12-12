@@ -292,6 +292,13 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
     }
   }
 
+  // Misspelt known-incorrect answers ("gillian barre" where Guillain-Barré isn't accepted):
+  // say why it isn't accepted rather than "not on our sheet".
+  if (!knownElsewhere && key.length >= 5) {
+    const wrong = nearIncorrect(key, cKey, lKey, q);
+    if (wrong) return { kind: 'incorrect', incorrect: wrong };
+  }
+
   // Layer 5: partial input ("hyperparathyroidism" for primary/secondary...).
   if (toks.length) {
     const partial = entries.filter((e) => e.tokens.length > toks.length && toks.every((t) => e.tokens.includes(t)));
@@ -358,6 +365,22 @@ function suggestions(key: string, cKey: string, lKey: string, toks: string[], en
   }
   scored.sort((a, b) => a.d - b.d);
   return uniq(scored.map((s) => s.i)).slice(0, 3);
+}
+
+/** A known-incorrect answer the input is a misspelling of (same leniency as suggestions). */
+function nearIncorrect(key: string, cKey: string, lKey: string, q: Question): IncorrectAnswer | null {
+  for (const w of q.incorrectAnswers) {
+    for (const t of [w.answer, ...(w.aliases ?? [])]) {
+      if (!/[a-z]/.test(t)) continue; // acronyms only match exactly
+      const k = normalize(t), c = compactKey(t), l = looseKey(contentTokens(t));
+      if (digits(k) !== digits(key) || contrastConflict(key, k)) continue;
+      const lim = fuzzyThreshold(Math.min(key.length, k.length)) + 1;
+      if (Math.min(osaDistance(key, k, lim), osaDistance(cKey, c, lim), osaDistance(lKey, l, lim)) <= lim) return w;
+      const a = skeleton(lKey), b = skeleton(l);
+      if (a.length >= 4 && (a === b || (a.length >= 6 && osaDistance(a, b, 1) <= 1))) return w;
+    }
+  }
+  return null;
 }
 
 /** Consonant outline of a phrase: vowels and spaces dropped, doubled letters collapsed. */

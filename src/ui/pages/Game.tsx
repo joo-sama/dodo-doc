@@ -150,11 +150,11 @@ function Intro({ game }: { game: GameState }) {
         </div>
       )}
       <p className="muted">
-        {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} question${n === 1 ? '' : 's'}`}
+        {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} Q${n === 1 ? '' : 's'}`}
         {t ? ` – ${t} seconds each` : ' – untimed'}
       </p>
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
-        Type one answer. Common answers earn a few seeds; rare ones earn lots: 10, 25, 50, 75 or 100. Wrong guesses cost nothing while time remains.
+        One answer per question. The rarer your answer, the more seeds it earns. Wrong guesses are free until the time runs out.
         {game.config.official && ' This is your official attempt for today.'}
       </p>
       <button

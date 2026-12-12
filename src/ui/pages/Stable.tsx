@@ -52,10 +52,9 @@ export function StablePage({ focus }: { focus?: string }) {
       <Section n={1} title="Your numbers">
         <div className="stat-grid card">
           <Stat label="Streak" v={st.currentStreak} />
-          <Stat label="Best" v={best} />
+          <Stat label="Best score" v={best} />
           <Stat label="Birds" v={birds} />
-          <Stat label="Professor answers" v={professor} />
-          <Stat label="Best streak" v={st.longestStreak} />
+          <Stat label="Twale Prof!" v={professor} />
         </div>
         <p className="small muted" style={{ marginTop: 6 }}>From the daily challenge, played on the day.</p>
       </Section>

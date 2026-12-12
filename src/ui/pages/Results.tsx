@@ -87,7 +87,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
       </section>
 
 
-      <div className="section-title">Your answers</div>
+      <div className="section-title spread"><span>Your answers</span><span className="section-hint">Tap one to review</span></div>
       <section className="card answers-list">
         {g.runs.map((r, i) => {
           const q = qmap.get(r.qid);
@@ -127,11 +127,27 @@ export function ReviewPage({ id, index }: { id: string; index: number }) {
   const g: GameRecord | undefined = data.games.find((x) => x.id === id);
   const [i, setI] = useState(index);
   useEffect(() => setI(index), [index]);
+  const touch = useRef<{ x: number; y: number } | null>(null);
   if (!g) return <div className="card mt-lg">Game not found.</div>;
   const run = g.runs[i];
   const q = run && qmap.get(run.qid);
+  // Swipe left for the next review, right for the previous one.
+  const onTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touch.current = (e.target as HTMLElement).closest('input, textarea') ? null : { x: t.clientX, y: t.clientY };
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const from = touch.current;
+    touch.current = null;
+    if (!from) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - from.x, dy = t.clientY - from.y;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (dx < 0 && i < g.runs.length - 1) navigate(`/review/${g.id}/${i + 1}`, true);
+    if (dx > 0 && i > 0) navigate(`/review/${g.id}/${i - 1}`, true);
+  };
   return (
-    <div>
+    <div onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
       <PageHead title={`Review ${i + 1} of ${g.runs.length}`} back={`/results/${g.id}`} />
       {q ? <FeedbackView q={q} run={run} revealDarkHorse={true} /> : <p>Question no longer available.</p>}
       <div className="row sticky-bottom">

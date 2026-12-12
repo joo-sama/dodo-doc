@@ -154,10 +154,11 @@ export function HomePage() {
             </>
           ) : (
             <>
-              <p style={{ margin: '12px 0 14px', opacity: 0.9 }}>7 questions, 30 seconds each. Every correct answer counts, and the less common ones are worth more seeds.</p>
+              <p style={{ margin: '12px 0 14px', opacity: 0.9 }}>7 Qs, 30 seconds each. Every right answer earns seeds, and the rarer it is, the more you get.</p>
               <button className="btn on-hero block" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
                 <Icon name="play" size={18} /> {dailyInProgress ? 'Continue today’s challenge' : 'Play today'}
               </button>
+              <button className="link-btn lp-howto" onClick={showHowTo}>How to play</button>
               {online.status !== 'in' && (
                 <p className="small guest-note">
                   Playing as a guest: your scores and birds are kept on this device only.{' '}
@@ -166,7 +167,6 @@ export function HomePage() {
               )}
             </>
           )}
-          <button className="link-btn lp-howto" onClick={showHowTo}>How to play →</button>
         </div>
       </Section>
 

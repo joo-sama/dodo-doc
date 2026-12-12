@@ -459,7 +459,7 @@ button.sq { cursor: pointer; }
 .lp-sec-head h2 { margin: 0; font-size: 1.2rem; flex: 1; min-width: 0; }
 .lp-num { width: 28px; height: 28px; flex: none; border-radius: 8px; background: var(--carrot-soft); color: var(--carrot); display: grid; place-items: center; font: 700 0.9rem var(--font); }
 .lp-right { font: 600 0.7rem var(--font); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
-.lp-howto { display: inline-block; margin-top: 12px; color: inherit !important; opacity: 0.85; }
+.lp-howto { display: block; margin: 14px auto 0; font-size: 0.8rem; font-weight: 600; color: inherit !important; opacity: 0.9; text-decoration: underline; text-underline-offset: 3px; }
 .lp-aviary-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font: 600 0.72rem var(--font); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .lp-aviary-foot .link-btn { font: inherit; display: inline-flex; align-items: center; gap: 4px; }
 .lp-empty-bed { width: 32px; height: 32px; border-radius: 16px; border: 1.5px dashed var(--line); }
@@ -494,7 +494,8 @@ button.sq { cursor: pointer; }
 .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); padding: 0; overflow: hidden; }
 .stat { padding: 12px 14px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .stat:nth-child(2n) { border-right: none; }
-.stat:last-child { grid-column: 1 / -1; border-right: none; border-bottom: none; }
+.stat:last-child:nth-child(odd) { grid-column: 1 / -1; border-right: none; }
+.stat:last-child, .stat:nth-last-child(2):nth-child(odd) { border-bottom: none; }
 .stat-l { font: 600 0.66rem var(--font); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .stat-v { font-family: var(--serif); font-size: 1.7rem; font-weight: 700; margin-top: 4px; }
 .recent-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -505,3 +506,8 @@ details.card > summary { cursor: pointer; }
 .lp-credit a { text-decoration: underline; text-underline-offset: 3px; }
 .guest-note { margin: 10px 0 0; opacity: 0.85; text-align: center; }
 .guest-note .link-btn { color: inherit; text-decoration: underline; font-weight: 600; }
+
+.spread.wrap { flex-wrap: wrap; }
+.lp-foot-links .link-btn { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.section-hint { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 0.8rem; }
+.answer-search { margin: 10px 0 4px; }

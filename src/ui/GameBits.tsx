@@ -112,7 +112,7 @@ export function HatchedCard({ bird }: { bird: AnimalInfo }) {
       <div>
         <div className="hatch-kicker">{bird.min}+ seeds</div>
         <div className="hatch-title">{bird.name} unlocked!</div>
-        <div className="small muted">{next ? `Bank it, or keep going for ${article(next.name)}.` : 'The highest bird in the sky.'}</div>
+        <div className="small muted">{next ? `Keep going for ${article(next.name)}.` : 'The highest bird in the sky.'}</div>
       </div>
     </div>
   );

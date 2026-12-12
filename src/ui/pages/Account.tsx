@@ -111,14 +111,14 @@ function SignedIn() {
   const toast = useToast();
   const [name, setName] = useState(online.displayName);
   useEffect(() => setName(online.displayName), [online.displayName]);
-  const syncText = online.syncing ? 'Syncing…' : online.syncStatus === 'saving' ? 'Saving…' : online.syncStatus === 'error' ? 'Not saved yet. Will retry.' : 'All progress saved to your account';
+  const syncText = online.syncing ? 'Syncing…' : online.syncStatus === 'saving' ? 'Saving…' : online.syncStatus === 'error' ? 'Not saved yet. Will retry.' : 'All progress saved';
 
   return (
     <div>
       <PageHead title="Account" />
       <div className="card stack">
-        <div className="spread">
-          <span className="small muted">{online.user?.email}</span>
+        <div className="spread wrap" style={{ gap: 8 }}>
+          <span className="small muted" style={{ overflowWrap: 'anywhere' }}>{online.user?.email}</span>
           <span className={`pill ${online.syncStatus === 'error' ? 'warn' : 'green'}`}>{syncText}</span>
         </div>
         <label className="field"><span>Name shown to friends</span>

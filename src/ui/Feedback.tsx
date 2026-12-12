@@ -23,11 +23,6 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
   const ok = run.status === 'correct';
   const mine = ok && run.answerIndex != null ? q.answers[run.answerIndex] : null;
   const myPoints = mine ? TIER_POINTS[mine.tier] : 0;
-  const higher = q.answers
-    .map((a, i) => ({ a, i }))
-    .filter(({ a }) => TIER_POINTS[a.tier] > myPoints)
-    .sort((x, y) => TIER_POINTS[y.a.tier] - TIER_POINTS[x.a.tier])
-    .slice(0, 3);
   const dhShown = revealDarkHorse || (mine?.darkHorse ?? false);
 
   return (
@@ -50,7 +45,6 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
       <div className="card flat">
         <div className="q-specialty">{q.subspecialty} – {q.specialty}</div>
         <p className="q-text" style={{ fontSize: '1.08rem', marginTop: 6 }}>{spell(q.question)}</p>
-        {mine?.explanation && <p className="small" style={{ margin: "8px 0 0" }}><strong>Why it counts:</strong> {spell(mine.explanation ?? "")}</p>}
         {run.attempts.length > 0 && (
           <div className="small muted" style={{ marginTop: 8 }}>
             Your attempts: {run.attempts.map((a) => a.text).filter(Boolean).join(' – ') || '–'}
@@ -58,53 +52,26 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
         )}
       </div>
 
-      {higher.length > 0 && !compact && (
-        <div className="card flat">
-          <h3>{ok ? 'Higher-scoring answers' : 'Answers you could have given'}</h3>
-          <ul className="answer-list">
-            {higher.map(({ a, i }) => (
-              <li key={i}>
-                <div className="spread">
-                  <strong>{spell(a.canonicalAnswer)}</strong>
-                  <TierBadge tier={a.tier} />
-                </div>
-                {a.explanation && <div className="small muted">{spell(a.explanation)}</div>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
-      {!compact && (
-        <>
-          <div className="card flat">
-            <h3>About this question</h3>
-            <p className="small" style={{ margin: 0 }}>{spell(q.explanation)}</p>
-            {q.jurisdiction && <p className="small muted" style={{ margin: '6px 0 0' }}>Guideline context: {q.jurisdiction}</p>}
-          </div>
-          <AllAnswers q={q} run={run} dhShown={dhShown} />
-          {q.references.length > 0 && (
-            <div className="small faint">
-              References: {q.references.map((r, i) => (
-                <span key={i}>{i > 0 && '; '}{r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.title}</a> : r.title}</span>
-              ))}
-            </div>
-          )}
-          <div className="tiny faint">Review status: {q.reviewStatus}{q.lastReviewed ? ` (${q.lastReviewed})` : ''} – {q.id}</div>
-        </>
-      )}
+      {!compact && <AllAnswers q={q} run={run} dhShown={dhShown} />}
       <QuestionActions q={q} run={run} />
     </div>
   );
 }
 
-/** Every accepted answer, grouped by tier and laid out side by side (same style as the end-of-game sheets). */
-function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShown: boolean }) {
+/** Every accepted answer, grouped by tier, with a search box. */
+function AllAnswers({ q, run }: { q: Question; run: QuestionRun; dhShown: boolean }) {
   const spell = useSpell();
-  const groups = [...TIERS].reverse().map((t) => ({ t, items: q.answers.map((a, i) => ({ a, i })).filter(({ a }) => a.tier === t) })).filter((g) => g.items.length);
+  const [find, setFind] = useState('');
+  const needle = find.trim().toLowerCase();
+  const hit = (a: Question['answers'][number]) => !needle || [a.canonicalAnswer, ...a.aliases].some((t) => t.toLowerCase().includes(needle));
+  const groups = [...TIERS].reverse()
+    .map((t) => ({ t, items: q.answers.map((a, i) => ({ a, i })).filter(({ a }) => a.tier === t && hit(a)) }))
+    .filter((g) => g.items.length);
   return (
-    <details className="disclose card flat">
-      <summary>All {q.answers.length} accepted answers</summary>
+    <div className="card flat">
+      <h3 style={{ margin: 0 }}>All {q.answers.length} answers</h3>
+      <input className="input answer-search" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search answers" aria-label="Search answers" />
+      {groups.length === 0 && <p className="small muted" style={{ margin: '8px 0 0' }}>No answers match “{find.trim()}”.</p>}
       {groups.map(({ t, items }) => (
         <div key={t} className="sheet-tier">
           <span className={`tier-chip tf-${t}`}>{TIER_LABELS[t as Tier]} – {TIER_POINTS[t as Tier]}</span>
@@ -120,7 +87,7 @@ function AllAnswers({ q, run, dhShown }: { q: Question; run: QuestionRun; dhShow
           </div>
         </div>
       ))}
-    </details>
+    </div>
   );
 }
 

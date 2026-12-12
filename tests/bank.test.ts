@@ -38,4 +38,8 @@ describe('question bank', () => {
     }
     expect(problems).toEqual([]);
   });
+  it('recognises misspelt known-incorrect answers', () => {
+    const q = all.find((x) => x.id === 'NERV-0010')!;
+    for (const t of ['gillian barre', 'guillan barre', 'gulian bare']) expect(matchAnswer(t, q, lex).kind).toBe('incorrect');
+  });
 });
