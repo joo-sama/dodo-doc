@@ -575,3 +575,6 @@ details.privacy[open] > summary::after { transform: rotate(-135deg); margin-bott
 .hero-head h2 { margin: 0; font-size: var(--t-head); }
 .hero-play { margin-top: 14px; }
 .hero-replay { display: block; margin: 12px auto 0; }
+
+.lp-today { margin-top: 16px; }
+.aviary-slim p { margin: 6px 0 0; }

@@ -14,7 +14,6 @@ import { APP } from '../../config.ts';
 import { launchDaily, type LaunchResult } from '../launch.ts';
 import { useShare } from '../share.ts';
 import { DayList, DotList, pastDays } from './Archive.tsx';
-import { GAMES } from './MiniGames.tsx';
 import { MODE_LABELS } from '../../engine/game.ts';
 import { AviaryFields } from '../aviary/AviaryFields.tsx';
 import { countsForAviary } from '../../engine/aviary.ts';
@@ -76,7 +75,8 @@ export function HomePage() {
   const reduced = settings.reducedMotion === 'on' || (settings.reducedMotion === 'system' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   const name = online.status === 'in' ? online.displayName || 'Player' : 'Guest';
-  const recentDays = pastDays(today);
+  const recentDays = pastDays(today, 4);
+  const allPast = pastDays(today).length;
   const { share, latestBird } = useShare();
   const shareAviary = () => share(latestBird());
   const [howTo, setHowTo] = useState(false);
@@ -115,24 +115,7 @@ export function HomePage() {
         </button>
       )}
 
-      <section className="card aviary-card mt" aria-labelledby="aviary-h">
-        <div className="spread">
-          <strong id="aviary-h">Your aviary</strong>
-          <span className="pill carrot" title="Current daily streak"><Icon name="flame" size={14} /> {stats.currentStreak}-day streak</span>
-        </div>
-        <AviaryFields
-          birds={flock}
-          onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
-          reducedMotion={reduced}
-          empty={<div className="aviary-empty">No birds yet</div>}
-        />
-        <div className="lp-aviary-foot">
-          <span>{flock.length ? 'Tap the grass to feed' : ''}</span>
-          <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
-        </div>
-      </section>
-
-      <section className="lp-sec" aria-labelledby="today-h">
+      <section className="lp-sec lp-today" aria-labelledby="today-h">
         <div className="card hero">
           <div className="hero-head">
             <h2 id="today-h">Today’s challenge</h2>
@@ -150,13 +133,50 @@ export function HomePage() {
         </div>
       </section>
 
+      {flock.length === 0 ? (
+        <section className="card aviary-slim mt" aria-labelledby="aviary-h">
+          <div className="spread">
+            <strong id="aviary-h">Your aviary</strong>
+            <span className="pill carrot" title="Current daily streak"><Icon name="flame" size={14} /> {stats.currentStreak}-day streak</span>
+          </div>
+          <p className="small muted">Play today’s challenge to raise your first bird.</p>
+        </section>
+      ) : (
+        <section className="card aviary-card mt" aria-labelledby="aviary-h">
+        <div className="spread">
+          <strong id="aviary-h">Your aviary</strong>
+          <span className="pill carrot" title="Current daily streak"><Icon name="flame" size={14} /> {stats.currentStreak}-day streak</span>
+        </div>
+        <AviaryFields
+          birds={flock}
+          onFed={() => updateAviary((a) => ({ fed: a.fed + 1 }))}
+          reducedMotion={reduced}
+          empty={<div className="aviary-empty">No birds yet</div>}
+        />
+        <div className="lp-aviary-foot">
+          <span>{flock.length ? 'Tap the grass to feed' : ''}</span>
+          <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
+        </div>
+      </section>
+      )}
 
-      <Section n={3} title="Mini-games">
-        <MiniList />
+
+      <Section n={3} title="More ways to play">
+        <div className="mode-grid">
+          <button className="card card-link mode-card featured" onClick={() => navigate('/mini')}>
+            <span className="mode-icon"><Icon name="puzzle" /></span>
+            <span style={{ flex: 1 }}>
+              <strong>Mini-games</strong>
+              <span className="small muted" style={{ display: 'block' }}>3 rounds, 1 seed per round</span>
+            </span>
+            <span className="btn sm">Play</span>
+          </button>
+        </div>
       </Section>
 
       <Section n={4} title="Past days">
         <DayList dates={recentDays} />
+        {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={16} /> All past days</button>}
       </Section>
 
       <footer className="lp-foot">
@@ -282,24 +302,3 @@ function FriendsSection() {
   );
 }
 
-/** Every mini-game by name, with Play, Continue or today's score. */
-function MiniList() {
-  const { data, today } = useApp();
-  const recs = data.meta.minigames ?? {};
-  return (
-    <ul className="list card day-list" style={{ padding: '0 16px' }}>
-      {GAMES.map((g) => {
-        const day = recs[g.id]?.day?.date === today ? recs[g.id]!.day! : null;
-        const sum = day ? day.scores.reduce((a, b) => a + b, 0) : 0;
-        return (
-          <li key={g.id} className="spread day-row">
-            <div className="day-date">{g.name}</div>
-            {day?.done
-              ? <span className="small muted">Done · {sum} {sum === 1 ? 'seed' : 'seeds'}</span>
-              : <button className="btn sm" onClick={() => navigate(`/mini/${g.id}`)}>{day ? 'Continue' : 'Play'}</button>}
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
