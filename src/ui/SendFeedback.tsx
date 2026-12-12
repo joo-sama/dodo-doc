@@ -45,7 +45,7 @@ export function SendFeedback({ className = 'link-btn', label = 'Send feedback' }
             <input className="input" type="email" maxLength={200} autoComplete="email" inputMode="email" value={replyTo} onChange={(e) => setReplyTo(e.target.value)} />
           </label>
           <p className="small muted" style={{ margin: 0 }}>
-            Please don’t include any patient details. Only the Fledged team reads feedback, and your email is used only to reply to you.
+            Please don’t include any sensitive information. Only the Fledged team reads feedback, and your email is used only to reply to you.
           </p>
           <button className="btn primary block" disabled={busy || !message.trim()}>{busy ? 'Sending…' : 'Send'}</button>
         </form>
