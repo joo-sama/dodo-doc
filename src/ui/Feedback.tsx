@@ -62,6 +62,7 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
 function AllAnswers({ q, run }: { q: Question; run: QuestionRun; dhShown: boolean }) {
   const spell = useSpell();
   const [find, setFind] = useState('');
+  const [open, setOpen] = useState(false);
   const needle = find.trim().toLowerCase();
   const hit = (a: Question['answers'][number]) => !needle || [a.canonicalAnswer, ...a.aliases].some((t) => t.toLowerCase().includes(needle));
   const groups = [...TIERS].reverse()
@@ -71,8 +72,13 @@ function AllAnswers({ q, run }: { q: Question; run: QuestionRun; dhShown: boolea
     <div className="card flat">
       <h3 style={{ margin: 0 }}>All answers</h3>
       <input className="input answer-search" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search answers" aria-label="Search answers" />
-      {groups.length === 0 && <p className="small muted" style={{ margin: '8px 0 0' }}>No answers match “{find.trim()}”.</p>}
-      {groups.map(({ t, items }) => (
+      {!needle && (
+        <button type="button" className="link-btn answers-toggle" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+          {open ? 'Hide the list' : 'Show the full list'}
+        </button>
+      )}
+      {(open || needle) && groups.length === 0 && <p className="small muted" style={{ margin: '8px 0 0' }}>No answers match “{find.trim()}”.</p>}
+      {(open || needle) && groups.map(({ t, items }) => (
         <div key={t} className="sheet-tier">
           <span className={`tier-chip tf-${t}`}>{TIER_LABELS[t as Tier]} – {TIER_POINTS[t as Tier]}</span>
           <div className="sheet-answers">

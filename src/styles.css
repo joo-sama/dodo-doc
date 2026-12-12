@@ -517,3 +517,4 @@ details.card > summary { cursor: pointer; }
 .privacy li { margin-bottom: 6px; }
 .how-to { padding-left: 20px; margin: 0; }
 .how-to li { margin-bottom: 8px; }
+.answers-toggle { display: block; margin: 8px auto 4px; font-weight: 600; color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
