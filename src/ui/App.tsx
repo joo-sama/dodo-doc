@@ -24,7 +24,7 @@ export function App() {
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
     const paint = () => {
       const dark = settings.theme === 'dark' || (settings.theme === 'system' && mq.matches);
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1c1b22' : '#fbf7f9');
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#1b1520' : '#ffffff');
     };
     paint();
     mq.addEventListener?.('change', paint);
