@@ -96,7 +96,7 @@ export function ArchivePage() {
       <p className="muted small">
         Every daily challenge from the last {PAST_DAYS} days is free to play. Birds only join your aviary when you play a day’s challenge on the day itself, so past days are just for fun and practice.
       </p>
-      <DayList dates={dates} showTomorrow />
+      <DayList dates={dates} />
       {!dates.length && <p className="small muted center mt">No past days yet. Come back tomorrow!</p>}
     </div>
   );

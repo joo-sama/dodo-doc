@@ -1,7 +1,7 @@
 import { SendFeedback } from '../SendFeedback.tsx';
 import React, { useRef, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
-import { Seg, Switch, download, readFile, useConfirm, useToast } from '../components.tsx';
+import { download, readFile, useConfirm, useToast } from '../components.tsx';
 import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { checkBackup } from '../../storage/model.ts';
@@ -50,15 +50,14 @@ export function SettingsBody() {
 
   return (
     <div>
-      <div className="card stack">
-        <label className="field"><span>Appearance</span>
-          <Seg label="Appearance" value={s.theme} onChange={(v) => set({ theme: v, themeChosen: true })} options={[{ value: 'system', label: 'Automatic' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
-        </label>
-        <p className="small muted" style={{ margin: 0 }}>Automatic follows your phone.</p>
-      </div>
-
-      <div className="card stack mt">
-        <Switch checked={!s.sound.muted} onChange={(v) => set({ sound: { ...s.sound, muted: !v, correct: true, incorrect: true, countdown: true, reward: true } })} label="Sound effects" hint="Little chimes for answers, the last five seconds and new birds." />
+      <div className="section-title">Appearance</div>
+      <div className="card choice-list" role="radiogroup" aria-label="Appearance">
+        {([['system', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']] as const).map(([v, label]) => (
+          <button key={v} type="button" role="radio" aria-checked={s.theme === v} className={`choice-row ${s.theme === v ? 'on' : ''}`} onClick={() => set({ theme: v, themeChosen: true })}>
+            <span>{label}</span>
+            {s.theme === v && <Icon name="check" size={18} />}
+          </button>
+        ))}
       </div>
 
       <div className="section-title">Your data</div>

@@ -471,7 +471,7 @@ button.sq { cursor: pointer; }
 .lp-sec-head h2 { margin: 0; font-size: var(--t-head); flex: 1; min-width: 0; }
 .lp-num { width: 28px; height: 28px; flex: none; border-radius: 8px; background: var(--carrot-soft); color: var(--carrot); display: grid; place-items: center; font: 700 var(--t-body) var(--font); }
 .lp-right { font: 600 var(--t-small) var(--font); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
-.lp-howto { display: block; margin: 14px auto 0; font-size: var(--t-small); font-weight: 600; color: inherit !important; opacity: 0.9; text-decoration: underline; text-underline-offset: 3px; }
+.lp-howto { display: inline-block; margin: 0; font-size: var(--t-small); font-weight: 600; color: inherit !important; opacity: 0.9; text-decoration: underline; text-underline-offset: 3px; }
 .lp-aviary-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font: 600 var(--t-small) var(--font); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .lp-aviary-foot .link-btn { font: inherit; display: inline-flex; align-items: center; gap: 4px; }
 .lp-empty-bed { width: 32px; height: 32px; border-radius: 16px; border: 1.5px dashed var(--line); }
@@ -544,3 +544,13 @@ details.card > summary { cursor: pointer; }
 .board-foot .icon-link { display: inline-flex; align-items: center; gap: 6px; }
 .invite-code { font-weight: 700; letter-spacing: 0.12em; }
 .card > .switch-row:only-child { padding: 0; }
+
+.hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.hero-top .hero-cats { flex: 1; min-width: 0; }
+.hero-timer { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; background: var(--carrot-soft); color: var(--carrot); font-size: var(--t-small); font-weight: 600; font-variant-numeric: tabular-nums; }
+.hero-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
+.choice-list { padding: 0 16px; }
+.choice-row { display: flex; width: 100%; align-items: center; justify-content: space-between; min-height: 46px; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--text); font: inherit; font-size: var(--t-body); cursor: pointer; text-align: left; }
+.choice-row:last-child { border-bottom: 0; }
+.choice-row.on { font-weight: 600; }
+.choice-row svg { color: var(--carrot); }

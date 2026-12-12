@@ -136,24 +136,27 @@ export function HomePage() {
 
       <Section n={1} title="Today’s challenge">
         <div className="card hero">
-          {themes.length > 0 && (
-            <p className="hero-cats" aria-label="Today's categories"><DotList items={themes} /></p>
-          )}
-          {done ? (
-            <>
-              <div className="row mt wrap">
+          <div className="hero-top">
+            <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
+            <span className="hero-timer" aria-label={done ? `New challenge in ${hms}` : `Ends in ${hms}`}>
+              <Icon name="clock" size={14} /> {done ? 'Next in' : 'Ends in'} {hms}
+            </span>
+          </div>
+          <div className="hero-actions">
+            {done ? (
+              <>
+                <button className="link-btn lp-howto" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>
                 <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results →</button>
-                <button className="btn on-hero-ghost" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>
-              </div>
-            </>
-          ) : (
-            <>
-              <button className="btn on-hero block" style={{ marginTop: 14 }} onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
-                <Icon name="play" size={18} /> {dailyInProgress ? 'Continue today’s challenge' : 'Play today'}
-              </button>
-              <button className="link-btn lp-howto" onClick={showHowTo}>How to play</button>
-            </>
-          )}
+              </>
+            ) : (
+              <>
+                <button className="link-btn lp-howto" onClick={showHowTo}>How to play</button>
+                <button className="btn on-hero" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
+                  <Icon name="play" size={16} /> {dailyInProgress ? 'Continue' : 'Play today'}
+                </button>
+              </>
+            )}
+          </div>
         </div>
       </Section>
 
@@ -172,8 +175,8 @@ export function HomePage() {
         </div>
       </Section>
 
-      <Section n={4} title="Past days" right={`Last ${allPast} days free`}>
-        <DayList dates={recentDays} showTomorrow opensIn={hms} />
+      <Section n={4} title="Past days">
+        <DayList dates={recentDays} />
         {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={16} /> All past days</button>}
       </Section>
 

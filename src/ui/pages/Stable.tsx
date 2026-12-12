@@ -99,20 +99,14 @@ export function StablePage({ focus }: { focus?: string }) {
             </>
           ) : (
             <>
-              <p className="small" style={{ margin: 0 }}>You’re playing as a guest, so progress is saved on this device only.</p>
+              <p className="small muted">You’re playing as a guest, so progress is saved on this device only.</p>
               <button className="btn primary block" onClick={() => navigate('/account')}>Log in or create a free account</button>
             </>
           )}
-        </div>
-        <div className="mt"><SettingsBody /></div>
-        <div className="card stack mt">
           <button className="btn block" onClick={invite}><Icon name="share" size={16} /> Invite friends</button>
-          {online.status === 'in' && (
-            <>
-              <button className="btn block" onClick={acts.logOut}>Log out</button>
-            </>
-          )}
+          {online.status === 'in' && <button className="btn block" onClick={acts.logOut}>Log out</button>}
         </div>
+        <SettingsBody />
         <p className="center mt"><button className="link-btn" onClick={() => navigate('/')}>← Back to Fledged</button></p>
       </Section>
     </div>
