@@ -15,6 +15,12 @@ import { addDays } from '../engine/dates.ts';
 import { navigate } from '../ui/router.ts';
 
 const goToAccount = () => navigate('/account', true);
+/** Set when someone asks for a reset email, so the link that comes back is treated as a reset. */
+const RESET_KEY = 'fledged:passwordReset';
+const resetPending = () => {
+  try { const t = Number(localStorage.getItem(RESET_KEY)); return t > 0 && Date.now() - t < 2 * 3600_000; } catch { return false; }
+};
+const clearResetPending = () => { try { localStorage.removeItem(RESET_KEY); } catch { /* ignore */ } };
 
 export interface Group {
   id: string;
@@ -57,6 +63,10 @@ export interface OnlineApi {
   /** A message for the login form after an email link (e.g. "Your email is confirmed"). */
   authNotice: string | null;
   clearAuthNotice: () => void;
+  /** True after a password-reset link logged the player in: show the new-password form. */
+  recovery: boolean;
+  requestPasswordReset: (email: string) => Promise<void>;
+  setNewPassword: (password: string) => Promise<void>;
   groups: () => Promise<Group[]>;
   createGroup: (name: string) => Promise<Group>;
   joinGroup: (code: string) => Promise<Group>;
@@ -100,6 +110,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
   const [submissions, setSubmissions] = useState<Record<string, Submission>>({});
   const [authNotice, setAuthNotice] = useState<string | null>(null);
   const clearAuthNotice = useCallback(() => setAuthNotice(null), []);
+  const [recovery, setRecovery] = useState(false);
   const syncStatus = useSyncExternalStore((f) => sync.subscribe(f), () => sync.status);
   const syncError = useSyncExternalStore((f) => sync.subscribe(f), () => sync.lastError);
   const busy = useRef(false);
@@ -198,17 +209,26 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     const code = params.get('code');
     const failed = params.get('error_description') || params.get('error');
     if (code || failed) history.replaceState(null, '', `${location.pathname}${location.hash}`);
+    const isReset = (code || failed) && resetPending();
+    const linkFailed = () => {
+      setAuthNotice(isReset ? 'That reset link didn’t work. Open it in the browser where you asked for it, or ask for a new one.' : 'Your email is confirmed. Log in to finish.');
+      goToAccount();
+    };
     const exchange = code
       ? db.auth.exchangeCodeForSession(code).then(({ error }) => {
-          if (error) { setAuthNotice('Your email is confirmed. Log in to finish.'); goToAccount(); }
-        }, () => { setAuthNotice('Your email is confirmed. Log in to finish.'); goToAccount(); })
+          if (error) return linkFailed();
+          if (isReset) { clearResetPending(); setRecovery(true); goToAccount(); }
+        }, linkFailed)
       : Promise.resolve();
     if (failed) {
-      setAuthNotice(/expired|invalid/i.test(failed) ? 'That link has expired or was already used. Try logging in.' : 'That link didn’t work. Try logging in.');
+      setAuthNotice(/expired|invalid/i.test(failed) ? 'That link has expired or was already used. Try again.' : 'That link didn’t work. Try again.');
       goToAccount();
     }
     void exchange.then(() => db.auth.getSession()).then(({ data }) => apply(data.session?.user ?? null));
-    const { data: sub } = db.auth.onAuthStateChange((_e, session) => apply(session?.user ?? null));
+    const { data: sub } = db.auth.onAuthStateChange((e, session) => {
+      if (e === 'PASSWORD_RECOVERY') { clearResetPending(); setRecovery(true); goToAccount(); }
+      apply(session?.user ?? null);
+    });
     return () => sub.subscription.unsubscribe();
   }, [api.ready, reconcile]);
 
@@ -301,6 +321,18 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     if (error) throw new Error(errorText(error));
   }, []);
 
+  const requestPasswordReset = useCallback(async (email: string) => {
+    try { localStorage.setItem(RESET_KEY, String(Date.now())); } catch { /* ignore */ }
+    const { error } = await supabase().auth.resetPasswordForEmail(email, { redirectTo: siteAddress() });
+    if (error) throw new Error(errorText(error));
+  }, []);
+
+  const setNewPassword = useCallback(async (password: string) => {
+    const { error } = await supabase().auth.updateUser({ password });
+    if (error) throw new Error(errorText(error));
+    setRecovery(false);
+  }, []);
+
   const signInWithGoogle = useCallback(async () => {
     const { error } = await supabase().auth.signInWithOAuth({ provider: 'google', options: { redirectTo: siteAddress() } });
     if (error) throw new Error(errorText(error));
@@ -363,7 +395,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
   const value: OnlineApi = {
     status, user, displayName, syncStatus, syncError, syncing, submissions,
     signUp, signIn, signInWithGoogle, signOut, deleteAccount, rename, groups, createGroup, joinGroup, leaveGroup, board,
-    authNotice, clearAuthNotice,
+    authNotice, clearAuthNotice, recovery, requestPasswordReset, setNewPassword,
   };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

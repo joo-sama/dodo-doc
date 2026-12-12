@@ -578,3 +578,5 @@ details.privacy[open] > summary::after { transform: rotate(-135deg); margin-bott
 
 .lp-today { margin-top: 16px; }
 .aviary-slim p { margin: 6px 0 0; }
+
+.forgot-link { align-self: center; color: var(--text); text-decoration: underline; text-underline-offset: 3px; }

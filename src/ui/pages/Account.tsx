@@ -16,7 +16,84 @@ const PENDING_JOIN = 'medsafari:pendingJoin';
 export function AccountPage() {
   const online = useOnline();
   if (online.status === 'loading') return <div><PageHead title="Account" /><div className="card center muted">Checking login…</div></div>;
+  if (online.status === 'in' && online.recovery) return <NewPasswordForm />;
   return online.status === 'in' ? <SignedIn /> : <SignInForm />;
+}
+
+function NewPasswordForm() {
+  const online = useOnline();
+  const toast = useToast();
+  const [password, setPassword] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const save = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      await online.setNewPassword(password);
+      toast('Password updated');
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <div>
+      <PageHead title="Set a new password" />
+      <form className="card stack" onSubmit={save}>
+        <p className="small">You’re logged in as {online.user?.email}. Choose a new password.</p>
+        <label className="field"><span>New password</span>
+          <input className="input" type="password" required minLength={6} value={password} autoComplete="new-password" autoFocus onChange={(e) => setPassword(e.target.value)} />
+        </label>
+        {error && <p className="small" role="alert" style={{ color: 'var(--danger)' }}>{error}</p>}
+        <button className="btn primary block" disabled={busy}>{busy ? 'One moment…' : 'Save new password'}</button>
+      </form>
+    </div>
+  );
+}
+
+function ForgotPassword({ initialEmail, onBack }: { initialEmail: string; onBack: () => void }) {
+  const online = useOnline();
+  const [email, setEmail] = useState(initialEmail);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [sent, setSent] = useState(false);
+  const send = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    try {
+      await online.requestPasswordReset(email.trim());
+      setSent(true);
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <div>
+      <PageHead title="Reset your password" />
+      {sent ? (
+        <div className="card stack">
+          <p className="small">If there’s an account for <strong>{email.trim()}</strong>, we’ve sent it a link to reset your password. Open the link in this browser.</p>
+          <button className="btn block" onClick={onBack}>Back to log in</button>
+        </div>
+      ) : (
+        <form className="card stack" onSubmit={send}>
+          <p className="small">Enter your email and we’ll send you a link to set a new password.</p>
+          <label className="field"><span>Email</span>
+            <input className="input" type="email" required value={email} autoComplete="email" inputMode="email" autoFocus onChange={(e) => setEmail(e.target.value)} />
+          </label>
+          {error && <p className="small" role="alert" style={{ color: 'var(--danger)' }}>{error}</p>}
+          <button className="btn primary block" disabled={busy}>{busy ? 'One moment…' : 'Send reset link'}</button>
+          <button type="button" className="btn block" onClick={onBack}>Back to log in</button>
+        </form>
+      )}
+    </div>
+  );
 }
 
 function SignInForm() {
@@ -30,6 +107,7 @@ function SignInForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [sent, setSent] = useState(false);
+  const [forgot, setForgot] = useState(false);
   const games = data.games.length;
 
   const submit = async (e: React.FormEvent) => {
@@ -53,6 +131,8 @@ function SignInForm() {
       setBusy(false);
     }
   };
+
+  if (forgot) return <ForgotPassword initialEmail={email} onBack={() => { setForgot(false); setMode('in'); }} />;
 
   if (sent) {
     return (
@@ -93,6 +173,7 @@ function SignInForm() {
           </label>
           {error && <p className="small" role="alert" style={{ color: 'var(--danger)', margin: 0 }}>{error}</p>}
           <button className="btn primary block" disabled={busy}>{busy ? 'One moment…' : mode === 'up' ? 'Create account' : 'Log in'}</button>
+          {mode === 'in' && <button type="button" className="link-btn small forgot-link" onClick={() => setForgot(true)}>Forgot password?</button>}
         </form>
         {ONLINE.google && (
           <button className="btn block" disabled={busy} onClick={() => online.signInWithGoogle().catch((e) => setError(e.message))}>Continue with Google</button>
