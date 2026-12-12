@@ -1,4 +1,5 @@
 import { animalForScore } from '../../engine/scoring.ts';
+import { SendFeedback } from '../SendFeedback.tsx';
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { navigate } from '../router.ts';
@@ -214,6 +215,7 @@ export function HomePage() {
               <button className="link-btn" onClick={() => navigate('/account')}>Log in or sign up</button>
             </>
           )}
+          <SendFeedback />
         </div>
         <p className="disclaimer">{DISCLAIMER}</p>
         <p className="disclaimer"><strong>About.</strong> {ABOUT}</p>

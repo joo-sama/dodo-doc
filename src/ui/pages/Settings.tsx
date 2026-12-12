@@ -1,3 +1,4 @@
+import { SendFeedback } from '../SendFeedback.tsx';
 import React, { useRef, useState } from 'react';
 import { useApp } from '../AppContext.tsx';
 import { Seg, Switch, download, readFile, useConfirm, useToast } from '../components.tsx';
@@ -71,6 +72,12 @@ export function SettingsBody() {
           <button className="btn" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={18} /> Restore</button>
         </div>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) importBackup(f); e.target.value = ''; }} />
+      </div>
+
+      <div className="section-title">Feedback</div>
+      <div className="card stack">
+        <p className="small muted" style={{ margin: 0 }}>Found a bug, or have an idea? Tell us. To report a problem with one question, use “Flag an issue” on that question’s review page instead.</p>
+        <SendFeedback className="btn" label="Send feedback" />
       </div>
 
       <div className="section-title">Reset</div>
