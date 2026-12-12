@@ -134,21 +134,23 @@ export function HomePage() {
         </div>
       </section>
 
-      <Section n={1} title="Today’s challenge" right={<span className="hero-timer"><Icon name="clock" size={14} /> {done ? 'Next in' : 'Ends in'} {hms}</span>}>
+      <section className="lp-sec" aria-labelledby="today-h">
         <div className="card hero">
-          <div className="hero-actions">
-            <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
-            {done ? (
-              <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results</button>
-            ) : (
-              <button className="btn on-hero" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
-                {dailyInProgress ? 'Continue' : 'Play'}
-              </button>
-            )}
+          <div className="hero-head">
+            <h2 id="today-h">Today’s challenge</h2>
+            <span className="hero-timer"><Icon name="clock" size={14} /> {done ? 'Next in' : 'Ends in'} {hms}</span>
           </div>
+          <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
+          {done ? (
+            <button className="btn on-hero block hero-play" onClick={() => navigate(`/results/${done.id}`)}>Results</button>
+          ) : (
+            <button className="btn on-hero block hero-play" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
+              {dailyInProgress ? 'Continue' : 'Play'}
+            </button>
+          )}
           {done && <button className="link-btn lp-howto hero-replay" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>}
         </div>
-      </Section>
+      </section>
 
 
       <Section n={3} title="More ways to play">

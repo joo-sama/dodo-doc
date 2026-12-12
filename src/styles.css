@@ -177,7 +177,7 @@ label.field > span { display: block; font-size: var(--t-body); color: var(--mute
 .page-head { display: flex; align-items: center; gap: 6px; margin: 0 0 14px -8px; }
 .page-head h1 { margin: 0; font-size: var(--t-title); }
 /* Daily hero */
-.hero { position: relative; overflow: hidden; background: var(--hero-bg); color: var(--text); border: none; padding: 20px; }
+.hero { position: relative; overflow: hidden; background: var(--hero-bg); color: var(--text); border: none; padding: 16px; }
 .hero h2 { color: var(--text); font-size: var(--t-head); }
 .hero .muted { color: var(--muted); }
 .hero .btn.on-hero { background: var(--ink); color: var(--on-ink); border-color: transparent; }
@@ -570,3 +570,8 @@ details.privacy > summary::after { content: ''; flex: none; width: 7px; height: 
 details.privacy[open] > summary::after { transform: rotate(-135deg); margin-bottom: -2px; }
 
 .lp-right .hero-timer { text-transform: none; letter-spacing: 0; }
+
+.hero-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.hero-head h2 { margin: 0; font-size: var(--t-head); }
+.hero-play { margin-top: 14px; }
+.hero-replay { display: block; margin: 12px auto 0; }
