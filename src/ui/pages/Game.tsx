@@ -12,7 +12,6 @@ import { navigate } from '../router.ts';
 import { Icon } from '../Icons.tsx';
 import { CarrotCount, useConfirm, useSpell, useToast } from '../components.tsx';
 import { FeedbackView } from '../Feedback.tsx';
-import { sendFlag } from '../../online/flags.ts';
 import { play, unlockAudio } from '../sound.ts';
 import { HatchedCard, ScoreTrack, TierSquares, hatchedOn, tierLine } from '../GameBits.tsx';
 import { Seed } from '../Animals.tsx';
@@ -176,7 +175,7 @@ type LastResult = { result: MatchResult; text: string } | null;
 
 function QuestionView({ game, q, now }: { game: GameState; q: Question; now: number }) {
   const api = useApp();
-  const { setActiveGame, lexicon, settings, addNote, data } = api;
+  const { setActiveGame, lexicon, settings } = api;
   const spell = useSpell();
   const toast = useToast();
   const run = game.runs[game.index];
@@ -225,6 +224,7 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
           play('correct', settings);
         } else {
           if (out.result.kind === 'incorrect' || out.result.kind === 'unrecognized' || out.result.kind === 'multiple') play('incorrect', settings);
+          if (out.result.kind === 'unrecognized') toast('Oops, that answer isn’t on our sheet');
           setText('');
           inputRef.current?.focus();
         }
@@ -242,14 +242,6 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
     setActiveGame(next);
     if (next.runs[next.index].status === 'correct') play('correct', settings);
     busy.current = false;
-  };
-
-  const flagUnrecognised = (attemptText: string) => {
-    const exists = data.notebook.some((n) => n.type === 'unrecognized' && n.qid === q.id && n.text?.toLowerCase() === attemptText.toLowerCase());
-    if (exists) return toast('Already flagged. Thank you!');
-    addNote({ type: 'unrecognized', qid: q.id, text: attemptText, status: 'open' });
-    void sendFlag({ qid: q.id, reason: 'Missing valid answer', attempt: attemptText });
-    toast('Thanks! We’ll check whether it should count.');
   };
 
   const attempts = run.attempts.slice().reverse();
@@ -330,11 +322,6 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
                   <span className="muted">— {attemptLabel(a.kind)}</span>
                   {a.kind === 'incorrect' && <AttemptNote q={q} text={a.text} />}
                   {a.kind === 'vague' && <VagueNote q={q} text={a.text} />}
-                  {a.kind === 'unrecognized' && !closed && (
-                    <button className="btn sm ghost" style={{ minHeight: 30, padding: '0 6px', marginLeft: 4 }} onClick={() => flagUnrecognised(a.text)}>
-                      Flag for review
-                    </button>
-                  )}
                 </span>
               </li>
             ))}
@@ -380,7 +367,7 @@ function attemptLabel(kind: string): string {
     case 'incorrect':
       return 'not correct';
     case 'unrecognized':
-      return 'not recognised (may be missing from the bank)';
+      return 'not on our sheet';
     case 'ambiguous':
       return 'needs clarifying';
     case 'vague':

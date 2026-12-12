@@ -316,8 +316,8 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
     kind: 'unrecognized',
     knownTerm: knownElsewhere,
     message: knownElsewhere
-      ? 'A real term, but not on the accepted list for this question.'
-      : 'Not recognised. It may be wrong, or missing from the answer bank.',
+      ? 'Oops, that answer isn’t on our sheet.'
+      : 'Oops, that answer isn’t on our sheet.',
   };
 }
 
