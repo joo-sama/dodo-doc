@@ -5,7 +5,7 @@
   {
    "id": "HLIF-0001",
    "question": "Name something you would find on a hospital ward",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -1629,7 +1629,7 @@
   {
    "id": "HLIF-0002",
    "question": "Name a piece of equipment found in an operating theatre",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Anaesthesia & Critical Care",
    "subspecialty": "Hospital life",
    "tags": [
@@ -3220,7 +3220,7 @@
   {
    "id": "HLIF-0003",
    "question": "Name a hospital department, unit or clinic",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -4739,7 +4739,7 @@
   {
    "id": "HLIF-0004",
    "question": "Name a job or role in a hospital team",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -6127,7 +6127,7 @@
   {
    "id": "HLIF-0005",
    "question": "Name an abbreviation commonly written in ward notes",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -8854,7 +8854,7 @@
   {
    "id": "HLIF-0006",
    "question": "Name a procedure done at a patient's bedside",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -10099,7 +10099,7 @@
   {
    "id": "HLIF-0007",
    "question": "Name a chart, form or document in a patient's hospital record",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Forensic Medicine & Ethics",
    "subspecialty": "Hospital life",
    "tags": [
@@ -11193,7 +11193,7 @@
   {
    "id": "HLIF-0008",
    "question": "Name a piece of medical equipment",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -12664,7 +12664,7 @@
   {
    "id": "HLIF-0009",
    "question": "Name a disposable item used in hospital",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -13901,7 +13901,7 @@
   {
    "id": "HLIF-0010",
    "question": "Name a piece of equipment used to examine a patient",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -14939,7 +14939,7 @@
   {
    "id": "HLIF-0011",
    "question": "Name something that can go wrong during a hospital stay",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -16078,7 +16078,7 @@
   {
    "id": "HLIF-0012",
    "question": "Name a room or place inside a hospital",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -17259,7 +17259,7 @@
   {
    "id": "HLIF-0013",
    "question": "Name something a house officer does at work",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -18436,7 +18436,7 @@
   {
    "id": "HLIF-0014",
    "question": "Name something medical students do on clinical postings",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -19540,7 +19540,7 @@
   {
    "id": "HLIF-0015",
    "question": "Name a stage, exam or title in a doctor's career",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -20673,7 +20673,7 @@
   {
    "id": "HLIF-0016",
    "question": "Name a quick test you can do at the bedside or on the ward",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Internal Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -21778,7 +21778,7 @@
   {
    "id": "HLIF-0017",
    "question": "Name something a nurse does during a shift",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [
@@ -23027,7 +23027,7 @@
   {
    "id": "HLIF-0018",
    "question": "Name something a patient might bring into hospital",
-   "category": "On the Wards",
+   "category": "Hospital Life",
    "specialty": "Community Medicine",
    "subspecialty": "Hospital life",
    "tags": [

@@ -5,7 +5,7 @@
   {
    "id": "MIND-0001",
    "question": "Name a mental health condition",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "General psychiatry",
    "tags": [
@@ -1128,7 +1128,7 @@
   {
    "id": "MIND-0002",
    "question": "Name a symptom of depression or anxiety",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Mood disorders",
    "tags": [
@@ -2056,7 +2056,7 @@
   {
    "id": "MIND-0003",
    "question": "Name a phobia",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Anxiety disorders",
    "tags": [
@@ -3569,7 +3569,7 @@
   {
    "id": "MIND-0004",
    "question": "Name a term from psychology or psychoanalysis",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychodynamics",
    "tags": [
@@ -4977,7 +4977,7 @@
   {
    "id": "MIND-0005",
    "question": "Name a sign, symptom or complication of an eating disorder",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Eating disorders",
    "tags": [
@@ -5964,7 +5964,7 @@
   {
    "id": "MIND-0006",
    "question": "Name a substance or activity people can get addicted to",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Addiction psychiatry",
    "tags": [
@@ -6888,7 +6888,7 @@
   {
    "id": "MIND-0007",
    "question": "Name a non-drug treatment or service used in mental health care",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychological therapies",
    "tags": [
@@ -8013,7 +8013,7 @@
   {
    "id": "MIND-0008",
    "question": "Name a sleep problem, or something that disrupts sleep",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Sleep medicine",
    "tags": [
@@ -8977,7 +8977,7 @@
   {
    "id": "MIND-0009",
    "question": "Name a symptom of psychosis or mania",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychosis",
    "tags": [
@@ -9869,7 +9869,7 @@
   {
    "id": "MIND-0010",
    "question": "Name a cause of low mood or depression",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Mood disorders",
    "tags": [
@@ -10828,7 +10828,7 @@
   {
    "id": "MIND-0011",
    "question": "Name a risk factor for suicide or self-harm",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Suicide and self-harm",
    "tags": [
@@ -11714,7 +11714,7 @@
   {
    "id": "MIND-0012",
    "question": "Name a term for an abnormal thought, perception or behaviour",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychopathology",
    "tags": [
@@ -12800,7 +12800,7 @@
   {
    "id": "MIND-0013",
    "question": "Name a physical illness that can cause psychiatric symptoms",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Organic psychiatry",
    "tags": [
@@ -13637,7 +13637,7 @@
   {
    "id": "MIND-0014",
    "question": "Name a cause of delirium (acute confusion)",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Liaison psychiatry",
    "tags": [
@@ -14562,7 +14562,7 @@
   {
    "id": "MIND-0015",
    "question": "Name a harm or complication of heavy drinking",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Addiction psychiatry",
    "tags": [
@@ -15467,7 +15467,7 @@
   {
    "id": "MIND-0016",
    "question": "Name a sign of drug or alcohol intoxication or withdrawal",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Addiction psychiatry",
    "tags": [
@@ -16300,7 +16300,7 @@
   {
    "id": "MIND-0017",
    "question": "Name a questionnaire, rating scale or test used in psychiatry or psychology",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychiatric assessment",
    "tags": [
@@ -17433,7 +17433,7 @@
   {
    "id": "MIND-0018",
    "question": "Name a side effect of a psychiatric medication",
-   "category": "Mind",
+   "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Psychopharmacology",
    "tags": [
@@ -18289,7 +18289,7 @@
   {
    "id": "NERV-0001",
    "question": "Name a cause of headache",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -19532,7 +19532,7 @@
   {
    "id": "NERV-0002",
    "question": "Name something that can cause a seizure",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -20755,7 +20755,7 @@
   {
    "id": "NERV-0003",
    "question": "Name a risk factor for stroke",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -21843,7 +21843,7 @@
   {
    "id": "NERV-0004",
    "question": "Name a cause of numbness or tingling in the hands or feet",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -22952,7 +22952,7 @@
   {
    "id": "NERV-0005",
    "question": "Name a cause of coma",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Emergency Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -23949,7 +23949,7 @@
   {
    "id": "NERV-0006",
    "question": "Name a reflex, test or sign in a neurological examination",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Clinical examination",
    "tags": [
@@ -25292,7 +25292,7 @@
   {
    "id": "NERV-0007",
    "question": "Name a symptom of a brain or nerve disease",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -26455,7 +26455,7 @@
   {
    "id": "NERV-0008",
    "question": "Name a disease of the peripheral nerves or muscles",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neuromuscular disease",
    "tags": [
@@ -27613,7 +27613,7 @@
   {
    "id": "NERV-0009",
    "question": "Name a movement disorder, or a cause of abnormal movements",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Movement disorders",
    "tags": [
@@ -28722,7 +28722,7 @@
   {
    "id": "NERV-0010",
    "question": "Name a condition affecting the spine or spinal cord",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Surgery",
    "subspecialty": "Neurology",
    "tags": [
@@ -29651,7 +29651,7 @@
   {
    "id": "NERV-0011",
    "question": "Name a cause of dizziness, vertigo or falls",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Otorhinolaryngology",
    "subspecialty": "Neuro-otology",
    "tags": [
@@ -30686,7 +30686,7 @@
   {
    "id": "NERV-0012",
    "question": "Name a neurological condition",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -32398,7 +32398,7 @@
   {
    "id": "NERV-0013",
    "question": "Name a cause of memory loss or forgetfulness",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Cognitive neurology",
    "tags": [
@@ -33277,7 +33277,7 @@
   {
    "id": "NERV-0014",
    "question": "Name a test used to investigate the nervous system",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -34451,7 +34451,7 @@
   {
    "id": "NERV-0015",
    "question": "Name a cause of weakness or paralysis",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -35523,7 +35523,7 @@
   {
    "id": "NERV-0016",
    "question": "Name something that can damage the brain",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Neurology",
    "tags": [
@@ -36464,7 +36464,7 @@
   {
    "id": "NERV-0017",
    "question": "Name an inherited condition that affects the brain, nerves or muscles",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Biochemistry & Genetics",
    "subspecialty": "Neurogenetics",
    "tags": [
@@ -37525,7 +37525,7 @@
   {
    "id": "NERV-0018",
    "question": "Name a cause of speech or language problems",
-   "category": "Brain & Nerves",
+   "category": "Neurology",
    "specialty": "Internal Medicine",
    "subspecialty": "Speech and language",
    "tags": [

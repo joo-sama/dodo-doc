@@ -28909,7 +28909,7 @@
     {
       "id": "SENS-0001",
       "question": "Name a skin condition",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -30957,7 +30957,7 @@
     {
       "id": "SENS-0002",
       "question": "Name something that can cause a skin rash",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -32254,7 +32254,7 @@
     {
       "id": "SENS-0003",
       "question": "Name a lump, bump, spot or mark on the skin",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -33333,7 +33333,7 @@
     {
       "id": "SENS-0004",
       "question": "Name an infection of the skin, eye, ear, nose or throat",
-      "category": "Skin, Eyes & ENT",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Infectious diseases",
       "tags": [
@@ -34714,7 +34714,7 @@
     {
       "id": "SENS-0005",
       "question": "Name a skin, hair or nail sign of disease elsewhere in the body",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -35741,7 +35741,7 @@
     {
       "id": "SENS-0006",
       "question": "Name a condition affecting the hair, nails or mouth",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -36818,7 +36818,7 @@
     {
       "id": "SENS-0007",
       "question": "Name a cause of itching",
-      "category": "Skin, Eyes & ENT",
+      "category": "Dermatology",
       "specialty": "Internal Medicine",
       "subspecialty": "Dermatology",
       "tags": [
@@ -37835,7 +37835,7 @@
     {
       "id": "SENS-0008",
       "question": "Name a condition affecting the eye",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ophthalmology",
       "tags": [
@@ -39452,7 +39452,7 @@
     {
       "id": "SENS-0009",
       "question": "Name a part of the eye or its surroundings",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ocular anatomy",
       "tags": [
@@ -40474,7 +40474,7 @@
     {
       "id": "SENS-0010",
       "question": "Name a cause of poor vision or blindness",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ophthalmology",
       "tags": [
@@ -41494,7 +41494,7 @@
     {
       "id": "SENS-0011",
       "question": "Name a sign a doctor might find when examining the eyes",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ophthalmology",
       "tags": [
@@ -42677,7 +42677,7 @@
     {
       "id": "SENS-0012",
       "question": "Name an eye test, instrument or operation",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ophthalmology",
       "tags": [
@@ -44041,7 +44041,7 @@
     {
       "id": "SENS-0013",
       "question": "Name a condition affecting the ear",
-      "category": "Skin, Eyes & ENT",
+      "category": "ENT",
       "specialty": "Otorhinolaryngology",
       "subspecialty": "Otology",
       "tags": [
@@ -45050,7 +45050,7 @@
     {
       "id": "SENS-0014",
       "question": "Name a cause of hearing loss",
-      "category": "Skin, Eyes & ENT",
+      "category": "ENT",
       "specialty": "Otorhinolaryngology",
       "subspecialty": "Otology",
       "tags": [
@@ -46044,7 +46044,7 @@
     {
       "id": "SENS-0015",
       "question": "Name a condition affecting the nose, mouth or throat",
-      "category": "Skin, Eyes & ENT",
+      "category": "ENT",
       "specialty": "Otorhinolaryngology",
       "subspecialty": "Rhinology and laryngology",
       "tags": [
@@ -47574,7 +47574,7 @@
     {
       "id": "SENS-0016",
       "question": "Name an ENT test, instrument or operation",
-      "category": "Skin, Eyes & ENT",
+      "category": "ENT",
       "specialty": "Otorhinolaryngology",
       "subspecialty": "ENT",
       "tags": [
@@ -48860,7 +48860,7 @@
     {
       "id": "SENS-0017",
       "question": "Name a part of the ear, nose, mouth or throat",
-      "category": "Skin, Eyes & ENT",
+      "category": "ENT",
       "specialty": "Otorhinolaryngology",
       "subspecialty": "ENT anatomy",
       "tags": [
@@ -50336,7 +50336,7 @@
     {
       "id": "SENS-0018",
       "question": "Name a cause of a red or painful eye",
-      "category": "Skin, Eyes & ENT",
+      "category": "Ophthalmology",
       "specialty": "Ophthalmology",
       "subspecialty": "Ophthalmology",
       "tags": [

@@ -126,12 +126,12 @@ describe('import and backup', () => {
 });
 
 describe('themed daily set', () => {
-  const cats = ['On the Wards', 'Terminology', 'Anatomy', 'Drugs', 'Mind', 'Surgery'] as const;
+  const cats = ['Hospital Life', 'Terminology', 'Anatomy', 'Pharmacology', 'Psychiatry', 'Surgery'] as const;
   const prompts = cats.flatMap((c, ci) =>
     Array.from({ length: 6 }, (_, i) => ({ ...HTN, id: `CT${ci}-${i}`, question: `${c} prompt ${i}`, category: c })),
   );
   const pool = [...prompts, HTN, OTHER];
-  it('is deterministic and uses four categories split 2-2-2-1', () => {
+  it('is deterministic and uses three categories split 3-2-2', () => {
     const a = themedDailySet('2027-01-05', pool);
     expect(a).toEqual(themedDailySet('2027-01-05', pool));
     expect(a).toHaveLength(7);
@@ -139,18 +139,18 @@ describe('themed daily set', () => {
     const byId = new Map(prompts.map((q) => [q.id, q.category]));
     const counts: Record<string, number> = {};
     for (const id of a) counts[byId.get(id)!] = (counts[byId.get(id)!] ?? 0) + 1;
-    expect(Object.values(counts).sort()).toEqual([1, 2, 2, 2]);
+    expect(Object.values(counts).sort()).toEqual([2, 2, 3]);
     expect(byId.get(a[0])).not.toBe(byId.get(a[1]));
   });
-  it('avoids recently used prompts and yesterday’s categories when it can', () => {
+  it('avoids recently used prompts and rotates categories', () => {
     const first = themedDailySet('2027-01-05', pool);
-    const yesterday = new Set(first.map((id) => prompts.find((q) => q.id === id)!.category as string));
+    const yesterday = new Map(first.map((id) => [prompts.find((q) => q.id === id)!.category as string, 1]));
     const next = themedDailySet('2027-01-06', pool, new Set(first), yesterday);
     expect(next.some((id) => first.includes(id))).toBe(false);
     const nextCats = new Set(next.map((id) => prompts.find((q) => q.id === id)!.category as string));
-    expect([...nextCats].filter((c) => yesterday.has(c)).length).toBeLessThanOrEqual(2);
+    expect([...nextCats].filter((c) => yesterday.has(c))).toEqual([]);
   });
   it('falls back to the classic set without category prompts', () => {
-    expect(themedDailySet('2027-01-05', [HTN, OTHER], new Set(), new Set(), 2)).toHaveLength(2);
+    expect(themedDailySet('2027-01-05', [HTN, OTHER], new Set(), new Map(), 2)).toHaveLength(2);
   });
 });

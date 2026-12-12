@@ -9,6 +9,7 @@ import { lazyLexicon, type Lexicon } from '../engine/match.ts';
 import { toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
 import { updateSrs } from '../engine/srs.ts';
 import { themedDailySet } from '../engine/selection.ts';
+import { lastSeenFrom } from '../engine/verify.ts';
 import { addDays, dateKey } from '../engine/dates.ts';
 import { getStore, requestPersistence, type Store } from '../storage/db.ts';
 import {
@@ -173,11 +174,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     (date: string) => {
       const existing = dataRef.current.dailySets[date];
       if (existing?.length) return existing;
-      const recent = new Set<string>();
-      for (let i = 1; i <= 60; i++) for (const id of dataRef.current.dailySets[addDays(date, -i)] ?? []) recent.add(id);
-      const yesterday = new Set((dataRef.current.dailySets[addDays(date, -1)] ?? []).map((id) => qmap.get(id)?.category).filter(Boolean) as string[]);
+      const history: string[][] = [];
+      for (let i = 1; i <= 60; i++) history.push(dataRef.current.dailySets[addDays(date, -i)] ?? []);
+      const recent = new Set(history.flat());
+      const lastSeen = lastSeenFrom(history, new Map([...qmap].map(([id, q]) => [id, q.category])));
       const pool = BUILT_IN.questions.concat(dataRef.current.customQuestions.filter((q) => !BUILT_IN.questions.some((b) => b.id === q.id))).map((q) => qmap.get(q.id) ?? q).filter((q) => q.reviewStatus !== 'Disabled');
-      const ids = themedDailySet(date, pool, recent, yesterday);
+      const ids = themedDailySet(date, pool, recent, lastSeen);
       if (ids.length) patchData((d) => ({ dailySets: { ...d.dailySets, [date]: ids } }));
       return ids;
     },

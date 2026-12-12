@@ -31598,7 +31598,7 @@
   {
    "id": "BLCA-0001",
    "question": "Name a cause of anaemia",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -33446,7 +33446,7 @@
   {
    "id": "BLCA-0002",
    "question": "Name a type of cancer",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Oncology",
    "tags": [
@@ -35524,7 +35524,7 @@
   {
    "id": "BLCA-0003",
    "question": "Name a test used to diagnose, stage or monitor cancer",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Pathology",
    "subspecialty": "Oncology",
    "tags": [
@@ -37260,7 +37260,7 @@
   {
    "id": "BLCA-0004",
    "question": "Name a risk factor for cancer",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Oncology",
    "tags": [
@@ -39165,7 +39165,7 @@
   {
    "id": "BLCA-0005",
    "question": "Name a cause of abnormal bleeding or easy bruising",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -40636,7 +40636,7 @@
   {
    "id": "BLCA-0006",
    "question": "Name a risk factor for blood clots",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -42151,7 +42151,7 @@
   {
    "id": "BLCA-0007",
    "question": "Name a blood test",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Pathology",
    "subspecialty": "Laboratory medicine",
    "tags": [
@@ -44681,7 +44681,7 @@
   {
    "id": "BLCA-0008",
    "question": "Name an inherited blood disorder",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -45909,7 +45909,7 @@
   {
    "id": "BLCA-0009",
    "question": "Name a way sickle cell disease can affect the body",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -47273,7 +47273,7 @@
   {
    "id": "BLCA-0010",
    "question": "Name a symptom or sign that could suggest cancer",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Oncology",
    "tags": [
@@ -48958,7 +48958,7 @@
   {
    "id": "BLCA-0011",
    "question": "Name a cause of a high white cell count",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -50456,7 +50456,7 @@
   {
    "id": "BLCA-0012",
    "question": "Name a type of cancer treatment",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Oncology",
    "tags": [
@@ -52191,7 +52191,7 @@
   {
    "id": "BLCA-0013",
    "question": "Name a cause of an enlarged spleen",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -53432,7 +53432,7 @@
   {
    "id": "BLCA-0014",
    "question": "Name a blood disorder",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -54857,7 +54857,7 @@
   {
    "id": "BLCA-0015",
    "question": "Name a type of leukaemia, lymphoma or myeloma",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haemato-oncology",
    "tags": [
@@ -56047,7 +56047,7 @@
   {
    "id": "BLCA-0016",
    "question": "Name a cause of swollen lymph nodes",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -57359,7 +57359,7 @@
   {
    "id": "BLCA-0017",
    "question": "Name a cause of a low platelet count",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haematology",
    "tags": [
@@ -58716,7 +58716,7 @@
   {
    "id": "BLCA-0018",
    "question": "Name a side effect of cancer treatment",
-   "category": "Blood & Cancer",
+   "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Oncology",
    "tags": [

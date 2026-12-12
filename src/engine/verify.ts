@@ -93,13 +93,24 @@ export interface DailyIndexEntry {
 
 /**
  * The official set for a date, shared by everyone. `recent` holds the official
- * sets of the previous days (newest first is fine) so questions don't repeat;
- * `yesterday` is the previous day's set, whose categories are avoided.
+ * sets of the previous days, newest first, so questions don't repeat and
+ * categories take turns; `yesterday` is the previous day's set.
  */
+/** Days since each category last appeared, from sets ordered newest first (index 0 = yesterday). */
+export function lastSeenFrom(sets: string[][], categoryOf: Map<string, string | undefined>): Map<string, number> {
+  const seen = new Map<string, number>();
+  sets.forEach((ids, i) => {
+    for (const id of ids) {
+      const c = categoryOf.get(id);
+      if (c && !seen.has(c)) seen.set(c, i + 1);
+    }
+  });
+  return seen;
+}
+
 export function officialDailySet(date: string, index: DailyIndexEntry[], recent: string[][], yesterday: string[] = []): string[] {
   const pool = index.map((e) => ({ id: e.id, category: e.category, reviewStatus: 'Approved', answers: [{}] }) as unknown as Question);
   const byId = new Map(index.map((e) => [e.id, e.category]));
   const exclude = new Set(recent.flat());
-  const avoid = new Set(yesterday.map((id) => byId.get(id)).filter(Boolean) as string[]);
-  return themedDailySet(date, pool, exclude, avoid);
+  return themedDailySet(date, pool, exclude, lastSeenFrom([yesterday, ...recent], byId));
 }

@@ -5,7 +5,7 @@
   {
    "id": "DRUG-0001",
    "question": "Name an antibiotic",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Antibiotics",
    "tags": [
@@ -1499,7 +1499,7 @@
   {
    "id": "DRUG-0002",
    "question": "Name a drug for an infection that is not bacterial",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Anti-infectives",
    "tags": [
@@ -3356,7 +3356,7 @@
   {
    "id": "DRUG-0003",
    "question": "Name a drug used for the heart, blood pressure or circulation",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Cardiovascular drugs",
    "tags": [
@@ -5249,7 +5249,7 @@
   {
    "id": "DRUG-0004",
    "question": "Name a painkiller or anaesthetic drug",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Analgesics",
    "tags": [
@@ -6532,7 +6532,7 @@
   {
    "id": "DRUG-0005",
    "question": "Name a drug that acts on the brain or nerves",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Neuropharmacology",
    "tags": [
@@ -8639,7 +8639,7 @@
   {
    "id": "DRUG-0006",
    "question": "Name a drug whose name ends in '-ine'",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Drug names",
    "tags": [
@@ -10850,7 +10850,7 @@
   {
    "id": "DRUG-0007",
    "question": "Name a drug whose name ends in '-mab'",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Drug names",
    "tags": [
@@ -12352,7 +12352,7 @@
   {
    "id": "DRUG-0008",
    "question": "Name a drug that needs regular monitoring tests",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Drug monitoring",
    "tags": [
@@ -13692,7 +13692,7 @@
   {
    "id": "DRUG-0009",
    "question": "Name a medicine that comes from a plant, fungus, microbe or animal",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Natural products",
    "tags": [
@@ -15287,7 +15287,7 @@
   {
    "id": "DRUG-0010",
    "question": "Name a medicine on the WHO Essential Medicines List",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Community Medicine",
    "subspecialty": "Essential medicines",
    "tags": [
@@ -17857,7 +17857,7 @@
   {
    "id": "DRUG-0011",
    "question": "Name a medicine commonly sold in a Nigerian pharmacy",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Community pharmacy",
    "tags": [
@@ -19238,7 +19238,7 @@
   {
    "id": "DRUG-0012",
    "question": "Name a drug used for diabetes or another hormone problem",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -20941,7 +20941,7 @@
   {
    "id": "DRUG-0013",
    "question": "Name a drug used for the lungs, nose or allergies",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Internal Medicine",
    "subspecialty": "Respiratory Medicine",
    "tags": [
@@ -22302,7 +22302,7 @@
   {
    "id": "DRUG-0014",
    "question": "Name a drug used for a stomach or bowel problem",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Gastrointestinal drugs",
    "tags": [
@@ -23641,7 +23641,7 @@
   {
    "id": "DRUG-0015",
    "question": "Name a drug that can make you drowsy",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Side effects",
    "tags": [
@@ -25076,7 +25076,7 @@
   {
    "id": "DRUG-0016",
    "question": "Name a drug used to treat cancer",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Oncology drugs",
    "tags": [
@@ -27303,7 +27303,7 @@
   {
    "id": "DRUG-0017",
    "question": "Name a medicine that is usually given by injection",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Routes of administration",
    "tags": [
@@ -29749,7 +29749,7 @@
   {
    "id": "DRUG-0018",
    "question": "Name a drug that can cause a dry mouth",
-   "category": "Drugs",
+   "category": "Pharmacology",
    "specialty": "Pharmacology",
    "subspecialty": "Side effects",
    "tags": [
@@ -31259,7 +31259,7 @@
   {
    "id": "EMRG-0001",
    "question": "Name a medical emergency",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Emergency medicine",
    "tags": [
@@ -33568,7 +33568,7 @@
   {
    "id": "EMRG-0002",
    "question": "Name something you might do when giving first aid",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "First aid",
    "tags": [
@@ -34892,7 +34892,7 @@
   {
    "id": "EMRG-0003",
    "question": "Name a complication of a major injury or burn",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Surgery",
    "subspecialty": "Trauma and burns",
    "tags": [
@@ -36318,7 +36318,7 @@
   {
    "id": "EMRG-0004",
    "question": "Name something that can cause the heart to stop",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Resuscitation",
    "tags": [
@@ -37782,7 +37782,7 @@
   {
    "id": "EMRG-0005",
    "question": "Name something that can poison a person",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Toxicology",
    "tags": [
@@ -39571,7 +39571,7 @@
   {
    "id": "EMRG-0006",
    "question": "Name a drug used in an emergency",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Emergency drugs",
    "tags": [
@@ -41190,7 +41190,7 @@
   {
    "id": "EMRG-0007",
    "question": "Name an animal whose bite or sting can be dangerous",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Toxinology",
    "tags": [
@@ -42301,7 +42301,7 @@
   {
    "id": "EMRG-0008",
    "question": "Name a cause of accidental injury",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Injury prevention",
    "tags": [
@@ -43605,7 +43605,7 @@
   {
    "id": "EMRG-0009",
    "question": "Name a piece of equipment found in an emergency department",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Emergency department",
    "tags": [
@@ -45274,7 +45274,7 @@
   {
    "id": "EMRG-0010",
    "question": "Name a symptom or sign that needs urgent medical attention",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Red flags",
    "tags": [
@@ -46870,7 +46870,7 @@
   {
    "id": "EMRG-0011",
    "question": "Name an injury caused by an accident or assault",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Surgery",
    "subspecialty": "Trauma",
    "tags": [
@@ -48662,7 +48662,7 @@
   {
    "id": "EMRG-0012",
    "question": "Name something that can block a person's airway",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Airway emergencies",
    "tags": [
@@ -49990,7 +49990,7 @@
   {
    "id": "EMRG-0013",
    "question": "Name a cause of a dangerously high or low body temperature",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Temperature emergencies",
    "tags": [
@@ -51176,7 +51176,7 @@
   {
    "id": "EMRG-0014",
    "question": "Name something you check or test in an emergency patient",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Assessment",
    "tags": [
@@ -52912,7 +52912,7 @@
   {
    "id": "EMRG-0015",
    "question": "Name a cause of sudden severe pain",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Acute pain",
    "tags": [
@@ -54315,7 +54315,7 @@
   {
    "id": "EMRG-0016",
    "question": "Name a cause of serious bleeding",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Haemorrhage",
    "tags": [
@@ -55590,7 +55590,7 @@
   {
    "id": "EMRG-0017",
    "question": "Name a procedure done in an emergency",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Emergency procedures",
    "tags": [
@@ -56871,7 +56871,7 @@
   {
    "id": "EMRG-0018",
    "question": "Name a sign or symptom of poisoning",
-   "category": "Emergencies",
+   "category": "Emergency Medicine",
    "specialty": "Emergency Medicine",
    "subspecialty": "Toxicology",
    "tags": [

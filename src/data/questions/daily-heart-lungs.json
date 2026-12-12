@@ -5,7 +5,7 @@
     {
       "id": "HART-0001",
       "question": "Name a condition affecting the heart",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -1445,7 +1445,7 @@
     {
       "id": "HART-0002",
       "question": "Name something that can damage the heart",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -2676,7 +2676,7 @@
     {
       "id": "HART-0003",
       "question": "Name a symptom or sign of heart disease",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Clinical examination",
       "tags": [
@@ -3799,7 +3799,7 @@
     {
       "id": "HART-0004",
       "question": "Name something that can raise blood pressure",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -4898,7 +4898,7 @@
     {
       "id": "HART-0005",
       "question": "Name a cause of low blood pressure",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -6009,7 +6009,7 @@
     {
       "id": "HART-0006",
       "question": "Name a cause of a fast heart rate",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -7105,7 +7105,7 @@
     {
       "id": "HART-0007",
       "question": "Name a cause of chest pain",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -8048,7 +8048,7 @@
     {
       "id": "HART-0008",
       "question": "Name an abnormality you might see on an ECG",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "ECG",
       "tags": [
@@ -9083,7 +9083,7 @@
     {
       "id": "HART-0009",
       "question": "Name a congenital or inherited condition that affects the heart",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Paediatrics",
       "subspecialty": "Congenital & inherited heart disease",
       "tags": [
@@ -10092,7 +10092,7 @@
     {
       "id": "HART-0010",
       "question": "Name a test used to investigate the heart",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -11104,7 +11104,7 @@
     {
       "id": "HART-0011",
       "question": "Name a heart operation, procedure or device",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Surgery",
       "subspecialty": "Cardiology & Cardiac Surgery",
       "tags": [
@@ -12227,7 +12227,7 @@
     {
       "id": "HART-0012",
       "question": "Name a disease of the arteries or veins",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Surgery",
       "subspecialty": "Vascular",
       "tags": [
@@ -13364,7 +13364,7 @@
     {
       "id": "HART-0013",
       "question": "Name a cause of swollen legs or ankles",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -14340,7 +14340,7 @@
     {
       "id": "HART-0014",
       "question": "Name a complication of heart disease",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -15289,7 +15289,7 @@
     {
       "id": "HART-0015",
       "question": "Name a cause of fainting or blackouts",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -16251,7 +16251,7 @@
     {
       "id": "HART-0016",
       "question": "Name a cause of a slow or irregular heartbeat",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -17242,7 +17242,7 @@
     {
       "id": "HART-0017",
       "question": "Name a risk factor for heart disease",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -18320,7 +18320,7 @@
     {
       "id": "HART-0018",
       "question": "Name a cause of cyanosis (blue skin or lips)",
-      "category": "Heart & Circulation",
+      "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
       "tags": [
@@ -19271,7 +19271,7 @@
     {
       "id": "LUNG-0001",
       "question": "Name a condition affecting the lungs",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -20515,7 +20515,7 @@
     {
       "id": "LUNG-0002",
       "question": "Name a cause of breathlessness",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -21615,7 +21615,7 @@
     {
       "id": "LUNG-0003",
       "question": "Name a cause of a cough",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -22617,7 +22617,7 @@
     {
       "id": "LUNG-0004",
       "question": "Name a symptom or sign of lung disease",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Clinical examination",
       "tags": [
@@ -23732,7 +23732,7 @@
     {
       "id": "LUNG-0005",
       "question": "Name a test used to investigate the lungs",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -24849,7 +24849,7 @@
     {
       "id": "LUNG-0006",
       "question": "Name a job or workplace exposure that can harm the lungs",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Community Medicine",
       "subspecialty": "Occupational Health",
       "tags": [
@@ -25963,7 +25963,7 @@
     {
       "id": "LUNG-0007",
       "question": "Name a device, procedure or non-drug treatment for breathing problems",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Anaesthesia & Critical Care",
       "subspecialty": "Respiratory support",
       "tags": [
@@ -27090,7 +27090,7 @@
     {
       "id": "LUNG-0008",
       "question": "Name a term from respiratory physiology",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Physiology",
       "subspecialty": "Respiratory physiology",
       "tags": [
@@ -28361,7 +28361,7 @@
     {
       "id": "LUNG-0009",
       "question": "Name a cause of noisy breathing such as wheeze, stridor or snoring",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -29297,7 +29297,7 @@
     {
       "id": "LUNG-0010",
       "question": "Name something you might see on a chest X-ray",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Radiology",
       "subspecialty": "Chest radiology",
       "tags": [
@@ -30741,7 +30741,7 @@
     {
       "id": "LUNG-0011",
       "question": "Name something that can damage the lungs",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -32082,7 +32082,7 @@
     {
       "id": "LUNG-0012",
       "question": "Name something that can trigger an asthma attack",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -33193,7 +33193,7 @@
     {
       "id": "LUNG-0013",
       "question": "Name a complication of a lung disease",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -34284,7 +34284,7 @@
     {
       "id": "LUNG-0014",
       "question": "Name a cause of low oxygen levels in the blood",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -35361,7 +35361,7 @@
     {
       "id": "LUNG-0015",
       "question": "Name a disease linked to smoking",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -36333,7 +36333,7 @@
     {
       "id": "LUNG-0016",
       "question": "Name a cause of lung fibrosis or scarring",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -37272,7 +37272,7 @@
     {
       "id": "LUNG-0017",
       "question": "Name a cause of fluid or air around the lung",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [
@@ -38153,7 +38153,7 @@
     {
       "id": "LUNG-0018",
       "question": "Name a cause of coughing up blood",
-      "category": "Lungs & Breathing",
+      "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
       "tags": [

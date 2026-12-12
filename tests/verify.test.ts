@@ -17,7 +17,7 @@ describe('server-side daily verification', () => {
     for (const date of ['2026-12-11', '2027-01-01', '2027-06-30']) {
       const server = officialDailySet(date, index, []);
       expect(server).toHaveLength(7);
-      expect(server).toEqual(themedDailySet(date, BUILT_IN.questions, new Set(), new Set()));
+      expect(server).toEqual(themedDailySet(date, BUILT_IN.questions, new Set(), new Map()));
     }
   });
 
@@ -26,7 +26,24 @@ describe('server-side daily verification', () => {
     const d2 = officialDailySet('2026-12-12', index, [d1], d1);
     expect(d2.some((id) => d1.includes(id))).toBe(false);
     const cats1 = new Set(d1.map((id) => qmap.get(id)!.category));
-    expect(d2.filter((id) => cats1.has(qmap.get(id)!.category)).length).toBeLessThan(7);
+    expect(d2.filter((id) => cats1.has(qmap.get(id)!.category))).toEqual([]);
+  });
+
+  it('gives every topic a turn before any repeats, three a day', () => {
+    const history: string[][] = [];
+    const days: Set<string>[] = [];
+    for (let i = 0; i < 40; i++) {
+      const date = `2027-02-${String(1 + (i % 28)).padStart(2, '0')}-${i}`;
+      const set = officialDailySet(date, index, history);
+      const cats = new Set(set.map((id) => qmap.get(id)!.category!));
+      expect(cats.size).toBe(3);
+      if (days.length) expect([...cats].filter((c) => days[days.length - 1].has(c))).toEqual([]);
+      days.push(cats);
+      history.unshift(set);
+    }
+    const total = new Set(index.map((e) => e.category)).size;
+    const firstRound = days.slice(0, Math.floor(total / 3)).flatMap((d) => [...d]);
+    expect(new Set(firstRound).size).toBe(firstRound.length);
   });
 
   it('scores typed answers itself and ignores claimed points', () => {

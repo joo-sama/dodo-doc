@@ -25297,7 +25297,7 @@
   {
    "id": "NAME-0001",
    "question": "Name a clinical sign named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Internal Medicine",
    "subspecialty": "Eponyms",
    "tags": [
@@ -26424,7 +26424,7 @@
   {
    "id": "NAME-0002",
    "question": "Name a syndrome named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Internal Medicine",
    "subspecialty": "Eponyms",
    "tags": [
@@ -27714,7 +27714,7 @@
   {
    "id": "NAME-0003",
    "question": "Name a disease named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Internal Medicine",
    "subspecialty": "Eponyms",
    "tags": [
@@ -28850,7 +28850,7 @@
   {
    "id": "NAME-0004",
    "question": "Name a piece of medical equipment named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Surgery",
    "subspecialty": "Eponyms",
    "tags": [
@@ -30349,7 +30349,7 @@
   {
    "id": "NAME-0005",
    "question": "Name a test, stain or manoeuvre named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Pathology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -31678,7 +31678,7 @@
   {
    "id": "NAME-0006",
    "question": "Name a body structure or cell named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Anatomy",
    "subspecialty": "Eponyms",
    "tags": [
@@ -33715,7 +33715,7 @@
   {
    "id": "NAME-0007",
    "question": "Name a famous medical discovery or invention",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Community Medicine",
    "subspecialty": "History of medicine",
    "tags": [
@@ -35418,7 +35418,7 @@
   {
    "id": "NAME-0008",
    "question": "Name a famous figure from the history of medicine",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Community Medicine",
    "subspecialty": "History of medicine",
    "tags": [
@@ -37117,7 +37117,7 @@
   {
    "id": "NAME-0009",
    "question": "Name a winner of the Nobel Prize in Physiology or Medicine",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Community Medicine",
    "subspecialty": "History of medicine",
    "tags": [
@@ -38830,7 +38830,7 @@
   {
    "id": "NAME-0010",
    "question": "Name something from Nigerian or African medical history",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Community Medicine",
    "subspecialty": "History of medicine",
    "tags": [
@@ -39760,7 +39760,7 @@
   {
    "id": "NAME-0011",
    "question": "Name a medical score or classification named after a person or place",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Internal Medicine",
    "subspecialty": "Eponyms",
    "tags": [
@@ -41490,7 +41490,7 @@
   {
    "id": "NAME-0012",
    "question": "Name an eponymous law, triad, rule, reflex or effect",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Physiology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -42514,7 +42514,7 @@
   {
    "id": "NAME-0013",
    "question": "Name an eponymous lump, spot, cyst, ulcer or tumour",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Pathology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -43784,7 +43784,7 @@
   {
    "id": "NAME-0014",
    "question": "Name a disease, virus or medical term named after a place",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Microbiology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -45031,7 +45031,7 @@
   {
    "id": "NAME-0015",
    "question": "Name an eponym used in obstetrics, gynaecology or newborn care",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Obstetrics & Gynaecology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -46409,7 +46409,7 @@
   {
    "id": "NAME-0016",
    "question": "Name a solution, culture medium or unit named after a person",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Microbiology",
    "subspecialty": "Eponyms",
    "tags": [
@@ -47608,7 +47608,7 @@
   {
    "id": "NAME-0017",
    "question": "Name an eponym used in orthopaedics or trauma",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Surgery",
    "subspecialty": "Eponyms",
    "tags": [
@@ -49524,7 +49524,7 @@
   {
    "id": "NAME-0018",
    "question": "Name an eponym used in eye or ear, nose and throat medicine",
-   "category": "Eponyms & History",
+   "category": "Eponyms",
    "specialty": "Ophthalmology",
    "subspecialty": "Eponyms",
    "tags": [

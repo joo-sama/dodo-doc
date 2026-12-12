@@ -15,7 +15,7 @@ import { FeedbackView } from '../Feedback.tsx';
 import { play, unlockAudio } from '../sound.ts';
 import { HatchedCard, ScoreTrack, TierSquares, hatchedOn, tierLine } from '../GameBits.tsx';
 import { Seed } from '../Animals.tsx';
-import { categoriesOf, categoryLabel } from '../../engine/selection.ts';
+import { categoriesOf } from '../../engine/selection.ts';
 import { normalize as normalizeLoose } from '../../engine/normalize.ts';
 import { nextSurvivalId } from '../launch.ts';
 import { reportMissed } from '../../online/missed.ts';
@@ -257,7 +257,7 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
       <section className="card q-card" aria-labelledby="qtext">
         <div className="q-meta spread">
           <span className="q-num">{game.config.mode === 'survival' ? `Question ${game.index + 1}` : `Question ${game.index + 1} of ${game.runs.length}`}</span>
-          <span className="q-specialty">{q.category ? categoryLabel(q.category) : q.subspecialty}</span>
+          <span className="q-specialty">{q.category ?? q.subspecialty}</span>
         </div>
         <h2 id="qtext" className="q-text">{spell(q.question)}</h2>
         {remaining != null && (

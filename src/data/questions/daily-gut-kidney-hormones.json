@@ -5,7 +5,7 @@
   {
    "id": "GLND-0001",
    "question": "Name a condition affecting the kidneys",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -1047,7 +1047,7 @@
   {
    "id": "GLND-0002",
    "question": "Name a cause of acute kidney injury",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -2065,7 +2065,7 @@
   {
    "id": "GLND-0003",
    "question": "Name a cause of chronic kidney disease",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -2980,7 +2980,7 @@
   {
    "id": "GLND-0004",
    "question": "Name a cause of blood in the urine",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -3871,7 +3871,7 @@
   {
    "id": "GLND-0005",
    "question": "Name a hormone",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Physiology",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -4772,7 +4772,7 @@
   {
    "id": "GLND-0006",
    "question": "Name a complication of diabetes",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -5712,7 +5712,7 @@
   {
    "id": "GLND-0007",
    "question": "Name a cause of high or low blood sugar",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -6597,7 +6597,7 @@
   {
    "id": "GLND-0008",
    "question": "Name a hormone or gland disorder",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -7881,7 +7881,7 @@
   {
    "id": "GLND-0009",
    "question": "Name a symptom or sign of a hormone problem",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -8872,7 +8872,7 @@
   {
    "id": "GLND-0010",
    "question": "Name a cause of passing too much or too little urine",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -9778,7 +9778,7 @@
   {
    "id": "GLND-0011",
    "question": "Name a symptom or sign of a kidney or urinary problem",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -10681,7 +10681,7 @@
   {
    "id": "GLND-0012",
    "question": "Name a cause of abnormal sodium, potassium or calcium",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -11987,7 +11987,7 @@
   {
    "id": "GLND-0013",
    "question": "Name something you can test for in a urine sample",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -12896,7 +12896,7 @@
   {
    "id": "GLND-0014",
    "question": "Name a test used to check the kidneys or hormones",
-   "category": "Kidneys & Hormones",
+   "category": "Endocrinology",
    "specialty": "Internal Medicine",
    "subspecialty": "Endocrinology",
    "tags": [
@@ -13851,7 +13851,7 @@
   {
    "id": "GLND-0015",
    "question": "Name a condition that a urologist treats",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Surgery",
    "subspecialty": "Urology",
    "tags": [
@@ -14848,7 +14848,7 @@
   {
    "id": "GLND-0016",
    "question": "Name a cause of protein in the urine",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -15699,7 +15699,7 @@
   {
    "id": "GLND-0017",
    "question": "Name a complication of kidney failure or dialysis",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
    "tags": [
@@ -16527,7 +16527,7 @@
   {
    "id": "GLND-0018",
    "question": "Name a cause or risk factor for a urinary tract infection",
-   "category": "Kidneys & Hormones",
+   "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Urology",
    "tags": [
@@ -17380,7 +17380,7 @@
   {
    "id": "GUTS-0001",
    "question": "Name a condition affecting the liver, gallbladder or pancreas",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Hepatology",
    "tags": [
@@ -18691,7 +18691,7 @@
   {
    "id": "GUTS-0002",
    "question": "Name a cause of jaundice",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Hepatology",
    "tags": [
@@ -19831,7 +19831,7 @@
   {
    "id": "GUTS-0003",
    "question": "Name a cause of diarrhoea",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -20934,7 +20934,7 @@
   {
    "id": "GUTS-0004",
    "question": "Name a cause of bleeding from the digestive tract",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -21921,7 +21921,7 @@
   {
    "id": "GUTS-0005",
    "question": "Name a cause of unintentional weight loss",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -22988,7 +22988,7 @@
   {
    "id": "GUTS-0006",
    "question": "Name a condition affecting the oesophagus, stomach or duodenum",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -24053,7 +24053,7 @@
   {
    "id": "GUTS-0007",
    "question": "Name a cause of difficulty swallowing",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -24891,7 +24891,7 @@
   {
    "id": "GUTS-0008",
    "question": "Name a condition affecting the bowel",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -25911,7 +25911,7 @@
   {
    "id": "GUTS-0009",
    "question": "Name something made by the liver, gut or pancreas",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Physiology",
    "subspecialty": "GI physiology",
    "tags": [
@@ -26763,7 +26763,7 @@
   {
    "id": "GUTS-0010",
    "question": "Name something that can damage the liver",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Hepatology",
    "tags": [
@@ -27867,7 +27867,7 @@
   {
    "id": "GUTS-0011",
    "question": "Name a symptom or sign of gut or liver disease",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Clinical examination",
    "tags": [
@@ -29017,7 +29017,7 @@
   {
    "id": "GUTS-0012",
    "question": "Name a test used to investigate the gut or liver",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -30203,7 +30203,7 @@
   {
    "id": "GUTS-0013",
    "question": "Name a cause of vomiting",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -31219,7 +31219,7 @@
   {
    "id": "GUTS-0014",
    "question": "Name a cause of constipation",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
    "tags": [
@@ -32121,7 +32121,7 @@
   {
    "id": "GUTS-0015",
    "question": "Name a cause of an enlarged liver or spleen",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Hepatology",
    "tags": [
@@ -33090,7 +33090,7 @@
   {
    "id": "GUTS-0016",
    "question": "Name a cause of a swollen abdomen or abdominal lump",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Surgery",
    "subspecialty": "General surgery",
    "tags": [
@@ -34055,7 +34055,7 @@
   {
    "id": "GUTS-0017",
    "question": "Name a tumour or cancer of the digestive system",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "GI oncology",
    "tags": [
@@ -34938,7 +34938,7 @@
   {
    "id": "GUTS-0018",
    "question": "Name a gut or liver condition seen in babies or children",
-   "category": "Gut & Liver",
+   "category": "Gastroenterology",
    "specialty": "Paediatrics",
    "subspecialty": "Paediatric gastroenterology",
    "tags": [

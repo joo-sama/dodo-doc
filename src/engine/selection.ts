@@ -82,48 +82,29 @@ export function isDailyPrompt(q: Question): boolean {
 }
 
 /** Categories of a set of question ids, in first-appearance order. */
-/** Short, standard unit names shown to players (the bank keeps its own names). */
-export const CATEGORY_LABEL: Record<string, string> = {
-  'Brain & Nerves': 'Neurology',
-  Mind: 'Psychiatry',
-  Children: 'Paediatrics',
-  "Women's Health": 'Obs & Gynae',
-  'Heart & Circulation': 'Cardiology',
-  'Lungs & Breathing': 'Respiratory',
-  'Blood & Cancer': 'Haem & Onc',
-  'Skin, Eyes & ENT': 'Derm, Ophth & ENT',
-  'Kidneys & Hormones': 'Renal & Endo',
-  'Gut & Liver': 'Gastro',
-  Infections: 'Infectious Disease',
-  Drugs: 'Pharmacology',
-  Emergencies: 'Emergency Medicine',
-  'On the Wards': 'Clinical Practice',
-  'Mixed Bag': 'General Medicine',
-  'Eponyms & History': 'Eponyms',
-};
-export const categoryLabel = (c: string) => CATEGORY_LABEL[c] ?? c;
-
 export function categoriesOf(ids: string[], qmap: Map<string, Question>): string[] {
   const out: string[] = [];
   for (const id of ids) {
     const q = qmap.get(id);
-    const raw = q?.category ?? q?.subspecialty;
-    const c = raw ? categoryLabel(raw) : undefined;
+    const c = q?.category ?? q?.subspecialty;
     if (c && !out.includes(c)) out.push(c);
   }
   return out;
 }
 
 /** How many prompts come from each of the day's categories. */
-const THEME_SHAPE = [2, 2, 2, 1];
+const THEME_SHAPE = [3, 2, 2];
 
 /**
- * Themed daily set: four categories announced in advance, seven prompts drawn
- * 2-2-2-1 from them, interleaved so consecutive questions differ.
+ * Themed daily set: three categories announced in advance, seven prompts drawn
+ * 3-2-2 from them, interleaved so consecutive questions differ. Categories take
+ * turns: the ones that have gone longest without appearing come first, so every
+ * topic comes round before any repeats and no topic runs two days in a row.
+ * `lastSeen` maps a category to how many days ago it last appeared.
  * Deterministic for a given date and pool. Falls back to the classic mixed set
  * when there are not enough category prompts.
  */
-export function themedDailySet(date: string, pool: Question[], exclude: Set<string> = new Set(), avoidCategories: Set<string> = new Set(), n = 7): string[] {
+export function themedDailySet(date: string, pool: Question[], exclude: Set<string> = new Set(), lastSeen: Map<string, number> = new Map(), n = 7): string[] {
   const prompts = pool.filter(isDailyPrompt).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   if (prompts.length < n) return dailySet(date, pool, exclude, n);
   const rnd = mulberry32(hashString(`medsafari:theme:${date}`));
@@ -135,12 +116,10 @@ export function themedDailySet(date: string, pool: Question[], exclude: Set<stri
   }
   const freshCount = (c: Category) => (byCat.get(c) ?? []).filter((q) => !exclude.has(q.id)).length;
   const cats = shuffle([...byCat.keys()], rnd);
-  // Prefer categories with enough fresh prompts that weren't used yesterday.
-  const ranked = [
-    ...cats.filter((c) => !avoidCategories.has(c) && freshCount(c) >= 2),
-    ...cats.filter((c) => avoidCategories.has(c) && freshCount(c) >= 2),
-    ...cats.filter((c) => freshCount(c) < 2),
-  ];
+  // Longest-rested categories with enough fresh prompts first; the seeded
+  // shuffle above breaks ties.
+  const rest = (c: Category) => lastSeen.get(c) ?? Infinity;
+  const ranked = [...cats].sort((a, b) => Number(freshCount(b) >= 2) - Number(freshCount(a) >= 2) || rest(b) - rest(a));
   const chosen = ranked.slice(0, THEME_SHAPE.length);
   const picked: Question[] = [];
   const take = (c: Category) => {

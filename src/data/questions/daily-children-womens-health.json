@@ -5,7 +5,7 @@
     {
       "id": "KIDS-0001",
       "question": "Name something checked or done for a newborn baby",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Neonatology",
       "tags": [
@@ -1297,7 +1297,7 @@
     {
       "id": "KIDS-0002",
       "question": "Name a genetic or chromosomal syndrome seen in children",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Genetics",
       "tags": [
@@ -2847,7 +2847,7 @@
     {
       "id": "KIDS-0003",
       "question": "Name a structural birth defect a baby can be born with",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Congenital anomalies",
       "tags": [
@@ -4222,7 +4222,7 @@
     {
       "id": "KIDS-0004",
       "question": "Name a skill a child learns in the first five years",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Growth and development",
       "tags": [
@@ -5442,7 +5442,7 @@
     {
       "id": "KIDS-0005",
       "question": "Name a childhood condition that causes a rash or skin problem",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Paediatric infectious diseases",
       "tags": [
@@ -6761,7 +6761,7 @@
     {
       "id": "KIDS-0006",
       "question": "Name a cause of fever in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "General paediatrics",
       "tags": [
@@ -7951,7 +7951,7 @@
     {
       "id": "KIDS-0007",
       "question": "Name a cause of convulsions in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Paediatric neurology",
       "tags": [
@@ -9095,7 +9095,7 @@
     {
       "id": "KIDS-0008",
       "question": "Name a cause of poor growth in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "General paediatrics",
       "tags": [
@@ -10136,7 +10136,7 @@
     {
       "id": "KIDS-0009",
       "question": "Name a cause of jaundice in a baby or child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Neonatology",
       "tags": [
@@ -11133,7 +11133,7 @@
     {
       "id": "KIDS-0010",
       "question": "Name a problem a newborn baby can develop",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Neonatology",
       "tags": [
@@ -12696,7 +12696,7 @@
     {
       "id": "KIDS-0011",
       "question": "Name a condition a child might be admitted to hospital with",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "General paediatrics",
       "tags": [
@@ -14237,7 +14237,7 @@
     {
       "id": "KIDS-0012",
       "question": "Name an infection that can affect children",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Paediatric infectious diseases",
       "tags": [
@@ -15550,7 +15550,7 @@
     {
       "id": "KIDS-0013",
       "question": "Name a cause of vomiting in a baby or child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Paediatric gastroenterology",
       "tags": [
@@ -16601,7 +16601,7 @@
     {
       "id": "KIDS-0014",
       "question": "Name a cause of developmental delay or learning difficulty in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Neurodevelopment",
       "tags": [
@@ -17725,7 +17725,7 @@
     {
       "id": "KIDS-0015",
       "question": "Name a cause of a lump or swelling in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "General paediatrics",
       "tags": [
@@ -18766,7 +18766,7 @@
     {
       "id": "KIDS-0016",
       "question": "Name a bone, joint or muscle problem in children",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Paediatric orthopaedics",
       "tags": [
@@ -19857,7 +19857,7 @@
     {
       "id": "KIDS-0017",
       "question": "Name a cause of abdominal pain in a child",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "General paediatrics",
       "tags": [
@@ -20933,7 +20933,7 @@
     {
       "id": "KIDS-0018",
       "question": "Name a health problem affecting children in Nigeria",
-      "category": "Children",
+      "category": "Paediatrics",
       "specialty": "Paediatrics",
       "subspecialty": "Community child health",
       "tags": [
@@ -22033,7 +22033,7 @@
     {
       "id": "OBGY-0001",
       "question": "Name a drug or device used in pregnancy, contraception or gynaecology",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Women's health pharmacology",
       "tags": [
@@ -23790,7 +23790,7 @@
     {
       "id": "OBGY-0002",
       "question": "Name a complication of pregnancy",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Obstetrics",
       "tags": [
@@ -25128,7 +25128,7 @@
     {
       "id": "OBGY-0003",
       "question": "Name a cause of abnormal vaginal bleeding",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Gynaecology",
       "tags": [
@@ -26213,7 +26213,7 @@
     {
       "id": "OBGY-0004",
       "question": "Name a change in a woman's body during pregnancy",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Normal pregnancy",
       "tags": [
@@ -27357,7 +27357,7 @@
     {
       "id": "OBGY-0005",
       "question": "Name something checked, given or done during antenatal care",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Antenatal care",
       "tags": [
@@ -28543,7 +28543,7 @@
     {
       "id": "OBGY-0006",
       "question": "Name something that can go wrong during labour or delivery",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Labour and delivery",
       "tags": [
@@ -29630,7 +29630,7 @@
     {
       "id": "OBGY-0007",
       "question": "Name an instrument or piece of equipment used in obstetrics or gynaecology",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Obstetric and gynaecological equipment",
       "tags": [
@@ -30890,7 +30890,7 @@
     {
       "id": "OBGY-0008",
       "question": "Name a condition affecting the womb, ovaries or fallopian tubes",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Gynaecology",
       "tags": [
@@ -31982,7 +31982,7 @@
     {
       "id": "OBGY-0009",
       "question": "Name a condition affecting the vulva or vagina",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Gynaecology",
       "tags": [
@@ -33068,7 +33068,7 @@
     {
       "id": "OBGY-0010",
       "question": "Name a cause of pelvic pain in a woman",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Gynaecology",
       "tags": [
@@ -34052,7 +34052,7 @@
     {
       "id": "OBGY-0011",
       "question": "Name a symptom, risk or treatment linked to the menopause",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Menopause",
       "tags": [
@@ -35119,7 +35119,7 @@
     {
       "id": "OBGY-0012",
       "question": "Name a condition affecting the breast",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Breast",
       "tags": [
@@ -36147,7 +36147,7 @@
     {
       "id": "OBGY-0013",
       "question": "Name a cause of absent, heavy, painful or irregular periods",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Menstrual disorders",
       "tags": [
@@ -37191,7 +37191,7 @@
     {
       "id": "OBGY-0014",
       "question": "Name a reason a couple might struggle to conceive",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Infertility",
       "tags": [
@@ -38223,7 +38223,7 @@
     {
       "id": "OBGY-0015",
       "question": "Name an obstetric or gynaecological operation or procedure",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Operative obstetrics and gynaecology",
       "tags": [
@@ -39434,7 +39434,7 @@
     {
       "id": "OBGY-0016",
       "question": "Name something a woman may experience after childbirth or while breastfeeding",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Puerperium",
       "tags": [
@@ -40461,7 +40461,7 @@
     {
       "id": "OBGY-0017",
       "question": "Name something that makes a pregnancy high-risk",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Maternal medicine",
       "tags": [
@@ -41516,7 +41516,7 @@
     {
       "id": "OBGY-0018",
       "question": "Name a problem that can affect a baby in the womb",
-      "category": "Women's Health",
+      "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Fetal medicine",
       "tags": [

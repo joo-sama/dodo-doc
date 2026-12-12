@@ -5,7 +5,7 @@
     {
       "id": "BUGS-0001",
       "question": "Name an infectious disease",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Infectious diseases",
       "tags": [
@@ -2947,7 +2947,7 @@
     {
       "id": "BUGS-0002",
       "question": "Name an infection that can cause a fever",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Infectious diseases",
       "tags": [
@@ -4668,7 +4668,7 @@
     {
       "id": "BUGS-0003",
       "question": "Name an infection that can kill",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Infectious diseases",
       "tags": [
@@ -5905,7 +5905,7 @@
     {
       "id": "BUGS-0004",
       "question": "Name an infection common in Nigeria or the tropics",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Tropical medicine",
       "tags": [
@@ -6989,7 +6989,7 @@
     {
       "id": "BUGS-0005",
       "question": "Name a disease caused by bacteria",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Bacterial infections",
       "tags": [
@@ -8320,7 +8320,7 @@
     {
       "id": "BUGS-0006",
       "question": "Name an infection caught from animals, insects or ticks",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Community Medicine",
       "subspecialty": "Zoonoses and vectors",
       "tags": [
@@ -9290,7 +9290,7 @@
     {
       "id": "BUGS-0007",
       "question": "Name an infection that spreads from person to person",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Community Medicine",
       "subspecialty": "Transmission",
       "tags": [
@@ -10270,7 +10270,7 @@
     {
       "id": "BUGS-0008",
       "question": "Name an infection caught from food, water or soil",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Community Medicine",
       "subspecialty": "Environmental infections",
       "tags": [
@@ -11162,7 +11162,7 @@
     {
       "id": "BUGS-0009",
       "question": "Name a bacterium that causes disease in humans",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Bacteriology",
       "tags": [
@@ -12527,7 +12527,7 @@
     {
       "id": "BUGS-0010",
       "question": "Name a virus that infects humans",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Virology",
       "tags": [
@@ -13738,7 +13738,7 @@
     {
       "id": "BUGS-0011",
       "question": "Name a parasite that can live in or on humans",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Parasitology",
       "tags": [
@@ -14887,7 +14887,7 @@
     {
       "id": "BUGS-0012",
       "question": "Name a fungus or fungal infection",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Mycology",
       "tags": [
@@ -15853,7 +15853,7 @@
     {
       "id": "BUGS-0013",
       "question": "Name a sign or symptom of infection",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Clinical features",
       "tags": [
@@ -17711,7 +17711,7 @@
     {
       "id": "BUGS-0014",
       "question": "Name a test, stain or culture used to diagnose infection",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Diagnostics",
       "tags": [
@@ -19686,7 +19686,7 @@
     {
       "id": "BUGS-0015",
       "question": "Name a medical term to do with infection",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Terminology",
       "tags": [
@@ -22413,7 +22413,7 @@
     {
       "id": "BUGS-0016",
       "question": "Name a disease caused by a virus",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Viral infections",
       "tags": [
@@ -23458,7 +23458,7 @@
     {
       "id": "BUGS-0017",
       "question": "Name an infection affecting an internal organ",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Internal Medicine",
       "subspecialty": "Infectious diseases",
       "tags": [
@@ -24815,7 +24815,7 @@
     {
       "id": "BUGS-0018",
       "question": "Name a germ that can make people ill",
-      "category": "Infections",
+      "category": "Infectious Disease",
       "specialty": "Microbiology",
       "subspecialty": "Microbiology",
       "tags": [
