@@ -136,27 +136,20 @@ export function HomePage() {
 
       <Section n={1} title="Today’s challenge">
         <div className="card hero">
-          <div className="hero-top">
-            <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
-            <span className="hero-timer" aria-label={done ? `New challenge in ${hms}` : `Ends in ${hms}`}>
-              <Icon name="clock" size={14} /> {done ? 'Next in' : 'Ends in'} {hms}
-            </span>
-          </div>
+          <span className="hero-timer">
+            <Icon name="clock" size={14} /> {done ? 'New challenge in' : 'Ends in'} {hms}
+          </span>
           <div className="hero-actions">
+            <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
             {done ? (
-              <>
-                <button className="link-btn lp-howto" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>
-                <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results →</button>
-              </>
+              <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results</button>
             ) : (
-              <>
-                <button className="link-btn lp-howto" onClick={showHowTo}>How to play</button>
-                <button className="btn on-hero" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
-                  <Icon name="play" size={16} /> {dailyInProgress ? 'Continue' : 'Play today'}
-                </button>
-              </>
+              <button className="btn on-hero" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
+                <Icon name="play" size={16} /> {dailyInProgress ? 'Continue' : 'Play'}
+              </button>
             )}
           </div>
+          {done && <button className="link-btn lp-howto hero-replay" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>}
         </div>
       </Section>
 
@@ -193,6 +186,7 @@ export function HomePage() {
               <button className="link-btn" onClick={() => navigate('/account')}>Log in or sign up</button>
             </>
           )}
+          <button className="link-btn" onClick={showHowTo}>How to play</button>
           <SendFeedback />
         </div>
         <p className="disclaimer">{DISCLAIMER}</p>

@@ -82,7 +82,7 @@ export function StablePage({ focus }: { focus?: string }) {
               </button>
             ))}
           </div>
-        ) : <div className="card small muted">Your daily results will show up here.</div>}
+        ) : <div className="card small">Your daily results will show up here.</div>}
       </Section>
 
       <Section n={4} title="Account & settings">
@@ -95,16 +95,20 @@ export function StablePage({ focus }: { focus?: string }) {
                   <button className="btn" disabled={!name.trim() || name.trim() === online.displayName} onClick={() => online.rename(name).then(() => toast('Name updated')).catch((e) => toast(e.message))}>Save</button>
                 </div>
               </label>
-              <p className="small muted" style={{ margin: 0 }}>Shown to friends on the leaderboard. Signed in as {online.user?.email}.</p>
+              <p className="small">Shown to friends on the leaderboard. Signed in as {online.user?.email}.</p>
             </>
           ) : (
             <>
-              <p className="small muted">You’re playing as a guest, so progress is saved on this device only.</p>
-              <button className="btn primary block" onClick={() => navigate('/account')}>Log in or create a free account</button>
+              <p className="small">You’re playing as a guest, so progress is saved on this device only.</p>
+              <div className="btn-stack">
+                <button className="btn sm primary block" onClick={() => navigate('/account?mode=in')}>Log in</button>
+                <button className="btn sm block" onClick={() => navigate('/account')}>Create a free account</button>
+                <button className="btn sm block" onClick={invite}><Icon name="share" size={14} /> Invite friends</button>
+              </div>
             </>
           )}
-          <button className="btn block" onClick={invite}><Icon name="share" size={16} /> Invite friends</button>
-          {online.status === 'in' && <button className="btn block" onClick={acts.logOut}>Log out</button>}
+          {online.status === 'in' && <button className="btn sm block" onClick={invite}><Icon name="share" size={14} /> Invite friends</button>}
+          {online.status === 'in' && <button className="btn sm block" onClick={acts.logOut}>Log out</button>}
         </div>
         <SettingsBody />
         <p className="center mt"><button className="link-btn" onClick={() => navigate('/')}>← Back to Fledged</button></p>

@@ -62,28 +62,28 @@ export function SettingsBody() {
 
       <div className="section-title">Your data</div>
       <div className="card stack">
-        <p className="small muted" style={{ margin: 0 }}>
+        <p className="small">
           {online.status === 'in'
             ? `Progress is saved in this browser and synced to your account (${online.user?.email}).`
             : `Playing as a guest: progress is saved only in this browser (${storageKind === 'indexeddb' ? 'IndexedDB' : 'local storage'}). Log in to keep it safe across devices, or download a backup now and then.`}
           {data.meta.lastBackupAt ? ` Last backup: ${new Date(data.meta.lastBackupAt).toLocaleDateString()}.` : ' No backup yet.'}
         </p>
         <div className="grid2">
-          <button className="btn block" onClick={exportBackup}><Icon name="download" size={16} /> Back up</button>
-          <button className="btn block" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={16} /> Restore</button>
+          <button className="btn sm block" onClick={exportBackup}><Icon name="download" size={14} /> Back up</button>
+          <button className="btn sm block" disabled={busy} onClick={() => fileRef.current?.click()}><Icon name="upload" size={14} /> Restore</button>
         </div>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) importBackup(f); e.target.value = ''; }} />
       </div>
 
       <div className="section-title">Feedback</div>
       <div className="card stack">
-        <p className="small muted" style={{ margin: 0 }}>Found a bug, or have an idea? Tell us. To report a problem with one question, use “Flag an issue” on that question’s review page instead.</p>
-        <SendFeedback className="btn block" label="Send feedback" />
+        <p className="small">Found a bug, or have an idea? Tell us. To report a problem with one question, use “Flag an issue” on that question’s review page instead.</p>
+        <SendFeedback className="btn sm block" label="Send feedback" />
       </div>
 
       <div className="section-title">Privacy</div>
       <details className="card privacy">
-        <summary><strong>How Fledged uses your data</strong></summary>
+        <summary>How Fledged uses your data</summary>
         <ul className="small">
           <li><strong>As a guest</strong>, your games stay on this device. We don’t receive them.</li>
           <li><strong>With an account</strong>, we store your email, the name you choose, and your games, streaks, birds and settings, so they follow you across devices. Friends in your groups see only your name and daily scores, never your email.</li>
@@ -99,7 +99,7 @@ export function SettingsBody() {
       <div className="section-title">Danger zone</div>
       <div className="card stack">
         <button
-          className="btn danger block"
+          className="btn sm danger block"
           onClick={async () => {
             if (await confirm({ title: 'Reset practice statistics?', body: 'Deletes every game except official daily challenges. Your daily results, birds and settings are kept.', confirm: 'Reset practice', danger: true, typeToConfirm: 'RESET' })) {
               await api.resetPractice();
@@ -110,7 +110,7 @@ export function SettingsBody() {
           Reset practice statistics
         </button>
         <button
-          className="btn danger block"
+          className="btn sm danger block"
           onClick={async () => {
             if (await confirm({ title: 'Reset ALL progress?', body: online.status === 'in' ? 'Deletes all games, streaks, birds and saved data, here AND in your account. Leaderboard scores already posted stay. This cannot be undone. Export a backup first.' : 'Deletes all games, streaks, birds, notebook entries and your imported or edited questions. This cannot be undone. Export a backup first.', confirm: 'Delete everything', danger: true, typeToConfirm: 'DELETE' })) {
               await api.resetAll();
@@ -120,7 +120,7 @@ export function SettingsBody() {
         >
           Reset all progress
         </button>
-        {online.status === 'in' && <button className="btn danger block" onClick={acts.deleteAccount}>Delete account</button>}
+        {online.status === 'in' && <button className="btn sm danger block" onClick={acts.deleteAccount}>Delete account</button>}
       </div>
 
     </div>

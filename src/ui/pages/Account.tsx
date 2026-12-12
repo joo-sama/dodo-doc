@@ -23,7 +23,7 @@ function SignInForm() {
   const online = useOnline();
   const { data } = useApp();
   const toast = useToast();
-  const [mode, setMode] = useState<'in' | 'up'>(online.authNotice ? 'in' : 'up');
+  const [mode, setMode] = useState<'in' | 'up'>(online.authNotice || location.hash.includes('mode=in') ? 'in' : 'up');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [name, setName] = useState('');
