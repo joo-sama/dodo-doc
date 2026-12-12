@@ -174,7 +174,7 @@ export function HomePage() {
 
       <Section n={4} title="Past days" right={`Last ${allPast} days free`}>
         <DayList dates={recentDays} showTomorrow opensIn={hms} />
-        {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={18} /> All past days</button>}
+        {allPast > recentDays.length && <button className="btn block mt" onClick={() => navigate('/archive')}><Icon name="calendar" size={16} /> All past days</button>}
       </Section>
 
       <footer className="lp-foot">
@@ -261,7 +261,7 @@ function FriendsSection() {
       {online.status !== 'in' ? (
         <div className="card stack">
           <p className="small" style={{ margin: 0 }}>Compete with friends in a private group.</p>
-          <button className="btn primary block" onClick={() => navigate('/account')}><Icon name="users" size={18} /> Create a free account or log in</button>
+          <button className="btn block" onClick={() => navigate('/account')}><Icon name="users" size={16} /> Create a free account or log in</button>
         </div>
       ) : error ? (
         <div className="card small" role="alert">Couldn’t load your groups: {error}</div>
@@ -270,7 +270,7 @@ function FriendsSection() {
       ) : groups.length === 0 ? (
         <div className="card stack">
           <p className="small" style={{ margin: 0 }}>You’re not in a group yet. Start one for your year, team or ward and invite friends with a code, or join one with a code you were sent.</p>
-          <button className="btn primary block" onClick={() => navigate('/friends')}><Icon name="plus" size={18} /> Create or join a group</button>
+          <button className="btn block" onClick={() => navigate('/friends')}><Icon name="plus" size={16} /> Create or join a group</button>
         </div>
       ) : (
         <div className="card">
@@ -284,7 +284,7 @@ function FriendsSection() {
             <ol className="board">
               {rows.slice(0, 6).map((r, i) => (
                 <li key={r.user_id} className={r.is_me ? 'me' : ''}>
-                  <span className="rank">{r.score != null ? i + 1 : '–'}</span>
+                  <span className={`rank ${r.score != null ? '' : 'board-rank-blank'}`}>{r.score != null ? i + 1 : ''}</span>
                   <span className="who">
                     <span className="name">{r.is_me ? 'You' : r.display_name}</span>
                   </span>
@@ -292,13 +292,13 @@ function FriendsSection() {
                     <span className="row" style={{ gap: 6 }}>
                       <span className="score">{r.score}</span>
                     </span>
-                  ) : <span className="score muted">–</span>}
+                  ) : <span className="not-played">Not played</span>}
                 </li>
               ))}
             </ol>
           )}
           <div className="board-foot">
-            <button className="link-btn" onClick={invite}>Invite friends</button>
+            <button className="link-btn icon-link" onClick={invite} aria-label="Invite friends"><Icon name="share" size={16} /> Invite</button>
             <button className="link-btn" onClick={() => navigate(gid ? `/friends?g=${gid}` : '/friends')}>See all</button>
           </div>
         </div>

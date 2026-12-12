@@ -24,10 +24,9 @@ export function StablePage({ focus }: { focus?: string }) {
     const ids = ANIMALS.map((a) => a.id);
     return ids.map((id) => {
       const games = data.games.filter((g) => countsForAviary(g) && g.summary.animal === id).sort((a, b) => (a.finishedAt ?? 0) - (b.finishedAt ?? 0));
-      return { id, info: ANIMALS.find((a) => a.id === id)!, total: games.length, first: games[0]?.finishedAt, firstGame: games[0] };
+      return { id, info: ANIMALS.find((a) => a.id === id)!, total: games.length };
     });
   }, [data.games]);
-  const fmt = (t?: number) => (t ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
 
   // Stats from the daily challenge played on the day.
   const dailies = data.games.filter((g) => g.config.mode === 'daily' && g.config.official);
@@ -64,9 +63,8 @@ export function StablePage({ focus }: { focus?: string }) {
           {rows.map((r) => (
             <div key={r.id} className={`card stable-cell ${r.total ? '' : 'locked'}`} aria-label={`${r.info.name}: ${r.total} collected`}>
               <AnimalArt id={r.id} size={72} title={r.info.name} />
-              <div style={{ fontWeight: 700, marginTop: 4 }}>{r.info.name}</div>
-              <div className="big-score" style={{ fontSize: '1.5rem' }}>{r.total}</div>
-              <div className="tiny faint">{r.first ? `First: ${fmt(r.first)}` : `${r.info.min}+ seeds`}</div>
+              <div className="stable-name">{r.info.name}</div>
+              <div className="stable-count">{r.total}</div>
             </div>
           ))}
         </div>
@@ -94,7 +92,7 @@ export function StablePage({ focus }: { focus?: string }) {
               <label className="field"><span>Display name</span>
                 <div className="row">
                   <input className="input" style={{ flex: 1 }} value={name} maxLength={30} onChange={(e) => setName(e.target.value)} />
-                  <button className="btn primary" disabled={!name.trim() || name.trim() === online.displayName} onClick={() => online.rename(name).then(() => toast('Name updated')).catch((e) => toast(e.message))}>Save</button>
+                  <button className="btn" disabled={!name.trim() || name.trim() === online.displayName} onClick={() => online.rename(name).then(() => toast('Name updated')).catch((e) => toast(e.message))}>Save</button>
                 </div>
               </label>
               <p className="small muted" style={{ margin: 0 }}>Shown to friends on the leaderboard. Signed in as {online.user?.email}.</p>
@@ -112,7 +110,6 @@ export function StablePage({ focus }: { focus?: string }) {
           {online.status === 'in' && (
             <>
               <button className="btn block" onClick={acts.logOut}>Log out</button>
-              <button className="link-btn danger-text" style={{ alignSelf: 'flex-start' }} onClick={acts.deleteAccount}>Delete account</button>
             </>
           )}
         </div>

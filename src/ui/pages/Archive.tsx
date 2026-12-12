@@ -78,7 +78,7 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
             <div className="row" style={{ gap: 6, flex: 'none' }}>
               {shown
                 ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>See answers</button>
-                : <button className="btn sm primary" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
+                : <button className="btn sm" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
             </div>
           </li>
         );

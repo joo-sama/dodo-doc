@@ -7,6 +7,7 @@ import { Icon } from '../Icons.tsx';
 import { checkBackup } from '../../storage/model.ts';
 import { APP } from '../../config.ts';
 import { useOnline } from '../../online/OnlineContext.tsx';
+import { useAccountActions } from './Account.tsx';
 
 /** Appearance, sound, backup and reset: shown in the settings part of My aviary. */
 export function SettingsBody() {
@@ -17,6 +18,7 @@ export function SettingsBody() {
   const fileRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const online = useOnline();
+  const acts = useAccountActions();
 
   const exportBackup = () => {
     const b = api.exportBackup();
@@ -95,7 +97,7 @@ export function SettingsBody() {
         </ul>
       </details>
 
-      <div className="section-title">Reset</div>
+      <div className="section-title">Danger zone</div>
       <div className="card stack">
         <button
           className="btn danger block"
@@ -119,6 +121,7 @@ export function SettingsBody() {
         >
           Reset all progress
         </button>
+        {online.status === 'in' && <button className="btn danger block" onClick={acts.deleteAccount}>Delete account</button>}
       </div>
 
     </div>
