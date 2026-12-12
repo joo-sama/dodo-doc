@@ -18,7 +18,8 @@
     {
      "canonicalAnswer": "Amoxicillin",
      "aliases": [
-      "Amoxil"
+      "Amoxil",
+      "Amoxycillin"
      ],
      "tier": "Student",
      "points": 10,
@@ -64,7 +65,9 @@
     },
     {
      "canonicalAnswer": "Gentamicin",
-     "aliases": [],
+     "aliases": [
+      "Gent"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -87,7 +90,9 @@
     },
     {
      "canonicalAnswer": "Doxycycline",
-     "aliases": [],
+     "aliases": [
+      "Doxy"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -114,7 +119,8 @@
     {
      "canonicalAnswer": "Flucloxacillin",
      "aliases": [
-      "Floxapen"
+      "Floxapen",
+      "Fluclox"
      ],
      "tier": "Student",
      "points": 10,
@@ -139,7 +145,9 @@
     },
     {
      "canonicalAnswer": "Vancomycin",
-     "aliases": [],
+     "aliases": [
+      "Vanc"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -347,8 +355,8 @@
       "Cefalexin",
       "Keflex"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -363,8 +371,8 @@
     {
      "canonicalAnswer": "Teicoplanin",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -396,8 +404,8 @@
      "aliases": [
       "Penicillin V"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -825,8 +833,8 @@
       "Sodium fusidate",
       "Fucidin"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -1944,7 +1952,8 @@
     {
      "canonicalAnswer": "Truvada",
      "aliases": [
-      "Tenofovir-emtricitabine"
+      "Tenofovir-emtricitabine",
+      "PrEP"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -2312,8 +2321,8 @@
       "Paxlovid",
       "Nirmatrelvir"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -3251,6 +3260,45 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Oral interferon inducer sold in Russia."
+    },
+    {
+     "canonicalAnswer": "Co-trimoxazole",
+     "aliases": [
+      "Septrin",
+      "Cotrimoxazole",
+      "Trimethoprim-sulfamethoxazole"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Imiquimod",
+     "aliases": [
+      "Aldara"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Podophyllotoxin",
+     "aliases": [
+      "Warticon",
+      "Condyline"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nirsevimab",
+     "aliases": [
+      "Beyfortus"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -3900,15 +3948,15 @@
     {
      "canonicalAnswer": "Verapamil",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Diltiazem",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -3975,8 +4023,8 @@
       "GTN",
       "Nitroglycerin"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -4547,8 +4595,8 @@
      "aliases": [
       "Entresto"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -4952,8 +5000,8 @@
     {
      "canonicalAnswer": "Bumetanide",
      "aliases": [],
-     "tier": "Professor",
-     "points": 100,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -5113,6 +5161,24 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Leech saliva contains hirudin."
+    },
+    {
+     "canonicalAnswer": "Evolocumab",
+     "aliases": [
+      "Repatha"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alirocumab",
+     "aliases": [
+      "Praluent"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -5238,7 +5304,14 @@
     },
     {
      "canonicalAnswer": "Morphine",
-     "aliases": [],
+     "aliases": [
+      "Oramorph",
+      "Zomorph",
+      "MST",
+      "MST Continus",
+      "Morphine sulfate",
+      "Morphine sulphate"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -5516,8 +5589,8 @@
     {
      "canonicalAnswer": "Methadone",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -5532,8 +5605,8 @@
      "aliases": [
       "Lyrica"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -5557,8 +5630,8 @@
      "aliases": [
       "Marcaine"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -5582,8 +5655,8 @@
       "Gas and air",
       "Laughing gas"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -5764,15 +5837,17 @@
      "aliases": [
       "Lidocaine-prilocaine cream"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Co-dydramol",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Codydramol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -6308,8 +6383,8 @@
     {
      "canonicalAnswer": "Cocaine",
      "aliases": [],
-     "tier": "Professor",
-     "points": 100,
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false,
      "explanation": "Still used as a topical anaesthetic in ENT."
     },
@@ -7281,8 +7356,8 @@
     {
      "canonicalAnswer": "Trazodone",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -7615,8 +7690,8 @@
      "aliases": [
       "Botox"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -7706,8 +7781,8 @@
     {
      "canonicalAnswer": "Melatonin",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8376,7 +8451,10 @@
     },
     {
      "canonicalAnswer": "Hyoscine hydrobromide",
-     "aliases": [],
+     "aliases": [
+      "Hyoscine",
+      "Scopolamine"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
@@ -8438,6 +8516,87 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "A West Central African shrub alkaloid studied for addiction."
+    },
+    {
+     "canonicalAnswer": "Temazepam",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fentanyl",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lidocaine",
+     "aliases": [
+      "Lignocaine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bupivacaine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zolmitriptan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rizatriptan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flumazenil",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prochlorperazine",
+     "aliases": [
+      "Stemetil"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyclizine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rimegepant",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atogepant",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -8815,7 +8974,9 @@
     },
     {
      "canonicalAnswer": "Pethidine",
-     "aliases": [],
+     "aliases": [
+      "Meperidine"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -8949,15 +9110,15 @@
     {
      "canonicalAnswer": "Nortriptyline",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Mirtazapine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8977,8 +9138,8 @@
     {
      "canonicalAnswer": "Prochlorperazine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9074,7 +9235,9 @@
     },
     {
      "canonicalAnswer": "Tetracaine",
-     "aliases": [],
+     "aliases": [
+      "Amethocaine"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9179,7 +9342,9 @@
     },
     {
      "canonicalAnswer": "Deferoxamine",
-     "aliases": [],
+     "aliases": [
+      "Desferrioxamine"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9329,15 +9494,15 @@
     {
      "canonicalAnswer": "Dihydrocodeine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Diamorphine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9363,7 +9528,9 @@
     },
     {
      "canonicalAnswer": "Dexamfetamine",
-     "aliases": [],
+     "aliases": [
+      "Dextroamphetamine"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9483,8 +9650,8 @@
     {
      "canonicalAnswer": "Moxonidine",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -9525,8 +9692,8 @@
     {
      "canonicalAnswer": "Lercanidipine",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -9692,7 +9859,9 @@
     },
     {
      "canonicalAnswer": "Methenamine",
-     "aliases": [],
+     "aliases": [
+      "Hexamine"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -9791,8 +9960,8 @@
     {
      "canonicalAnswer": "Colchicine",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -10085,6 +10254,565 @@
      "darkHorse": true,
      "explanation": "Laburnum alkaloid used to help people stop smoking.",
      "darkHorseNote": "Cytisine has been sold in Eastern Europe since the 1960s; trials show it rivals varenicline at a fraction of the cost."
+    },
+    {
+     "canonicalAnswer": "Levothyroxine",
+     "aliases": [
+      "Thyroxine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thiamine",
+     "aliases": [
+      "Vitamin B1"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doxycycline",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tetracycline",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adenosine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Azathioprine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mesalazine",
+     "aliases": [
+      "Mesalamine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfasalazine",
+     "aliases": [
+      "Sulphasalazine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chlorhexidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Betahistine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cinnarizine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ivabradine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ranolazine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atomoxetine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxcarbazepine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Capecitabine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Minocycline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymecycline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxytetracycline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liothyronine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyridoxine",
+     "aliases": [
+      "Vitamin B6"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pentamidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Quinidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Procyclidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benzatropine",
+     "aliases": [
+      "Benztropine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pholcodine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Xylometazoline",
+     "aliases": [
+      "Otrivine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxymetazoline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brimonidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Azelastine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbocisteine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Protamine",
+     "aliases": [
+      "Protamine sulfate",
+      "Protamine sulphate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Esketamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfadiazine",
+     "aliases": [
+      "Silver sulfadiazine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfadoxine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tigecycline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desvenlafaxine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acrivastine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bilastine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rupatadine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mizolastine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clemastine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alimemazine",
+     "aliases": [
+      "Trimeprazine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Olopatadine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antazoline",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meclizine",
+     "aliases": [
+      "Meclozine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tiagabine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Retigabine",
+     "aliases": [
+      "Ezogabine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eslicarbazepine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ticlopidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rilpivirine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Etravirine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Olsalazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pericyazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pipotiazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Orphenadrine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Homatropine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mexiletine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trimetazidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dopexamine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dihydroergotamine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Demeclocycline",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Procarbazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Propiverine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dapoxetine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amifampridine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apraclonidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trifluridine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diethylcarbamazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Miltefosine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eflornithine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Octenidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cysteamine",
+     "aliases": [
+      "Mercaptamine"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flunarizine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nelarabine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ritodrine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -10698,7 +11426,9 @@
     },
     {
      "canonicalAnswer": "Tisotumab vedotin",
-     "aliases": [],
+     "aliases": [
+      "Tisotumab"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -10714,14 +11444,18 @@
     },
     {
      "canonicalAnswer": "Loncastuximab tesirine",
-     "aliases": [],
+     "aliases": [
+      "Loncastuximab"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Belantamab mafodotin",
-     "aliases": [],
+     "aliases": [
+      "Belantamab"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -11000,7 +11734,8 @@
     {
      "canonicalAnswer": "Sacituzumab govitecan",
      "aliases": [
-      "Trodelvy"
+      "Trodelvy",
+      "Sacituzumab"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -11009,7 +11744,8 @@
     {
      "canonicalAnswer": "Enfortumab vedotin",
      "aliases": [
-      "Padcev"
+      "Padcev",
+      "Enfortumab"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -11187,7 +11923,8 @@
     {
      "canonicalAnswer": "Muromonab-CD3",
      "aliases": [
-      "OKT3"
+      "OKT3",
+      "Muromonab"
      ],
      "tier": "Professor",
      "points": 100,
@@ -11502,6 +12239,78 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Elranatamab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Talquetamab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Linvoseltamab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Odronextamab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zolbetuximab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Datopotamab deruxtecan",
+     "aliases": [
+      "Datopotamab"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bebtelovimab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Daclizumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vilobelimab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Penpulimab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -11565,7 +12374,9 @@
     },
     {
      "canonicalAnswer": "Lithium",
-     "aliases": [],
+     "aliases": [
+      "Lithium carbonate"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false,
@@ -11709,7 +12520,10 @@
     },
     {
      "canonicalAnswer": "Statin",
-     "aliases": [],
+     "aliases": [
+      "Atorvastatin",
+      "Simvastatin"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -11895,15 +12709,15 @@
     {
      "canonicalAnswer": "Leflunomide",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Sulfasalazine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -11912,8 +12726,8 @@
       "Mycophenolate mofetil",
       "CellCept"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -12011,8 +12825,8 @@
      "aliases": [
       "Thyroxine"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false,
      "explanation": "TSH."
     },
@@ -12047,7 +12861,9 @@
     {
      "canonicalAnswer": "Antipsychotic",
      "aliases": [
-      "Olanzapine"
+      "Olanzapine",
+      "Quetiapine",
+      "Risperidone"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -12779,6 +13595,57 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Fibrinogen, glucose and amylase."
+    },
+    {
+     "canonicalAnswer": "Teicoplanin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mesalazine",
+     "aliases": [
+      "Mesalamine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eplerenone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Baricitinib",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Upadacitinib",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lenalidomide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ribavirin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -12847,7 +13714,8 @@
     {
      "canonicalAnswer": "Aspirin",
      "aliases": [
-      "Acetylsalicylic acid"
+      "Acetylsalicylic acid",
+      "Willow bark"
      ],
      "tier": "Student",
      "points": 10,
@@ -13019,7 +13887,8 @@
     {
      "canonicalAnswer": "Digitalis",
      "aliases": [
-      "Foxglove leaf"
+      "Foxglove leaf",
+      "Foxglove"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -13355,8 +14224,8 @@
     {
      "canonicalAnswer": "Metformin",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false,
      "explanation": "Developed from galegine in French lilac (goat's rue)."
     },
@@ -14039,7 +14908,8 @@
      "canonicalAnswer": "Surfactant",
      "aliases": [
       "Poractant alfa",
-      "Beractant"
+      "Beractant",
+      "Curosurf"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -14293,6 +15163,91 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "From blister beetles, now used for molluscum."
+    },
+    {
+     "canonicalAnswer": "Oseltamivir",
+     "aliases": [
+      "Tamiflu"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Omega-3 fatty acids",
+     "aliases": [
+      "Fish oil",
+      "Omacor"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "St John's wort",
+     "aliases": [
+      "Hypericum"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peppermint oil",
+     "aliases": [
+      "Colpermin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Orlistat",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cytisine",
+     "aliases": [
+      "Cytisinicline"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fingolimod",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyanocobalamin",
+     "aliases": [
+      "Vitamin B12"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ginkgo biloba",
+     "aliases": [
+      "Ginkgo"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Valerian",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -14435,7 +15390,8 @@
      "canonicalAnswer": "Ferrous sulfate",
      "aliases": [
       "Iron tablets",
-      "Ferrous salt"
+      "Ferrous salt",
+      "Ferrous sulphate"
      ],
      "tier": "Student",
      "points": 10,
@@ -14473,7 +15429,9 @@
     },
     {
      "canonicalAnswer": "Magnesium sulfate",
-     "aliases": [],
+     "aliases": [
+      "Magnesium sulphate"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -14867,8 +15825,8 @@
      "aliases": [
       "Thyroxine"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -14881,8 +15839,8 @@
     {
      "canonicalAnswer": "Fluoxetine",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -14934,15 +15892,15 @@
     {
      "canonicalAnswer": "Heparin",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Warfarin",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -14983,8 +15941,8 @@
     {
      "canonicalAnswer": "Fluconazole",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -15044,17 +16002,19 @@
     {
      "canonicalAnswer": "Sodium chloride",
      "aliases": [
-      "Normal saline"
+      "Normal saline",
+      "Saline"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Ringer lactate",
      "aliases": [
       "Hartmann solution",
-      "Compound sodium lactate"
+      "Compound sodium lactate",
+      "Hartmann's"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -15065,8 +16025,8 @@
      "aliases": [
       "Dextrose"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -15103,8 +16063,8 @@
     {
      "canonicalAnswer": "Omeprazole",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -15180,8 +16140,8 @@
     {
      "canonicalAnswer": "Aciclovir",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -15801,7 +16761,8 @@
     {
      "canonicalAnswer": "Levodopa-carbidopa",
      "aliases": [
-      "Co-careldopa"
+      "Co-careldopa",
+      "Levodopa"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -16339,9 +17300,11 @@
     },
     {
      "canonicalAnswer": "Lithium carbonate",
-     "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "aliases": [
+      "Lithium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -16639,6 +17602,218 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "A listed antidote for poisoning."
+    },
+    {
+     "canonicalAnswer": "Trimethoprim",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gliclazide",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexamethasone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clarithromycin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nitrous oxide",
+     "aliases": [
+      "Entonox"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lorazepam",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenytoin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chlorpromazine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ondansetron",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ampicillin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenoxymethylpenicillin",
+     "aliases": [
+      "Penicillin V"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thiamine",
+     "aliases": [
+      "Vitamin B1"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ascorbic acid",
+     "aliases": [
+      "Vitamin C"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nifedipine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loratadine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Propranolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcium gluconate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Water for injection",
+     "aliases": [
+      "Water for injections"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mupirocin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Procaine benzylpenicillin",
+     "aliases": [
+      "Procaine penicillin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fosfomycin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfadiazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyrimethamine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyridoxine",
+     "aliases": [
+      "Vitamin B6"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nicotinamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Riboflavin",
+     "aliases": [
+      "Vitamin B2"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Latanoprost",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bevacizumab",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -16709,7 +17884,8 @@
      "aliases": [
       "Coartem",
       "Lonart",
-      "Lumartem"
+      "Lumartem",
+      "Amatem"
      ],
      "tier": "Student",
      "points": 10,
@@ -16791,7 +17967,8 @@
      "canonicalAnswer": "Co-trimoxazole",
      "aliases": [
       "Septrin",
-      "Bactrim"
+      "Bactrim",
+      "Cotrimoxazole"
      ],
      "tier": "Student",
      "points": 10,
@@ -16800,7 +17977,8 @@
     {
      "canonicalAnswer": "Piroxicam",
      "aliases": [
-      "Feldene"
+      "Feldene",
+      "Felvin"
      ],
      "tier": "Student",
      "points": 10,
@@ -16809,7 +17987,8 @@
     {
      "canonicalAnswer": "Hyoscine butylbromide",
      "aliases": [
-      "Buscopan"
+      "Buscopan",
+      "Hyoscine"
      ],
      "tier": "Student",
      "points": 10,
@@ -16830,7 +18009,10 @@
       "Haematinic",
       "Blood tonic",
       "Astyfer",
-      "Chemiron"
+      "Chemiron",
+      "Ferrous sulphate",
+      "Iron tablets",
+      "Ranferon"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -16903,7 +18085,8 @@
      "aliases": [
       "Magnesium trisilicate",
       "Gestid",
-      "Gaviscon"
+      "Gaviscon",
+      "Mist mag"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -17086,7 +18269,9 @@
      "canonicalAnswer": "Levonorgestrel emergency pill",
      "aliases": [
       "Postinor",
-      "Levonorgestrel"
+      "Levonorgestrel",
+      "Emergency contraceptive pill",
+      "Morning-after pill"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -17095,7 +18280,8 @@
     {
      "canonicalAnswer": "Combined oral contraceptive",
      "aliases": [
-      "Microgynon"
+      "Microgynon",
+      "Contraceptive pill"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -17103,23 +18289,29 @@
     },
     {
      "canonicalAnswer": "Amlodipine",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Norvasc"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Lisinopril",
-     "aliases": [],
+     "aliases": [
+      "Zestril"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Metformin",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Glucophage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -17253,7 +18445,8 @@
     {
      "canonicalAnswer": "Calcium lactate",
      "aliases": [
-      "Calcium supplement"
+      "Calcium supplement",
+      "Calcium"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -17262,7 +18455,8 @@
     {
      "canonicalAnswer": "Zinc tablets",
      "aliases": [
-      "Zinc sulfate"
+      "Zinc sulfate",
+      "Zinc"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -17530,7 +18724,9 @@
     },
     {
      "canonicalAnswer": "Glimepiride",
-     "aliases": [],
+     "aliases": [
+      "Amaryl"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -17645,8 +18841,8 @@
      "aliases": [
       "Augmentin"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -17960,6 +19156,39 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "The old M&B tablets were once a famous Nigerian cure-all."
+    },
+    {
+     "canonicalAnswer": "Amodiaquine",
+     "aliases": [
+      "Camoquin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prednisolone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexamethasone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Furosemide",
+     "aliases": [
+      "Lasix",
+      "Frusemide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -18079,7 +19308,9 @@
      "canonicalAnswer": "Insulin glargine",
      "aliases": [
       "Lantus",
-      "Toujeo"
+      "Toujeo",
+      "Abasaglar",
+      "Semglee"
      ],
      "tier": "Student",
      "points": 10,
@@ -18181,7 +19412,9 @@
      "aliases": [
       "Mixtard",
       "Biphasic insulin",
-      "Humulin 70/30"
+      "Humulin 70/30",
+      "NovoMix",
+      "Humulin M3"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -18193,7 +19426,8 @@
       "NPH",
       "Insulatard",
       "Humulin N",
-      "Intermediate-acting insulin"
+      "Intermediate-acting insulin",
+      "Humulin I"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -18220,7 +19454,9 @@
     },
     {
      "canonicalAnswer": "Canagliflozin",
-     "aliases": [],
+     "aliases": [
+      "Invokana"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -18473,7 +19709,8 @@
      "canonicalAnswer": "Colecalciferol",
      "aliases": [
       "Vitamin D3",
-      "Cholecalciferol"
+      "Cholecalciferol",
+      "Vitamin D"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -18523,7 +19760,9 @@
     },
     {
      "canonicalAnswer": "Saxagliptin",
-     "aliases": [],
+     "aliases": [
+      "Onglyza"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -18540,8 +19779,8 @@
      "aliases": [
       "Trulicity"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -18559,8 +19798,8 @@
      "aliases": [
       "Mounjaro"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -18568,8 +19807,8 @@
      "aliases": [
       "Levemir"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -19623,6 +20862,40 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "The first hormone treatment."
+    },
+    {
+     "canonicalAnswer": "Glucose",
+     "aliases": [
+      "Dextrose",
+      "Glucose gel",
+      "GlucoGel"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Abiraterone",
+     "aliases": [
+      "Zytiga"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenoxybenzamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enzalutamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -19694,7 +20967,8 @@
      "aliases": [
       "Beclomethasone",
       "Qvar",
-      "Clenil"
+      "Clenil",
+      "Beconase"
      ],
      "tier": "Student",
      "points": 10,
@@ -19744,7 +21018,9 @@
     {
      "canonicalAnswer": "Fluticasone",
      "aliases": [
-      "Flixotide"
+      "Flixotide",
+      "Avamys",
+      "Flixonase"
      ],
      "tier": "Student",
      "points": 10,
@@ -19892,7 +21168,9 @@
     },
     {
      "canonicalAnswer": "Magnesium sulfate",
-     "aliases": [],
+     "aliases": [
+      "Magnesium sulphate"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -19919,7 +21197,9 @@
     },
     {
      "canonicalAnswer": "Mometasone",
-     "aliases": [],
+     "aliases": [
+      "Nasonex"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -20033,7 +21313,8 @@
     {
      "canonicalAnswer": "Sodium chloride nasal spray",
      "aliases": [
-      "Saline spray"
+      "Saline spray",
+      "Saline nasal spray"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -20950,6 +22231,24 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Inhaled anticholinergic smoke from jimsonweed, used in the 1800s."
+    },
+    {
+     "canonicalAnswer": "Fostair",
+     "aliases": [
+      "Beclometasone-formoterol"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ephedrine nasal drops",
+     "aliases": [
+      "Ephedrine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -21027,7 +22326,8 @@
       "Magnesium trisilicate",
       "Aluminium hydroxide",
       "Gaviscon",
-      "Alginate"
+      "Alginate",
+      "Peptac"
      ],
      "tier": "Student",
      "points": 10,
@@ -21064,7 +22364,8 @@
     {
      "canonicalAnswer": "Hyoscine butylbromide",
      "aliases": [
-      "Buscopan"
+      "Buscopan",
+      "Hyoscine"
      ],
      "tier": "Student",
      "points": 10,
@@ -21091,7 +22392,8 @@
     {
      "canonicalAnswer": "Oral rehydration salts",
      "aliases": [
-      "ORS"
+      "ORS",
+      "Dioralyte"
      ],
      "tier": "Student",
      "points": 10,
@@ -21236,7 +22538,8 @@
      "canonicalAnswer": "Ispaghula husk",
      "aliases": [
       "Psyllium",
-      "Fybogel"
+      "Fybogel",
+      "Ispaghula"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -21247,7 +22550,8 @@
      "aliases": [
       "Polyethylene glycol",
       "Movicol",
-      "Laxido"
+      "Laxido",
+      "Moviprep"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -21696,8 +23000,8 @@
       "Rennie",
       "Tums"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -22158,7 +23462,8 @@
     {
      "canonicalAnswer": "Simethicone",
      "aliases": [
-      "Dimeticone"
+      "Dimeticone",
+      "Infacol"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -22259,6 +23564,38 @@
      "darkHorse": true,
      "explanation": "A yeast probiotic first found on lychee skins.",
      "darkHorseNote": "Henri Boulard isolated it in 1923 after seeing people in Indochina chew lychee and mangosteen skins to treat cholera."
+    },
+    {
+     "canonicalAnswer": "Lactulose",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyclizine",
+     "aliases": [
+      "Valoid"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfasalazine",
+     "aliases": [
+      "Sulphasalazine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fidaxomicin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -22326,7 +23663,8 @@
     {
      "canonicalAnswer": "Promethazine",
      "aliases": [
-      "Phenergan"
+      "Phenergan",
+      "Sominex"
      ],
      "tier": "Student",
      "points": 10,
@@ -22399,7 +23737,8 @@
      "canonicalAnswer": "Diphenhydramine",
      "aliases": [
       "Benadryl",
-      "Benylin"
+      "Benylin",
+      "Nytol"
      ],
      "tier": "Student",
      "points": 10,
@@ -22629,7 +23968,8 @@
     {
      "canonicalAnswer": "Hyoscine hydrobromide",
      "aliases": [
-      "Kwells"
+      "Kwells",
+      "Hyoscine"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -23663,6 +25003,22 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Notorious drink-spiking benzodiazepine."
+    },
+    {
+     "canonicalAnswer": "Diamorphine",
+     "aliases": [
+      "Heroin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nortriptyline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -24119,7 +25475,10 @@
     },
     {
      "canonicalAnswer": "Interferon alfa",
-     "aliases": [],
+     "aliases": [
+      "Interferon",
+      "Interferon alpha"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -25108,7 +26467,9 @@
     {
      "canonicalAnswer": "BCG intravesical",
      "aliases": [
-      "Intravesical BCG"
+      "Intravesical BCG",
+      "BCG",
+      "BCG immunotherapy"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -25155,7 +26516,8 @@
      "aliases": [
       "CAR T cells",
       "Tisagenlecleucel",
-      "Axicabtagene ciloleucel"
+      "Axicabtagene ciloleucel",
+      "CAR-T"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -25961,7 +27323,8 @@
     {
      "canonicalAnswer": "Adrenaline",
      "aliases": [
-      "Epinephrine"
+      "Epinephrine",
+      "EpiPen"
      ],
      "tier": "Student",
      "points": 10,
@@ -26392,7 +27755,8 @@
     {
      "canonicalAnswer": "Hydroxocobalamin",
      "aliases": [
-      "Vitamin B12 injection"
+      "Vitamin B12 injection",
+      "Vitamin B12"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -26401,7 +27765,8 @@
     {
      "canonicalAnswer": "Erythropoietin",
      "aliases": [
-      "Epoetin"
+      "Epoetin",
+      "EPO"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -26410,7 +27775,8 @@
     {
      "canonicalAnswer": "Anti-D immunoglobulin",
      "aliases": [
-      "RhoGAM"
+      "RhoGAM",
+      "Anti-D"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -26733,7 +28099,8 @@
     {
      "canonicalAnswer": "Fluphenazine decanoate",
      "aliases": [
-      "Modecate"
+      "Modecate",
+      "Fluphenazine"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -26767,7 +28134,8 @@
     {
      "canonicalAnswer": "Paliperidone palmitate",
      "aliases": [
-      "Xeplion"
+      "Xeplion",
+      "Paliperidone"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -27128,9 +28496,11 @@
     },
     {
      "canonicalAnswer": "Dalteparin",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Fragmin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -27781,9 +29151,12 @@
     },
     {
      "canonicalAnswer": "COVID-19 vaccine",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Covid vaccine",
+      "Covid jab"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -27805,9 +29178,12 @@
     },
     {
      "canonicalAnswer": "Influenza vaccine",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Flu vaccine",
+      "Flu jab"
+     ],
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     },
     {
@@ -28329,6 +29705,13 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketamine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     }
    ],
@@ -29943,7 +31326,8 @@
      "canonicalAnswer": "Hypoglycaemia",
      "aliases": [
       "Hypo",
-      "Low blood sugar"
+      "Low blood sugar",
+      "Hypoglycemia"
      ],
      "tier": "Student",
      "points": 10,
@@ -30023,7 +31407,10 @@
     {
      "canonicalAnswer": "Severe bleeding",
      "aliases": [
-      "Major haemorrhage"
+      "Major haemorrhage",
+      "Haemorrhage",
+      "Massive haemorrhage",
+      "Hemorrhage"
      ],
      "tier": "Student",
      "points": 10,
@@ -30113,7 +31500,9 @@
     },
     {
      "canonicalAnswer": "Hyperkalaemia",
-     "aliases": [],
+     "aliases": [
+      "Hyperkalemia"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -30161,7 +31550,9 @@
     {
      "canonicalAnswer": "Acute pulmonary oedema",
      "aliases": [
-      "Acute heart failure"
+      "Acute heart failure",
+      "Pulmonary oedema",
+      "Pulmonary edema"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -30548,14 +31939,20 @@
     },
     {
      "canonicalAnswer": "Spinal cord compression",
-     "aliases": [],
+     "aliases": [
+      "Cord compression",
+      "MSCC"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Cauda equina syndrome",
-     "aliases": [],
+     "aliases": [
+      "Cauda equina",
+      "CES"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -30565,8 +31962,8 @@
      "aliases": [
       "SAH"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -30612,7 +32009,9 @@
     },
     {
      "canonicalAnswer": "Neuroleptic malignant syndrome",
-     "aliases": [],
+     "aliases": [
+      "NMS"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -30735,7 +32134,9 @@
     },
     {
      "canonicalAnswer": "Massive pulmonary embolism",
-     "aliases": [],
+     "aliases": [
+      "Massive PE"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -32055,6 +33456,68 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypovolaemic shock",
+     "aliases": [
+      "Shock",
+      "Haemorrhagic shock",
+      "Hypovolemic shock"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiogenic shock",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Major trauma",
+     "aliases": [
+      "Trauma",
+      "Polytrauma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Respiratory arrest",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Respiratory failure",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ventricular fibrillation",
+     "aliases": [
+      "VF"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Penetrating injury",
+     "aliases": [
+      "Stab wound",
+      "Gunshot wound",
+      "Stabbing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -32192,7 +33655,9 @@
      "canonicalAnswer": "Use a defibrillator",
      "aliases": [
       "Use an AED",
-      "AED"
+      "AED",
+      "Defibrillator",
+      "Defib"
      ],
      "tier": "Student",
      "points": 10,
@@ -32211,7 +33676,9 @@
     {
      "canonicalAnswer": "Bandage a wound",
      "aliases": [
-      "Bandaging"
+      "Bandaging",
+      "Apply a dressing",
+      "Dress the wound"
      ],
      "tier": "Student",
      "points": 10,
@@ -32331,7 +33798,8 @@
      "canonicalAnswer": "Splint a fracture",
      "aliases": [
       "Splinting",
-      "Immobilise the limb"
+      "Immobilise the limb",
+      "Splint"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32350,7 +33818,9 @@
     {
      "canonicalAnswer": "Support the head and neck",
      "aliases": [
-      "Manual in-line stabilisation"
+      "Manual in-line stabilisation",
+      "Hold the head still",
+      "Keep the head still"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32387,7 +33857,9 @@
     },
     {
      "canonicalAnswer": "Loosen tight clothing",
-     "aliases": [],
+     "aliases": [
+      "Loosen clothing"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -32443,7 +33915,8 @@
      "canonicalAnswer": "Use an EpiPen",
      "aliases": [
       "Adrenaline auto-injector",
-      "Give adrenaline"
+      "Give adrenaline",
+      "EpiPen"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32500,7 +33973,9 @@
     },
     {
      "canonicalAnswer": "Lean forward",
-     "aliases": [],
+     "aliases": [
+      "Tilt head forward"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -33329,6 +34804,26 @@
      "darkHorse": true,
      "explanation": "Pinching too high on the bony part does nothing.",
      "darkHorseNote": "Many people pinch the bridge of the nose; first aid guidance is to pinch the soft fleshy part below it for ten minutes while leaning forward."
+    },
+    {
+     "canonicalAnswer": "Primary survey",
+     "aliases": [
+      "DRABC",
+      "DRSABCD",
+      "ABCDE"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stay with the casualty",
+     "aliases": [
+      "Stay with them"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -33421,7 +34916,8 @@
     {
      "canonicalAnswer": "Shock",
      "aliases": [
-      "Hypovolaemic shock"
+      "Hypovolaemic shock",
+      "Hypovolaemia"
      ],
      "tier": "Student",
      "points": 10,
@@ -33497,7 +34993,9 @@
     {
      "canonicalAnswer": "Acute kidney injury",
      "aliases": [
-      "Kidney failure"
+      "Kidney failure",
+      "AKI",
+      "Renal failure"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -33513,7 +35011,9 @@
     {
      "canonicalAnswer": "Deep vein thrombosis",
      "aliases": [
-      "DVT"
+      "DVT",
+      "VTE",
+      "Venous thromboembolism"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -33547,7 +35047,8 @@
     {
      "canonicalAnswer": "Rhabdomyolysis",
      "aliases": [
-      "Crush syndrome"
+      "Crush syndrome",
+      "Myoglobinuria"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -33610,7 +35111,9 @@
     },
     {
      "canonicalAnswer": "Pneumothorax",
-     "aliases": [],
+     "aliases": [
+      "Tension pneumothorax"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -33913,7 +35416,8 @@
      "canonicalAnswer": "Multiple organ failure",
      "aliases": [
       "Multi-organ dysfunction syndrome",
-      "MODS"
+      "MODS",
+      "Multi-organ failure"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -34759,6 +36263,24 @@
      "darkHorse": true,
      "explanation": "Cancer in an old burn scar.",
      "darkHorseNote": "Described by Jean-Nicolas Marjolin in 1828, these aggressive squamous cancers can appear 30 years after a burn, and are a particular problem in Africa."
+    },
+    {
+     "canonicalAnswer": "Dehydration",
+     "aliases": [
+      "Fluid loss"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Traumatic cardiac arrest",
+     "aliases": [
+      "Cardiac arrest"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -34811,7 +36333,9 @@
      "aliases": [
       "Myocardial infarction",
       "MI",
-      "Coronary artery disease"
+      "Coronary artery disease",
+      "Ischaemic heart disease",
+      "IHD"
      ],
      "tier": "Student",
      "points": 10,
@@ -34856,7 +36380,9 @@
      "canonicalAnswer": "Haemorrhage",
      "aliases": [
       "Massive bleeding",
-      "Hypovolaemia"
+      "Hypovolaemia",
+      "Blood loss",
+      "Hypovolaemic shock"
      ],
      "tier": "Student",
      "points": 10,
@@ -34864,7 +36390,9 @@
     },
     {
      "canonicalAnswer": "Hyperkalaemia",
-     "aliases": [],
+     "aliases": [
+      "Hyperkalemia"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -34886,7 +36414,8 @@
     {
      "canonicalAnswer": "Pulmonary embolism",
      "aliases": [
-      "PE"
+      "PE",
+      "Massive PE"
      ],
      "tier": "Student",
      "points": 10,
@@ -34969,7 +36498,9 @@
     },
     {
      "canonicalAnswer": "Complete heart block",
-     "aliases": [],
+     "aliases": [
+      "Heart block"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -34977,7 +36508,8 @@
     {
      "canonicalAnswer": "Hypertrophic cardiomyopathy",
      "aliases": [
-      "HCM"
+      "HCM",
+      "HOCM"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -34992,7 +36524,10 @@
     },
     {
      "canonicalAnswer": "Ruptured aortic aneurysm",
-     "aliases": [],
+     "aliases": [
+      "Ruptured AAA",
+      "Ruptured abdominal aortic aneurysm"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -35204,7 +36739,9 @@
     },
     {
      "canonicalAnswer": "Long QT syndrome",
-     "aliases": [],
+     "aliases": [
+      "Long QT"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -35219,7 +36756,8 @@
     {
      "canonicalAnswer": "Wolff-Parkinson-White syndrome",
      "aliases": [
-      "WPW"
+      "WPW",
+      "Wolff-Parkinson-White"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -35270,7 +36808,8 @@
     {
      "canonicalAnswer": "Tricyclic antidepressant overdose",
      "aliases": [
-      "TCA overdose"
+      "TCA overdose",
+      "Tricyclic overdose"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -35278,7 +36817,9 @@
     },
     {
      "canonicalAnswer": "Digoxin toxicity",
-     "aliases": [],
+     "aliases": [
+      "Digoxin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -35322,14 +36863,18 @@
     },
     {
      "canonicalAnswer": "Carbon monoxide poisoning",
-     "aliases": [],
+     "aliases": [
+      "Carbon monoxide"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Cyanide poisoning",
-     "aliases": [],
+     "aliases": [
+      "Cyanide"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -35374,7 +36919,10 @@
     },
     {
      "canonicalAnswer": "Opioid overdose",
-     "aliases": [],
+     "aliases": [
+      "Heroin",
+      "Opioids"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -36136,7 +37684,9 @@
     },
     {
      "canonicalAnswer": "Anorexia nervosa",
-     "aliases": [],
+     "aliases": [
+      "Anorexia"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
@@ -36166,6 +37716,32 @@
      "darkHorse": true,
      "explanation": "Unripe ackee fruit causes severe hypoglycaemia.",
      "darkHorseNote": "Ackee, which originated in West Africa, carries hypoglycin A in its unripe fruit; the resulting vomiting sickness can end in fatal hypoglycaemia."
+    },
+    {
+     "canonicalAnswer": "Arrhythmia",
+     "aliases": [
+      "Abnormal heart rhythm",
+      "Dysrhythmia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Respiratory arrest",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sudden arrhythmic death syndrome",
+     "aliases": [
+      "SADS"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -36240,7 +37816,8 @@
      "aliases": [
       "Insecticide",
       "Sniper",
-      "Dichlorvos"
+      "Dichlorvos",
+      "Pesticides"
      ],
      "tier": "Student",
      "points": 10,
@@ -36457,7 +38034,9 @@
     },
     {
      "canonicalAnswer": "Snake venom",
-     "aliases": [],
+     "aliases": [
+      "Snake bite"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -36891,8 +38470,8 @@
     {
      "canonicalAnswer": "Arsenic",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -37005,7 +38584,9 @@
     },
     {
      "canonicalAnswer": "Button battery",
-     "aliases": [],
+     "aliases": [
+      "Batteries"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -37906,6 +39487,43 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scorpion venom",
+     "aliases": [
+      "Scorpion sting"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Deadly nightshade",
+     "aliases": [
+      "Belladonna",
+      "Atropa belladonna"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrogen sulphide",
+     "aliases": [
+      "Hydrogen sulfide"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ergot",
+     "aliases": [
+      "Ergotism"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -38061,7 +39679,8 @@
     {
      "canonicalAnswer": "Adrenaline",
      "aliases": [
-      "Epinephrine"
+      "Epinephrine",
+      "EpiPen"
      ],
      "tier": "Student",
      "points": 10,
@@ -38107,14 +39726,19 @@
     },
     {
      "canonicalAnswer": "Midazolam",
-     "aliases": [],
+     "aliases": [
+      "Buccal midazolam"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Magnesium sulfate",
-     "aliases": [],
+     "aliases": [
+      "Magnesium sulphate",
+      "Mag sulph"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -38162,7 +39786,8 @@
     {
      "canonicalAnswer": "Normal saline",
      "aliases": [
-      "Sodium chloride 0.9%"
+      "Sodium chloride 0.9%",
+      "Saline"
      ],
      "tier": "Student",
      "points": 10,
@@ -38302,7 +39927,8 @@
     {
      "canonicalAnswer": "Thiamine",
      "aliases": [
-      "Vitamin B1"
+      "Vitamin B1",
+      "Pabrinex"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -38466,7 +40092,9 @@
     },
     {
      "canonicalAnswer": "Tranexamic acid",
-     "aliases": [],
+     "aliases": [
+      "TXA"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -38525,7 +40153,8 @@
      "canonicalAnswer": "Hartmann solution",
      "aliases": [
       "Ringer lactate",
-      "Lactated Ringer"
+      "Lactated Ringer",
+      "Hartmann's"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -38730,7 +40359,8 @@
     {
      "canonicalAnswer": "Andexanet alfa",
      "aliases": [
-      "Ondexxya"
+      "Ondexxya",
+      "Andexanet"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -39502,6 +41132,20 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Rescues malignant hyperthermia."
+    },
+    {
+     "canonicalAnswer": "Diamorphine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Syntometrine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -39700,7 +41344,8 @@
      "canonicalAnswer": "Black widow spider",
      "aliases": [
       "Widow spider",
-      "Latrodectus"
+      "Latrodectus",
+      "Black widow"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -39749,7 +41394,9 @@
     },
     {
      "canonicalAnswer": "Hippopotamus",
-     "aliases": [],
+     "aliases": [
+      "Hippo"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -39989,7 +41636,8 @@
      "canonicalAnswer": "Brown recluse spider",
      "aliases": [
       "Recluse spider",
-      "Loxosceles"
+      "Loxosceles",
+      "Brown recluse"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -40364,7 +42012,9 @@
     },
     {
      "canonicalAnswer": "Irukandji jellyfish",
-     "aliases": [],
+     "aliases": [
+      "Irukandji"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -40554,6 +42204,40 @@
      "darkHorse": true,
      "explanation": "A spitting cobra relative that plays dead.",
      "darkHorseNote": "The rinkhals fakes death by rolling onto its back with its mouth open, then spits venom at the eyes if disturbed."
+    },
+    {
+     "canonicalAnswer": "Adder",
+     "aliases": [
+      "European adder",
+      "Common adder",
+      "Vipera berus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Weever fish",
+     "aliases": [
+      "Weaver fish"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lionfish",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sea urchin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -40634,7 +42318,9 @@
      "aliases": [
       "Car crash",
       "RTA",
-      "Road crash"
+      "Road crash",
+      "RTC",
+      "Road traffic collision"
      ],
      "tier": "Student",
      "points": 10,
@@ -40644,7 +42330,8 @@
      "canonicalAnswer": "Motorcycle accident",
      "aliases": [
       "Okada accident",
-      "Okada"
+      "Okada",
+      "Motorbike accident"
      ],
      "tier": "Student",
      "points": 10,
@@ -40671,7 +42358,8 @@
     {
      "canonicalAnswer": "Scald",
      "aliases": [
-      "Hot water"
+      "Hot water",
+      "Kettle"
      ],
      "tier": "Student",
      "points": 10,
@@ -40934,7 +42622,8 @@
     {
      "canonicalAnswer": "Hot oil",
      "aliases": [
-      "Frying"
+      "Frying",
+      "Chip pan"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -41094,7 +42783,9 @@
     },
     {
      "canonicalAnswer": "Animal attack",
-     "aliases": [],
+     "aliases": [
+      "Animal bite"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -41143,7 +42834,9 @@
     {
      "canonicalAnswer": "Overexertion",
      "aliases": [
-      "Lifting"
+      "Lifting",
+      "Manual handling",
+      "Lifting heavy objects"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -41169,7 +42862,8 @@
     {
      "canonicalAnswer": "Bicycle accident",
      "aliases": [
-      "Cycling"
+      "Cycling",
+      "Cycling accident"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -41820,6 +43514,56 @@
      "darkHorse": true,
      "explanation": "Popping corks cause serious eye injuries.",
      "darkHorseNote": "A cork can leave a champagne bottle at about 80 km per hour, fast enough to rupture the globe; ophthalmologists campaign every New Year."
+    },
+    {
+     "canonicalAnswer": "Sports injury",
+     "aliases": [
+      "Sport",
+      "Contact sport"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alcohol intoxication",
+     "aliases": [
+      "Alcohol",
+      "Being drunk"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DIY accident",
+     "aliases": [
+      "DIY",
+      "Power tools"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Needlestick injury",
+     "aliases": [
+      "Needlestick",
+      "Sharps injury"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "E-scooter accident",
+     "aliases": [
+      "E-scooter",
+      "Scooter accident"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -41942,7 +43686,8 @@
      "canonicalAnswer": "Cannula",
      "aliases": [
       "IV cannula",
-      "Drip"
+      "Drip",
+      "Venflon"
      ],
      "tier": "Student",
      "points": 10,
@@ -41961,7 +43706,8 @@
     {
      "canonicalAnswer": "Pulse oximeter",
      "aliases": [
-      "Sats probe"
+      "Sats probe",
+      "Sats monitor"
      ],
      "tier": "Student",
      "points": 10,
@@ -42027,7 +43773,9 @@
     {
      "canonicalAnswer": "Sphygmomanometer",
      "aliases": [
-      "BP machine"
+      "BP machine",
+      "Blood pressure cuff",
+      "BP cuff"
      ],
      "tier": "Student",
      "points": 10,
@@ -42075,7 +43823,10 @@
     },
     {
      "canonicalAnswer": "X-ray machine",
-     "aliases": [],
+     "aliases": [
+      "X-ray",
+      "Portable X-ray"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -42214,7 +43965,8 @@
     {
      "canonicalAnswer": "Glucometer",
      "aliases": [
-      "Glucose meter"
+      "Glucose meter",
+      "BM machine"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -42224,7 +43976,8 @@
      "canonicalAnswer": "Mechanical CPR device",
      "aliases": [
       "LUCAS",
-      "AutoPulse"
+      "AutoPulse",
+      "LUCAS device"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -42330,7 +44083,8 @@
     {
      "canonicalAnswer": "Blood gas analyser",
      "aliases": [
-      "ABG machine"
+      "ABG machine",
+      "Blood gas machine"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -42338,7 +44092,9 @@
     },
     {
      "canonicalAnswer": "Urine dipstick",
-     "aliases": [],
+     "aliases": [
+      "Urine dip"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -42546,14 +44302,19 @@
     },
     {
      "canonicalAnswer": "Weighing scale",
-     "aliases": [],
+     "aliases": [
+      "Scales"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Patient monitor",
-     "aliases": [],
+     "aliases": [
+      "Obs machine",
+      "Dinamap"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -42654,7 +44415,9 @@
     },
     {
      "canonicalAnswer": "Foley catheter",
-     "aliases": [],
+     "aliases": [
+      "Urinary catheter"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -42872,8 +44635,8 @@
      "aliases": [
       "Syringe driver"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -42881,8 +44644,8 @@
      "aliases": [
       "NG tube"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -42967,8 +44730,8 @@
       "POCUS",
       "Ultrasound"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -43460,6 +45223,16 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Tilts a pregnant woman during CPR."
+    },
+    {
+     "canonicalAnswer": "Non-invasive ventilation",
+     "aliases": [
+      "NIV",
+      "BiPAP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -43533,7 +45306,9 @@
      "canonicalAnswer": "Unconsciousness",
      "aliases": [
       "Unresponsive",
-      "Not waking up"
+      "Not waking up",
+      "Loss of consciousness",
+      "LOC"
      ],
      "tier": "Student",
      "points": 10,
@@ -43543,7 +45318,8 @@
      "canonicalAnswer": "Seizure",
      "aliases": [
       "Fit",
-      "Convulsion"
+      "Convulsion",
+      "Status epilepticus"
      ],
      "tier": "Student",
      "points": 10,
@@ -43590,7 +45366,8 @@
     {
      "canonicalAnswer": "Sudden severe headache",
      "aliases": [
-      "Thunderclap headache"
+      "Thunderclap headache",
+      "Severe headache"
      ],
      "tier": "Student",
      "points": 10,
@@ -43618,7 +45395,9 @@
      "canonicalAnswer": "Weakness on one side",
      "aliases": [
       "One-sided weakness",
-      "Arm weakness"
+      "Arm weakness",
+      "Sudden weakness",
+      "Hemiplegia"
      ],
      "tier": "Student",
      "points": 10,
@@ -43633,7 +45412,9 @@
     },
     {
      "canonicalAnswer": "High fever",
-     "aliases": [],
+     "aliases": [
+      "High temperature"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -43648,7 +45429,8 @@
     {
      "canonicalAnswer": "Fainting",
      "aliases": [
-      "Collapse"
+      "Collapse",
+      "Syncope"
      ],
      "tier": "Student",
      "points": 10,
@@ -43684,7 +45466,9 @@
     {
      "canonicalAnswer": "Swelling of the face or tongue",
      "aliases": [
-      "Angioedema"
+      "Angioedema",
+      "Swollen tongue",
+      "Facial swelling"
      ],
      "tier": "Student",
      "points": 10,
@@ -43988,7 +45772,10 @@
     },
     {
      "canonicalAnswer": "Sudden loss of vision",
-     "aliases": [],
+     "aliases": [
+      "Sudden vision loss",
+      "Loss of vision"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -44966,6 +46753,75 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reduced level of consciousness",
+     "aliases": [
+      "Drowsiness",
+      "Reduced GCS"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Low oxygen saturation",
+     "aliases": [
+      "Hypoxia",
+      "Low sats"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Low blood sugar",
+     "aliases": [
+      "Hypoglycaemia",
+      "Hypoglycemia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Severe allergic reaction",
+     "aliases": [
+      "Anaphylaxis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary retention",
+     "aliases": [
+      "Unable to pass urine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choking",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Self-harm",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hot swollen joint",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -45112,7 +46968,8 @@
     {
      "canonicalAnswer": "Bruise",
      "aliases": [
-      "Contusion"
+      "Contusion",
+      "Bruising"
      ],
      "tier": "Student",
      "points": 10,
@@ -45138,7 +46995,8 @@
      "canonicalAnswer": "Road rash",
      "aliases": [
       "Abrasion",
-      "Graze"
+      "Graze",
+      "Gravel rash"
      ],
      "tier": "Student",
      "points": 10,
@@ -45165,7 +47023,8 @@
     {
      "canonicalAnswer": "Sprain",
      "aliases": [
-      "Sprained ankle"
+      "Sprained ankle",
+      "Torn ligament"
      ],
      "tier": "Student",
      "points": 10,
@@ -45206,7 +47065,9 @@
     {
      "canonicalAnswer": "Bite wound",
      "aliases": [
-      "Dog bite wound"
+      "Dog bite wound",
+      "Human bite",
+      "Dog bite"
      ],
      "tier": "Student",
      "points": 10,
@@ -45215,7 +47076,8 @@
     {
      "canonicalAnswer": "Strain",
      "aliases": [
-      "Pulled muscle"
+      "Pulled muscle",
+      "Muscle tear"
      ],
      "tier": "Student",
      "points": 10,
@@ -45282,7 +47144,9 @@
     {
      "canonicalAnswer": "Clavicle fracture",
      "aliases": [
-      "Collarbone fracture"
+      "Collarbone fracture",
+      "Broken collarbone",
+      "Broken clavicle"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45299,7 +47163,9 @@
     },
     {
      "canonicalAnswer": "Hip dislocation",
-     "aliases": [],
+     "aliases": [
+      "Dislocated hip"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45324,7 +47190,9 @@
     },
     {
      "canonicalAnswer": "Burns",
-     "aliases": [],
+     "aliases": [
+      "Scald"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45362,7 +47230,8 @@
     {
      "canonicalAnswer": "Wrist fracture",
      "aliases": [
-      "Colles fracture"
+      "Colles fracture",
+      "Broken wrist"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45457,7 +47326,8 @@
     {
      "canonicalAnswer": "Meniscus tear",
      "aliases": [
-      "Torn cartilage"
+      "Torn cartilage",
+      "Meniscal tear"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45472,7 +47342,9 @@
     },
     {
      "canonicalAnswer": "Finger dislocation",
-     "aliases": [],
+     "aliases": [
+      "Dislocated finger"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45540,7 +47412,9 @@
     },
     {
      "canonicalAnswer": "Perforated eardrum",
-     "aliases": [],
+     "aliases": [
+      "Ruptured eardrum"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45548,7 +47422,8 @@
     {
      "canonicalAnswer": "Tooth knocked out",
      "aliases": [
-      "Avulsed tooth"
+      "Avulsed tooth",
+      "Knocked out tooth"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45646,7 +47521,10 @@
     },
     {
      "canonicalAnswer": "Achilles tendon rupture",
-     "aliases": [],
+     "aliases": [
+      "Achilles rupture",
+      "Ruptured Achilles"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45753,15 +47631,19 @@
     {
      "canonicalAnswer": "Mandible fracture",
      "aliases": [
-      "Broken jaw"
+      "Broken jaw",
+      "Jaw fracture",
+      "Fractured jaw"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Orbital blowout fracture",
-     "aliases": [],
+     "aliases": [
+      "Orbital fracture"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -45870,10 +47752,11 @@
     {
      "canonicalAnswer": "Dental injury",
      "aliases": [
-      "Broken teeth"
+      "Broken teeth",
+      "Broken tooth"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -46235,7 +48118,9 @@
     },
     {
      "canonicalAnswer": "Nerve laceration",
-     "aliases": [],
+     "aliases": [
+      "Nerve injury"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -46696,6 +48581,42 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fracture",
+     "aliases": [
+      "Broken bone"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Internal bleeding",
+     "aliases": [
+      "Internal haemorrhage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyphaema",
+     "aliases": [
+      "Hyphema"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cauliflower ear",
+     "aliases": [
+      "Auricular haematoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -46818,7 +48739,8 @@
     {
      "canonicalAnswer": "Groundnut",
      "aliases": [
-      "Peanut"
+      "Peanut",
+      "Nut"
      ],
      "tier": "Student",
      "points": 10,
@@ -46853,7 +48775,9 @@
     {
      "canonicalAnswer": "Swelling",
      "aliases": [
-      "Angioedema"
+      "Angioedema",
+      "Tongue swelling",
+      "Airway oedema"
      ],
      "tier": "Student",
      "points": 10,
@@ -47406,7 +49330,8 @@
     {
      "canonicalAnswer": "Aspirated tablet",
      "aliases": [
-      "Pill"
+      "Pill",
+      "Tablet"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -47549,7 +49474,8 @@
     {
      "canonicalAnswer": "Blocked tracheostomy",
      "aliases": [
-      "Tracheostomy blockage"
+      "Tracheostomy blockage",
+      "Blocked trach"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -47582,7 +49508,9 @@
     },
     {
      "canonicalAnswer": "Mucus plug",
-     "aliases": [],
+     "aliases": [
+      "Mucous plug"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -48002,6 +49930,25 @@
      "darkHorse": true,
      "explanation": "Slippery seeds that lodge in children's airways.",
      "darkHorseNote": "Seeds and nuts are among the commonest airway foreign bodies Nigerian ENT surgeons remove from children, and agbalumo season brings its own."
+    },
+    {
+     "canonicalAnswer": "Foreign body",
+     "aliases": [
+      "Foreign object"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reduced consciousness",
+     "aliases": [
+      "Unconsciousness",
+      "Loss of consciousness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -48081,7 +50028,9 @@
     },
     {
      "canonicalAnswer": "Sepsis",
-     "aliases": [],
+     "aliases": [
+      "Septic shock"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -48112,7 +50061,8 @@
     {
      "canonicalAnswer": "Cold water immersion",
      "aliases": [
-      "Falling into cold water"
+      "Falling into cold water",
+      "Drowning"
      ],
      "tier": "Student",
      "points": 10,
@@ -48183,7 +50133,8 @@
     {
      "canonicalAnswer": "Thyroid storm",
      "aliases": [
-      "Thyrotoxicosis"
+      "Thyrotoxicosis",
+      "Hyperthyroidism"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -48212,7 +50163,9 @@
     },
     {
      "canonicalAnswer": "Neuroleptic malignant syndrome",
-     "aliases": [],
+     "aliases": [
+      "NMS"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -48236,7 +50189,8 @@
     {
      "canonicalAnswer": "Salicylate poisoning",
      "aliases": [
-      "Aspirin overdose"
+      "Aspirin overdose",
+      "Salicylate"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -48390,7 +50344,9 @@
     },
     {
      "canonicalAnswer": "Hypoglycaemia",
-     "aliases": [],
+     "aliases": [
+      "Hypoglycemia"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -48398,7 +50354,9 @@
     },
     {
      "canonicalAnswer": "Old age",
-     "aliases": [],
+     "aliases": [
+      "Elderly"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -48407,7 +50365,9 @@
     {
      "canonicalAnswer": "Sleeping outdoors in cold weather",
      "aliases": [
-      "Exposure"
+      "Exposure",
+      "Homelessness",
+      "Sleeping rough"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -48804,7 +50764,8 @@
     {
      "canonicalAnswer": "Car left in the sun",
      "aliases": [
-      "Child left in a hot car"
+      "Child left in a hot car",
+      "Hot car"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -49165,6 +51126,15 @@
      "darkHorse": true,
      "explanation": "Heat illness among pilgrims.",
      "darkHorseNote": "Hajj pilgrims, many from Nigeria, face temperatures above 45 degrees Celsius; over 1,000 died from heat in 2024."
+    },
+    {
+     "canonicalAnswer": "Anorexia nervosa",
+     "aliases": [
+      "Anorexia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -49264,7 +51234,10 @@
      "canonicalAnswer": "Blood sugar",
      "aliases": [
       "Blood glucose",
-      "BM"
+      "BM",
+      "Capillary glucose",
+      "Glucose",
+      "Sugar"
      ],
      "tier": "Student",
      "points": 10,
@@ -49318,7 +51291,8 @@
     {
      "canonicalAnswer": "Capillary refill time",
      "aliases": [
-      "CRT"
+      "CRT",
+      "Capillary refill"
      ],
      "tier": "Student",
      "points": 10,
@@ -49342,7 +51316,9 @@
     },
     {
      "canonicalAnswer": "Chest X-ray",
-     "aliases": [],
+     "aliases": [
+      "CXR"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -49361,7 +51337,8 @@
      "canonicalAnswer": "Urine test",
      "aliases": [
       "Urinalysis",
-      "Urine dipstick"
+      "Urine dipstick",
+      "Urine dip"
      ],
      "tier": "Student",
      "points": 10,
@@ -49584,7 +51561,10 @@
      "aliases": [
       "U&E",
       "U and Es",
-      "Kidney function"
+      "Kidney function",
+      "Creatinine",
+      "eGFR",
+      "Urea"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -49593,7 +51573,8 @@
     {
      "canonicalAnswer": "Liver function tests",
      "aliases": [
-      "LFTs"
+      "LFTs",
+      "Bilirubin"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -49619,7 +51600,9 @@
      "canonicalAnswer": "Blood gas",
      "aliases": [
       "ABG",
-      "VBG"
+      "VBG",
+      "Venous blood gas",
+      "Arterial blood gas"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -49650,7 +51633,8 @@
      "canonicalAnswer": "Clotting screen",
      "aliases": [
       "Coagulation",
-      "INR"
+      "INR",
+      "Clotting"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -49677,14 +51661,18 @@
     },
     {
      "canonicalAnswer": "Ketones",
-     "aliases": [],
+     "aliases": [
+      "Blood ketones"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Serum osmolality",
-     "aliases": [],
+     "aliases": [
+      "Osmolality"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -49735,7 +51723,9 @@
     },
     {
      "canonicalAnswer": "Alcohol level",
-     "aliases": [],
+     "aliases": [
+      "Blood alcohol"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -49937,8 +51927,8 @@
       "NEWS2",
       "NEWS"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -50039,7 +52029,8 @@
     {
      "canonicalAnswer": "End-tidal CO2",
      "aliases": [
-      "Capnography"
+      "Capnography",
+      "EtCO2"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -50344,7 +52335,9 @@
     {
      "canonicalAnswer": "Urine drug screen",
      "aliases": [
-      "Tox screen"
+      "Tox screen",
+      "Toxicology screen",
+      "Drug screen"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -50452,7 +52445,9 @@
     },
     {
      "canonicalAnswer": "Beta-hCG",
-     "aliases": [],
+     "aliases": [
+      "hCG"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -50827,6 +52822,51 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Potassium",
+     "aliases": [
+      "K+",
+      "Serum potassium"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium",
+     "aliases": [
+      "Serum sodium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ABCDE assessment",
+     "aliases": [
+      "ABCDE",
+      "Primary survey"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sepsis screen",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Past medical history",
+     "aliases": [
+      "PMH"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -50895,7 +52935,8 @@
     {
      "canonicalAnswer": "Kidney stone",
      "aliases": [
-      "Renal colic"
+      "Renal colic",
+      "Ureteric colic"
      ],
      "tier": "Student",
      "points": 10,
@@ -50994,7 +53035,9 @@
     },
     {
      "canonicalAnswer": "Pancreatitis",
-     "aliases": [],
+     "aliases": [
+      "Acute pancreatitis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -51054,7 +53097,10 @@
     },
     {
      "canonicalAnswer": "Perforated peptic ulcer",
-     "aliases": [],
+     "aliases": [
+      "Perforated ulcer",
+      "Perforation"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -51110,7 +53156,9 @@
     },
     {
      "canonicalAnswer": "Ruptured ovarian cyst",
-     "aliases": [],
+     "aliases": [
+      "Ovarian cyst rupture"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -51193,7 +53241,9 @@
     },
     {
      "canonicalAnswer": "Subarachnoid haemorrhage",
-     "aliases": [],
+     "aliases": [
+      "Thunderclap headache"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -51634,7 +53684,9 @@
     },
     {
      "canonicalAnswer": "Splenic rupture",
-     "aliases": [],
+     "aliases": [
+      "Ruptured spleen"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -52191,6 +54243,31 @@
      "darkHorse": true,
      "explanation": "The most painful insect sting known.",
      "darkHorseNote": "On the Schmidt sting pain index the bullet ant scores a top 4+; Satere-Mawe boys in Brazil wear gloves full of them as an initiation rite."
+    },
+    {
+     "canonicalAnswer": "Peritonitis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wasp sting",
+     "aliases": [
+      "Hornet sting"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Achilles tendon rupture",
+     "aliases": [
+      "Achilles rupture"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -52307,7 +54384,8 @@
     {
      "canonicalAnswer": "Stomach ulcer",
      "aliases": [
-      "Peptic ulcer"
+      "Peptic ulcer",
+      "Bleeding ulcer"
      ],
      "tier": "Student",
      "points": 10,
@@ -52357,7 +54435,9 @@
     },
     {
      "canonicalAnswer": "Fractured femur",
-     "aliases": [],
+     "aliases": [
+      "Femur fracture"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -52413,7 +54493,9 @@
     },
     {
      "canonicalAnswer": "Ruptured spleen",
-     "aliases": [],
+     "aliases": [
+      "Splenic rupture"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -52508,7 +54590,9 @@
     {
      "canonicalAnswer": "Brain haemorrhage",
      "aliases": [
-      "Intracerebral haemorrhage"
+      "Intracerebral haemorrhage",
+      "Intracranial haemorrhage",
+      "Haemorrhagic stroke"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -52611,7 +54695,8 @@
     {
      "canonicalAnswer": "Liver failure",
      "aliases": [
-      "Cirrhosis"
+      "Cirrhosis",
+      "Liver disease"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -52682,7 +54767,8 @@
     {
      "canonicalAnswer": "Post-operative bleeding",
      "aliases": [
-      "Surgical bleeding"
+      "Surgical bleeding",
+      "Surgery"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -52697,7 +54783,9 @@
     },
     {
      "canonicalAnswer": "Tooth extraction",
-     "aliases": [],
+     "aliases": [
+      "Dental extraction"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -53269,7 +55357,9 @@
     {
      "canonicalAnswer": "Superwarfarin poisoning",
      "aliases": [
-      "Brodifacoum"
+      "Brodifacoum",
+      "Rat poison",
+      "Superwarfarin"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -53377,6 +55467,88 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anticoagulants",
+     "aliases": [
+      "Anticoagulation",
+      "Blood thinners"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Arterial bleed",
+     "aliases": [
+      "Cut artery",
+      "Arterial injury"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Traumatic amputation",
+     "aliases": [
+      "Amputation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bleeding disorder",
+     "aliases": [
+      "Clotting disorder",
+      "Coagulopathy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heavy menstrual bleeding",
+     "aliases": [
+      "Menorrhagia",
+      "Heavy periods"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Self-harm",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ruptured varicose vein",
+     "aliases": [
+      "Varicose vein bleed"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bleeding AV fistula",
+     "aliases": [
+      "AV fistula bleed",
+      "Fistula bleed"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scalp laceration",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -53433,7 +55605,8 @@
      "canonicalAnswer": "CPR",
      "aliases": [
       "Cardiopulmonary resuscitation",
-      "Chest compressions"
+      "Chest compressions",
+      "Cardiac massage"
      ],
      "tier": "Student",
      "points": 10,
@@ -53461,7 +55634,8 @@
      "canonicalAnswer": "Cannulation",
      "aliases": [
       "IV cannula",
-      "Drip"
+      "Drip",
+      "IV access"
      ],
      "tier": "Student",
      "points": 10,
@@ -53470,7 +55644,9 @@
     {
      "canonicalAnswer": "Suturing",
      "aliases": [
-      "Stitching a wound"
+      "Stitching a wound",
+      "Stitches",
+      "Wound closure"
      ],
      "tier": "Student",
      "points": 10,
@@ -53510,7 +55686,9 @@
     },
     {
      "canonicalAnswer": "Oxygen therapy",
-     "aliases": [],
+     "aliases": [
+      "Oxygen"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -53518,7 +55696,8 @@
     {
      "canonicalAnswer": "Heimlich manoeuvre",
      "aliases": [
-      "Abdominal thrusts"
+      "Abdominal thrusts",
+      "Heimlich"
      ],
      "tier": "Student",
      "points": 10,
@@ -53550,7 +55729,9 @@
     {
      "canonicalAnswer": "Caesarean section",
      "aliases": [
-      "Emergency caesarean"
+      "Emergency caesarean",
+      "C-section",
+      "Emergency C-section"
      ],
      "tier": "Student",
      "points": 10,
@@ -53568,7 +55749,9 @@
     {
      "canonicalAnswer": "Bag-valve-mask ventilation",
      "aliases": [
-      "Bag and mask"
+      "Bag and mask",
+      "Bag valve mask",
+      "BVM"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53577,7 +55760,8 @@
     {
      "canonicalAnswer": "Airway suction",
      "aliases": [
-      "Suctioning"
+      "Suctioning",
+      "Suction"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53651,7 +55835,8 @@
      "canonicalAnswer": "Chest drain insertion",
      "aliases": [
       "Chest tube",
-      "Thoracostomy"
+      "Thoracostomy",
+      "Chest drain"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53667,7 +55852,8 @@
     {
      "canonicalAnswer": "Intraosseous access",
      "aliases": [
-      "IO access"
+      "IO access",
+      "IO"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53676,7 +55862,8 @@
     {
      "canonicalAnswer": "Central line insertion",
      "aliases": [
-      "Central venous catheter"
+      "Central venous catheter",
+      "Central line"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53692,7 +55879,8 @@
     {
      "canonicalAnswer": "Arterial blood gas",
      "aliases": [
-      "ABG sampling"
+      "ABG sampling",
+      "ABG"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53728,7 +55916,8 @@
     {
      "canonicalAnswer": "Cardioversion",
      "aliases": [
-      "Synchronised cardioversion"
+      "Synchronised cardioversion",
+      "DC cardioversion"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53737,7 +55926,8 @@
     {
      "canonicalAnswer": "External pacing",
      "aliases": [
-      "Transcutaneous pacing"
+      "Transcutaneous pacing",
+      "Pacing"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53771,7 +55961,8 @@
     {
      "canonicalAnswer": "Shoulder reduction",
      "aliases": [
-      "Relocating a shoulder"
+      "Relocating a shoulder",
+      "Joint relocation"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53786,14 +55977,18 @@
     },
     {
      "canonicalAnswer": "Pelvic binder application",
-     "aliases": [],
+     "aliases": [
+      "Pelvic binder"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Tourniquet application",
-     "aliases": [],
+     "aliases": [
+      "Tourniquet"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -53824,7 +56019,8 @@
     {
      "canonicalAnswer": "Incision and drainage",
      "aliases": [
-      "I and D"
+      "I and D",
+      "Abscess drainage"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -53901,14 +56097,18 @@
     },
     {
      "canonicalAnswer": "Manual removal of the placenta",
-     "aliases": [],
+     "aliases": [
+      "Manual removal of placenta"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Bimanual uterine compression",
-     "aliases": [],
+     "aliases": [
+      "Bimanual compression"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -53958,7 +56158,9 @@
     },
     {
      "canonicalAnswer": "Laparotomy",
-     "aliases": [],
+     "aliases": [
+      "Emergency laparotomy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -53982,7 +56184,8 @@
     {
      "canonicalAnswer": "Ascitic tap",
      "aliases": [
-      "Paracentesis"
+      "Paracentesis",
+      "Ascitic drain"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -54146,7 +56349,8 @@
     {
      "canonicalAnswer": "Uterine balloon tamponade",
      "aliases": [
-      "Condom catheter tamponade"
+      "Condom catheter tamponade",
+      "Bakri balloon"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -54195,7 +56399,8 @@
     {
      "canonicalAnswer": "Sengstaken-Blakemore tube insertion",
      "aliases": [
-      "Balloon tamponade of varices"
+      "Balloon tamponade of varices",
+      "Sengstaken tube"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -54270,7 +56475,9 @@
     },
     {
      "canonicalAnswer": "Procedural sedation",
-     "aliases": [],
+     "aliases": [
+      "Sedation"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -54285,8 +56492,8 @@
     {
      "canonicalAnswer": "Thrombolysis",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -54300,10 +56507,11 @@
      "canonicalAnswer": "Percutaneous coronary intervention",
      "aliases": [
       "PCI",
-      "Angioplasty"
+      "Angioplasty",
+      "Primary PCI"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -54550,7 +56758,8 @@
     {
      "canonicalAnswer": "Resuscitative thoracotomy",
      "aliases": [
-      "Clamshell thoracotomy"
+      "Clamshell thoracotomy",
+      "Thoracotomy"
      ],
      "tier": "Professor",
      "points": 100,
@@ -54591,6 +56800,34 @@
      "darkHorse": true,
      "explanation": "Humanity's oldest surgical procedure.",
      "darkHorseNote": "Skulls with healed trephination holes date back over 7,000 years; an emergency burr hole for extradural haematoma is its modern descendant."
+    },
+    {
+     "canonicalAnswer": "Emergency endoscopy",
+     "aliases": [
+      "Endoscopy",
+      "OGD"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Embolisation",
+     "aliases": [
+      "Embolization"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Emergency delivery",
+     "aliases": [
+      "Delivery"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -54728,7 +56965,8 @@
     {
      "canonicalAnswer": "Difficulty breathing",
      "aliases": [
-      "Breathlessness"
+      "Breathlessness",
+      "Shortness of breath"
      ],
      "tier": "Student",
      "points": 10,
@@ -54811,7 +57049,9 @@
     },
     {
      "canonicalAnswer": "Low blood pressure",
-     "aliases": [],
+     "aliases": [
+      "Hypotension"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -54862,7 +57102,9 @@
     },
     {
      "canonicalAnswer": "High blood pressure",
-     "aliases": [],
+     "aliases": [
+      "Hypertension"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -55287,7 +57529,10 @@
     },
     {
      "canonicalAnswer": "Acute kidney injury",
-     "aliases": [],
+     "aliases": [
+      "Kidney failure",
+      "AKI"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -55893,6 +58138,20 @@
      "darkHorse": true,
      "explanation": "Seeing things larger or smaller than they are.",
      "darkHorseNote": "Distorted body and object size, named after Lewis Carroll's story, can come from mushrooms, cough syrups and migraine as well as Epstein-Barr virus."
+    },
+    {
+     "canonicalAnswer": "Collapse",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chest pain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [

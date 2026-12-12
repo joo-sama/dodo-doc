@@ -386,7 +386,8 @@
      "aliases": [
       "HHS",
       "HONK",
-      "Hyperosmolar non-ketotic state"
+      "Hyperosmolar non-ketotic state",
+      "Hyperosmolar"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -435,8 +436,8 @@
      "aliases": [
       "Hypercarbia"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -1190,6 +1191,22 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperinflation",
+     "aliases": [
+      "Lung hyperinflation"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperlactataemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -1250,7 +1267,12 @@
     },
     {
      "canonicalAnswer": "Arthritis",
-     "aliases": [],
+     "aliases": [
+      "Psoriatic arthritis",
+      "Reactive arthritis",
+      "Juvenile idiopathic arthritis",
+      "Gouty arthritis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -1264,7 +1286,14 @@
     },
     {
      "canonicalAnswer": "Hepatitis",
-     "aliases": [],
+     "aliases": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Viral hepatitis",
+      "Autoimmune hepatitis",
+      "Alcoholic hepatitis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -1295,7 +1324,11 @@
     },
     {
      "canonicalAnswer": "Dermatitis",
-     "aliases": [],
+     "aliases": [
+      "Atopic dermatitis",
+      "Contact dermatitis",
+      "Seborrhoeic dermatitis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -1339,7 +1372,11 @@
     },
     {
      "canonicalAnswer": "Colitis",
-     "aliases": [],
+     "aliases": [
+      "Infective colitis",
+      "Ischaemic colitis",
+      "Microscopic colitis"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -1493,22 +1530,22 @@
     {
      "canonicalAnswer": "Pyelonephritis",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Diverticulitis",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Ulcerative colitis",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -1597,16 +1634,20 @@
     },
     {
      "canonicalAnswer": "Oesophagitis",
-     "aliases": [],
+     "aliases": [
+      "Reflux oesophagitis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Peritonitis",
-     "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "aliases": [
+      "Spontaneous bacterial peritonitis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -1665,8 +1706,8 @@
      "aliases": [
       "Thrombophlebitis"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -2402,6 +2443,77 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rheumatoid arthritis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Septic arthritis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poliomyelitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vestibular neuritis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enteritis",
+     "aliases": [
+      "Radiation enteritis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vulvovaginitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encephalomyelitis",
+     "aliases": [
+      "Acute disseminated encephalomyelitis",
+      "Myalgic encephalomyelitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carditis",
+     "aliases": [
+      "Rheumatic carditis",
+      "Pancarditis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mononeuritis multiplex",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -2479,7 +2591,10 @@
     },
     {
      "canonicalAnswer": "Haematoma",
-     "aliases": [],
+     "aliases": [
+      "Subdural haematoma",
+      "Extradural haematoma"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -2526,7 +2641,11 @@
     },
     {
      "canonicalAnswer": "Adenoma",
-     "aliases": [],
+     "aliases": [
+      "Pituitary adenoma",
+      "Microadenoma",
+      "Macroadenoma"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -2728,8 +2847,8 @@
      "aliases": [
       "Pheochromocytoma"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -2836,8 +2955,8 @@
       "Glioblastoma multiforme",
       "GBM"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -3510,6 +3629,36 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypernephroma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tuberculoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aspergilloma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cephalohaematoma",
+     "aliases": [
+      "Cephalhaematoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -3571,7 +3720,10 @@
     },
     {
      "canonicalAnswer": "Thrombosis",
-     "aliases": [],
+     "aliases": [
+      "Deep vein thrombosis",
+      "Venous thrombosis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -3588,7 +3740,8 @@
      "aliases": [
       "Aortic stenosis",
       "Spinal stenosis",
-      "Pyloric stenosis"
+      "Pyloric stenosis",
+      "Mitral stenosis"
      ],
      "tier": "Student",
      "points": 10,
@@ -3661,7 +3814,10 @@
      "canonicalAnswer": "Acidosis",
      "aliases": [
       "Ketoacidosis",
-      "Metabolic acidosis"
+      "Metabolic acidosis",
+      "Respiratory acidosis",
+      "Diabetic ketoacidosis",
+      "Lactic acidosis"
      ],
      "tier": "Student",
      "points": 10,
@@ -3722,7 +3878,9 @@
     },
     {
      "canonicalAnswer": "Leucocytosis",
-     "aliases": [],
+     "aliases": [
+      "Leukocytosis"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -4246,7 +4404,9 @@
     },
     {
      "canonicalAnswer": "Arthrosis",
-     "aliases": [],
+     "aliases": [
+      "Osteoarthrosis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -4917,6 +5077,68 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apoptosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Miosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ecchymosis",
+     "aliases": [
+      "Ecchymoses"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amyotrophic lateral sclerosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amaurosis fugax",
+     "aliases": [
+      "Amaurosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Onychomycosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dermatophytosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Melanosis coli",
+     "aliases": [
+      "Melanosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -5123,7 +5345,9 @@
     },
     {
      "canonicalAnswer": "Bulimia",
-     "aliases": [],
+     "aliases": [
+      "Bulimia nervosa"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -5181,7 +5405,10 @@
     },
     {
      "canonicalAnswer": "Neuralgia",
-     "aliases": [],
+     "aliases": [
+      "Trigeminal neuralgia",
+      "Postherpetic neuralgia"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -5592,7 +5819,9 @@
     },
     {
      "canonicalAnswer": "Dyskinesia",
-     "aliases": [],
+     "aliases": [
+      "Tardive dyskinesia"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -6264,13 +6493,6 @@
      "explanation": "Senses blending, such as hearing colours"
     },
     {
-     "canonicalAnswer": "composers like Liszt reportedly 'heard' colours.",
-     "aliases": [],
-     "tier": "Professor",
-     "points": 100,
-     "darkHorse": false
-    },
-    {
      "canonicalAnswer": "Hemeralopia",
      "aliases": [
       "Day blindness"
@@ -6346,6 +6568,302 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperglycaemia",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperkalaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypernatraemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypocalcaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperthermia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dysphasia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oliguria",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anuria",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polydipsia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypomania",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypomagnesaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypophosphataemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypotonia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertonia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Akathisia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neoplasia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoplasia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Euphoria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dysphoria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypersomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Otalgia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mastalgia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metatarsalgia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dyspraxia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ophthalmoplegia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diplegia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperreflexia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Areflexia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dysgeusia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyposmia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Catatonia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polyphagia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myotonia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokinesia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alexia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Agraphia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acalculia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ankyloglossia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cycloplegia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parosmia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperaesthesia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cephalgia",
+     "aliases": [
+      "Cephalalgia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -6563,7 +7081,8 @@
      "canonicalAnswer": "BD",
      "aliases": [
       "Twice daily",
-      "Bis die"
+      "Bis die",
+      "BID"
      ],
      "tier": "Student",
      "points": 10,
@@ -6839,7 +7358,10 @@
      "canonicalAnswer": "CCF",
      "aliases": [
       "CHF",
-      "Congestive cardiac failure"
+      "Congestive cardiac failure",
+      "HF",
+      "LVF",
+      "Heart failure"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -7066,7 +7588,9 @@
     {
      "canonicalAnswer": "NG",
      "aliases": [
-      "Nasogastric"
+      "Nasogastric",
+      "NGT",
+      "NG tube"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -7106,7 +7630,8 @@
      "canonicalAnswer": "U&E",
      "aliases": [
       "U and E",
-      "Urea and electrolytes"
+      "Urea and electrolytes",
+      "U&Es"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -7186,7 +7711,8 @@
     {
      "canonicalAnswer": "SOB",
      "aliases": [
-      "Shortness of breath"
+      "Shortness of breath",
+      "SOBOE"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -7844,8 +8370,8 @@
       "No known drug allergies",
       "NKA"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -7932,8 +8458,8 @@
     {
      "canonicalAnswer": "INR",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -7948,15 +8474,15 @@
      "aliases": [
       "Thyroid function tests"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "AVPU",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -7991,8 +8517,8 @@
      "aliases": [
       "Past medical history"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8009,8 +8535,8 @@
      "aliases": [
       "On examination"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8018,8 +8544,8 @@
      "aliases": [
       "History"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8027,8 +8553,8 @@
      "aliases": [
       "Diagnosis"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8094,8 +8620,8 @@
       "WBC",
       "White cell count"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8121,8 +8647,8 @@
      "aliases": [
       "GFR"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8138,7 +8664,8 @@
      "canonicalAnswer": "OCP",
      "aliases": [
       "COC",
-      "Combined oral contraceptive pill"
+      "Combined oral contraceptive pill",
+      "COCP"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -8199,8 +8726,8 @@
     {
      "canonicalAnswer": "BNF",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8476,8 +9003,8 @@
       "Total parenteral nutrition",
       "PN"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8519,8 +9046,8 @@
     {
      "canonicalAnswer": "NICE",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8556,8 +9083,8 @@
      "aliases": [
       "Multidisciplinary team"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8565,8 +9092,8 @@
      "aliases": [
       "Coronary care unit"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8584,8 +9111,8 @@
      "aliases": [
       "High dependency unit"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8594,8 +9121,8 @@
       "NEWS2",
       "National Early Warning Score"
      ],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     },
     {
@@ -8722,6 +9249,1037 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NHS",
+     "aliases": [
+      "National Health Service"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DM",
+     "aliases": [
+      "Diabetes mellitus",
+      "T2DM",
+      "T1DM",
+      "IDDM",
+      "NIDDM"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SpO2",
+     "aliases": [
+      "Sats",
+      "Oxygen saturation",
+      "SaO2"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MRSA",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NIV",
+     "aliases": [
+      "Non-invasive ventilation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CPAP",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "BiPAP",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VBG",
+     "aliases": [
+      "Venous blood gas"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LRTI",
+     "aliases": [
+      "Lower respiratory tract infection"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "UC",
+     "aliases": [
+      "Ulcerative colitis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OA",
+     "aliases": [
+      "Osteoarthritis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "C. diff",
+     "aliases": [
+      "CDI",
+      "Clostridioides difficile",
+      "Clostridium difficile"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FY1",
+     "aliases": [
+      "F1",
+      "FY2",
+      "F2"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HCA",
+     "aliases": [
+      "Healthcare assistant"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RN",
+     "aliases": [
+      "Registered nurse"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OT",
+     "aliases": [
+      "Occupational therapy",
+      "Occupational therapist"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SALT",
+     "aliases": [
+      "SLT",
+      "Speech and language therapy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ROSC",
+     "aliases": [
+      "Return of spontaneous circulation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PEA",
+     "aliases": [
+      "Pulseless electrical activity"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VF",
+     "aliases": [
+      "Ventricular fibrillation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VT",
+     "aliases": [
+      "Ventricular tachycardia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ABCDE",
+     "aliases": [
+      "ABCDE approach"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SBAR",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SOAP",
+     "aliases": [
+      "SOAP notes"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LOC",
+     "aliases": [
+      "Loss of consciousness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CBG",
+     "aliases": [
+      "Capillary blood glucose",
+      "BM",
+      "BMs"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CSF",
+     "aliases": [
+      "Cerebrospinal fluid"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OGD",
+     "aliases": [
+      "Oesophagogastroduodenoscopy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PCI",
+     "aliases": [
+      "Percutaneous coronary intervention"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CABG",
+     "aliases": [
+      "Coronary artery bypass graft"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LSCS",
+     "aliases": [
+      "Lower segment caesarean section"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NOF",
+     "aliases": [
+      "Neck of femur fracture",
+      "Fractured neck of femur"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ENT",
+     "aliases": [
+      "Ear, nose and throat"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VTE",
+     "aliases": [
+      "Venous thromboembolism"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LMWH",
+     "aliases": [
+      "Low molecular weight heparin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DOAC",
+     "aliases": [
+      "NOAC"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "IVF",
+     "aliases": [
+      "In vitro fertilisation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HPV",
+     "aliases": [
+      "Human papillomavirus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "JVP",
+     "aliases": [
+      "Jugular venous pressure"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CRT",
+     "aliases": [
+      "Capillary refill time"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GA",
+     "aliases": [
+      "General anaesthetic",
+      "General anaesthesia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PICC",
+     "aliases": [
+      "PICC line"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SAH",
+     "aliases": [
+      "Subarachnoid haemorrhage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GI",
+     "aliases": [
+      "Gastrointestinal"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PEG",
+     "aliases": [
+      "Percutaneous endoscopic gastrostomy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "AXR",
+     "aliases": [
+      "Abdominal X-ray"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Echo",
+     "aliases": [
+      "Echocardiogram",
+      "TTE",
+      "TOE"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GTN",
+     "aliases": [
+      "Glyceryl trinitrate"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PPE",
+     "aliases": [
+      "Personal protective equipment"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MSU",
+     "aliases": [
+      "Midstream urine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hb",
+     "aliases": [
+      "Haemoglobin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GMC",
+     "aliases": [
+      "General Medical Council"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NMC",
+     "aliases": [
+      "Nursing and Midwifery Council"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CTPA",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FAST",
+     "aliases": [
+      "FAST scan",
+      "FAST stroke test"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HAP",
+     "aliases": [
+      "Hospital-acquired pneumonia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VRE",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ESBL",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ILS",
+     "aliases": [
+      "Immediate life support"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DH",
+     "aliases": [
+      "Drug history"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SH",
+     "aliases": [
+      "Social history"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FH",
+     "aliases": [
+      "Family history"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tx",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sx",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fx",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "BNP",
+     "aliases": [
+      "NT-proBNP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TURP",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "THR",
+     "aliases": [
+      "Total hip replacement"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TKR",
+     "aliases": [
+      "Total knee replacement"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ORIF",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SVD",
+     "aliases": [
+      "Spontaneous vaginal delivery"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EUA",
+     "aliases": [
+      "Examination under anaesthesia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ARB",
+     "aliases": [
+      "Angiotensin receptor blocker"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "IVDU",
+     "aliases": [
+      "PWID"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EtOH",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DOB",
+     "aliases": [
+      "Date of birth"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "POP",
+     "aliases": [
+      "Progestogen-only pill"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RUQ",
+     "aliases": [
+      "Right upper quadrant"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RIF",
+     "aliases": [
+      "Right iliac fossa"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ADL",
+     "aliases": [
+      "Activities of daily living"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ReSPECT",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MCA",
+     "aliases": [
+      "Mental Capacity Act"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DoLS",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MHA",
+     "aliases": [
+      "Mental Health Act"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FiO2",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PEEP",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SIRS",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MAP",
+     "aliases": [
+      "Mean arterial pressure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CVP",
+     "aliases": [
+      "Central venous pressure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CVC",
+     "aliases": [
+      "Central venous catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ETT",
+     "aliases": [
+      "Endotracheal tube"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LMA",
+     "aliases": [
+      "Laryngeal mask airway"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RSI",
+     "aliases": [
+      "Rapid sequence induction"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SDH",
+     "aliases": [
+      "Subdural haematoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EDH",
+     "aliases": [
+      "Extradural haematoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ICP",
+     "aliases": [
+      "Intracranial pressure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TBI",
+     "aliases": [
+      "Traumatic brain injury"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "UGIB",
+     "aliases": [
+      "Upper GI bleed"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ICD",
+     "aliases": [
+      "Implantable cardioverter defibrillator"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ECT",
+     "aliases": [
+      "Electroconvulsive therapy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CAMHS",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NAI",
+     "aliases": [
+      "Non-accidental injury"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MMSE",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "AMTS",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OGTT",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MUST",
+     "aliases": [
+      "Malnutrition Universal Screening Tool"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PEWS",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PERLA",
+     "aliases": [
+      "PEARL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CAUTI",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TWOC",
+     "aliases": [
+      "Trial without catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RRT",
+     "aliases": [
+      "Renal replacement therapy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ESRF",
+     "aliases": [
+      "ESKD",
+      "End-stage renal failure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PEFR",
+     "aliases": [
+      "Peak expiratory flow rate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FEV1",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LBBB",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RBBB",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CQC",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "RCN",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OSCE",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],
@@ -9112,8 +10670,8 @@
     {
      "canonicalAnswer": "Dysarthria",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9292,8 +10850,8 @@
      "aliases": [
       "Intermittent claudication"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9370,7 +10928,9 @@
     },
     {
      "canonicalAnswer": "Cephalalgia",
-     "aliases": [],
+     "aliases": [
+      "Cephalgia"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9380,8 +10940,8 @@
      "aliases": [
       "Chills"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9393,7 +10953,9 @@
     },
     {
      "canonicalAnswer": "Hoarseness",
-     "aliases": [],
+     "aliases": [
+      "Dysphonia"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9503,8 +11065,8 @@
      "aliases": [
       "Angina pectoris"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9550,7 +11112,9 @@
     },
     {
      "canonicalAnswer": "Stranguria",
-     "aliases": [],
+     "aliases": [
+      "Strangury"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -9912,6 +11476,48 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anuria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aphonia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amnesia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperhidrosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoaesthesia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Akathisia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -10220,7 +11826,9 @@
      "canonicalAnswer": "Intravenous urogram",
      "aliases": [
       "IVU",
-      "Urography"
+      "Urography",
+      "Intravenous pyelogram",
+      "IVP"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10385,8 +11993,8 @@
      "aliases": [
       "Endoscopic retrograde cholangiopancreatography"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -10412,7 +12020,8 @@
      "aliases": [
       "MCUG",
       "Cystogram",
-      "Cystography"
+      "Cystography",
+      "Cystourethrogram"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -10493,7 +12102,8 @@
     {
      "canonicalAnswer": "Retrograde pyelogram",
      "aliases": [
-      "Pyelography"
+      "Pyelography",
+      "Pyelogram"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -10546,7 +12156,8 @@
     {
      "canonicalAnswer": "Electroretinogram",
      "aliases": [
-      "ERG"
+      "ERG",
+      "Electroretinography"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -11027,6 +12638,25 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Videofluoroscopy",
+     "aliases": [
+      "Videofluoroscopic swallow study"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Renogram",
+     "aliases": [
+      "MAG3 renogram",
+      "Renography"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],
@@ -12145,6 +13775,57 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Iron deficiency anaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sickle cell anaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pernicious anaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aplastic anaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haem",
+     "aliases": [
+      "Heme"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypercapnaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypergammaglobulinaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -12195,7 +13876,10 @@
     {
      "canonicalAnswer": "Neuropathy",
      "aliases": [
-      "Peripheral neuropathy"
+      "Peripheral neuropathy",
+      "Diabetic neuropathy",
+      "Autonomic neuropathy",
+      "Sensory neuropathy"
      ],
      "tier": "Student",
      "points": 10,
@@ -12204,7 +13888,9 @@
     {
      "canonicalAnswer": "Nephropathy",
      "aliases": [
-      "Diabetic nephropathy"
+      "Diabetic nephropathy",
+      "Contrast nephropathy",
+      "Contrast-induced nephropathy"
      ],
      "tier": "Student",
      "points": 10,
@@ -12213,7 +13899,8 @@
     {
      "canonicalAnswer": "Retinopathy",
      "aliases": [
-      "Diabetic retinopathy"
+      "Diabetic retinopathy",
+      "Hypertensive retinopathy"
      ],
      "tier": "Student",
      "points": 10,
@@ -12221,7 +13908,14 @@
     },
     {
      "canonicalAnswer": "Cardiomyopathy",
-     "aliases": [],
+     "aliases": [
+      "Hypertrophic cardiomyopathy",
+      "Dilated cardiomyopathy",
+      "Restrictive cardiomyopathy",
+      "Takotsubo cardiomyopathy",
+      "Alcoholic cardiomyopathy",
+      "Ischaemic cardiomyopathy"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -12236,7 +13930,10 @@
     {
      "canonicalAnswer": "Encephalopathy",
      "aliases": [
-      "Hepatic encephalopathy"
+      "Hepatic encephalopathy",
+      "Uraemic encephalopathy",
+      "Septic encephalopathy",
+      "Metabolic encephalopathy"
      ],
      "tier": "Student",
      "points": 10,
@@ -12702,7 +14399,8 @@
      "canonicalAnswer": "Neuroarthropathy",
      "aliases": [
       "Charcot joint",
-      "Charcot neuroarthropathy"
+      "Charcot neuroarthropathy",
+      "Charcot foot"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -13009,6 +14707,60 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tendinopathy",
+     "aliases": [
+      "Achilles tendinopathy",
+      "Tendonopathy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wernicke encephalopathy",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoxic ischaemic encephalopathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Retinopathy of prematurity",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic inflammatory demyelinating polyneuropathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic traumatic encephalopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Leukoencephalopathy",
+     "aliases": [
+      "Progressive multifocal leukoencephalopathy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -13774,7 +15526,9 @@
      "canonicalAnswer": "Body dysmorphic disorder",
      "aliases": [
       "Dysmorphophobia",
-      "BDD"
+      "BDD",
+      "Dysmorphia",
+      "Body dysmorphia"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -14210,6 +15964,61 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erectile dysfunction",
+     "aliases": [
+      "Dysfunction"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apyrexial",
+     "aliases": [
+      "Apyrexia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Asphyxia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Autonomic dysreflexia",
+     "aliases": [
+      "Dysreflexia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dyskaryosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anorchia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Achromatopsia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -14579,7 +16388,8 @@
      "canonicalAnswer": "Primigravida",
      "aliases": [
       "Primipara",
-      "Primiparous"
+      "Primiparous",
+      "Primip"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -14589,7 +16399,10 @@
      "canonicalAnswer": "Multigravida",
      "aliases": [
       "Multipara",
-      "Multiparous"
+      "Multiparous",
+      "Multip",
+      "Grand multipara",
+      "Grand multip"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -15489,6 +17302,71 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trigeminal neuralgia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polyarthritis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bitemporal hemianopia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bimalleolar fracture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trimalleolar fracture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Monoparesis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hemidiaphragm",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biphasic",
+     "aliases": [
+      "Biphasic defibrillator"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bipartite patella",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -15658,7 +17536,8 @@
     {
      "canonicalAnswer": "Neuropathy",
      "aliases": [
-      "Peripheral neuropathy"
+      "Peripheral neuropathy",
+      "Mononeuropathy"
      ],
      "tier": "Student",
      "points": 10,
@@ -15904,8 +17783,8 @@
     {
      "canonicalAnswer": "Pericardial effusion",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -15925,8 +17804,8 @@
     {
      "canonicalAnswer": "Cardiac output",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -16626,13 +18505,6 @@
      "explanation": "Contains 'cardi' but from Latin cardo, hinge"
     },
     {
-     "canonicalAnswer": "'cardinal' comes from cardo, a hinge.",
-     "aliases": [],
-     "tier": "Professor",
-     "points": 100,
-     "darkHorse": false
-    },
-    {
      "canonicalAnswer": "Cardiac jelly",
      "aliases": [],
      "tier": "Professor",
@@ -16701,6 +18573,90 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Motor neurone disease",
+     "aliases": [
+      "Motor neuron disease"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurological observations",
+     "aliases": [
+      "Neuro obs",
+      "Neuro observations"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Upper motor neurone lesion",
+     "aliases": [
+      "Upper motor neurone",
+      "Upper motor neuron"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lower motor neurone lesion",
+     "aliases": [
+      "Lower motor neurone",
+      "Lower motor neuron"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Postherpetic neuralgia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurovascular",
+     "aliases": [
+      "Neurovascular assessment",
+      "Neurovascular bundle"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurotoxicity",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiac muscle",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiac enzymes",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Axonotmesis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -17586,14 +19542,19 @@
     },
     {
      "canonicalAnswer": "Condylomata lata",
-     "aliases": [],
+     "aliases": [
+      "Condyloma lata",
+      "Condyloma latum"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Condylomata acuminata",
-     "aliases": [],
+     "aliases": [
+      "Condyloma acuminatum"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -17818,8 +19779,8 @@
       "Dolor",
       "Functio laesa"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -17915,8 +19876,8 @@
      "aliases": [
       "TDS"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -17924,8 +19885,8 @@
      "aliases": [
       "QDS"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -18314,6 +20275,99 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Old name for ergotism or erysipelas"
+    },
+    {
+     "canonicalAnswer": "Per rectum",
+     "aliases": [
+      "PR"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Per vaginam",
+     "aliases": [
+      "PV"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nocte",
+     "aliases": [
+      "Omni nocte",
+      "ON"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mane",
+     "aliases": [
+      "Omni mane",
+      "OM"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lupus erythematosus",
+     "aliases": [
+      "Systemic lupus erythematosus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Compos mentis",
+     "aliases": [
+      "Non compos mentis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "In loco parentis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Striae gravidarum",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erythema toxicum",
+     "aliases": [
+      "Erythema toxicum neonatorum"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tinea versicolor",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intra partum",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -18435,7 +20489,9 @@
     },
     {
      "canonicalAnswer": "Grey matter",
-     "aliases": [],
+     "aliases": [
+      "Gray matter"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -18556,7 +20612,9 @@
     },
     {
      "canonicalAnswer": "Leucocyte",
-     "aliases": [],
+     "aliases": [
+      "Leukocyte"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -18929,9 +20987,11 @@
     },
     {
      "canonicalAnswer": "Yellow card scheme",
-     "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "aliases": [
+      "Yellow card"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -19276,6 +21336,106 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Inhaled methoxyflurane for pain relief"
+    },
+    {
+     "canonicalAnswer": "Corpus luteum",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Strawberry tongue",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mongolian blue spot",
+     "aliases": [
+      "Mongolian spot",
+      "Blue spot"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bronze diabetes",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heliotrope rash",
+     "aliases": [
+      "Heliotrope"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apple-green birefringence",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Leucorrhoea",
+     "aliases": [
+      "Leukorrhea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erythromycin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Red nucleus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corpus albicans",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Patent blue",
+     "aliases": [
+      "Patent blue dye"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chloroma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erythrasma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -19406,7 +21566,9 @@
     },
     {
      "canonicalAnswer": "Gynaecology",
-     "aliases": [],
+     "aliases": [
+      "Obstetrics and gynaecology"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -20155,6 +22317,122 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zoology",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurophysiology",
+     "aliases": [
+      "Clinical neurophysiology"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Electrophysiology",
+     "aliases": [
+      "Cardiac electrophysiology"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Psychopharmacology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurobiology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Interventional radiology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Forensic pathology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biotechnology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Morphology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Geology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ecology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meteorology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urogynaecology",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palaeontology",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ornithology",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ichthyology",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -20274,7 +22552,9 @@
     },
     {
      "canonicalAnswer": "Endoscopy",
-     "aliases": [],
+     "aliases": [
+      "Endoscope"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -20394,7 +22674,9 @@
     },
     {
      "canonicalAnswer": "Peritonsillar abscess",
-     "aliases": [],
+     "aliases": [
+      "Quinsy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -20415,7 +22697,9 @@
     },
     {
      "canonicalAnswer": "Periodontitis",
-     "aliases": [],
+     "aliases": [
+      "Periodontal disease"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -20564,7 +22848,9 @@
     {
      "canonicalAnswer": "Epicondyle",
      "aliases": [
-      "Lateral epicondylitis"
+      "Lateral epicondylitis",
+      "Epicondylitis",
+      "Medial epicondylitis"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -20579,7 +22865,9 @@
     },
     {
      "canonicalAnswer": "Epithelium",
-     "aliases": [],
+     "aliases": [
+      "Epithelial"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -20608,15 +22896,15 @@
     {
      "canonicalAnswer": "Pericardial effusion",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Perineal tear",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -20685,8 +22973,8 @@
     {
      "canonicalAnswer": "Peritoneal dialysis",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -20701,8 +22989,8 @@
      "aliases": [
       "Perioperative"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -20798,8 +23086,8 @@
      "aliases": [
       "Parenteral"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -21339,8 +23627,8 @@
     {
      "canonicalAnswer": "Epiglottitis",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -21515,6 +23803,80 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripheral vascular disease",
+     "aliases": [
+      "Peripheral arterial disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripheral oedema",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripheral cannula",
+     "aliases": [
+      "Peripheral venous cannula",
+      "Peripheral IV"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Endocardium",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripherally inserted central catheter",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Periumbilical",
+     "aliases": [
+      "Periumbilical pain"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parainfluenza",
+     "aliases": [
+      "Parainfluenza virus"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paraspinal",
+     "aliases": [
+      "Paraspinal muscles"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paralysis agitans",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -21617,7 +23979,10 @@
     {
      "canonicalAnswer": "Transplant",
      "aliases": [
-      "Transplantation"
+      "Transplantation",
+      "Kidney transplant",
+      "Renal transplant",
+      "Liver transplant"
      ],
      "tier": "Student",
      "points": 10,
@@ -21811,7 +24176,9 @@
     },
     {
      "canonicalAnswer": "Transvaginal ultrasound",
-     "aliases": [],
+     "aliases": [
+      "Transvaginal"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -22818,6 +25185,82 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intercostal drain",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transcutaneous electrical nerve stimulation",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transverse myelitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transient tachypnoea of the newborn",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Progressive supranuclear palsy",
+     "aliases": [
+      "Supranuclear palsy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intravitreal",
+     "aliases": [
+      "Intravitreal injection"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intraoperative",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transrectal ultrasound",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transabdominal",
+     "aliases": [
+      "Transabdominal ultrasound"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subcortical",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -22926,7 +25369,9 @@
     },
     {
      "canonicalAnswer": "Romberg sign",
-     "aliases": [],
+     "aliases": [
+      "Romberg test"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -23026,7 +25471,9 @@
     },
     {
      "canonicalAnswer": "Quincke sign",
-     "aliases": [],
+     "aliases": [
+      "Quincke pulse"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -23250,8 +25697,8 @@
     {
      "canonicalAnswer": "Kayser-Fleischer rings",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -23315,8 +25762,8 @@
      "aliases": [
       "Cheyne-Stokes respiration"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -23521,7 +25968,9 @@
     },
     {
      "canonicalAnswer": "Mobius sign",
-     "aliases": [],
+     "aliases": [
+      "Moebius sign"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -23883,6 +26332,64 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chadwick sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hegar sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Goodell sign",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bitot spots",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lisch nodules",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Buerger sign",
+     "aliases": [
+      "Buerger test"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hutchinson teeth",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Waddell signs",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -24179,7 +26686,10 @@
     },
     {
      "canonicalAnswer": "Munchausen syndrome",
-     "aliases": [],
+     "aliases": [
+      "Munchausen by proxy",
+      "Munchausen syndrome by proxy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -24280,8 +26790,8 @@
     {
      "canonicalAnswer": "Brown-Sequard syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -24329,8 +26839,8 @@
     {
      "canonicalAnswer": "Ramsay Hunt syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -24371,8 +26881,8 @@
     {
      "canonicalAnswer": "Williams syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -24469,8 +26979,8 @@
     {
      "canonicalAnswer": "Lynch syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -24555,7 +27065,9 @@
     },
     {
      "canonicalAnswer": "Loffler syndrome",
-     "aliases": [],
+     "aliases": [
+      "Loeffler syndrome"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -24925,6 +27437,249 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Deep T-wave inversion warning of critical LAD stenosis"
+    },
+    {
+     "canonicalAnswer": "Raynaud syndrome",
+     "aliases": [
+      "Raynaud's phenomenon",
+      "Raynaud's disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Behcet syndrome",
+     "aliases": [
+      "Behcet's disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Job syndrome",
+     "aliases": [
+      "Hyper-IgE syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Von Hippel-Lindau syndrome",
+     "aliases": [
+      "Von Hippel-Lindau disease",
+      "VHL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Osler-Weber-Rendu syndrome",
+     "aliases": [
+      "Hereditary haemorrhagic telangiectasia",
+      "HHT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hurler syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hunter syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nelson syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tietze syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gorlin syndrome",
+     "aliases": [
+      "Basal cell naevus syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Evans syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Richter syndrome",
+     "aliases": [
+      "Richter transformation"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sezary syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "McCune-Albright syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Frey syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hamman-Rich syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Goldenhar syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rubinstein-Taybi syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zellweger syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menkes syndrome",
+     "aliases": [
+      "Menkes disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wolf-Hirschhorn syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sotos syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bloom syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Werner syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cockayne syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Muir-Torre syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kounis syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cogan syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Susac syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eagle syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ortner syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Laron syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -25024,7 +27779,9 @@
     },
     {
      "canonicalAnswer": "Huntington disease",
-     "aliases": [],
+     "aliases": [
+      "Huntington's chorea"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -25402,8 +28159,8 @@
      "aliases": [
       "Dementia with Lewy bodies"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -25967,6 +28724,98 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Barrett oesophagus",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Henoch-Schonlein purpura",
+     "aliases": [
+      "HSP"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Goodpasture disease",
+     "aliases": [
+      "Goodpasture syndrome",
+      "Anti-GBM disease"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Berger disease",
+     "aliases": [
+      "IgA nephropathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Von Gierke disease",
+     "aliases": [
+      "Glycogen storage disease type 1"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "McArdle disease",
+     "aliases": [
+      "Glycogen storage disease type 5"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fanconi anaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Merkel cell carcinoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diamond-Blackfan anaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Marie-Strumpell disease",
+     "aliases": [
+      "Bechterew disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vaquez disease",
+     "aliases": [
+      "Vaquez-Osler disease"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -26014,14 +28863,18 @@
    "answers": [
     {
      "canonicalAnswer": "Foley catheter",
-     "aliases": [],
+     "aliases": [
+      "Foley"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Guedel airway",
-     "aliases": [],
+     "aliases": [
+      "Guedel"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -26051,7 +28904,9 @@
     },
     {
      "canonicalAnswer": "Snellen chart",
-     "aliases": [],
+     "aliases": [
+      "Snellen"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -26059,7 +28914,8 @@
     {
      "canonicalAnswer": "Pinard stethoscope",
      "aliases": [
-      "Pinard"
+      "Pinard",
+      "Pinard horn"
      ],
      "tier": "Student",
      "points": 10,
@@ -26125,14 +28981,18 @@
     },
     {
      "canonicalAnswer": "Swan-Ganz catheter",
-     "aliases": [],
+     "aliases": [
+      "Swan-Ganz"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Hickman line",
-     "aliases": [],
+     "aliases": [
+      "Hickman"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -26162,14 +29022,18 @@
     },
     {
      "canonicalAnswer": "Yankauer sucker",
-     "aliases": [],
+     "aliases": [
+      "Yankauer"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Venturi mask",
-     "aliases": [],
+     "aliases": [
+      "Venturi"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -26288,7 +29152,9 @@
     },
     {
      "canonicalAnswer": "Holter monitor",
-     "aliases": [],
+     "aliases": [
+      "Holter"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -26604,7 +29470,9 @@
     },
     {
      "canonicalAnswer": "Halsted mosquito forceps",
-     "aliases": [],
+     "aliases": [
+      "Halsted forceps"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -27001,14 +29869,18 @@
     },
     {
      "canonicalAnswer": "Frenzel glasses",
-     "aliases": [],
+     "aliases": [
+      "Frenzel goggles"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Linton-Nachlas tube",
-     "aliases": [],
+     "aliases": [
+      "Linton tube"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -27145,7 +30017,9 @@
     },
     {
      "canonicalAnswer": "Rush rod",
-     "aliases": [],
+     "aliases": [
+      "Rush nail"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -27307,6 +30181,140 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "Philip Drinker's 1928 negative-pressure ventilator"
+    },
+    {
+     "canonicalAnswer": "Ayre T-piece",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jackson-Rees circuit",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Magill circuit",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Penrose drain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jackson-Pratt drain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kehr T-tube",
+     "aliases": [
+      "Kehr tube"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nelaton catheter",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wartenberg wheel",
+     "aliases": [
+      "Wartenberg pinwheel"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Taylor hammer",
+     "aliases": [
+      "Taylor reflex hammer"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Unna boot",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kelly forceps",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bonney forceps",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "McIndoe scissors",
+     "aliases": [
+      "McIndoe forceps"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Boyle-Davis gag",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Draffin rods",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Yeates drain",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Riva-Rocci sphygmomanometer",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cobb elevator",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -27398,7 +30406,8 @@
      "canonicalAnswer": "Coombs test",
      "aliases": [
       "Direct antiglobulin test",
-      "Indirect Coombs test"
+      "Indirect Coombs test",
+      "Direct Coombs test"
      ],
      "tier": "Student",
      "points": 10,
@@ -27429,7 +30438,9 @@
     },
     {
      "canonicalAnswer": "Trendelenburg test",
-     "aliases": [],
+     "aliases": [
+      "Brodie-Trendelenburg test"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -27460,7 +30471,8 @@
     {
      "canonicalAnswer": "Dix-Hallpike test",
      "aliases": [
-      "Hallpike manoeuvre"
+      "Hallpike manoeuvre",
+      "Hallpike test"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -27540,7 +30552,10 @@
     },
     {
      "canonicalAnswer": "Apley test",
-     "aliases": [],
+     "aliases": [
+      "Apley scratch test",
+      "Apley grind test"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -27568,7 +30583,9 @@
     },
     {
      "canonicalAnswer": "Tzanck smear",
-     "aliases": [],
+     "aliases": [
+      "Tzanck test"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -27726,7 +30743,8 @@
     {
      "canonicalAnswer": "Periodic acid-Schiff",
      "aliases": [
-      "PAS stain"
+      "PAS stain",
+      "PAS"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -28111,7 +31129,9 @@
     },
     {
      "canonicalAnswer": "Bielschowsky silver stain",
-     "aliases": [],
+     "aliases": [
+      "Bielschowsky stain"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -28477,6 +31497,152 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tinel test",
+     "aliases": [
+      "Tinel's sign"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kocher manoeuvre",
+     "aliases": [
+      "Kocher method",
+      "Kocher maneuver"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pringle manoeuvre",
+     "aliases": [
+      "Pringle maneuver"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hippocratic method",
+     "aliases": [
+      "Hippocratic manoeuvre"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gaskin manoeuvre",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Perthes test",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bruce protocol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wood lamp",
+     "aliases": [
+      "Wood's lamp examination"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mattox manoeuvre",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cattell-Braasch manoeuvre",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stimson technique",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Milch technique",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bigelow manoeuvre",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Politzer manoeuvre",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mendelsohn manoeuvre",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Von Kossa stain",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Verhoeff stain",
+     "aliases": [
+      "Verhoeff-Van Gieson stain"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fite stain",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duke bleeding time",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -28883,7 +32049,9 @@
     },
     {
      "canonicalAnswer": "Montgomery tubercles",
-     "aliases": [],
+     "aliases": [
+      "Montgomery glands"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -28950,7 +32118,9 @@
     },
     {
      "canonicalAnswer": "Merkel cells",
-     "aliases": [],
+     "aliases": [
+      "Merkel discs"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -29547,7 +32717,9 @@
     },
     {
      "canonicalAnswer": "Nucleus basalis of Meynert",
-     "aliases": [],
+     "aliases": [
+      "Nucleus of Meynert"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -30214,7 +33386,9 @@
     },
     {
      "canonicalAnswer": "Spigelian lobe",
-     "aliases": [],
+     "aliases": [
+      "Spiegel lobe"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -30349,6 +33523,164 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Virchow node",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lisfranc joint",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Langer lines",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blaschko lines",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meckel cave",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gasserian ganglion",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fissure of Rolando",
+     "aliases": [
+      "Rolandic fissure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Touton giant cells",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Darwin tubercle",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydatid of Morgagni",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Arcuate line of Douglas",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Island of Reil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Virchow-Robin spaces",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jacobson organ",
+     "aliases": [
+      "Vomeronasal organ"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jacobson nerve",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hering nerve",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Keith-Flack node",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Schaumann bodies",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dutcher bodies",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sibson fascia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bloodless fold of Treves",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Irish node",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -30419,7 +33751,9 @@
     },
     {
      "canonicalAnswer": "X-rays",
-     "aliases": [],
+     "aliases": [
+      "X-ray"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -30442,7 +33776,8 @@
      "canonicalAnswer": "Structure of DNA",
      "aliases": [
       "DNA double helix",
-      "DNA"
+      "DNA",
+      "Double helix"
      ],
      "tier": "Student",
      "points": 10,
@@ -30493,7 +33828,8 @@
     {
      "canonicalAnswer": "MRI scanner",
      "aliases": [
-      "MRI"
+      "MRI",
+      "MRI scan"
      ],
      "tier": "Student",
      "points": 10,
@@ -30502,7 +33838,8 @@
     {
      "canonicalAnswer": "CT scanner",
      "aliases": [
-      "CT"
+      "CT",
+      "CT scan"
      ],
      "tier": "Student",
      "points": 10,
@@ -30602,7 +33939,9 @@
     {
      "canonicalAnswer": "Kidney transplant",
      "aliases": [
-      "Organ transplantation"
+      "Organ transplantation",
+      "Organ transplant",
+      "Transplant"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -30740,7 +34079,9 @@
     },
     {
      "canonicalAnswer": "Beta-blockers",
-     "aliases": [],
+     "aliases": [
+      "Propranolol"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -30956,7 +34297,10 @@
     },
     {
      "canonicalAnswer": "Cortisone",
-     "aliases": [],
+     "aliases": [
+      "Steroids",
+      "Corticosteroids"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -31008,8 +34352,8 @@
      "aliases": [
       "COVID-19 vaccine"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31024,8 +34368,8 @@
      "aliases": [
       "Polymerase chain reaction"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31056,8 +34400,8 @@
      "aliases": [
       "Total hip replacement"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31079,8 +34423,8 @@
      "aliases": [
       "Pulse oximetry"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31108,7 +34452,9 @@
     },
     {
      "canonicalAnswer": "Chlorpromazine",
-     "aliases": [],
+     "aliases": [
+      "Antipsychotics"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -31124,7 +34470,10 @@
     },
     {
      "canonicalAnswer": "Benzodiazepines",
-     "aliases": [],
+     "aliases": [
+      "Valium",
+      "Diazepam"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -31237,7 +34586,8 @@
     {
      "canonicalAnswer": "H2 blockers",
      "aliases": [
-      "Cimetidine"
+      "Cimetidine",
+      "Ranitidine"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -31389,7 +34739,9 @@
     },
     {
      "canonicalAnswer": "Pap smear",
-     "aliases": [],
+     "aliases": [
+      "Cervical screening"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -31473,7 +34825,9 @@
      "canonicalAnswer": "Antidepressants",
      "aliases": [
       "Imipramine",
-      "SSRIs"
+      "SSRIs",
+      "Prozac",
+      "Fluoxetine"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -31592,8 +34946,8 @@
     {
      "canonicalAnswer": "MMR vaccine",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31933,6 +35287,104 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cloning",
+     "aliases": [
+      "Dolly the sheep"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Coronary stent",
+     "aliases": [
+      "Stent"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Laser eye surgery",
+     "aliases": [
+      "LASIK"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blood bank",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mendelian inheritance",
+     "aliases": [
+      "Genetics",
+      "Laws of inheritance"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caesarean section",
+     "aliases": [
+      "C-section"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prosthetic limb",
+     "aliases": [
+      "Artificial limb"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PET scanner",
+     "aliases": [
+      "PET scan"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insulin pump",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intravenous fluids",
+     "aliases": [
+      "IV drip",
+      "Intravenous saline",
+      "IV fluids"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sildenafil",
+     "aliases": [
+      "Viagra"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -32022,7 +35474,8 @@
     {
      "canonicalAnswer": "Joseph Lister",
      "aliases": [
-      "Lister"
+      "Lister",
+      "Lord Lister"
      ],
      "tier": "Student",
      "points": 10,
@@ -32054,7 +35507,8 @@
     {
      "canonicalAnswer": "Marie Curie",
      "aliases": [
-      "Madame Curie"
+      "Madame Curie",
+      "Curie"
      ],
      "tier": "Student",
      "points": 10,
@@ -32080,7 +35534,9 @@
     },
     {
      "canonicalAnswer": "John Snow",
-     "aliases": [],
+     "aliases": [
+      "Snow"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -32114,7 +35570,9 @@
     },
     {
      "canonicalAnswer": "Christiaan Barnard",
-     "aliases": [],
+     "aliases": [
+      "Barnard"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -32211,7 +35669,9 @@
     {
      "canonicalAnswer": "Wilhelm Rontgen",
      "aliases": [
-      "Roentgen"
+      "Roentgen",
+      "Wilhelm Roentgen",
+      "Rontgen"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32336,7 +35796,9 @@
     },
     {
      "canonicalAnswer": "Cicely Saunders",
-     "aliases": [],
+     "aliases": [
+      "Dame Cicely Saunders"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -32352,7 +35814,9 @@
     },
     {
      "canonicalAnswer": "Francis Crick",
-     "aliases": [],
+     "aliases": [
+      "Crick"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -33265,13 +36729,6 @@
      "darkHorseNote": "Dr James Barry, born Margaret Bulkley, served as a British army surgeon for over 40 years"
     },
     {
-     "canonicalAnswer": "her sex was discovered only after death.",
-     "aliases": [],
-     "tier": "Professor",
-     "points": 100,
-     "darkHorse": false
-    },
-    {
      "canonicalAnswer": "Onesimus",
      "aliases": [],
      "tier": "Professor",
@@ -33484,6 +36941,148 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Edith Cavell",
+     "aliases": [
+      "Cavell"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aneurin Bevan",
+     "aliases": [
+      "Nye Bevan",
+      "Bevan"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ethel Gordon Fenwick",
+     "aliases": [
+      "Ethel Bedford Fenwick"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alfred Blalock",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vivien Thomas",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Helen Taussig",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Humphry Davy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Robert Liston",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Percivall Pott",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Marie Stopes",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Margaret Sanger",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "John Hughlings Jackson",
+     "aliases": [
+      "Hughlings Jackson"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Robert Graves",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Joseph Bell",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Henry Wellcome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Michael Servetus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thomas Wakley",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "William Smellie",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "William Stokes",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -33573,7 +37172,9 @@
     },
     {
      "canonicalAnswer": "Francis Crick",
-     "aliases": [],
+     "aliases": [
+      "Watson and Crick"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -33955,7 +37556,10 @@
     },
     {
      "canonicalAnswer": "Frederick Gowland Hopkins",
-     "aliases": [],
+     "aliases": [
+      "Frederick Hopkins",
+      "Gowland Hopkins"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -35029,13 +38633,6 @@
      "darkHorseNote": "Fibiger won for showing a parasitic worm caused stomach cancer in rats"
     },
     {
-     "canonicalAnswer": "the 'cancers' were later found to be vitamin A deficiency changes.",
-     "aliases": [],
-     "tier": "Professor",
-     "points": 100,
-     "darkHorse": false
-    },
-    {
      "canonicalAnswer": "Albrecht Kossel",
      "aliases": [],
      "tier": "Professor",
@@ -36101,6 +39698,39 @@
      "points": 100,
      "darkHorse": false,
      "explanation": "First Nigerian professor of surgery"
+    },
+    {
+     "canonicalAnswer": "Mpox",
+     "aliases": [
+      "Monkeypox",
+      "Human monkeypox"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dora Akunyili",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NAFDAC",
+     "aliases": [
+      "National Agency for Food and Drug Administration and Control"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nodding syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -36166,7 +39796,9 @@
     },
     {
      "canonicalAnswer": "Wells score",
-     "aliases": [],
+     "aliases": [
+      "Wells criteria"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -36203,7 +39835,9 @@
     },
     {
      "canonicalAnswer": "Dukes staging",
-     "aliases": [],
+     "aliases": [
+      "Dukes classification"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -36226,7 +39860,9 @@
     },
     {
      "canonicalAnswer": "Tanner staging",
-     "aliases": [],
+     "aliases": [
+      "Tanner stages"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -36250,7 +39886,8 @@
     {
      "canonicalAnswer": "Glasgow-Imrie score",
      "aliases": [
-      "Glasgow score"
+      "Glasgow score",
+      "Modified Glasgow score"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -36279,7 +39916,9 @@
     },
     {
      "canonicalAnswer": "Gustilo-Anderson classification",
-     "aliases": [],
+     "aliases": [
+      "Gustilo classification"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -36376,7 +40015,10 @@
     },
     {
      "canonicalAnswer": "Hamilton Depression Rating Scale",
-     "aliases": [],
+     "aliases": [
+      "Hamilton scale",
+      "HAM-D"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -36466,7 +40108,8 @@
      "canonicalAnswer": "Folstein test",
      "aliases": [
       "Mini-Mental State Examination",
-      "MMSE"
+      "MMSE",
+      "Mini-Mental State"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -36618,7 +40261,9 @@
     },
     {
      "canonicalAnswer": "Hunt and Hess scale",
-     "aliases": [],
+     "aliases": [
+      "Hunt-Hess scale"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -36865,7 +40510,9 @@
     },
     {
      "canonicalAnswer": "Sydney system",
-     "aliases": [],
+     "aliases": [
+      "Sydney classification"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -36970,7 +40617,9 @@
     {
      "canonicalAnswer": "Bamford classification",
      "aliases": [
-      "Oxfordshire classification"
+      "Oxfordshire classification",
+      "Oxfordshire Community Stroke Project classification",
+      "OCSP"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -37379,8 +41028,8 @@
     {
      "canonicalAnswer": "Abbey pain scale",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -37600,6 +41249,210 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ottawa knee rules",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Charlson Comorbidity Index",
+     "aliases": [
+      "Charlson score"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rockwood Clinical Frailty Scale",
+     "aliases": [
+      "Clinical Frailty Scale",
+      "Rockwood frailty scale",
+      "CFS"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxford scale",
+     "aliases": [
+      "Oxford grading",
+      "Oxford muscle grading"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ghent criteria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rome criteria",
+     "aliases": [
+      "Rome IV criteria"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "West Haven criteria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Barcelona Clinic Liver Cancer staging",
+     "aliases": [
+      "BCLC staging"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glasgow Outcome Scale",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Graf classification",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Montreal Cognitive Assessment",
+     "aliases": [
+      "MoCA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Addenbrooke's Cognitive Examination",
+     "aliases": [
+      "ACE-III",
+      "Addenbrooke"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Yale-Brown Obsessive Compulsive Scale",
+     "aliases": [
+      "Y-BOCS",
+      "Yale-Brown scale"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Young Mania Rating Scale",
+     "aliases": [
+      "YMRS"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Holmes and Rahe stress scale",
+     "aliases": [
+      "Holmes-Rahe scale"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Manning criteria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paris classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kudo pit pattern",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clichy criteria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Forrester classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tscherne classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pirani score",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rancho Los Amigos scale",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sunnybrook facial grading system",
+     "aliases": [
+      "Sunnybrook scale"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Conners rating scale",
+     "aliases": [
+      "Conners scale"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -37725,7 +41578,8 @@
     {
      "canonicalAnswer": "Hardy-Weinberg equilibrium",
      "aliases": [
-      "Hardy-Weinberg law"
+      "Hardy-Weinberg law",
+      "Hardy-Weinberg principle"
      ],
      "tier": "Student",
      "points": 10,
@@ -37742,7 +41596,9 @@
     },
     {
      "canonicalAnswer": "Naegele rule",
-     "aliases": [],
+     "aliases": [
+      "Nagele rule"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -37784,7 +41640,9 @@
     },
     {
      "canonicalAnswer": "Wolff law",
-     "aliases": [],
+     "aliases": [
+      "Wolff's law of bone"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -37919,7 +41777,9 @@
     },
     {
      "canonicalAnswer": "Bernoulli principle",
-     "aliases": [],
+     "aliases": [
+      "Bernoulli effect"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -38091,7 +41951,9 @@
     },
     {
      "canonicalAnswer": "Hering law",
-     "aliases": [],
+     "aliases": [
+      "Hering law of equal innervation"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -38227,8 +42089,8 @@
     {
      "canonicalAnswer": "Ferguson reflex",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -38498,8 +42360,8 @@
      "aliases": [
       "Ockham razor"
      ],
-     "tier": "Professor",
-     "points": 100,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -38573,6 +42435,52 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jod-Basedow effect",
+     "aliases": [
+      "Jod-Basedow phenomenon"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hooke law",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wallace rule of nines",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hebb rule",
+     "aliases": [
+      "Hebbian learning"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chaddock reflex",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gordon reflex",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -38892,7 +42800,8 @@
     {
      "canonicalAnswer": "Hutchinson freckle",
      "aliases": [
-      "Lentigo maligna"
+      "Lentigo maligna",
+      "Hutchinson melanotic freckle"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -39063,7 +42972,10 @@
     },
     {
      "canonicalAnswer": "Hurthle cell tumour",
-     "aliases": [],
+     "aliases": [
+      "Hurthle cell carcinoma",
+      "Hurthle cell adenoma"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -39239,8 +43151,8 @@
      "aliases": [
       "Spigelian hernia"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -39382,8 +43294,8 @@
     {
      "canonicalAnswer": "Morton neuroma",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -39766,6 +43678,78 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Petit hernia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Grynfeltt hernia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "De Garengeot hernia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Elschnig spots",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fuchs spot",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trantas dots",
+     "aliases": [
+      "Horner-Trantas dots"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Herbert pits",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dalen-Fuchs nodules",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Koeppe nodules",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Busacca nodules",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -39838,7 +43822,9 @@
     },
     {
      "canonicalAnswer": "Zika virus",
-     "aliases": [],
+     "aliases": [
+      "Zika"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -39852,7 +43838,9 @@
     },
     {
      "canonicalAnswer": "Spanish flu",
-     "aliases": [],
+     "aliases": [
+      "Spanish influenza"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -39980,7 +43968,8 @@
     {
      "canonicalAnswer": "Hantavirus",
      "aliases": [
-      "Hantaan virus"
+      "Hantaan virus",
+      "Korean haemorrhagic fever"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -40092,7 +44081,8 @@
      "aliases": [
       "Aleppo boil",
       "Baghdad boil",
-      "Delhi boil"
+      "Delhi boil",
+      "Biskra button"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -40639,7 +44629,9 @@
     },
     {
      "canonicalAnswer": "Balkan nephropathy",
-     "aliases": [],
+     "aliases": [
+      "Balkan endemic nephropathy"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -40970,6 +44962,43 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tularaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Florence syndrome",
+     "aliases": [
+      "Stendhal syndrome"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Keshan disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haverhill fever",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Madras motor neurone disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -41067,7 +45096,9 @@
     },
     {
      "canonicalAnswer": "Pap smear",
-     "aliases": [],
+     "aliases": [
+      "Papanicolaou smear"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -41221,7 +45252,9 @@
     },
     {
      "canonicalAnswer": "Gartner duct",
-     "aliases": [],
+     "aliases": [
+      "Gartner duct cyst"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -41352,7 +45385,9 @@
     {
      "canonicalAnswer": "Rokitansky syndrome",
      "aliases": [
-      "MRKH syndrome"
+      "MRKH syndrome",
+      "Mayer-Rokitansky-Kuster-Hauser syndrome",
+      "MRKH"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -41756,8 +45791,8 @@
     {
      "canonicalAnswer": "Hirschsprung disease",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -41770,15 +45805,15 @@
     {
      "canonicalAnswer": "Edwards syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Patau syndrome",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -42258,6 +46293,90 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Coombs test",
+     "aliases": [
+      "Direct Coombs test",
+      "Direct antiglobulin test"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Klinefelter syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wolffian duct",
+     "aliases": [
+      "Mesonephric duct"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Galeazzi sign",
+     "aliases": [
+      "Allis sign"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "DiGeorge syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rotterdam criteria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amsel criteria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nugent score",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "McDonald rule",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hayman suture",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hay-Ison criteria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -42314,7 +46433,9 @@
     },
     {
      "canonicalAnswer": "Hartmann solution",
-     "aliases": [],
+     "aliases": [
+      "Compound sodium lactate"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -42564,7 +46685,9 @@
     },
     {
      "canonicalAnswer": "Benedict reagent",
-     "aliases": [],
+     "aliases": [
+      "Benedict solution"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -42680,14 +46803,18 @@
     },
     {
      "canonicalAnswer": "Zenker fixative",
-     "aliases": [],
+     "aliases": [
+      "Zenker fluid"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Carnoy fixative",
-     "aliases": [],
+     "aliases": [
+      "Carnoy solution"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -42818,7 +46945,9 @@
     },
     {
      "canonicalAnswer": "Hektoen enteric agar",
-     "aliases": [],
+     "aliases": [
+      "Hektoen agar"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -43325,6 +47454,122 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hounsfield unit",
+     "aliases": [
+      "HU"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bethesda unit",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Todd unit",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Somogyi unit",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "King-Armstrong unit",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bodansky unit",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Centimorgan",
+     "aliases": [
+      "Morgan"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Seliwanoff reagent",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Barfoed reagent",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drabkin reagent",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hayem solution",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Turk solution",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wilkins-Chalgren agar",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cary-Blair medium",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Baird-Parker agar",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Unna paste",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -43767,7 +48012,9 @@
     },
     {
      "canonicalAnswer": "Freiberg disease",
-     "aliases": [],
+     "aliases": [
+      "Freiberg infraction"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -44152,8 +48399,8 @@
      "aliases": [
       "Thompson test"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -44348,7 +48595,9 @@
     },
     {
      "canonicalAnswer": "Thompson prosthesis",
-     "aliases": [],
+     "aliases": [
+      "Thompson hemiarthroplasty"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -44540,8 +48789,8 @@
     {
      "canonicalAnswer": "Morton neuroma",
      "aliases": [],
-     "tier": "Consultant",
-     "points": 75,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -45131,6 +49380,116 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ewing sarcoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brown-Sequard syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kocher method",
+     "aliases": [
+      "Kocher manoeuvre",
+      "Kocher technique"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hippocratic method",
+     "aliases": [
+      "Hippocratic technique"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Charcot-Marie-Tooth disease",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Klippel-Feil syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Graf classification",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hawkins sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stimson technique",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Milch technique",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pirani score",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ideberg classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tossy classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Baxter nerve",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ely test",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -45366,7 +49725,9 @@
     },
     {
      "canonicalAnswer": "Plummer-Vinson syndrome",
-     "aliases": [],
+     "aliases": [
+      "Paterson-Brown-Kelly syndrome"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -45423,7 +49784,9 @@
     {
      "canonicalAnswer": "Graves disease",
      "aliases": [
-      "Graves eye disease"
+      "Graves eye disease",
+      "Graves ophthalmopathy",
+      "Graves orbitopathy"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45439,7 +49802,8 @@
     {
      "canonicalAnswer": "Leber congenital amaurosis",
      "aliases": [
-      "Leber hereditary optic neuropathy"
+      "Leber hereditary optic neuropathy",
+      "LHON"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -45714,7 +50078,9 @@
     },
     {
      "canonicalAnswer": "Bielschowsky head tilt test",
-     "aliases": [],
+     "aliases": [
+      "Bielschowsky test"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -45870,7 +50236,9 @@
     },
     {
      "canonicalAnswer": "Soemmerring ring",
-     "aliases": [],
+     "aliases": [
+      "Soemmering ring"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -46748,6 +51116,260 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bell phenomenon",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Morgagnian cataract",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Schiotz tonometer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stellwag sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lund-Mackay score",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zuckerkandl tubercle",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Delphian node",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pemberton sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heerfordt syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Melkersson-Rosenthal syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vincent angina",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lemierre syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Crouzon syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apert syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jervell and Lange-Nielsen syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mondini malformation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Killian-Jamieson diverticulum",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Berry ligament",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Joll triangle",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rouviere node",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kuttner tumour",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Susac syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hassall-Henle bodies",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bailey-Lovie chart",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sheridan-Gardiner test",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kay pictures",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jones tube",
+     "aliases": [
+      "Lester Jones tube"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fasanella-Servat procedure",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Molteno tube",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Baerveldt implant",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Westcott scissors",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vannas scissors",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sinskey hook",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gerlach tonsil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rivinus notch",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Keros classification",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],

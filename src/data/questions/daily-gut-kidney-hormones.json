@@ -219,7 +219,10 @@
     },
     {
      "canonicalAnswer": "Simple renal cyst",
-     "aliases": [],
+     "aliases": [
+      "Renal cyst",
+      "Kidney cyst"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -236,7 +239,8 @@
     {
      "canonicalAnswer": "Acute interstitial nephritis",
      "aliases": [
-      "AIN"
+      "AIN",
+      "Interstitial nephritis"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -340,7 +344,8 @@
     {
      "canonicalAnswer": "ANCA-associated vasculitis",
      "aliases": [
-      "Granulomatosis with polyangiitis"
+      "Granulomatosis with polyangiitis",
+      "ANCA vasculitis"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -509,7 +514,9 @@
     },
     {
      "canonicalAnswer": "Renal amyloidosis",
-     "aliases": [],
+     "aliases": [
+      "Amyloidosis"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -982,6 +989,18 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kidney failure",
+     "aliases": [
+      "Renal failure",
+      "End-stage renal disease",
+      "ESRD",
+      "End-stage kidney disease"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -1040,7 +1059,8 @@
     {
      "canonicalAnswer": "Dehydration",
      "aliases": [
-      "Hypovolaemia"
+      "Hypovolaemia",
+      "Poor fluid intake"
      ],
      "tier": "Student",
      "points": 10,
@@ -1086,7 +1106,9 @@
     {
      "canonicalAnswer": "Diarrhoea and vomiting",
      "aliases": [
-      "Gastroenteritis"
+      "Gastroenteritis",
+      "Diarrhoea",
+      "Vomiting"
      ],
      "tier": "Student",
      "points": 10,
@@ -1114,7 +1136,8 @@
     {
      "canonicalAnswer": "Shock",
      "aliases": [
-      "Hypotension"
+      "Hypotension",
+      "Low blood pressure"
      ],
      "tier": "Student",
      "points": 10,
@@ -1163,7 +1186,10 @@
     },
     {
      "canonicalAnswer": "ACE inhibitors",
-     "aliases": [],
+     "aliases": [
+      "Ramipril",
+      "Lisinopril"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -1171,7 +1197,9 @@
     {
      "canonicalAnswer": "Angiotensin receptor blockers",
      "aliases": [
-      "ARBs"
+      "ARBs",
+      "Losartan",
+      "Candesartan"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -1179,7 +1207,9 @@
     },
     {
      "canonicalAnswer": "Diuretics",
-     "aliases": [],
+     "aliases": [
+      "Furosemide"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -1258,7 +1288,9 @@
     },
     {
      "canonicalAnswer": "Acute interstitial nephritis",
-     "aliases": [],
+     "aliases": [
+      "Interstitial nephritis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -1297,7 +1329,9 @@
     },
     {
      "canonicalAnswer": "Amphotericin B",
-     "aliases": [],
+     "aliases": [
+      "Amphotericin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -1364,7 +1398,9 @@
     },
     {
      "canonicalAnswer": "ANCA vasculitis",
-     "aliases": [],
+     "aliases": [
+      "Vasculitis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -1403,7 +1439,8 @@
     {
      "canonicalAnswer": "Proton pump inhibitors",
      "aliases": [
-      "PPIs"
+      "PPIs",
+      "Omeprazole"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -1610,7 +1647,8 @@
     {
      "canonicalAnswer": "Ethylene glycol poisoning",
      "aliases": [
-      "Antifreeze poisoning"
+      "Antifreeze poisoning",
+      "Ethylene glycol"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -1977,6 +2015,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paracetamol overdose",
+     "aliases": [
+      "Paracetamol poisoning"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -2032,7 +2079,9 @@
      "aliases": [
       "Diabetes",
       "Diabetic nephropathy",
-      "Diabetic kidney disease"
+      "Diabetic kidney disease",
+      "Type 2 diabetes",
+      "Type 1 diabetes"
      ],
      "tier": "Student",
      "points": 10,
@@ -2089,7 +2138,8 @@
     {
      "canonicalAnswer": "Chronic pyelonephritis",
      "aliases": [
-      "Recurrent pyelonephritis"
+      "Recurrent pyelonephritis",
+      "Recurrent UTIs"
      ],
      "tier": "Student",
      "points": 10,
@@ -2098,7 +2148,8 @@
     {
      "canonicalAnswer": "Obstructive uropathy",
      "aliases": [
-      "Chronic obstruction"
+      "Chronic obstruction",
+      "Hydronephrosis"
      ],
      "tier": "Student",
      "points": 10,
@@ -2139,7 +2190,8 @@
     {
      "canonicalAnswer": "Lupus nephritis",
      "aliases": [
-      "SLE"
+      "SLE",
+      "Lupus"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -2155,7 +2207,8 @@
     {
      "canonicalAnswer": "Benign prostatic hyperplasia",
      "aliases": [
-      "BPH"
+      "BPH",
+      "Enlarged prostate"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -2260,7 +2313,8 @@
     {
      "canonicalAnswer": "Urinary schistosomiasis",
      "aliases": [
-      "Schistosoma haematobium"
+      "Schistosoma haematobium",
+      "Schistosomiasis"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -2268,7 +2322,9 @@
     },
     {
      "canonicalAnswer": "Renal tuberculosis",
-     "aliases": [],
+     "aliases": [
+      "Tuberculosis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -2322,7 +2378,8 @@
     {
      "canonicalAnswer": "Incomplete recovery from AKI",
      "aliases": [
-      "Previous AKI"
+      "Previous AKI",
+      "Recurrent AKI"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -2384,7 +2441,8 @@
     {
      "canonicalAnswer": "Proton pump inhibitors",
      "aliases": [
-      "PPIs"
+      "PPIs",
+      "Omeprazole"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -2417,7 +2475,9 @@
     },
     {
      "canonicalAnswer": "Chronic tubulointerstitial nephritis",
-     "aliases": [],
+     "aliases": [
+      "Interstitial nephritis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -2944,7 +3004,8 @@
      "aliases": [
       "Renal stones",
       "Urolithiasis",
-      "Ureteric stone"
+      "Ureteric stone",
+      "Renal calculi"
      ],
      "tier": "Student",
      "points": 10,
@@ -2963,7 +3024,11 @@
     },
     {
      "canonicalAnswer": "Bladder cancer",
-     "aliases": [],
+     "aliases": [
+      "Transitional cell carcinoma",
+      "TCC",
+      "Urothelial carcinoma"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -3021,7 +3086,9 @@
     },
     {
      "canonicalAnswer": "Pyelonephritis",
-     "aliases": [],
+     "aliases": [
+      "Kidney infection"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -3068,7 +3135,8 @@
     {
      "canonicalAnswer": "Urinary catheter",
      "aliases": [
-      "Catheter trauma"
+      "Catheter trauma",
+      "Catheterisation"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -3099,7 +3167,10 @@
     },
     {
      "canonicalAnswer": "Exercise-induced haematuria",
-     "aliases": [],
+     "aliases": [
+      "Exercise",
+      "March haematuria"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -3114,7 +3185,9 @@
     {
      "canonicalAnswer": "Renal tuberculosis",
      "aliases": [
-      "Genitourinary tuberculosis"
+      "Genitourinary tuberculosis",
+      "Tuberculosis",
+      "Renal TB"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -3564,7 +3637,9 @@
     },
     {
      "canonicalAnswer": "Bladder rupture",
-     "aliases": [],
+     "aliases": [
+      "Bladder injury"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -3822,7 +3897,8 @@
     {
      "canonicalAnswer": "Thyroxine",
      "aliases": [
-      "T4"
+      "T4",
+      "Thyroid hormone"
      ],
      "tier": "Student",
      "points": 10,
@@ -3850,7 +3926,8 @@
      "canonicalAnswer": "Oestrogen",
      "aliases": [
       "Estrogen",
-      "Oestradiol"
+      "Oestradiol",
+      "Estradiol"
      ],
      "tier": "Student",
      "points": 10,
@@ -4119,7 +4196,8 @@
      "canonicalAnswer": "Calcitriol",
      "aliases": [
       "1,25-dihydroxyvitamin D",
-      "Activated vitamin D"
+      "Activated vitamin D",
+      "Vitamin D"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -4127,7 +4205,9 @@
     },
     {
      "canonicalAnswer": "Angiotensin II",
-     "aliases": [],
+     "aliases": [
+      "Angiotensin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -4635,6 +4715,13 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Renin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -4726,7 +4813,8 @@
     {
      "canonicalAnswer": "Diabetic foot ulcer",
      "aliases": [
-      "Foot ulcer"
+      "Foot ulcer",
+      "Diabetic foot"
      ],
      "tier": "Student",
      "points": 10,
@@ -4789,7 +4877,9 @@
     {
      "canonicalAnswer": "Blindness",
      "aliases": [
-      "Visual loss"
+      "Visual loss",
+      "Vision loss",
+      "Sight loss"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4805,7 +4895,8 @@
     {
      "canonicalAnswer": "Erectile dysfunction",
      "aliases": [
-      "Impotence"
+      "Impotence",
+      "Sexual dysfunction"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4815,7 +4906,8 @@
      "canonicalAnswer": "Peripheral arterial disease",
      "aliases": [
       "Peripheral vascular disease",
-      "PAD"
+      "PAD",
+      "PVD"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4823,7 +4915,9 @@
     },
     {
      "canonicalAnswer": "Recurrent infections",
-     "aliases": [],
+     "aliases": [
+      "Infection"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -4856,7 +4950,8 @@
     {
      "canonicalAnswer": "Charcot foot",
      "aliases": [
-      "Charcot neuroarthropathy"
+      "Charcot neuroarthropathy",
+      "Charcot joint"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4865,7 +4960,8 @@
     {
      "canonicalAnswer": "Diabetic maculopathy",
      "aliases": [
-      "Diabetic macular oedema"
+      "Diabetic macular oedema",
+      "Macular oedema"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4903,7 +4999,8 @@
      "canonicalAnswer": "Chronic kidney disease",
      "aliases": [
       "Kidney failure",
-      "End-stage renal disease"
+      "End-stage renal disease",
+      "CKD"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -4920,7 +5017,9 @@
     },
     {
      "canonicalAnswer": "Poor wound healing",
-     "aliases": [],
+     "aliases": [
+      "Delayed wound healing"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -5641,7 +5740,9 @@
      "aliases": [
       "T2DM",
       "Non-insulin-dependent diabetes",
-      "NIDDM"
+      "NIDDM",
+      "Diabetes",
+      "Diabetes mellitus"
      ],
      "tier": "Student",
      "points": 10,
@@ -5668,7 +5769,8 @@
      "aliases": [
       "Steroids",
       "Steroid-induced diabetes",
-      "Prednisolone"
+      "Prednisolone",
+      "Dexamethasone"
      ],
      "tier": "Student",
      "points": 10,
@@ -5686,7 +5788,8 @@
     {
      "canonicalAnswer": "Insulin overdose",
      "aliases": [
-      "Too much insulin"
+      "Too much insulin",
+      "Insulin"
      ],
      "tier": "Student",
      "points": 10,
@@ -5696,7 +5799,8 @@
      "canonicalAnswer": "Sulfonylureas",
      "aliases": [
       "Gliclazide",
-      "Glibenclamide"
+      "Glibenclamide",
+      "Sulphonylureas"
      ],
      "tier": "Student",
      "points": 10,
@@ -5714,7 +5818,8 @@
     {
      "canonicalAnswer": "Missed insulin",
      "aliases": [
-      "Insulin omission"
+      "Insulin omission",
+      "Forgetting insulin"
      ],
      "tier": "Student",
      "points": 10,
@@ -5723,7 +5828,9 @@
     {
      "canonicalAnswer": "Sugary food",
      "aliases": [
-      "Overeating"
+      "Overeating",
+      "Sugary drinks",
+      "Too much sugar"
      ],
      "tier": "Student",
      "points": 10,
@@ -5825,7 +5932,9 @@
     },
     {
      "canonicalAnswer": "Liver failure",
-     "aliases": [],
+     "aliases": [
+      "Liver disease"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -5833,7 +5942,10 @@
     {
      "canonicalAnswer": "Starvation",
      "aliases": [
-      "Malnutrition"
+      "Malnutrition",
+      "Fasting",
+      "Anorexia",
+      "Anorexia nervosa"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -5972,7 +6084,8 @@
     {
      "canonicalAnswer": "Kidney failure",
      "aliases": [
-      "Chronic kidney disease"
+      "Chronic kidney disease",
+      "CKD"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -5997,7 +6110,8 @@
     {
      "canonicalAnswer": "Post-bariatric hypoglycaemia",
      "aliases": [
-      "Dumping syndrome"
+      "Dumping syndrome",
+      "Gastric bypass"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -6050,7 +6164,8 @@
     {
      "canonicalAnswer": "IV dextrose",
      "aliases": [
-      "Parenteral nutrition"
+      "Parenteral nutrition",
+      "TPN"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -6257,7 +6372,9 @@
     },
     {
      "canonicalAnswer": "Salicylate poisoning",
-     "aliases": [],
+     "aliases": [
+      "Aspirin overdose"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -6492,7 +6609,8 @@
     {
      "canonicalAnswer": "Hypothyroidism",
      "aliases": [
-      "Underactive thyroid"
+      "Underactive thyroid",
+      "Myxoedema"
      ],
      "tier": "Student",
      "points": 10,
@@ -6573,7 +6691,8 @@
      "canonicalAnswer": "Conn syndrome",
      "aliases": [
       "Primary hyperaldosteronism",
-      "Primary aldosteronism"
+      "Primary aldosteronism",
+      "Hyperaldosteronism"
      ],
      "tier": "Student",
      "points": 10,
@@ -6722,7 +6841,9 @@
     },
     {
      "canonicalAnswer": "Adrenal adenoma",
-     "aliases": [],
+     "aliases": [
+      "Adrenal tumour"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -6837,7 +6958,9 @@
     },
     {
      "canonicalAnswer": "Hypogonadism",
-     "aliases": [],
+     "aliases": [
+      "Low testosterone"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -7047,7 +7170,9 @@
     {
      "canonicalAnswer": "Multiple endocrine neoplasia type 1",
      "aliases": [
-      "MEN1"
+      "MEN1",
+      "MEN",
+      "Multiple endocrine neoplasia"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -7127,7 +7252,9 @@
     },
     {
      "canonicalAnswer": "Gastrinoma",
-     "aliases": [],
+     "aliases": [
+      "Zollinger-Ellison syndrome"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -7670,6 +7797,40 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MODY",
+     "aliases": [
+      "Maturity-onset diabetes of the young"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LADA",
+     "aliases": [
+      "Latent autoimmune diabetes in adults"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VIPoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Congenital hyperinsulinism",
+     "aliases": [
+      "Hyperinsulinism"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -7802,7 +7963,9 @@
     },
     {
      "canonicalAnswer": "Hair loss",
-     "aliases": [],
+     "aliases": [
+      "Thinning hair"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -7845,7 +8008,8 @@
     {
      "canonicalAnswer": "Passing lots of urine",
      "aliases": [
-      "Polyuria"
+      "Polyuria",
+      "Frequent urination"
      ],
      "tier": "Student",
      "points": 10,
@@ -7952,7 +8116,8 @@
     {
      "canonicalAnswer": "Proximal myopathy",
      "aliases": [
-      "Muscle weakness"
+      "Muscle weakness",
+      "Weakness"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -7998,7 +8163,9 @@
     {
      "canonicalAnswer": "Purple striae",
      "aliases": [
-      "Striae"
+      "Striae",
+      "Purple stretch marks",
+      "Stretch marks"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -8071,7 +8238,8 @@
     {
      "canonicalAnswer": "Bitemporal hemianopia",
      "aliases": [
-      "Visual field loss"
+      "Visual field loss",
+      "Visual field defect"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -8135,7 +8303,8 @@
     {
      "canonicalAnswer": "Excessive hunger",
      "aliases": [
-      "Polyphagia"
+      "Polyphagia",
+      "Hunger"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -8151,10 +8320,11 @@
     {
      "canonicalAnswer": "Oligomenorrhoea",
      "aliases": [
-      "Scanty periods"
+      "Scanty periods",
+      "Irregular periods"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -8334,7 +8504,10 @@
     },
     {
      "canonicalAnswer": "Postural hypotension",
-     "aliases": [],
+     "aliases": [
+      "Low blood pressure",
+      "Hypotension"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -8377,7 +8550,9 @@
     {
      "canonicalAnswer": "Perioral tingling",
      "aliases": [
-      "Paraesthesia"
+      "Paraesthesia",
+      "Pins and needles",
+      "Tingling"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -8626,6 +8801,34 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "High blood sugar",
+     "aliases": [
+      "Hyperglycaemia",
+      "Hyperglycemia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypercalcaemia",
+     "aliases": [
+      "High calcium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokalaemia",
+     "aliases": [
+      "Low potassium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -8681,7 +8884,11 @@
    "answers": [
     {
      "canonicalAnswer": "Diabetes mellitus",
-     "aliases": [],
+     "aliases": [
+      "Diabetes",
+      "Hyperglycaemia",
+      "High blood sugar"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -8732,7 +8939,8 @@
     {
      "canonicalAnswer": "Dehydration",
      "aliases": [
-      "Poor fluid intake"
+      "Poor fluid intake",
+      "Not drinking enough"
      ],
      "tier": "Student",
      "points": 10,
@@ -8798,7 +9006,9 @@
     },
     {
      "canonicalAnswer": "Hypokalaemia",
-     "aliases": [],
+     "aliases": [
+      "Low potassium"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -8841,7 +9051,8 @@
     {
      "canonicalAnswer": "Haemorrhage",
      "aliases": [
-      "Blood loss"
+      "Blood loss",
+      "Bleeding"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -8857,7 +9068,9 @@
     {
      "canonicalAnswer": "Diarrhoea and vomiting",
      "aliases": [
-      "Gastroenteritis"
+      "Gastroenteritis",
+      "Diarrhoea",
+      "Vomiting"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -8984,7 +9197,8 @@
     {
      "canonicalAnswer": "Primary hyperaldosteronism",
      "aliases": [
-      "Conn syndrome"
+      "Conn syndrome",
+      "Hyperaldosteronism"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -9070,10 +9284,12 @@
     {
      "canonicalAnswer": "End-stage kidney disease",
      "aliases": [
-      "Anuria"
+      "Anuria",
+      "Kidney failure",
+      "Renal failure"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -9166,7 +9382,9 @@
     },
     {
      "canonicalAnswer": "Tumour lysis syndrome",
-     "aliases": [],
+     "aliases": [
+      "Tumour lysis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -9583,7 +9801,10 @@
      "canonicalAnswer": "Dysuria",
      "aliases": [
       "Pain passing urine",
-      "Burning urine"
+      "Burning urine",
+      "Burning when passing urine",
+      "Pain when passing urine",
+      "Pain on urination"
      ],
      "tier": "Student",
      "points": 10,
@@ -9618,7 +9839,9 @@
      "canonicalAnswer": "Oedema",
      "aliases": [
       "Swelling",
-      "Leg swelling"
+      "Leg swelling",
+      "Swollen ankles",
+      "Ankle swelling"
      ],
      "tier": "Student",
      "points": 10,
@@ -9671,7 +9894,8 @@
     {
      "canonicalAnswer": "Oliguria",
      "aliases": [
-      "Reduced urine output"
+      "Reduced urine output",
+      "Low urine output"
      ],
      "tier": "Student",
      "points": 10,
@@ -9703,7 +9927,9 @@
     {
      "canonicalAnswer": "Tiredness",
      "aliases": [
-      "Fatigue"
+      "Fatigue",
+      "Lethargy",
+      "Malaise"
      ],
      "tier": "Student",
      "points": 10,
@@ -9773,14 +9999,18 @@
     },
     {
      "canonicalAnswer": "Polyuria",
-     "aliases": [],
+     "aliases": [
+      "Peeing a lot"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Anuria",
-     "aliases": [],
+     "aliases": [
+      "Not passing urine"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -9849,7 +10079,9 @@
     },
     {
      "canonicalAnswer": "Palpable bladder",
-     "aliases": [],
+     "aliases": [
+      "Distended bladder"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -9911,7 +10143,9 @@
     },
     {
      "canonicalAnswer": "Confusion",
-     "aliases": [],
+     "aliases": [
+      "Delirium"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -10372,6 +10606,44 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Raised creatinine",
+     "aliases": [
+      "Raised urea",
+      "Uraemia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperkalaemia",
+     "aliases": [
+      "High potassium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyuria",
+     "aliases": [
+      "Leucocytes in urine",
+      "White cells in urine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nitrites in urine",
+     "aliases": [
+      "Nitrites"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -10425,7 +10697,8 @@
      "canonicalAnswer": "Thiazide diuretics",
      "aliases": [
       "Thiazides",
-      "Diuretics"
+      "Diuretics",
+      "Bendroflumethiazide"
      ],
      "tier": "Student",
      "points": 10,
@@ -10612,7 +10885,8 @@
     {
      "canonicalAnswer": "Chronic kidney disease",
      "aliases": [
-      "Kidney failure"
+      "Kidney failure",
+      "CKD"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10651,7 +10925,9 @@
     {
      "canonicalAnswer": "Hypotonic intravenous fluids",
      "aliases": [
-      "Postoperative hyponatraemia"
+      "Postoperative hyponatraemia",
+      "IV fluids",
+      "Dextrose"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10669,7 +10945,8 @@
     {
      "canonicalAnswer": "Conn syndrome",
      "aliases": [
-      "Primary hyperaldosteronism"
+      "Primary hyperaldosteronism",
+      "Hyperaldosteronism"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10703,7 +10980,8 @@
     {
      "canonicalAnswer": "Potassium supplements",
      "aliases": [
-      "Potassium chloride"
+      "Potassium chloride",
+      "Sando-K"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10719,7 +10997,8 @@
     {
      "canonicalAnswer": "Massive blood transfusion",
      "aliases": [
-      "Blood transfusion"
+      "Blood transfusion",
+      "Massive transfusion"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10962,7 +11241,9 @@
     },
     {
      "canonicalAnswer": "Digoxin toxicity",
-     "aliases": [],
+     "aliases": [
+      "Digoxin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -11017,7 +11298,8 @@
      "canonicalAnswer": "Humoral hypercalcaemia of malignancy",
      "aliases": [
       "PTHrP",
-      "Squamous cell lung cancer"
+      "Squamous cell lung cancer",
+      "Malignancy"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -11247,7 +11529,9 @@
     },
     {
      "canonicalAnswer": "Laxative abuse",
-     "aliases": [],
+     "aliases": [
+      "Laxatives"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -11342,14 +11626,18 @@
     },
     {
      "canonicalAnswer": "Theophylline toxicity",
-     "aliases": [],
+     "aliases": [
+      "Theophylline"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Amphotericin B",
-     "aliases": [],
+     "aliases": [
+      "Amphotericin"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -11623,6 +11911,33 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corticosteroids",
+     "aliases": [
+      "Steroids",
+      "Prednisolone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alcohol excess",
+     "aliases": [
+      "Alcohol",
+      "Alcoholism"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cinacalcet",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -11683,21 +11998,29 @@
    "answers": [
     {
      "canonicalAnswer": "Glucose",
-     "aliases": [],
+     "aliases": [
+      "Sugar",
+      "Glycosuria"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Protein",
-     "aliases": [],
+     "aliases": [
+      "Proteinuria"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Blood",
-     "aliases": [],
+     "aliases": [
+      "Haematuria",
+      "Red blood cells"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -11719,7 +12042,10 @@
     {
      "canonicalAnswer": "Leucocytes",
      "aliases": [
-      "White cells"
+      "White cells",
+      "Pyuria",
+      "Leukocyte esterase",
+      "Leukocytes"
      ],
      "tier": "Student",
      "points": 10,
@@ -11746,7 +12072,10 @@
     {
      "canonicalAnswer": "Urine culture",
      "aliases": [
-      "MC&S"
+      "MC&S",
+      "UTI",
+      "Infection",
+      "Culture"
      ],
      "tier": "Student",
      "points": 10,
@@ -11784,7 +12113,9 @@
      "canonicalAnswer": "Albumin-creatinine ratio",
      "aliases": [
       "ACR",
-      "Microalbumin"
+      "Microalbumin",
+      "Albumin",
+      "Microalbuminuria"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -11825,7 +12156,8 @@
     {
      "canonicalAnswer": "Schistosoma eggs",
      "aliases": [
-      "Schistosoma haematobium ova"
+      "Schistosoma haematobium ova",
+      "Schistosomiasis"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -11863,7 +12195,12 @@
     },
     {
      "canonicalAnswer": "Opiates",
-     "aliases": [],
+     "aliases": [
+      "Opioids",
+      "Heroin",
+      "Morphine",
+      "Codeine"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -11871,7 +12208,8 @@
     {
      "canonicalAnswer": "Ovulation",
      "aliases": [
-      "LH surge"
+      "LH surge",
+      "LH"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12493,6 +12831,33 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MDMA",
+     "aliases": [
+      "Ecstasy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tuberculosis",
+     "aliases": [
+      "TB",
+      "AFB",
+      "Mycobacteria"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Buprenorphine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -12544,7 +12909,10 @@
      "canonicalAnswer": "Urea and electrolytes",
      "aliases": [
       "U&Es",
-      "Kidney function test"
+      "Kidney function test",
+      "Urea",
+      "Electrolytes",
+      "Renal function"
      ],
      "tier": "Student",
      "points": 10,
@@ -12571,7 +12939,8 @@
     {
      "canonicalAnswer": "Urine dipstick",
      "aliases": [
-      "Urinalysis"
+      "Urinalysis",
+      "Urine dip"
      ],
      "tier": "Student",
      "points": 10,
@@ -12632,14 +13001,18 @@
     },
     {
      "canonicalAnswer": "Free T4",
-     "aliases": [],
+     "aliases": [
+      "T4"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Urine culture",
-     "aliases": [],
+     "aliases": [
+      "MSU"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -12679,7 +13052,9 @@
     {
      "canonicalAnswer": "Urine albumin-creatinine ratio",
      "aliases": [
-      "Urine ACR"
+      "Urine ACR",
+      "Albumin creatinine ratio",
+      "ACR"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12697,7 +13072,8 @@
     {
      "canonicalAnswer": "Serum calcium",
      "aliases": [
-      "Calcium"
+      "Calcium",
+      "Bone profile"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12714,7 +13090,9 @@
     },
     {
      "canonicalAnswer": "Vitamin D level",
-     "aliases": [],
+     "aliases": [
+      "Vitamin D"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -12722,7 +13100,8 @@
     {
      "canonicalAnswer": "Short Synacthen test",
      "aliases": [
-      "ACTH stimulation test"
+      "ACTH stimulation test",
+      "Synacthen test"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12730,7 +13109,9 @@
     },
     {
      "canonicalAnswer": "Overnight dexamethasone suppression test",
-     "aliases": [],
+     "aliases": [
+      "Dexamethasone suppression test"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -12738,7 +13119,8 @@
     {
      "canonicalAnswer": "9am cortisol",
      "aliases": [
-      "Morning cortisol"
+      "Morning cortisol",
+      "Cortisol"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12747,7 +13129,8 @@
     {
      "canonicalAnswer": "Oral glucose tolerance test",
      "aliases": [
-      "OGTT"
+      "OGTT",
+      "Glucose tolerance test"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -12795,7 +13178,9 @@
     },
     {
      "canonicalAnswer": "MRI pituitary",
-     "aliases": [],
+     "aliases": [
+      "Pituitary MRI"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -12818,7 +13203,9 @@
     },
     {
      "canonicalAnswer": "24-hour urine protein",
-     "aliases": [],
+     "aliases": [
+      "24-hour urine collection"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -12847,7 +13234,8 @@
     {
      "canonicalAnswer": "MAG3 renogram",
      "aliases": [
-      "Renogram"
+      "Renogram",
+      "MAG3"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -13052,7 +13440,10 @@
     },
     {
      "canonicalAnswer": "Aldosterone-renin ratio",
-     "aliases": [],
+     "aliases": [
+      "Aldosterone",
+      "Renin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13066,7 +13457,9 @@
     },
     {
      "canonicalAnswer": "Urinary metanephrines",
-     "aliases": [],
+     "aliases": [
+      "Urine metanephrines"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13140,7 +13533,8 @@
     {
      "canonicalAnswer": "Thyroid uptake scan",
      "aliases": [
-      "Radioiodine uptake scan"
+      "Radioiodine uptake scan",
+      "Thyroid scan"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -13157,7 +13551,9 @@
     },
     {
      "canonicalAnswer": "CT adrenals",
-     "aliases": [],
+     "aliases": [
+      "Adrenal CT"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13171,7 +13567,9 @@
     },
     {
      "canonicalAnswer": "Insulin level",
-     "aliases": [],
+     "aliases": [
+      "Insulin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13402,6 +13800,16 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Growth hormone level",
+     "aliases": [
+      "Growth hormone",
+      "GH"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -13458,7 +13866,8 @@
      "canonicalAnswer": "Benign prostatic hyperplasia",
      "aliases": [
       "BPH",
-      "Enlarged prostate"
+      "Enlarged prostate",
+      "Prostate enlargement"
      ],
      "tier": "Student",
      "points": 10,
@@ -13492,7 +13901,8 @@
     {
      "canonicalAnswer": "Urinary tract infection",
      "aliases": [
-      "UTI"
+      "UTI",
+      "Recurrent UTI"
      ],
      "tier": "Student",
      "points": 10,
@@ -13538,7 +13948,8 @@
     {
      "canonicalAnswer": "Kidney stones",
      "aliases": [
-      "Renal colic"
+      "Renal colic",
+      "Staghorn calculus"
      ],
      "tier": "Student",
      "points": 10,
@@ -13562,7 +13973,9 @@
     },
     {
      "canonicalAnswer": "Erectile dysfunction",
-     "aliases": [],
+     "aliases": [
+      "Impotence"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -13661,7 +14074,8 @@
     {
      "canonicalAnswer": "Nocturnal enuresis",
      "aliases": [
-      "Bedwetting"
+      "Bedwetting",
+      "Enuresis"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -13676,7 +14090,9 @@
     },
     {
      "canonicalAnswer": "Male infertility",
-     "aliases": [],
+     "aliases": [
+      "Infertility"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -13721,7 +14137,8 @@
     {
      "canonicalAnswer": "Undescended testis",
      "aliases": [
-      "Cryptorchidism"
+      "Cryptorchidism",
+      "Undescended testicle"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -13776,7 +14193,10 @@
     },
     {
      "canonicalAnswer": "Bladder rupture",
-     "aliases": [],
+     "aliases": [
+      "Bladder trauma",
+      "Bladder injury"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13864,7 +14284,9 @@
     },
     {
      "canonicalAnswer": "Renal trauma",
-     "aliases": [],
+     "aliases": [
+      "Kidney injury"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13908,7 +14330,9 @@
     },
     {
      "canonicalAnswer": "Hypogonadism",
-     "aliases": [],
+     "aliases": [
+      "Low testosterone"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -13939,8 +14363,8 @@
     {
      "canonicalAnswer": "Urge incontinence",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -14093,7 +14517,9 @@
     },
     {
      "canonicalAnswer": "Upper tract urothelial carcinoma",
-     "aliases": [],
+     "aliases": [
+      "Upper tract urothelial cancer"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -14347,6 +14773,40 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary incontinence",
+     "aliases": [
+      "Incontinence"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haematuria",
+     "aliases": [
+      "Blood in urine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lower urinary tract symptoms",
+     "aliases": [
+      "LUTS"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ureteric stricture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -14400,7 +14860,11 @@
     {
      "canonicalAnswer": "Diabetic nephropathy",
      "aliases": [
-      "Diabetes"
+      "Diabetes",
+      "Diabetes mellitus",
+      "Type 2 diabetes",
+      "Type 1 diabetes",
+      "Diabetic kidney disease"
      ],
      "tier": "Student",
      "points": 10,
@@ -14464,7 +14928,8 @@
     {
      "canonicalAnswer": "Strenuous exercise",
      "aliases": [
-      "Exercise"
+      "Exercise",
+      "Heavy exercise"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -14512,7 +14977,8 @@
     {
      "canonicalAnswer": "Lupus nephritis",
      "aliases": [
-      "SLE"
+      "SLE",
+      "Lupus"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -14600,7 +15066,9 @@
     },
     {
      "canonicalAnswer": "Infective endocarditis",
-     "aliases": [],
+     "aliases": [
+      "Endocarditis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -14660,7 +15128,8 @@
      "canonicalAnswer": "Calcineurin inhibitors",
      "aliases": [
       "Tacrolimus",
-      "Ciclosporin"
+      "Ciclosporin",
+      "Cyclosporin"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -14719,7 +15188,8 @@
     {
      "canonicalAnswer": "IgA vasculitis",
      "aliases": [
-      "Henoch-Schonlein purpura"
+      "Henoch-Schonlein purpura",
+      "HSP"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -14862,7 +15332,8 @@
     {
      "canonicalAnswer": "Anti-VEGF drugs",
      "aliases": [
-      "Bevacizumab"
+      "Bevacizumab",
+      "Anti-VEGF"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -14902,7 +15373,9 @@
     },
     {
      "canonicalAnswer": "Lead",
-     "aliases": [],
+     "aliases": [
+      "Lead poisoning"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -15371,7 +15844,10 @@
     },
     {
      "canonicalAnswer": "Infections",
-     "aliases": [],
+     "aliases": [
+      "Sepsis",
+      "Infection"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -15443,7 +15919,8 @@
     {
      "canonicalAnswer": "Uraemic bleeding",
      "aliases": [
-      "Platelet dysfunction"
+      "Platelet dysfunction",
+      "Bleeding"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -15451,14 +15928,19 @@
     },
     {
      "canonicalAnswer": "Intradialytic hypotension",
-     "aliases": [],
+     "aliases": [
+      "Hypotension",
+      "Low blood pressure"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Muscle cramps",
-     "aliases": [],
+     "aliases": [
+      "Cramps"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -15547,7 +16029,8 @@
     {
      "canonicalAnswer": "Blood-borne virus infection",
      "aliases": [
-      "Hepatitis B"
+      "Hepatitis B",
+      "Hepatitis C"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -15599,7 +16082,9 @@
     },
     {
      "canonicalAnswer": "Sudden cardiac death",
-     "aliases": [],
+     "aliases": [
+      "Cardiac arrest"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -15993,6 +16478,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fatigue",
+     "aliases": [
+      "Tiredness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -16136,7 +16630,8 @@
     {
      "canonicalAnswer": "Dehydration",
      "aliases": [
-      "Low fluid intake"
+      "Low fluid intake",
+      "Not drinking enough"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -16333,7 +16828,9 @@
     },
     {
      "canonicalAnswer": "Urinary incontinence",
-     "aliases": [],
+     "aliases": [
+      "Incontinence"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -16842,6 +17339,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Immobility",
+     "aliases": [
+      "Bedbound"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -16919,7 +17425,8 @@
      "aliases": [
       "HCC",
       "Hepatoma",
-      "Primary liver cancer"
+      "Primary liver cancer",
+      "Liver cancer"
      ],
      "tier": "Student",
      "points": 10,
@@ -18125,6 +18632,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatitis",
+     "aliases": [
+      "Viral hepatitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -18252,7 +18768,10 @@
     {
      "canonicalAnswer": "Alcoholic hepatitis",
      "aliases": [
-      "Alcohol-related hepatitis"
+      "Alcohol-related hepatitis",
+      "Alcohol",
+      "Alcoholic liver disease",
+      "Alcohol-related liver disease"
      ],
      "tier": "Student",
      "points": 10,
@@ -18340,7 +18859,8 @@
      "canonicalAnswer": "Hepatocellular carcinoma",
      "aliases": [
       "HCC",
-      "Hepatoma"
+      "Hepatoma",
+      "Liver cancer"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -18450,7 +18970,9 @@
     },
     {
      "canonicalAnswer": "Acute pancreatitis",
-     "aliases": [],
+     "aliases": [
+      "Pancreatitis"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -18468,8 +18990,8 @@
       "PBC",
       "Primary biliary cirrhosis"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -18487,8 +19009,8 @@
       "Acute cholangitis",
       "Cholangitis"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -18696,7 +19218,8 @@
     {
      "canonicalAnswer": "Haemolytic transfusion reaction",
      "aliases": [
-      "Mismatched transfusion"
+      "Mismatched transfusion",
+      "Transfusion reaction"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -19248,6 +19771,25 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Viral hepatitis",
+     "aliases": [
+      "Hepatitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liver failure",
+     "aliases": [
+      "Acute liver failure",
+      "Hepatic failure"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -19462,8 +20004,8 @@
     {
      "canonicalAnswer": "Norovirus",
      "aliases": [],
-     "tier": "Foundation",
-     "points": 25,
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     },
     {
@@ -19691,7 +20233,9 @@
     },
     {
      "canonicalAnswer": "Radiation enteritis",
-     "aliases": [],
+     "aliases": [
+      "Radiotherapy"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -19731,7 +20275,9 @@
     {
      "canonicalAnswer": "Staphylococcal food poisoning",
      "aliases": [
-      "Staphylococcus aureus toxin"
+      "Staphylococcus aureus toxin",
+      "Staph aureus",
+      "Staphylococcus aureus"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -20331,6 +20877,15 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inflammatory bowel disease",
+     "aliases": [
+      "IBD"
+     ],
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     }
    ],
@@ -21302,6 +21857,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inflammatory bowel disease",
+     "aliases": [
+      "IBD"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -21389,7 +21953,8 @@
     {
      "canonicalAnswer": "Diabetes mellitus",
      "aliases": [
-      "Type 1 diabetes"
+      "Type 1 diabetes",
+      "Diabetes"
      ],
      "tier": "Student",
      "points": 10,
@@ -21529,7 +22094,9 @@
     },
     {
      "canonicalAnswer": "Peptic ulcer disease",
-     "aliases": [],
+     "aliases": [
+      "Peptic ulcer"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -21586,7 +22153,9 @@
     },
     {
      "canonicalAnswer": "Bulimia nervosa",
-     "aliases": [],
+     "aliases": [
+      "Bulimia"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -21601,7 +22170,8 @@
     {
      "canonicalAnswer": "Alcohol misuse",
      "aliases": [
-      "Alcoholism"
+      "Alcoholism",
+      "Alcohol"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -21742,7 +22312,9 @@
     },
     {
      "canonicalAnswer": "Infective endocarditis",
-     "aliases": [],
+     "aliases": [
+      "Endocarditis"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -22349,6 +22921,24 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cancer",
+     "aliases": [
+      "Malignancy"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inflammatory bowel disease",
+     "aliases": [
+      "IBD"
+     ],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     }
    ],
@@ -23135,7 +23725,9 @@
     },
     {
      "canonicalAnswer": "Duodenal adenocarcinoma",
-     "aliases": [],
+     "aliases": [
+      "Duodenal cancer"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -23609,7 +24201,8 @@
     {
      "canonicalAnswer": "Oesophageal candidiasis",
      "aliases": [
-      "Candida oesophagitis"
+      "Candida oesophagitis",
+      "Candida"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -23638,7 +24231,9 @@
     },
     {
      "canonicalAnswer": "Pharyngeal cancer",
-     "aliases": [],
+     "aliases": [
+      "Throat cancer"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -24241,6 +24836,20 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bulbar palsy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pseudobulbar palsy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -24420,7 +25029,9 @@
      "canonicalAnswer": "Pseudomembranous colitis",
      "aliases": [
       "Clostridioides difficile colitis",
-      "C. diff colitis"
+      "C. diff colitis",
+      "C. diff",
+      "C. difficile"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -25197,6 +25808,59 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inflammatory bowel disease",
+     "aliases": [
+      "IBD"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haemorrhoids",
+     "aliases": [
+      "Piles"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anal fissure",
+     "aliases": [
+      "Fissure in ano"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anal fistula",
+     "aliases": [
+      "Fistula in ano"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bowel perforation",
+     "aliases": [
+      "Perforated bowel",
+      "Intestinal perforation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pouchitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -25386,7 +26050,9 @@
     },
     {
      "canonicalAnswer": "Conjugated bilirubin",
-     "aliases": [],
+     "aliases": [
+      "Bilirubin"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -25495,7 +26161,9 @@
     },
     {
      "canonicalAnswer": "Caeruloplasmin",
-     "aliases": [],
+     "aliases": [
+      "Ceruloplasmin"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -26269,8 +26937,8 @@
     {
      "canonicalAnswer": "Statins",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -26307,7 +26975,9 @@
     {
      "canonicalAnswer": "Death cap mushroom",
      "aliases": [
-      "Amanita phalloides"
+      "Amanita phalloides",
+      "Mushrooms",
+      "Poisonous mushrooms"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -26399,7 +27069,9 @@
     },
     {
      "canonicalAnswer": "Type 2 diabetes",
-     "aliases": [],
+     "aliases": [
+      "Diabetes"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -27141,6 +27813,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Viral hepatitis",
+     "aliases": [
+      "Hepatitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -27846,7 +28527,8 @@
     {
      "canonicalAnswer": "Ankle swelling",
      "aliases": [
-      "Leg swelling"
+      "Leg swelling",
+      "Oedema"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -28284,6 +28966,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatic encephalopathy",
+     "aliases": [
+      "Encephalopathy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -28367,7 +29058,9 @@
      "canonicalAnswer": "Abdominal ultrasound",
      "aliases": [
       "Ultrasound scan",
-      "USS"
+      "USS",
+      "Ultrasound",
+      "Liver ultrasound"
      ],
      "tier": "Student",
      "points": 10,
@@ -28394,7 +29087,9 @@
     },
     {
      "canonicalAnswer": "Stool culture",
-     "aliases": [],
+     "aliases": [
+      "Stool sample"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -28504,7 +29199,9 @@
     },
     {
      "canonicalAnswer": "Urea breath test",
-     "aliases": [],
+     "aliases": [
+      "H. pylori breath test"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -28693,7 +29390,8 @@
     {
      "canonicalAnswer": "Oesophageal manometry",
      "aliases": [
-      "High-resolution manometry"
+      "High-resolution manometry",
+      "Manometry"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -28703,7 +29401,8 @@
      "canonicalAnswer": "24-hour pH monitoring",
      "aliases": [
       "pH impedance study",
-      "pH study"
+      "pH study",
+      "pH monitoring"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -28783,8 +29482,8 @@
       "Gamma-glutamyl transferase",
       "Gamma GT"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -28915,7 +29614,8 @@
     {
      "canonicalAnswer": "MRI liver",
      "aliases": [
-      "MRI abdomen"
+      "MRI abdomen",
+      "MRI"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -29434,6 +30134,23 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatitis serology",
+     "aliases": [
+      "Hepatitis screen",
+      "Viral hepatitis screen"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rigid sigmoidoscopy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -29666,7 +30383,8 @@
     {
      "canonicalAnswer": "Biliary colic",
      "aliases": [
-      "Cholecystitis"
+      "Cholecystitis",
+      "Gallstones"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -29800,7 +30518,9 @@
     {
      "canonicalAnswer": "Adrenal crisis",
      "aliases": [
-      "Addisonian crisis"
+      "Addisonian crisis",
+      "Addison disease",
+      "Addison's disease"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -29905,7 +30625,9 @@
     },
     {
      "canonicalAnswer": "Gastric cancer",
-     "aliases": [],
+     "aliases": [
+      "Stomach cancer"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -29935,7 +30657,9 @@
     },
     {
      "canonicalAnswer": "Overfeeding",
-     "aliases": [],
+     "aliases": [
+      "Overeating"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -30129,7 +30853,9 @@
     },
     {
      "canonicalAnswer": "Severe pain",
-     "aliases": [],
+     "aliases": [
+      "Pain"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -30145,7 +30871,10 @@
     },
     {
      "canonicalAnswer": "Cannabinoid hyperemesis syndrome",
-     "aliases": [],
+     "aliases": [
+      "Cannabis hyperemesis",
+      "Cannabis"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -30199,14 +30928,18 @@
     },
     {
      "canonicalAnswer": "Acute angle-closure glaucoma",
-     "aliases": [],
+     "aliases": [
+      "Glaucoma"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Carbon monoxide poisoning",
-     "aliases": [],
+     "aliases": [
+      "Carbon monoxide"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -30437,6 +31170,13 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vertigo",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     }
    ],
@@ -30723,7 +31463,8 @@
     {
      "canonicalAnswer": "Tricyclic antidepressants",
      "aliases": [
-      "Amitriptyline"
+      "Amitriptyline",
+      "Antidepressants"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -30741,7 +31482,8 @@
     {
      "canonicalAnswer": "Aluminium antacids",
      "aliases": [
-      "Aluminium hydroxide"
+      "Aluminium hydroxide",
+      "Antacids"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -30940,7 +31682,8 @@
     {
      "canonicalAnswer": "Dyssynergic defecation",
      "aliases": [
-      "Pelvic floor dyssynergia"
+      "Pelvic floor dyssynergia",
+      "Pelvic floor dysfunction"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -31325,6 +32068,15 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Old age",
+     "aliases": [
+      "Elderly"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -31402,7 +32154,8 @@
     {
      "canonicalAnswer": "Acute viral hepatitis",
      "aliases": [
-      "Viral hepatitis"
+      "Viral hepatitis",
+      "Hepatitis"
      ],
      "tier": "Student",
      "points": 10,
@@ -31412,7 +32165,8 @@
      "canonicalAnswer": "Hepatocellular carcinoma",
      "aliases": [
       "HCC",
-      "Hepatoma"
+      "Hepatoma",
+      "Liver cancer"
      ],
      "tier": "Student",
      "points": 10,
@@ -31580,8 +32334,8 @@
       "Glandular fever",
       "EBV"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -31596,7 +32350,8 @@
     {
      "canonicalAnswer": "Miliary tuberculosis",
      "aliases": [
-      "Tuberculosis"
+      "Tuberculosis",
+      "TB"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -32450,7 +33205,9 @@
     {
      "canonicalAnswer": "Urinary retention",
      "aliases": [
-      "Full bladder"
+      "Full bladder",
+      "Bladder distension",
+      "Distended bladder"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32560,7 +33317,8 @@
     {
      "canonicalAnswer": "Hepatocellular carcinoma",
      "aliases": [
-      "HCC"
+      "HCC",
+      "Liver cancer"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -32695,8 +33453,8 @@
      "aliases": [
       "AAA"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -32761,8 +33519,8 @@
      "aliases": [
       "Ventral hernia"
      ],
-     "tier": "Registrar",
-     "points": 50,
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     },
     {
@@ -33440,7 +34198,10 @@
     {
      "canonicalAnswer": "Adenomatous polyp",
      "aliases": [
-      "Adenoma"
+      "Adenoma",
+      "Polyp",
+      "Polyps",
+      "Bowel polyp"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -33456,7 +34217,8 @@
     {
      "canonicalAnswer": "Oral cancer",
      "aliases": [
-      "Mouth cancer"
+      "Mouth cancer",
+      "Tongue cancer"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -33490,7 +34252,9 @@
     },
     {
      "canonicalAnswer": "Small bowel adenocarcinoma",
-     "aliases": [],
+     "aliases": [
+      "Small bowel cancer"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -33527,7 +34291,9 @@
     },
     {
      "canonicalAnswer": "Ampullary carcinoma",
-     "aliases": [],
+     "aliases": [
+      "Ampullary cancer"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -33711,7 +34477,9 @@
     },
     {
      "canonicalAnswer": "Duodenal adenocarcinoma",
-     "aliases": [],
+     "aliases": [
+      "Duodenal cancer"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -33897,7 +34665,9 @@
     },
     {
      "canonicalAnswer": "Appendiceal adenocarcinoma",
-     "aliases": [],
+     "aliases": [
+      "Appendix cancer"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -34217,7 +34987,8 @@
     {
      "canonicalAnswer": "Infant colic",
      "aliases": [
-      "Colic"
+      "Colic",
+      "Infantile colic"
      ],
      "tier": "Student",
      "points": 10,
@@ -34227,7 +34998,8 @@
      "canonicalAnswer": "Infant reflux",
      "aliases": [
       "Posseting",
-      "GORD"
+      "GORD",
+      "Reflux"
      ],
      "tier": "Student",
      "points": 10,
@@ -34314,7 +35086,8 @@
     {
      "canonicalAnswer": "Malrotation",
      "aliases": [
-      "Midgut volvulus"
+      "Midgut volvulus",
+      "Volvulus"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -34474,7 +35247,9 @@
     },
     {
      "canonicalAnswer": "Giardiasis",
-     "aliases": [],
+     "aliases": [
+      "Giardia"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -34561,7 +35336,8 @@
     {
      "canonicalAnswer": "Swallowed foreign body",
      "aliases": [
-      "Swallowed coin"
+      "Swallowed coin",
+      "Foreign body"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -34942,6 +35718,13 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Short bowel syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],

@@ -1344,6 +1344,42 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arrhythmia",
+          "aliases": [
+            "Dysrhythmia",
+            "Irregular heartbeat"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiomyopathy",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Valvular heart disease",
+          "aliases": [
+            "Valve disease",
+            "Heart valve disease"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Congenital heart disease",
+          "aliases": [
+            "Congenital heart defect"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -2692,7 +2728,8 @@
             "Peripheral oedema",
             "Ankle oedema",
             "Pedal oedema",
-            "Leg swelling"
+            "Leg swelling",
+            "Oedema"
           ],
           "tier": "Student",
           "points": 10,
@@ -4041,7 +4078,8 @@
         {
           "canonicalAnswer": "Physical inactivity",
           "aliases": [
-            "Sedentary lifestyle"
+            "Sedentary lifestyle",
+            "Lack of exercise"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -4473,7 +4511,10 @@
         },
         {
           "canonicalAnswer": "Black African ancestry",
-          "aliases": [],
+          "aliases": [
+            "Black ethnicity",
+            "Ethnicity"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false,
@@ -5326,8 +5367,8 @@
             "Nitrates",
             "Nitroglycerin"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -5887,6 +5928,20 @@
           "aliases": [],
           "tier": "Professor",
           "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arrhythmia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Liver failure",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         }
       ],
@@ -6514,7 +6569,8 @@
         {
           "canonicalAnswer": "Tricyclic antidepressants",
           "aliases": [
-            "Amitriptyline"
+            "Amitriptyline",
+            "Tricyclic overdose"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -6984,6 +7040,13 @@
           ],
           "tier": "Professor",
           "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Infection",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         }
       ],
@@ -8109,7 +8172,8 @@
         {
           "canonicalAnswer": "Tall tented T waves",
           "aliases": [
-            "Peaked T waves"
+            "Peaked T waves",
+            "Tall T waves"
           ],
           "tier": "Student",
           "points": 10,
@@ -8218,7 +8282,9 @@
           "aliases": [
             "Premature ventricular complexes",
             "PVCs",
-            "VEs"
+            "VEs",
+            "Ectopics",
+            "Ectopic beats"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -8926,6 +8992,34 @@
           ],
           "tier": "Professor",
           "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Heart block",
+          "aliases": [
+            "AV block",
+            "Atrioventricular block"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Second-degree heart block",
+          "aliases": [
+            "Second-degree AV block"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bundle branch block",
+          "aliases": [
+            "BBB"
+          ],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         }
       ],
@@ -10197,7 +10291,8 @@
             "SPECT",
             "Thallium scan",
             "Sestamibi scan",
-            "Nuclear stress test"
+            "Nuclear stress test",
+            "Nuclear scan"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -10683,7 +10778,8 @@
         {
           "canonicalAnswer": "Cardiac PET",
           "aliases": [
-            "FDG-PET"
+            "FDG-PET",
+            "PET scan"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -11286,7 +11382,8 @@
           "canonicalAnswer": "PDA closure",
           "aliases": [
             "Duct ligation",
-            "Ductal closure"
+            "Ductal closure",
+            "PDA ligation"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -11391,7 +11488,8 @@
         {
           "canonicalAnswer": "Mitral valve repair",
           "aliases": [
-            "Mitral annuloplasty"
+            "Mitral annuloplasty",
+            "Valve repair"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -11411,7 +11509,8 @@
           "canonicalAnswer": "Left atrial appendage occlusion",
           "aliases": [
             "Watchman device",
-            "LAA closure"
+            "LAA closure",
+            "Watchman"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -11479,7 +11578,8 @@
         {
           "canonicalAnswer": "Balloon atrial septostomy",
           "aliases": [
-            "Rashkind procedure"
+            "Rashkind procedure",
+            "Septostomy"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -12177,7 +12277,8 @@
           "canonicalAnswer": "Abdominal aortic aneurysm",
           "aliases": [
             "AAA",
-            "Aortic aneurysm"
+            "Aortic aneurysm",
+            "Aneurysm"
           ],
           "tier": "Student",
           "points": 10,
@@ -12260,7 +12361,8 @@
           "canonicalAnswer": "Chronic venous insufficiency",
           "aliases": [
             "Venous insufficiency",
-            "Venous leg ulcer"
+            "Venous leg ulcer",
+            "Venous ulcer"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -12622,7 +12724,10 @@
         },
         {
           "canonicalAnswer": "Telangiectasia",
-          "aliases": [],
+          "aliases": [
+            "Thread veins",
+            "Spider veins"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -13389,7 +13494,8 @@
           "aliases": [
             "CKD",
             "Kidney disease",
-            "Renal failure"
+            "Renal failure",
+            "Kidney failure"
           ],
           "tier": "Student",
           "points": 10,
@@ -16075,6 +16181,33 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bradycardia",
+          "aliases": [
+            "Slow heart rate"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Low blood pressure",
+          "aliases": [
+            "Hypotension"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Myocardial infarction",
+          "aliases": [
+            "Heart attack"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -16218,7 +16351,8 @@
           "aliases": [
             "Ectopics",
             "Extrasystoles",
-            "Missed beats"
+            "Missed beats",
+            "Ventricular ectopics"
           ],
           "tier": "Student",
           "points": 10,
@@ -16301,7 +16435,8 @@
           "canonicalAnswer": "Verapamil",
           "aliases": [
             "Diltiazem",
-            "Rate-limiting calcium channel blockers"
+            "Rate-limiting calcium channel blockers",
+            "Calcium channel blockers"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -17275,7 +17410,9 @@
         },
         {
           "canonicalAnswer": "Metabolic syndrome",
-          "aliases": [],
+          "aliases": [
+            "Insulin resistance"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -17492,7 +17629,9 @@
         {
           "canonicalAnswer": "South Asian ethnicity",
           "aliases": [
-            "South Asian origin"
+            "South Asian origin",
+            "South Asian",
+            "Ethnicity"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -18221,7 +18360,8 @@
           "canonicalAnswer": "Choking",
           "aliases": [
             "Inhaled foreign body",
-            "Foreign body"
+            "Foreign body",
+            "Airway obstruction"
           ],
           "tier": "Student",
           "points": 10,
@@ -18256,7 +18396,8 @@
         {
           "canonicalAnswer": "Cyanotic congenital heart disease",
           "aliases": [
-            "Blue baby"
+            "Blue baby",
+            "Congenital heart disease"
           ],
           "tier": "Student",
           "points": 10,
@@ -19061,6 +19202,23 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypoxia",
+          "aliases": [
+            "Hypoxaemia",
+            "Low oxygen"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Respiratory failure",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -19326,7 +19484,8 @@
         {
           "canonicalAnswer": "Atelectasis",
           "aliases": [
-            "Lobar collapse"
+            "Lobar collapse",
+            "Lung collapse"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -19971,7 +20130,9 @@
         },
         {
           "canonicalAnswer": "Chronic pulmonary aspergillosis",
-          "aliases": [],
+          "aliases": [
+            "Aspergillosis"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -20275,6 +20436,24 @@
           "canonicalAnswer": "Interstitial lung disease",
           "aliases": [
             "ILD"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleurisy",
+          "aliases": [
+            "Pleuritis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Legionnaires' disease",
+          "aliases": [
+            "Legionella"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -20682,7 +20861,8 @@
         {
           "canonicalAnswer": "Lobar collapse",
           "aliases": [
-            "Atelectasis"
+            "Atelectasis",
+            "Lung collapse"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -20726,7 +20906,8 @@
           "canonicalAnswer": "Chronic kidney disease",
           "aliases": [
             "Uraemia",
-            "Renal failure"
+            "Renal failure",
+            "Kidney failure"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -20735,7 +20916,8 @@
         {
           "canonicalAnswer": "Dysfunctional breathing",
           "aliases": [
-            "Hyperventilation syndrome"
+            "Hyperventilation syndrome",
+            "Hyperventilation"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -21448,7 +21630,8 @@
           "aliases": [
             "Upper respiratory tract infection",
             "URTI",
-            "Viral infection"
+            "Viral infection",
+            "Cold"
           ],
           "tier": "Student",
           "points": 10,
@@ -21514,7 +21697,8 @@
           "aliases": [
             "GORD",
             "GERD",
-            "Acid reflux"
+            "Acid reflux",
+            "Reflux"
           ],
           "tier": "Student",
           "points": 10,
@@ -21589,7 +21773,9 @@
         {
           "canonicalAnswer": "Allergic rhinitis",
           "aliases": [
-            "Hay fever"
+            "Hay fever",
+            "Allergies",
+            "Allergy"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -21616,7 +21802,10 @@
         {
           "canonicalAnswer": "Pulmonary fibrosis",
           "aliases": [
-            "Interstitial lung disease"
+            "Interstitial lung disease",
+            "ILD",
+            "Idiopathic pulmonary fibrosis",
+            "IPF"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -21643,7 +21832,8 @@
           "aliases": [
             "Dust",
             "Harmattan dust",
-            "Smoke"
+            "Smoke",
+            "Pollution"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -21677,7 +21867,8 @@
         {
           "canonicalAnswer": "Aspiration",
           "aliases": [
-            "Recurrent aspiration"
+            "Recurrent aspiration",
+            "Aspiration pneumonia"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -21685,7 +21876,9 @@
         },
         {
           "canonicalAnswer": "Sarcoidosis",
-          "aliases": [],
+          "aliases": [
+            "Sarcoid"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -21702,8 +21895,8 @@
           "aliases": [
             "PE"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -21938,7 +22131,8 @@
         {
           "canonicalAnswer": "Chest infection",
           "aliases": [
-            "Lower respiratory tract infection"
+            "Lower respiratory tract infection",
+            "LRTI"
           ],
           "tier": "Student",
           "points": 10,
@@ -22360,6 +22554,25 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Respiratory syncytial virus",
+          "aliases": [
+            "RSV"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mycoplasma pneumonia",
+          "aliases": [
+            "Mycoplasma",
+            "Mycoplasma pneumoniae"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -22416,7 +22629,9 @@
       "answers": [
         {
           "canonicalAnswer": "Wheeze",
-          "aliases": [],
+          "aliases": [
+            "Wheezing"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -22425,7 +22640,8 @@
           "canonicalAnswer": "Crackles",
           "aliases": [
             "Crepitations",
-            "Rales"
+            "Rales",
+            "Coarse crackles"
           ],
           "tier": "Student",
           "points": 10,
@@ -22462,7 +22678,8 @@
         {
           "canonicalAnswer": "Dull percussion note",
           "aliases": [
-            "Dullness to percussion"
+            "Dullness to percussion",
+            "Dullness"
           ],
           "tier": "Student",
           "points": 10,
@@ -22590,7 +22807,9 @@
           "canonicalAnswer": "Low oxygen saturation",
           "aliases": [
             "Hypoxaemia",
-            "Desaturation"
+            "Desaturation",
+            "Hypoxia",
+            "Low sats"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -23451,6 +23670,35 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Increased work of breathing",
+          "aliases": [
+            "Respiratory distress",
+            "Laboured breathing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reduced exercise tolerance",
+          "aliases": [
+            "Exercise intolerance"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypercapnia",
+          "aliases": [
+            "CO2 retention",
+            "Hypercarbia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -23508,7 +23756,9 @@
           "canonicalAnswer": "CT chest",
           "aliases": [
             "CT scan of the chest",
-            "Chest CT"
+            "Chest CT",
+            "CT",
+            "CT scan"
           ],
           "tier": "Student",
           "points": 10,
@@ -23516,7 +23766,11 @@
         },
         {
           "canonicalAnswer": "Spirometry",
-          "aliases": [],
+          "aliases": [
+            "FEV1",
+            "FVC",
+            "FEV1/FVC ratio"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -23535,7 +23789,8 @@
           "canonicalAnswer": "Pulse oximetry",
           "aliases": [
             "Oxygen saturation",
-            "SpO2"
+            "SpO2",
+            "Sats"
           ],
           "tier": "Student",
           "points": 10,
@@ -23600,7 +23855,8 @@
         {
           "canonicalAnswer": "Tuberculin skin test",
           "aliases": [
-            "Mantoux test"
+            "Mantoux test",
+            "Mantoux"
           ],
           "tier": "Student",
           "points": 10,
@@ -23667,7 +23923,8 @@
         {
           "canonicalAnswer": "Six-minute walk test",
           "aliases": [
-            "6MWT"
+            "6MWT",
+            "6 minute walk test"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -23684,7 +23941,8 @@
           "canonicalAnswer": "Lung ultrasound",
           "aliases": [
             "Chest ultrasound",
-            "Thoracic ultrasound"
+            "Thoracic ultrasound",
+            "Ultrasound"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -23722,8 +23980,8 @@
           "aliases": [
             "CT-guided lung biopsy"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -23760,8 +24018,8 @@
           "aliases": [
             "PET scan"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -23779,13 +24037,16 @@
           "aliases": [
             "FeNO"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
           "canonicalAnswer": "Skin prick testing",
-          "aliases": [],
+          "aliases": [
+            "Skin prick test",
+            "Allergy testing"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -23807,7 +24068,9 @@
         {
           "canonicalAnswer": "Respiratory viral PCR",
           "aliases": [
-            "Nasopharyngeal swab"
+            "Nasopharyngeal swab",
+            "Nasopharyngeal aspirate",
+            "Viral swab"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -23842,7 +24105,8 @@
           "canonicalAnswer": "Bronchial challenge test",
           "aliases": [
             "Methacholine challenge",
-            "Mannitol challenge"
+            "Mannitol challenge",
+            "Bronchial challenge"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -24315,7 +24579,8 @@
         {
           "canonicalAnswer": "MRI chest",
           "aliases": [
-            "Chest MRI"
+            "Chest MRI",
+            "MRI"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -24324,7 +24589,9 @@
         {
           "canonicalAnswer": "Echocardiogram for pulmonary hypertension",
           "aliases": [
-            "Echocardiography"
+            "Echocardiography",
+            "Echocardiogram",
+            "Echo"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -24608,7 +24875,12 @@
             "Asbestos removal",
             "Asbestos roofing sheets",
             "Brake linings",
-            "Pipe lagging"
+            "Pipe lagging",
+            "Plumber",
+            "Electrician",
+            "Demolition work",
+            "Lagger",
+            "Boilermaker"
           ],
           "tier": "Student",
           "points": 10,
@@ -24619,7 +24891,10 @@
           "aliases": [
             "Quarrying",
             "Stone cutting",
-            "Quarry work"
+            "Quarry work",
+            "Silica",
+            "Stonemason",
+            "Stonemasonry"
           ],
           "tier": "Student",
           "points": 10,
@@ -24638,7 +24913,8 @@
           "canonicalAnswer": "Construction work",
           "aliases": [
             "Building site work",
-            "Builder"
+            "Builder",
+            "Construction"
           ],
           "tier": "Student",
           "points": 10,
@@ -24658,7 +24934,9 @@
           "canonicalAnswer": "Bird keeping",
           "aliases": [
             "Pigeon fancier",
-            "Poultry farming"
+            "Poultry farming",
+            "Bird fancier",
+            "Pigeon keeping"
           ],
           "tier": "Student",
           "points": 10,
@@ -24677,7 +24955,8 @@
           "canonicalAnswer": "Spray painting",
           "aliases": [
             "Painter",
-            "Paint fumes"
+            "Paint fumes",
+            "Spray painter"
           ],
           "tier": "Student",
           "points": 10,
@@ -24697,7 +24976,9 @@
           "canonicalAnswer": "Cotton mill work",
           "aliases": [
             "Textile work",
-            "Cotton dust"
+            "Cotton dust",
+            "Textile worker",
+            "Cotton mill"
           ],
           "tier": "Student",
           "points": 10,
@@ -24712,7 +24993,9 @@
         },
         {
           "canonicalAnswer": "Shipbuilding",
-          "aliases": [],
+          "aliases": [
+            "Shipyard worker"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -24731,7 +25014,10 @@
           "aliases": [
             "Carpentry",
             "Sawmill work",
-            "Wood dust"
+            "Wood dust",
+            "Carpenter",
+            "Woodworker",
+            "Joiner"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -24779,7 +25065,9 @@
         {
           "canonicalAnswer": "Healthcare work",
           "aliases": [
-            "Health worker"
+            "Health worker",
+            "Nurse",
+            "Healthcare worker"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -24808,7 +25096,8 @@
         {
           "canonicalAnswer": "Grain handling",
           "aliases": [
-            "Grain dust"
+            "Grain dust",
+            "Grain"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -24817,7 +25106,11 @@
         {
           "canonicalAnswer": "Laboratory animal work",
           "aliases": [
-            "Animal handling"
+            "Animal handling",
+            "Animal handler",
+            "Lab animal handler",
+            "Vet",
+            "Veterinary work"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -24836,7 +25129,8 @@
           "canonicalAnswer": "Diesel exhaust",
           "aliases": [
             "Truck driving",
-            "Bus driving"
+            "Bus driving",
+            "Diesel"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -24868,7 +25162,8 @@
         {
           "canonicalAnswer": "Metal grinding",
           "aliases": [
-            "Foundry work"
+            "Foundry work",
+            "Foundry"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -25720,7 +26015,9 @@
         },
         {
           "canonicalAnswer": "Nebuliser",
-          "aliases": [],
+          "aliases": [
+            "Nebulizer"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -25768,7 +26065,8 @@
           "canonicalAnswer": "Non-invasive ventilation",
           "aliases": [
             "NIV",
-            "BiPAP"
+            "BiPAP",
+            "Bilevel positive airway pressure"
           ],
           "tier": "Student",
           "points": 10,
@@ -25849,7 +26147,8 @@
           "aliases": [
             "HFNO",
             "High-flow nasal cannula",
-            "Optiflow"
+            "Optiflow",
+            "High flow"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -26034,7 +26333,8 @@
         {
           "canonicalAnswer": "Breathing exercises",
           "aliases": [
-            "Buteyko breathing"
+            "Buteyko breathing",
+            "Buteyko"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -26050,7 +26350,8 @@
         {
           "canonicalAnswer": "Airway suction",
           "aliases": [
-            "Suctioning"
+            "Suctioning",
+            "Suction"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -26211,7 +26512,8 @@
         {
           "canonicalAnswer": "Humidification",
           "aliases": [
-            "Humidified oxygen"
+            "Humidified oxygen",
+            "Humidifier"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -26237,7 +26539,8 @@
           "canonicalAnswer": "Flutter device",
           "aliases": [
             "Acapella",
-            "Oscillating PEP device"
+            "Oscillating PEP device",
+            "Flutter valve"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -26289,7 +26592,8 @@
         {
           "canonicalAnswer": "Handheld fan",
           "aliases": [
-            "Fan therapy"
+            "Fan therapy",
+            "Fan"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -27199,7 +27503,8 @@
         {
           "canonicalAnswer": "Fick's law of diffusion",
           "aliases": [
-            "Fick law"
+            "Fick law",
+            "Fick's law"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -27283,8 +27588,8 @@
           "aliases": [
             "A-a gradient"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -27654,8 +27959,8 @@
           "aliases": [
             "PEEP"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -28112,7 +28417,8 @@
         {
           "canonicalAnswer": "Anaphylaxis",
           "aliases": [
-            "Severe allergic reaction"
+            "Severe allergic reaction",
+            "Allergic reaction"
           ],
           "tier": "Student",
           "points": 10,
@@ -29012,7 +29318,9 @@
         },
         {
           "canonicalAnswer": "Pleural effusion",
-          "aliases": [],
+          "aliases": [
+            "Effusion"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -29036,7 +29344,8 @@
         {
           "canonicalAnswer": "Rib fracture",
           "aliases": [
-            "Broken rib"
+            "Broken rib",
+            "Fractured rib"
           ],
           "tier": "Student",
           "points": 10,
@@ -29046,7 +29355,8 @@
           "canonicalAnswer": "Lung cancer",
           "aliases": [
             "Lung mass",
-            "Tumour"
+            "Tumour",
+            "Mass"
           ],
           "tier": "Student",
           "points": 10,
@@ -29128,7 +29438,8 @@
         {
           "canonicalAnswer": "Cavity",
           "aliases": [
-            "Cavitating lesion"
+            "Cavitating lesion",
+            "Cavitation"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29138,7 +29449,8 @@
           "canonicalAnswer": "Pulmonary nodule",
           "aliases": [
             "Lung nodule",
-            "Coin lesion"
+            "Coin lesion",
+            "Nodule"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29193,7 +29505,8 @@
         {
           "canonicalAnswer": "Bat's wing shadowing",
           "aliases": [
-            "Batwing oedema"
+            "Batwing oedema",
+            "Bat wing"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29245,7 +29558,8 @@
           "canonicalAnswer": "Pulmonary fibrosis",
           "aliases": [
             "Reticular shadowing",
-            "Interstitial shadowing"
+            "Interstitial shadowing",
+            "Fibrosis"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29262,7 +29576,9 @@
         },
         {
           "canonicalAnswer": "Lung abscess",
-          "aliases": [],
+          "aliases": [
+            "Abscess"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -29296,7 +29612,9 @@
           "canonicalAnswer": "Central line",
           "aliases": [
             "CVC",
-            "Central venous catheter"
+            "Central venous catheter",
+            "PICC line",
+            "PICC"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29341,7 +29659,9 @@
         {
           "canonicalAnswer": "Prosthetic heart valve",
           "aliases": [
-            "Metallic valve"
+            "Metallic valve",
+            "Prosthetic valve",
+            "Valve replacement"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29401,7 +29721,8 @@
         {
           "canonicalAnswer": "Lung metastases",
           "aliases": [
-            "Cannonball metastases"
+            "Cannonball metastases",
+            "Metastases"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -29769,7 +30090,8 @@
         {
           "canonicalAnswer": "Ground-glass opacity",
           "aliases": [
-            "Ground-glass shadowing"
+            "Ground-glass shadowing",
+            "Ground glass"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -29939,7 +30261,8 @@
         {
           "canonicalAnswer": "Swallowed foreign body",
           "aliases": [
-            "Coin in the oesophagus"
+            "Coin in the oesophagus",
+            "Foreign body"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -30275,8 +30598,8 @@
         {
           "canonicalAnswer": "Tension pneumothorax",
           "aliases": [],
-          "tier": "Consultant",
-          "points": 75,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -30317,6 +30640,59 @@
           "points": 100,
           "darkHorse": false,
           "explanation": "A collapsed lung hanging away from the hilum in bronchial rupture."
+        },
+        {
+          "canonicalAnswer": "Hilum",
+          "aliases": [
+            "Hila",
+            "Hilar shadows"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Costophrenic angle",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mediastinum",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "ECG electrodes",
+          "aliases": [
+            "ECG leads",
+            "ECG stickers"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Jewellery",
+          "aliases": [
+            "Necklace",
+            "Jewelry"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Surgical clips",
+          "aliases": [
+            "Clips"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -30379,7 +30755,8 @@
           "canonicalAnswer": "Smoking",
           "aliases": [
             "Cigarette smoking",
-            "Tobacco"
+            "Tobacco",
+            "Cigarettes"
           ],
           "tier": "Student",
           "points": 10,
@@ -30424,7 +30801,9 @@
           "aliases": [
             "Biomass smoke",
             "Firewood smoke",
-            "Indoor smoke"
+            "Indoor smoke",
+            "Wood smoke",
+            "Biomass fuel"
           ],
           "tier": "Student",
           "points": 10,
@@ -30467,7 +30846,8 @@
         {
           "canonicalAnswer": "Chest injury",
           "aliases": [
-            "Chest trauma"
+            "Chest trauma",
+            "Trauma"
           ],
           "tier": "Student",
           "points": 10,
@@ -30572,7 +30952,8 @@
         {
           "canonicalAnswer": "Cocaine",
           "aliases": [
-            "Crack lung"
+            "Crack lung",
+            "Crack cocaine"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -30796,7 +31177,8 @@
         {
           "canonicalAnswer": "Mouldy hay",
           "aliases": [
-            "Farmer's lung"
+            "Farmer's lung",
+            "Hay"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -30806,7 +31188,8 @@
           "canonicalAnswer": "Bird droppings",
           "aliases": [
             "Bird feathers",
-            "Pigeons"
+            "Pigeons",
+            "Birds"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -30841,7 +31224,9 @@
         {
           "canonicalAnswer": "Ventilator-induced lung injury",
           "aliases": [
-            "Barotrauma"
+            "Barotrauma",
+            "Ventilator",
+            "Mechanical ventilation"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -31016,7 +31401,8 @@
         {
           "canonicalAnswer": "High altitude",
           "aliases": [
-            "HAPE"
+            "HAPE",
+            "Altitude"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -31052,7 +31438,8 @@
           "canonicalAnswer": "Transfusion",
           "aliases": [
             "TRALI",
-            "Transfusion-related acute lung injury"
+            "Transfusion-related acute lung injury",
+            "Blood transfusion"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -31074,7 +31461,9 @@
         },
         {
           "canonicalAnswer": "Acute pancreatitis",
-          "aliases": [],
+          "aliases": [
+            "Pancreatitis"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -31624,6 +32013,24 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Welding fumes",
+          "aliases": [
+            "Welding"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radon",
+          "aliases": [
+            "Radon gas"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -31706,7 +32113,8 @@
           "canonicalAnswer": "Cigarette smoke",
           "aliases": [
             "Smoking",
-            "Passive smoking"
+            "Passive smoking",
+            "Second-hand smoke"
           ],
           "tier": "Student",
           "points": 10,
@@ -31732,7 +32140,8 @@
           "canonicalAnswer": "Viral infection",
           "aliases": [
             "Common cold",
-            "Chest infection"
+            "Chest infection",
+            "Infection"
           ],
           "tier": "Student",
           "points": 10,
@@ -31743,7 +32152,8 @@
           "aliases": [
             "Cats",
             "Dogs",
-            "Animal dander"
+            "Animal dander",
+            "Pet hair"
           ],
           "tier": "Student",
           "points": 10,
@@ -31752,7 +32162,8 @@
         {
           "canonicalAnswer": "Stress",
           "aliases": [
-            "Emotion"
+            "Emotion",
+            "Anxiety"
           ],
           "tier": "Student",
           "points": 10,
@@ -31761,7 +32172,8 @@
         {
           "canonicalAnswer": "Air pollution",
           "aliases": [
-            "Exhaust fumes"
+            "Exhaust fumes",
+            "Pollution"
           ],
           "tier": "Student",
           "points": 10,
@@ -31795,7 +32207,8 @@
         {
           "canonicalAnswer": "Smoke",
           "aliases": [
-            "Firewood smoke"
+            "Firewood smoke",
+            "Wood smoke"
           ],
           "tier": "Student",
           "points": 10,
@@ -31852,7 +32265,9 @@
           "canonicalAnswer": "Not taking preventer inhalers",
           "aliases": [
             "Stopping inhalers",
-            "Poor adherence"
+            "Poor adherence",
+            "Non-compliance",
+            "Not taking inhaler"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -31862,7 +32277,9 @@
           "canonicalAnswer": "Chemical fumes",
           "aliases": [
             "Cleaning products",
-            "Bleach"
+            "Bleach",
+            "Fumes",
+            "Chemicals"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -31941,7 +32358,8 @@
           "canonicalAnswer": "Weather changes",
           "aliases": [
             "Humidity",
-            "Rain"
+            "Rain",
+            "Weather"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -31959,7 +32377,8 @@
         {
           "canonicalAnswer": "Grass cutting",
           "aliases": [
-            "Cut grass"
+            "Cut grass",
+            "Grass"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -32139,7 +32558,8 @@
         {
           "canonicalAnswer": "Flour dust",
           "aliases": [
-            "Baking"
+            "Baking",
+            "Flour"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -32324,7 +32744,9 @@
         {
           "canonicalAnswer": "Sudden temperature change",
           "aliases": [
-            "Hot to cold air"
+            "Hot to cold air",
+            "Change in temperature",
+            "Temperature change"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -32783,7 +33205,9 @@
       "answers": [
         {
           "canonicalAnswer": "Respiratory failure",
-          "aliases": [],
+          "aliases": [
+            "Type 1 respiratory failure"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -32814,7 +33238,8 @@
         {
           "canonicalAnswer": "Coughing up blood",
           "aliases": [
-            "Haemoptysis"
+            "Haemoptysis",
+            "Massive haemoptysis"
           ],
           "tier": "Student",
           "points": 10,
@@ -32839,7 +33264,8 @@
         {
           "canonicalAnswer": "Weight loss",
           "aliases": [
-            "Cachexia"
+            "Cachexia",
+            "Malnutrition"
           ],
           "tier": "Student",
           "points": 10,
@@ -32909,7 +33335,8 @@
           "canonicalAnswer": "Type 2 respiratory failure",
           "aliases": [
             "Hypercapnic respiratory failure",
-            "CO2 retention"
+            "CO2 retention",
+            "Hypercapnia"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -33052,7 +33479,9 @@
         },
         {
           "canonicalAnswer": "Horner syndrome",
-          "aliases": [],
+          "aliases": [
+            "Horner's syndrome"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -33069,7 +33498,9 @@
         {
           "canonicalAnswer": "Acute exacerbation",
           "aliases": [
-            "COPD exacerbation"
+            "COPD exacerbation",
+            "Exacerbation",
+            "Infective exacerbation"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -33173,15 +33604,15 @@
             "Syndrome of inappropriate ADH",
             "Hyponatraemia"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
           "canonicalAnswer": "Hypercalcaemia",
           "aliases": [],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -33781,6 +34212,37 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pneumonia",
+          "aliases": [
+            "Chest infection",
+            "Recurrent infections",
+            "Secondary infection"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Metastatic spread",
+          "aliases": [
+            "Metastases",
+            "Metastasis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lobar collapse",
+          "aliases": [
+            "Atelectasis",
+            "Lung collapse"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -33877,14 +34339,18 @@
         },
         {
           "canonicalAnswer": "Pneumothorax",
-          "aliases": [],
+          "aliases": [
+            "Tension pneumothorax"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
         },
         {
           "canonicalAnswer": "High altitude",
-          "aliases": [],
+          "aliases": [
+            "Altitude"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -33901,7 +34367,9 @@
         {
           "canonicalAnswer": "Choking",
           "aliases": [
-            "Inhaled foreign body"
+            "Inhaled foreign body",
+            "Foreign body",
+            "Airway obstruction"
           ],
           "tier": "Student",
           "points": 10,
@@ -33997,7 +34465,8 @@
         {
           "canonicalAnswer": "Obesity hypoventilation syndrome",
           "aliases": [
-            "Obesity"
+            "Obesity",
+            "Obesity hypoventilation"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -34006,7 +34475,9 @@
         {
           "canonicalAnswer": "Cyanotic congenital heart disease",
           "aliases": [
-            "Tetralogy of Fallot"
+            "Tetralogy of Fallot",
+            "Cyanotic heart disease",
+            "Congenital heart disease"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -34014,7 +34485,9 @@
         },
         {
           "canonicalAnswer": "Eisenmenger syndrome",
-          "aliases": [],
+          "aliases": [
+            "Eisenmenger"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -34022,7 +34495,8 @@
         {
           "canonicalAnswer": "Sedative overdose",
           "aliases": [
-            "Benzodiazepines"
+            "Benzodiazepines",
+            "Sedation"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -34147,7 +34621,10 @@
         },
         {
           "canonicalAnswer": "Guillain-Barré syndrome",
-          "aliases": [],
+          "aliases": [
+            "Guillain-Barre",
+            "GBS"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -34231,8 +34708,8 @@
           "aliases": [
             "V/Q mismatch"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -34249,8 +34726,8 @@
           "aliases": [
             "Alveolar hypoventilation"
           ],
-          "tier": "Registrar",
-          "points": 50,
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -34829,6 +35306,15 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neuromuscular disease",
+          "aliases": [
+            "Neuromuscular weakness"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -34920,7 +35406,9 @@
           "aliases": [
             "Myocardial infarction",
             "Coronary heart disease",
-            "Ischaemic heart disease"
+            "Ischaemic heart disease",
+            "Heart disease",
+            "Cardiovascular disease"
           ],
           "tier": "Student",
           "points": 10,
@@ -35093,7 +35581,8 @@
         {
           "canonicalAnswer": "Buerger disease",
           "aliases": [
-            "Thromboangiitis obliterans"
+            "Thromboangiitis obliterans",
+            "Buerger's disease"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -35150,7 +35639,8 @@
         {
           "canonicalAnswer": "Gum disease",
           "aliases": [
-            "Periodontal disease"
+            "Periodontal disease",
+            "Periodontitis"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -35298,7 +35788,9 @@
         },
         {
           "canonicalAnswer": "Crohn disease",
-          "aliases": [],
+          "aliases": [
+            "Crohn's disease"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -36044,7 +36536,11 @@
         },
         {
           "canonicalAnswer": "Sjögren syndrome",
-          "aliases": [],
+          "aliases": [
+            "Sjogren's syndrome",
+            "Sjögren's syndrome",
+            "Sjogren syndrome"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -36109,7 +36605,9 @@
           "canonicalAnswer": "Chronic aspiration",
           "aliases": [
             "Recurrent aspiration",
-            "GORD"
+            "GORD",
+            "Aspiration",
+            "Reflux"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -36218,7 +36716,8 @@
           "canonicalAnswer": "Ergot drugs",
           "aliases": [
             "Cabergoline",
-            "Bromocriptine"
+            "Bromocriptine",
+            "Ergot"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -36228,7 +36727,8 @@
         {
           "canonicalAnswer": "Checkpoint inhibitors",
           "aliases": [
-            "Immunotherapy pneumonitis"
+            "Immunotherapy pneumonitis",
+            "Immunotherapy"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -36707,6 +37207,24 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cystic fibrosis",
+          "aliases": [
+            "CF"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Haemothorax",
+          "aliases": [
+            "Hemothorax"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -36801,7 +37319,8 @@
           "canonicalAnswer": "Chest trauma",
           "aliases": [
             "Chest injury",
-            "Stab wound"
+            "Stab wound",
+            "Trauma"
           ],
           "tier": "Student",
           "points": 10,
@@ -36817,7 +37336,9 @@
         {
           "canonicalAnswer": "Liver cirrhosis",
           "aliases": [
-            "Hepatic hydrothorax"
+            "Hepatic hydrothorax",
+            "Cirrhosis",
+            "Liver failure"
           ],
           "tier": "Student",
           "points": 10,
@@ -36834,7 +37355,8 @@
           "canonicalAnswer": "Kidney failure",
           "aliases": [
             "Chronic kidney disease",
-            "CKD"
+            "CKD",
+            "Renal failure"
           ],
           "tier": "Student",
           "points": 10,
@@ -36907,7 +37429,9 @@
         {
           "canonicalAnswer": "Metastatic cancer",
           "aliases": [
-            "Pleural metastases"
+            "Pleural metastases",
+            "Metastases",
+            "Malignancy"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -36917,7 +37441,8 @@
           "canonicalAnswer": "Malnutrition",
           "aliases": [
             "Hypoalbuminaemia",
-            "Kwashiorkor"
+            "Kwashiorkor",
+            "Low albumin"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37556,7 +38081,8 @@
         {
           "canonicalAnswer": "Iatrogenic pneumothorax",
           "aliases": [
-            "Iatrogenic"
+            "Iatrogenic",
+            "Acupuncture"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -37693,7 +38219,8 @@
         {
           "canonicalAnswer": "Chest trauma",
           "aliases": [
-            "Chest injury"
+            "Chest injury",
+            "Trauma"
           ],
           "tier": "Student",
           "points": 10,
@@ -37754,7 +38281,8 @@
           "canonicalAnswer": "Aspergilloma",
           "aliases": [
             "Fungal ball",
-            "Aspergillosis"
+            "Aspergillosis",
+            "Mycetoma"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37771,7 +38299,9 @@
           "canonicalAnswer": "Anticoagulants",
           "aliases": [
             "Warfarin",
-            "Blood thinners"
+            "Blood thinners",
+            "DOACs",
+            "Heparin"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37808,7 +38338,8 @@
         {
           "canonicalAnswer": "Goodpasture syndrome",
           "aliases": [
-            "Anti-GBM disease"
+            "Anti-GBM disease",
+            "Goodpasture's syndrome"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37818,7 +38349,8 @@
           "canonicalAnswer": "Granulomatosis with polyangiitis",
           "aliases": [
             "GPA",
-            "Wegener granulomatosis"
+            "Wegener granulomatosis",
+            "Wegener's granulomatosis"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37896,7 +38428,9 @@
         },
         {
           "canonicalAnswer": "Pulmonary contusion",
-          "aliases": [],
+          "aliases": [
+            "Lung contusion"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -37904,7 +38438,8 @@
         {
           "canonicalAnswer": "Bronchial carcinoid",
           "aliases": [
-            "Carcinoid tumour"
+            "Carcinoid tumour",
+            "Carcinoid"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -37963,7 +38498,9 @@
         {
           "canonicalAnswer": "Pulmonary arteriovenous malformation",
           "aliases": [
-            "Pulmonary AVM"
+            "Pulmonary AVM",
+            "AVM",
+            "Arteriovenous malformation"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -38004,7 +38541,8 @@
         {
           "canonicalAnswer": "Pulmonary hydatid cyst",
           "aliases": [
-            "Hydatid disease"
+            "Hydatid disease",
+            "Hydatid cyst"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -38507,6 +39045,26 @@
           "aliases": [],
           "tier": "Professor",
           "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Antiplatelets",
+          "aliases": [
+            "Aspirin",
+            "Clopidogrel",
+            "Antiplatelet drugs"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coagulopathy",
+          "aliases": [
+            "Clotting disorder"
+          ],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         }
       ],
