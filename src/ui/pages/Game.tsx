@@ -18,6 +18,7 @@ import { Seed } from '../Animals.tsx';
 import { categoriesOf } from '../../engine/selection.ts';
 import { normalize as normalizeLoose } from '../../engine/normalize.ts';
 import { nextSurvivalId } from '../launch.ts';
+import { reportMissed } from '../../online/missed.ts';
 import type { Question } from '../../engine/types.ts';
 
 export function GamePage() {
@@ -225,7 +226,10 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
           play('correct', settings);
         } else {
           if (out.result.kind === 'incorrect' || out.result.kind === 'unrecognized' || out.result.kind === 'multiple') play('incorrect', settings);
-          if (out.result.kind === 'unrecognized') toast('Oops, that answer isn’t on our sheet');
+          if (out.result.kind === 'unrecognized') {
+            toast('Oops, that answer isn’t on our sheet');
+            reportMissed(q.id, text);
+          }
           setText('');
           inputRef.current?.focus();
         }

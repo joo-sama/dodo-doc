@@ -86,6 +86,7 @@ export function SettingsBody() {
         <ul className="small">
           <li><strong>As a guest</strong>, your games stay on this device. We don’t receive them.</li>
           <li><strong>With an account</strong>, we store your email, the name you choose, and your games, streaks, birds and settings, so they follow you across devices. Friends in your groups see only your name and daily scores, never your email.</li>
+          <li><strong>Answers not on our sheet:</strong> when an answer isn’t recognised, we save just the words typed and the question, with no name or account attached, so we can add missing answers.</li>
           <li><strong>Feedback and flags</strong> store what you write, plus your email only if you add it for a reply.</li>
           <li><strong>No tracking.</strong> No adverts, no analytics and no tracking cookies. Your browser’s storage is used only to keep you logged in and save your progress, so there’s nothing to accept.</li>
           <li><strong>Where it’s kept:</strong> our database is on Supabase servers in London. The site is hosted by Netlify, and account emails are sent by Brevo.</li>
