@@ -66,9 +66,6 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
         return (
           <li key={d} className="spread day-row">
             <div className="row" style={{ minWidth: 0, alignItems: 'flex-start' }}>
-              <div className="day-bird">
-                {g?.summary.animal ? <AnimalArt id={g.summary.animal} size={32} /> : <div className="lp-empty-bed" />}
-              </div>
               <div style={{ minWidth: 0 }}>
                 <div className="day-date">{d === addDays(today, -1) ? 'Yesterday' : formatDateKey(d, { weekday: 'short', day: 'numeric', month: 'short' })}</div>
                 <Cats ids={data.dailySets[d]} />

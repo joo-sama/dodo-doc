@@ -96,7 +96,7 @@ export function StablePage({ focus }: { focus?: string }) {
           {online.status === 'in' && <button className="btn sm block" onClick={acts.logOut}>Log out</button>}
         </div>
         <SettingsBody />
-        <p className="center mt"><button className="link-btn" onClick={() => navigate('/')}>← Back to Fledged</button></p>
+        <p className="center mt"><button className="btn sm" onClick={() => navigate('/')}>Home</button></p>
       </Section>
     </div>
   );

@@ -134,18 +134,15 @@ export function HomePage() {
         </div>
       </section>
 
-      <Section n={1} title="Today’s challenge">
+      <Section n={1} title="Today’s challenge" right={<span className="hero-timer"><Icon name="clock" size={14} /> {done ? 'Next in' : 'Ends in'} {hms}</span>}>
         <div className="card hero">
-          <span className="hero-timer">
-            <Icon name="clock" size={14} /> {done ? 'New challenge in' : 'Ends in'} {hms}
-          </span>
           <div className="hero-actions">
             <p className="hero-cats" aria-label="Today's categories">{themes.length > 0 && <DotList items={themes} />}</p>
             {done ? (
               <button className="btn on-hero" onClick={() => navigate(`/results/${done.id}`)}>Results</button>
             ) : (
               <button className="btn on-hero" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
-                <Icon name="play" size={16} /> {dailyInProgress ? 'Continue' : 'Play'}
+                {dailyInProgress ? 'Continue' : 'Play'}
               </button>
             )}
           </div>
@@ -160,7 +157,7 @@ export function HomePage() {
             <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
               <strong>Mini-games</strong>
-              <span className="small muted" style={{ display: 'block' }}>{minisLeft ? `${minisLeft} of 5 left today` : 'All done today ✓'}</span>
+              <span className="small muted" style={{ display: 'block' }}>3 rounds, 1 seed per round</span>
             </span>
             <span className="btn sm">Play</span>
           </button>
@@ -193,7 +190,7 @@ export function HomePage() {
           <li>Type any correct answer. Common answers earn a few seeds; rarer answers earn more (up to 100).</li>
           <li>Your total decides the bird you raise that day: chicken (30+), duck (110+), goose (220+), swan (340+) or, on an exceptional day, a black swan (480+).</li>
           <li>Play every day to keep your streak. Past days (the last 10) and mini-games are free, but only the day’s own challenge, played on the day, earns a bird.</li>
-          <li>Log in (optional) to keep progress on every device and join a friends leaderboard.</li>
+          <li>Log in (optional) to keep your progress on every device.</li>
         </ol>
       </Modal>
     </div>

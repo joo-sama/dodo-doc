@@ -548,7 +548,7 @@ details.card > summary { cursor: pointer; }
 .hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .hero-top .hero-cats { flex: 1; min-width: 0; }
 .hero-timer { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; background: var(--carrot-soft); color: var(--carrot); font-size: var(--t-small); font-weight: 600; font-variant-numeric: tabular-nums; }
-.hero-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; }
+.hero-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .hero-actions .hero-cats { flex: 1; min-width: 0; }
 .hero-actions .btn { flex: none; }
 .hero-replay { margin-top: 12px; }
@@ -568,3 +568,5 @@ details.privacy > summary { list-style: none; display: flex; align-items: center
 details.privacy > summary::-webkit-details-marker { display: none; }
 details.privacy > summary::after { content: ''; flex: none; width: 7px; height: 7px; margin: 0 4px 4px 0; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform 0.2s; }
 details.privacy[open] > summary::after { transform: rotate(-135deg); margin-bottom: -2px; }
+
+.lp-right .hero-timer { text-transform: none; letter-spacing: 0; }

@@ -41,7 +41,6 @@ export function MiniHub() {
   return (
     <div>
       <PageHead title="Mini-games" />
-      <p className="small muted">Three rounds each, 1 seed per round.</p>
       <p><span className="hero-timer"><Icon name="clock" size={14} /> New puzzles in {next}</span></p>
       <div className="stack">
         {GAMES.map((g) => {
