@@ -207,18 +207,24 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     // log in: say so and show the login form instead of leaving the player as a silent guest.
     const params = new URLSearchParams(location.search);
     const code = params.get('code');
+    // Email links built as ?token_hash=…&type=… work in any browser (no PKCE verifier needed).
+    const tokenHash = params.get('token_hash');
+    const linkType = params.get('type');
     const failed = params.get('error_description') || params.get('error');
-    if (code || failed) history.replaceState(null, '', `${location.pathname}${location.hash}`);
-    const isReset = (code || failed) && resetPending();
+    if (code || failed || tokenHash) history.replaceState(null, '', `${location.pathname}${location.hash}`);
+    const isReset = linkType === 'recovery' || ((code || failed) && resetPending());
     const linkFailed = () => {
-      setAuthNotice(isReset ? 'That reset link didn’t work. Open it in the browser where you asked for it, or ask for a new one.' : 'Your email is confirmed. Log in to finish.');
+      setAuthNotice(isReset
+        ? 'That reset link has expired or was already used. Tap Forgot password? to get a new one.'
+        : tokenHash ? 'That link has expired or was already used. Log in, or sign up again.' : 'Your email is confirmed. Log in to finish.');
       goToAccount();
     };
-    const exchange = code
-      ? db.auth.exchangeCodeForSession(code).then(({ error }) => {
-          if (error) return linkFailed();
-          if (isReset) { clearResetPending(); setRecovery(true); goToAccount(); }
-        }, linkFailed)
+    const linked = () => { if (isReset) { clearResetPending(); setRecovery(true); goToAccount(); } };
+    const exchange = tokenHash
+      ? db.auth.verifyOtp({ token_hash: tokenHash, type: linkType === 'recovery' ? 'recovery' : 'email' })
+          .then(({ error }) => (error ? linkFailed() : linked()), linkFailed)
+      : code
+      ? db.auth.exchangeCodeForSession(code).then(({ error }) => (error ? linkFailed() : linked()), linkFailed)
       : Promise.resolve();
     if (failed) {
       setAuthNotice(/expired|invalid/i.test(failed) ? 'That link has expired or was already used. Try again.' : 'That link didn’t work. Try again.');

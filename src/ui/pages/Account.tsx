@@ -24,11 +24,13 @@ function NewPasswordForm() {
   const online = useOnline();
   const toast = useToast();
   const [password, setPassword] = useState('');
+  const [confirm, setConfirm] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
+    if (password !== confirm) { setError('The two passwords don’t match.'); return; }
     setBusy(true);
     try {
       await online.setNewPassword(password);
@@ -46,6 +48,9 @@ function NewPasswordForm() {
         <p className="small">You’re logged in as {online.user?.email}. Choose a new password.</p>
         <label className="field"><span>New password</span>
           <input className="input" type="password" required minLength={6} value={password} autoComplete="new-password" autoFocus onChange={(e) => setPassword(e.target.value)} />
+        </label>
+        <label className="field"><span>Confirm new password</span>
+          <input className="input" type="password" required minLength={6} value={confirm} autoComplete="new-password" onChange={(e) => setConfirm(e.target.value)} />
         </label>
         {error && <p className="small" role="alert" style={{ color: 'var(--danger)' }}>{error}</p>}
         <button className="btn primary block" disabled={busy}>{busy ? 'One moment…' : 'Save new password'}</button>
@@ -108,6 +113,7 @@ function SignInForm() {
   const [error, setError] = useState('');
   const [sent, setSent] = useState(false);
   const [forgot, setForgot] = useState(false);
+  useEffect(() => { if (online.authNotice) setMode('in'); }, [online.authNotice]);
   const games = data.games.length;
 
   const submit = async (e: React.FormEvent) => {
