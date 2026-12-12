@@ -53,10 +53,11 @@ export function GamePage() {
   useEffect(() => {
     if (game?.phase === 'done' && !recording.current) {
       recording.current = true;
-      recordGame(game).then((rec) => {
+      const done = (id: string) => {
         setActiveGame(null);
-        navigate(`/results/${rec.id}?new=1`, true);
-      });
+        navigate(`/results/${id}?new=1`, true);
+      };
+      recordGame(game).then((rec) => done(rec.id), () => done(game.id));
     }
   }, [game, recordGame, setActiveGame]);
 

@@ -128,7 +128,7 @@ function GuessBox({ onGuess, disabled, placeholder = 'Your answer…', inputMode
   );
 }
 
-function Reveal({ ok, points, answer, explanation, extra, onNext }: { ok: boolean; points: number; answer: string; explanation: string; extra?: React.ReactNode; onNext: () => void }) {
+function Reveal({ ok, points, answer, extra, onNext }: { ok: boolean; points: number; answer: string; explanation?: string; extra?: React.ReactNode; onNext: () => void }) {
   const spell = useSpell();
   return (
     <div className="stack mt anim-fade">
@@ -139,7 +139,6 @@ function Reveal({ ok, points, answer, explanation, extra, onNext }: { ok: boolea
         </div>
         <CarrotCount n={ok ? 1 : 0} size={20} />
       </div>
-      <p className="small" style={{ margin: 0 }}>{spell(explanation)}</p>
       {extra}
       <button className="btn primary block" onClick={onNext} autoFocus>Next</button>
     </div>

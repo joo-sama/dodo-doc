@@ -80,6 +80,20 @@ export function SettingsBody() {
         <SendFeedback className="btn" label="Send feedback" />
       </div>
 
+      <div className="section-title">Privacy</div>
+      <details className="card privacy">
+        <summary><strong>How Fledged uses your data</strong></summary>
+        <ul className="small">
+          <li><strong>As a guest</strong>, your games stay on this device. We don’t receive them.</li>
+          <li><strong>With an account</strong>, we store your email, the name you choose, and your games, streaks, birds and settings, so they follow you across devices. Friends in your groups see only your name and daily scores, never your email.</li>
+          <li><strong>Feedback and flags</strong> store what you write, plus your email only if you add it for a reply.</li>
+          <li><strong>No tracking.</strong> No adverts, no analytics and no tracking cookies. Your browser’s storage is used only to keep you logged in and save your progress, so there’s nothing to accept.</li>
+          <li><strong>Where it’s kept:</strong> our database is on Supabase servers in London. The site is hosted by Netlify, and account emails are sent by Brevo.</li>
+          <li>We never sell or share your data.</li>
+          <li><strong>To delete everything</strong>, log in and go to Account, then Delete my account. Questions? Use Send feedback above.</li>
+        </ul>
+      </details>
+
       <div className="section-title">Reset</div>
       <div className="card stack">
         <button

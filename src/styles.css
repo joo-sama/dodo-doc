@@ -511,3 +511,5 @@ details.card > summary { cursor: pointer; }
 .lp-foot-links .link-btn { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .section-hint { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 0.8rem; }
 .answer-search { margin: 10px 0 4px; }
+.privacy ul { padding-left: 18px; margin: 10px 0 0; }
+.privacy li { margin-bottom: 6px; }

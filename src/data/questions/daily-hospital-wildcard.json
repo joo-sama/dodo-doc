@@ -7196,7 +7196,8 @@
      "canonicalAnswer": "NGT",
      "aliases": [
       "NG tube",
-      "Nasogastric tube"
+      "Nasogastric tube",
+      "NG"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -7562,6 +7563,183 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ECG",
+     "aliases": [
+      "EKG",
+      "Electrocardiogram"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ABG",
+     "aliases": [
+      "Arterial blood gas"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CRP",
+     "aliases": [
+      "C-reactive protein"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LFTs",
+     "aliases": [
+      "LFT",
+      "Liver function tests"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hb",
+     "aliases": [
+      "Haemoglobin",
+      "Hgb"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "INR",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ICU",
+     "aliases": [
+      "ITU",
+      "Intensive care unit",
+      "Intensive therapy unit"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "A&E",
+     "aliases": [
+      "ED",
+      "Emergency department"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GP",
+     "aliases": [
+      "General practitioner"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obs",
+     "aliases": [
+      "Observations"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SOAP",
+     "aliases": [
+      "Subjective objective assessment plan",
+      "SOAP notes"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SBAR",
+     "aliases": [
+      "Situation background assessment recommendation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ABCDE",
+     "aliases": [
+      "A to E",
+      "A-E assessment"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HDU",
+     "aliases": [
+      "High dependency unit"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TTA",
+     "aliases": [
+      "To take away"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VBG",
+     "aliases": [
+      "Venous blood gas"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CBG",
+     "aliases": [
+      "Capillary blood glucose"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Echo",
+     "aliases": [
+      "Echocardiogram"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "OPD",
+     "aliases": [
+      "Outpatient department"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],

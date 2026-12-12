@@ -45,29 +45,80 @@ function openDB(): Promise<IDBDatabase> {
   });
 }
 
+/** Settle within ms, or reject: Safari can leave IndexedDB requests hanging after a tab sleeps. */
+function within<T>(p: Promise<T>, ms: number): Promise<T> {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('storage timed out')), ms);
+    p.then((v) => { clearTimeout(t); resolve(v); }, (e) => { clearTimeout(t); reject(e); });
+  });
+}
+
+const FALLBACK_GAMES = `${APP.storageKey}:fallbackGames`;
+
+function fallbackGames(): { id: string }[] {
+  try { return JSON.parse(localStorage.getItem(FALLBACK_GAMES) ?? '[]'); } catch { return []; }
+}
+
 class IDBStore implements Store {
   kind = 'indexeddb' as const;
-  constructor(private db: IDBDatabase) {}
+  constructor(private db: IDBDatabase) {
+    this.watch(db);
+  }
+  private watch(db: IDBDatabase) {
+    db.onversionchange = () => db.close();
+  }
   private tx(store: string, mode: IDBTransactionMode) {
     return this.db.transaction(store, mode).objectStore(store);
   }
+  /** Run one request; if the connection was closed (iOS does this), reopen once and retry. */
+  private async run<T>(make: () => IDBRequest<T>): Promise<T> {
+    try {
+      return await within(req(make()), 5000);
+    } catch {
+      this.db = await within(openDB(), 5000);
+      this.watch(this.db);
+      return await within(req(make()), 5000);
+    }
+  }
   async getKV<T>(key: string) {
-    return (await req(this.tx('kv', 'readonly').get(key))) as T | undefined;
+    return (await this.run(() => this.tx('kv', 'readonly').get(key))) as T | undefined;
   }
   async setKV(key: string, value: unknown) {
-    await req(this.tx('kv', 'readwrite').put(value, key));
+    await this.run(() => this.tx('kv', 'readwrite').put(value, key));
   }
   async deleteKV(key: string) {
-    await req(this.tx('kv', 'readwrite').delete(key));
+    await this.run(() => this.tx('kv', 'readwrite').delete(key));
   }
   async allGames<T>() {
-    return (await req(this.tx('games', 'readonly').getAll())) as T[];
+    const stored = (await this.run(() => this.tx('games', 'readonly').getAll())) as { id: string }[];
+    // Games that could only be saved to the fallback: move them into IndexedDB.
+    const extra = fallbackGames().filter((g) => !stored.some((s) => s.id === g.id));
+    if (extra.length) {
+      try {
+        for (const g of extra) await this.run(() => this.tx('games', 'readwrite').put(g));
+        localStorage.removeItem(FALLBACK_GAMES);
+      } catch { /* keep them in the fallback for next time */ }
+    }
+    return [...stored, ...extra] as T[];
   }
   async putGame(game: { id: string }) {
-    await req(this.tx('games', 'readwrite').put(game));
+    // Never lose a finished game: keep a copy in localStorage (instant) until IndexedDB confirms.
+    const keep = (list: { id: string }[]) => {
+      try {
+        if (list.length) localStorage.setItem(FALLBACK_GAMES, JSON.stringify(list));
+        else localStorage.removeItem(FALLBACK_GAMES);
+      } catch { /* storage full or blocked */ }
+    };
+    keep([...fallbackGames().filter((g) => g.id !== game.id), game]);
+    try {
+      await this.run(() => this.tx('games', 'readwrite').put(game));
+      keep(fallbackGames().filter((g) => g.id !== game.id));
+    } catch (e) {
+      console.error('IndexedDB save failed, kept in fallback', e);
+    }
   }
   async deleteGame(id: string) {
-    await req(this.tx('games', 'readwrite').delete(id));
+    await this.run(() => this.tx('games', 'readwrite').delete(id));
   }
   async clearGames() {
     await req(this.tx('games', 'readwrite').clear());

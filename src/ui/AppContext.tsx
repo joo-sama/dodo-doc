@@ -151,8 +151,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const recordGame = useCallback(
     async (g: GameState) => {
       const rec = toRecord(g);
-      await storeRef.current?.putGame(rec);
-      sync.noteGame(rec);
+      // Update the app first, so results show even if the device's storage is slow or broken.
       patchData((d) => {
         const srs = { ...d.srs };
         for (const r of rec.runs) {
@@ -162,6 +161,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         }
         return { games: [...d.games.filter((x) => x.id !== rec.id), rec], srs };
       });
+      sync.noteGame(rec);
+      // Save in the background: the results page doesn't need to wait for it.
+      void storeRef.current?.putGame(rec).catch((e) => console.error('could not save game', e));
       return rec;
     },
     [patchData],
