@@ -130,7 +130,6 @@ export function HomePage() {
         />
         <div className="lp-aviary-foot">
           <span>{flock.length ? 'Tap the grass to feed' : ''}</span>
-          <button className="link-btn" onClick={() => navigate('/aviary')}>{birds} bird{birds === 1 ? '' : 's'} →</button>
           <button className="link-btn" onClick={shareAviary}>Share <Icon name="share" size={14} /></button>
         </div>
       </section>
@@ -280,29 +279,27 @@ function FriendsSection() {
               {groups.map((g) => <button key={g.id} className={`chip ${g.id === gid ? 'on' : ''}`} aria-pressed={g.id === gid} onClick={() => { setRows(null); setGid(g.id); }}>{g.name}</button>)}
             </div>
           )}
-          {groups.length === 1 && <strong>{group?.name}</strong>}
+          {groups.length === 1 && <div className="board-title">{group?.name}</div>}
           {!rows ? <p className="muted small">Loading…</p> : (
             <ol className="board">
               {rows.slice(0, 6).map((r, i) => (
                 <li key={r.user_id} className={r.is_me ? 'me' : ''}>
                   <span className="rank">{r.score != null ? i + 1 : '–'}</span>
                   <span className="who">
-                    <strong>{r.display_name}{r.is_me ? ' (you)' : ''}</strong>
-                    <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} – ` : ''}{r.week_total} this week</span>
+                    <span className="name">{r.is_me ? 'You' : r.display_name}</span>
                   </span>
                   {r.score != null ? (
                     <span className="row" style={{ gap: 6 }}>
-                      {animalForScore(r.score) && <AnimalArt id={animalForScore(r.score)!.id} size={26} />}
                       <span className="score">{r.score}</span>
                     </span>
-                  ) : <span className="small muted">not yet</span>}
+                  ) : <span className="score muted">–</span>}
                 </li>
               ))}
             </ol>
           )}
-          <div className="row wrap" style={{ gap: 8 }}>
-            <button className="btn primary sm" onClick={invite}><Icon name="share" size={16} /> Invite friends</button>
-            <button className="btn sm" onClick={() => navigate(gid ? `/friends?g=${gid}` : '/friends')}>Full leaderboard &amp; groups →</button>
+          <div className="board-foot">
+            <button className="link-btn" onClick={invite}>Invite friends</button>
+            <button className="link-btn" onClick={() => navigate(gid ? `/friends?g=${gid}` : '/friends')}>See all</button>
           </div>
         </div>
       )}

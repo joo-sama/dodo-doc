@@ -27,29 +27,20 @@ export function FeedbackView({ q, run, revealDarkHorse, compact = false }: { q: 
 
   return (
     <div className="stack">
-      <div className={`result-banner ${ok ? 'ok' : 'no'}`} role="status" aria-live="polite">
-        <div style={{ flex: 1 }}>
-          <div className="small muted">{ok ? (run.hintUsed ? 'Accepted (hint used: practice only)' : 'Accepted') : STATUS_TEXT[run.status]}</div>
-          <div style={{ fontWeight: 700, fontSize: '1.1rem' }}>{ok ? spell(mine!.canonicalAnswer) : 'No seeds this time'}</div>
-          {ok && run.answerText && run.answerText.toLowerCase() !== mine!.canonicalAnswer.toLowerCase() && (
-            <div className="small muted">You typed “{run.answerText}”</div>
-          )}
-        </div>
-        <div style={{ textAlign: 'right' }}>
-          <CarrotCount n={run.points} size={20} />
-          {mine && <div style={{ marginTop: 4 }}><TierBadge tier={mine.tier} /></div>}
-        </div>
-      </div>
-
-
-      <div className="card flat">
-        <div className="q-specialty">{q.subspecialty} – {q.specialty}</div>
-        <p className="q-text" style={{ fontSize: '1.08rem', marginTop: 6 }}>{spell(q.question)}</p>
-        {run.attempts.length > 0 && (
-          <div className="small muted" style={{ marginTop: 8 }}>
-            Your attempts: {run.attempts.map((a) => a.text).filter(Boolean).join(' – ') || '–'}
+      <div className="card flat review-card">
+        <div className="q-specialty">{q.subspecialty}</div>
+        <h2 className="review-q">{spell(q.question)}</h2>
+        <div className={`review-result ${ok ? 'ok' : 'no'}`} role="status" aria-live="polite">
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div className="review-answer">{ok ? spell(mine!.canonicalAnswer) : STATUS_TEXT[run.status]}</div>
+            {ok && run.answerText && run.answerText.toLowerCase() !== mine!.canonicalAnswer.toLowerCase() && <div className="small muted">You typed “{run.answerText}”{run.hintUsed ? ' (hint used)' : ''}</div>}
+            {!ok && run.attempts.some((a) => a.text) && <div className="small muted">You tried: {run.attempts.map((a) => a.text).filter(Boolean).join(', ')}</div>}
           </div>
-        )}
+          <div className="review-points">
+            <CarrotCount n={run.points} size={16} />
+            {mine && <TierBadge tier={mine.tier} />}
+          </div>
+        </div>
       </div>
 
       {!compact && <AllAnswers q={q} run={run} dhShown={dhShown} />}
@@ -69,14 +60,18 @@ function AllAnswers({ q, run }: { q: Question; run: QuestionRun; dhShown: boolea
     .map((t) => ({ t, items: q.answers.map((a, i) => ({ a, i })).filter(({ a }) => a.tier === t && hit(a)) }))
     .filter((g) => g.items.length);
   return (
-    <div className="card flat">
-      <h3 style={{ margin: 0 }}>All answers</h3>
-      <input className="input answer-search" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search answers" aria-label="Search answers" />
-      {!needle && (
-        <button type="button" className="link-btn answers-toggle" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-          {open ? 'Hide the list' : 'Show the full list'}
-        </button>
-      )}
+    <div className="card flat answers-card">
+      <div className="answers-head">
+        <div className="spread">
+          <h3 style={{ margin: 0 }}>All answers</h3>
+          {!needle && (
+            <button type="button" className="link-btn answers-toggle" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+              {open ? 'Hide' : 'Show'} <Icon name={open ? 'up' : 'down'} size={16} />
+            </button>
+          )}
+        </div>
+        <input className="input answer-search" type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder="Search answers" aria-label="Search answers" />
+      </div>
       {(open || needle) && groups.length === 0 && <p className="small muted" style={{ margin: '8px 0 0' }}>No answers match “{find.trim()}”.</p>}
       {(open || needle) && groups.map(({ t, items }) => (
         <div key={t} className="sheet-tier">

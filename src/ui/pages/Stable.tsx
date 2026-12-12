@@ -108,7 +108,7 @@ export function StablePage({ focus }: { focus?: string }) {
         </div>
         <div className="mt"><SettingsBody /></div>
         <div className="card stack mt">
-          <button className="btn primary block" onClick={invite}><Icon name="share" size={18} /> Invite friends</button>
+          <button className="btn block" onClick={invite}><Icon name="share" size={16} /> Invite friends</button>
           {online.status === 'in' && (
             <>
               <button className="btn block" onClick={acts.logOut}>Log out</button>

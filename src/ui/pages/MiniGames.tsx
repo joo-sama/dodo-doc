@@ -185,7 +185,7 @@ function Stitch() {
       {it && (
         <div className="card">
           <p className="small muted" style={{ marginTop: 0 }}>One word completes all of these. 3 tries.</p>
-          <div className="stack">{it.clues.map((c, i) => <div key={i} className="q-text" style={{ fontSize: '1.2rem' }}>{spell(c)}</div>)}</div>
+          <div className="stack">{it.clues.map((c, i) => <div key={i} className="q-text" >{spell(c)}</div>)}</div>
           {!result && <GuessBox onGuess={guess} />}
           <Attempts list={wrong} />
           {!result && <button className="btn sm ghost mt" onClick={() => end(false)}>Give up</button>}
@@ -210,7 +210,7 @@ function Odds() {
     <Shell title="Ballpark" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
-          <p className="q-text" style={{ fontSize: '1.15rem' }}>{spell(it.question)}</p>
+          <p className="q-text">{spell(it.question)}</p>
           {!res ? (
             <div className="stack mt">
               <div className="center"><span className="big-score">{current}</span> <span className="muted">{it.unit}</span></div>
@@ -285,7 +285,7 @@ function Triads() {
           ) : (
             <>
               <p className="small muted" style={{ marginTop: 0 }}>Name the triad, or the condition it describes. 3 tries.</p>
-              <ul className="stack" style={{ paddingLeft: 18 }}>{it.components.map((c, i) => <li key={i} className="q-text" style={{ fontSize: '1.1rem' }}>{spell(c.term)}</li>)}</ul>
+              <ul className="stack" style={{ paddingLeft: 18 }}>{it.components.map((c, i) => <li key={i} className="q-text">{spell(c.term)}</li>)}</ul>
             </>
           )}
           {!res && <GuessBox onGuess={guess} />}

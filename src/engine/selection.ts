@@ -82,11 +82,33 @@ export function isDailyPrompt(q: Question): boolean {
 }
 
 /** Categories of a set of question ids, in first-appearance order. */
+/** Short, standard unit names shown to players (the bank keeps its own names). */
+export const CATEGORY_LABEL: Record<string, string> = {
+  'Brain & Nerves': 'Neurology',
+  Mind: 'Psychiatry',
+  Children: 'Paediatrics',
+  "Women's Health": 'Obs & Gynae',
+  'Heart & Circulation': 'Cardiology',
+  'Lungs & Breathing': 'Respiratory',
+  'Blood & Cancer': 'Haem & Onc',
+  'Skin, Eyes & ENT': 'Derm, Ophth & ENT',
+  'Kidneys & Hormones': 'Renal & Endo',
+  'Gut & Liver': 'Gastro',
+  Infections: 'Infectious Disease',
+  Drugs: 'Pharmacology',
+  Emergencies: 'Emergency Medicine',
+  'On the Wards': 'Clinical Practice',
+  'Mixed Bag': 'General Medicine',
+  'Eponyms & History': 'Eponyms',
+};
+export const categoryLabel = (c: string) => CATEGORY_LABEL[c] ?? c;
+
 export function categoriesOf(ids: string[], qmap: Map<string, Question>): string[] {
   const out: string[] = [];
   for (const id of ids) {
     const q = qmap.get(id);
-    const c = q?.category ?? q?.subspecialty;
+    const raw = q?.category ?? q?.subspecialty;
+    const c = raw ? categoryLabel(raw) : undefined;
     if (c && !out.includes(c)) out.push(c);
   }
   return out;

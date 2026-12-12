@@ -252,7 +252,7 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
                     <li key={r.user_id} className={r.is_me ? 'me' : ''}>
                       <span className="rank">{r.score != null ? i + 1 : '–'}</span>
                       <span className="who">
-                        <strong>{r.display_name}{r.is_me ? ' (you)' : ''}</strong>
+                        <strong>{r.is_me ? 'You' : r.display_name}</strong>
                         <span className="small muted">{r.streak > 0 ? `🔥 ${r.streak} – ` : ''}{r.week_total} this week</span>
                       </span>
                       {r.score != null ? (
@@ -260,7 +260,7 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
                           {animalForScore(r.score) && <AnimalArt id={animalForScore(r.score)!.id} size={28} />}
                           <span className="score">{r.score}</span>
                         </span>
-                      ) : <span className="small muted">not played</span>}
+                      ) : <span className="score muted">–</span>}
                     </li>
                   ))}
                 </ol>
@@ -270,7 +270,7 @@ export function FriendsPage({ initialGroup }: { initialGroup?: string }) {
           )}
           {group && (
             <div className="card stack mt">
-              <div className="spread"><span>Invite code</span><strong style={{ letterSpacing: 2, fontSize: '1.2rem' }}>{group.invite_code}</strong></div>
+              <div className="spread"><span>Invite code</span><strong style={{ letterSpacing: 2, fontSize: 'var(--t-head)' }}>{group.invite_code}</strong></div>
               <button className="btn primary block" onClick={share}><Icon name="share" size={18} /> Invite friends</button>
               <button className="btn ghost sm" onClick={async () => {
                 if (await confirm({ title: `Leave ${group.name}?`, body: 'You can rejoin later with the invite code.', confirm: 'Leave group', danger: true })) {
