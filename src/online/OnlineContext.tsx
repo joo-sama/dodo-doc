@@ -12,6 +12,9 @@ import { mergeGames, mergeUserData, sameJson, SYNCED_KEYS, dedupeOfficialDailies
 import { emptyData, migrate, type Settings, type UserData } from '../storage/model.ts';
 import type { GameRecord } from '../engine/game.ts';
 import { addDays } from '../engine/dates.ts';
+import { navigate } from '../ui/router.ts';
+
+const goToAccount = () => navigate('/account', true);
 
 export interface Group {
   id: string;
@@ -51,6 +54,9 @@ export interface OnlineApi {
   signOut: () => Promise<void>;
   deleteAccount: () => Promise<void>;
   rename: (name: string) => Promise<void>;
+  /** A message for the login form after an email link (e.g. "Your email is confirmed"). */
+  authNotice: string | null;
+  clearAuthNotice: () => void;
   groups: () => Promise<Group[]>;
   createGroup: (name: string) => Promise<Group>;
   joinGroup: (code: string) => Promise<Group>;
@@ -92,6 +98,8 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
   const [displayName, setDisplayName] = useState('');
   const [syncing, setSyncing] = useState(false);
   const [submissions, setSubmissions] = useState<Record<string, Submission>>({});
+  const [authNotice, setAuthNotice] = useState<string | null>(null);
+  const clearAuthNotice = useCallback(() => setAuthNotice(null), []);
   const syncStatus = useSyncExternalStore((f) => sync.subscribe(f), () => sync.status);
   const syncError = useSyncExternalStore((f) => sync.subscribe(f), () => sync.lastError);
   const busy = useRef(false);
@@ -182,10 +190,25 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
         sync.stop();
       }
     };
-    db.auth.getSession().then(({ data }) => apply(data.session?.user ?? null));
+    // An email link or Google sign-in comes back with ?code=… (or ?error=…). Swap the code for a
+    // login here, then tidy the address bar. The swap only works in the browser that asked for it,
+    // so a confirmation link opened elsewhere (e.g. inside a mail app) confirms the email but can't
+    // log in: say so and show the login form instead of leaving the player as a silent guest.
+    const params = new URLSearchParams(location.search);
+    const code = params.get('code');
+    const failed = params.get('error_description') || params.get('error');
+    if (code || failed) history.replaceState(null, '', `${location.pathname}${location.hash}`);
+    const exchange = code
+      ? db.auth.exchangeCodeForSession(code).then(({ error }) => {
+          if (error) { setAuthNotice('Your email is confirmed. Log in to finish.'); goToAccount(); }
+        }, () => { setAuthNotice('Your email is confirmed. Log in to finish.'); goToAccount(); })
+      : Promise.resolve();
+    if (failed) {
+      setAuthNotice(/expired|invalid/i.test(failed) ? 'That link has expired or was already used. Try logging in.' : 'That link didn’t work. Try logging in.');
+      goToAccount();
+    }
+    void exchange.then(() => db.auth.getSession()).then(({ data }) => apply(data.session?.user ?? null));
     const { data: sub } = db.auth.onAuthStateChange((_e, session) => apply(session?.user ?? null));
-    // Remove ?code=… left by an email link or Google sign-in.
-    if (location.search.includes('code=')) history.replaceState(null, '', `${location.pathname}${location.hash}`);
     return () => sub.subscription.unsubscribe();
   }, [api.ready, reconcile]);
 
@@ -340,6 +363,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
   const value: OnlineApi = {
     status, user, displayName, syncStatus, syncError, syncing, submissions,
     signUp, signIn, signInWithGoogle, signOut, deleteAccount, rename, groups, createGroup, joinGroup, leaveGroup, board,
+    authNotice, clearAuthNotice,
   };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

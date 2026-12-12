@@ -23,7 +23,7 @@ function SignInForm() {
   const online = useOnline();
   const { data } = useApp();
   const toast = useToast();
-  const [mode, setMode] = useState<'in' | 'up'>('up');
+  const [mode, setMode] = useState<'in' | 'up'>(online.authNotice ? 'in' : 'up');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [name, setName] = useState('');
@@ -44,6 +44,7 @@ function SignInForm() {
         else toast('Welcome to Fledged!');
       } else {
         await online.signIn(email.trim(), password);
+        online.clearAuthNotice();
         toast('Logged in');
       }
     } catch (err) {
@@ -58,7 +59,7 @@ function SignInForm() {
       <div>
         <PageHead title="Check your email" />
         <div className="card stack">
-          <p style={{ margin: 0 }}>We sent a confirmation link to <strong>{email}</strong>. Open it on this device, then come back and log in.</p>
+          <p style={{ margin: 0 }}>We sent a confirmation link to <strong>{email}</strong>. Open it in this browser and you’ll be logged in straight away. Opened it somewhere else? Come back here and log in.</p>
           <button className="btn" onClick={() => { setSent(false); setMode('in'); }}>Back to log in</button>
         </div>
       </div>
@@ -69,6 +70,7 @@ function SignInForm() {
     <div>
       <PageHead title={mode === 'up' ? 'Create an account' : 'Log in'} />
       <div className="card stack">
+        {online.authNotice && <p role="status" style={{ margin: 0 }}><strong>{online.authNotice}</strong></p>}
         <p className="small muted" style={{ margin: 0 }}>
           An account is optional and free. It keeps your streak, birds and notebook safe across devices and lets you join a friends' leaderboard.
           {games > 0 && ` The ${games} game${games === 1 ? '' : 's'} you've played here as a guest come with you.`}

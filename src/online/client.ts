@@ -12,7 +12,8 @@ export function supabase(): SupabaseClient {
         autoRefreshToken: true,
         // PKCE returns ?code=… rather than #tokens, which keeps the #/ router intact.
         flowType: 'pkce',
-        detectSessionInUrl: true,
+        // OnlineContext swaps the ?code= itself so it can report a link that can't log in.
+        detectSessionInUrl: false,
         storageKey: 'medsafari:auth',
       },
     });
