@@ -21,11 +21,31 @@ import { nextSurvivalId } from '../launch.ts';
 import { reportMissed } from '../../online/missed.ts';
 import type { Question } from '../../engine/types.ts';
 
+let gameScreens = 0;
+
 export function GamePage() {
   const api = useApp();
   const { activeGame: game, setActiveGame, qmap, recordGame, settings } = api;
   const [now, setNow] = useState(Date.now());
   const recording = useRef(false);
+
+  // Leaving the game screen (back button, another page) ends the game: it can't be resumed.
+  const forfeitRef = useRef(api.forfeitGame);
+  forfeitRef.current = api.forfeitGame;
+  // No game here (it ended when the page was reloaded or left): go home. Not while saving a
+  // finished game, which goes on to its results.
+  useEffect(() => {
+    if (!game && !recording.current) navigate('/', true);
+  }, [game]);
+
+  useEffect(() => {
+    gameScreens++;
+    return () => {
+      gameScreens--;
+      // Wait a tick: a quick remount (React dev checks) is not leaving.
+      setTimeout(() => { if (gameScreens === 0) void forfeitRef.current(); }, 0);
+    };
+  }, []);
 
   // Clock: recompute from deadlines; expire overdue questions (also on resume/refresh).
   useEffect(() => {
@@ -107,12 +127,11 @@ function GameTop({ game }: { game: GameState }) {
           className="icon-btn"
           aria-label="Leave game"
           onClick={async () => {
-            const ok = await confirm({
+            const started = game.phase !== 'intro';
+            const ok = !started || await confirm({
               title: 'Leave this game?',
-              body: game.config.official
-                ? 'Your daily challenge is saved. The timer keeps running while you are away, as in the real thing.'
-                : 'Your progress is saved and you can resume from the home screen, or end the game now.',
-              confirm: 'Go home',
+              body: 'If you leave, you lose this game.',
+              confirm: 'Leave',
             });
             if (ok) navigate('/');
           }}

@@ -6,7 +6,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import type { Question } from '../engine/types.ts';
 import { SPECIALTIES } from '../engine/types.ts';
 import { lazyLexicon, type Lexicon } from '../engine/match.ts';
-import { toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
+import { finishGame, toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
 import { updateSrs } from '../engine/srs.ts';
 import { themedDailySet } from '../engine/selection.ts';
 import { lastSeenFrom } from '../engine/verify.ts';
@@ -37,6 +37,8 @@ export interface AppApi {
   activeGame: GameState | null;
   setActiveGame: (g: GameState | null) => void;
   recordGame: (g: GameState) => Promise<GameRecord>;
+  /** End an unfinished game as lost (the player left): unanswered questions score nothing. */
+  forfeitGame: () => Promise<GameRecord | null>;
   ensureDailySet: (date: string) => string[];
   officialDaily: (date: string) => GameRecord | undefined;
   updateSettings: (patch: Partial<Settings>) => void;
@@ -145,8 +147,11 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const lexicon = useMemo(() => lazyLexicon(bank), [bank]);
   const specialtiesInBank = useMemo(() => SPECIALTIES.filter((s) => bank.some((q) => q.specialty === s && q.reviewStatus !== 'Disabled')), [bank]);
 
+  const activeRef = useRef(activeGame);
+  activeRef.current = activeGame;
   const setActiveGame = useCallback((g: GameState | null) => {
     saveActiveGame(g);
+    activeRef.current = g;
     setActive(g);
   }, []);
 
@@ -170,6 +175,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     },
     [patchData],
   );
+
+  const forfeitGame = useCallback(async () => {
+    const g = activeRef.current;
+    if (!g || g.phase === 'done') return null;
+    setActiveGame(null);
+    if (g.phase === 'intro') return null; // never started: nothing lost
+    return recordGame(finishGame(g, Date.now()));
+  }, [recordGame, setActiveGame]);
+
+  // A game left unfinished (tab closed, page reloaded) is lost, not resumable.
+  useEffect(() => {
+    if (ready) void forfeitGame();
+  }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ensureDailySet = useCallback(
     (date: string) => {
@@ -344,7 +362,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const api: AppApi = {
     ready, storageKind: storeRef.current?.kind ?? 'loading', data, settings, bank, qmap, lexicon, specialtiesInBank, today, tzDate,
-    activeGame, setActiveGame, recordGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
+    activeGame, setActiveGame, recordGame, forfeitGame, ensureDailySet, officialDaily, updateSettings, addNote, updateNote, removeNote,
     upsertQuestions, removeCustomQuestion, exportBackup, restoreBackup, resetPractice, resetAll, markBackedUp, saveMiniDay, updateAviary,
     replaceData, adoptDailySet,
   };

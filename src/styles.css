@@ -313,7 +313,7 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
 }
 :root[data-motion='on'] *, :root[data-motion='on'] *::before, :root[data-motion='on'] *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 @media (orientation: landscape) and (max-height: 500px) {
-  .q-text { font-size: var(--t-head); }
+  .q-text { font-size: var(--t-title); }
   .q-card { padding: 12px 14px; }
   .main { padding-bottom: 24px; }
 }
@@ -361,7 +361,7 @@ button.sq { cursor: pointer; }
 /* ---------- Question ---------- */
 .q-meta { margin-bottom: 10px; }
 .q-num { font-size: var(--t-small); font-weight: 700; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
-.q-text { font-size: var(--t-head); font-weight: 700; line-height: 1.25; }
+.q-text { font-size: var(--t-title); font-weight: 700; line-height: 1.25; }
 .q-text.faded { color: var(--muted); font-size: var(--t-head); margin: 2px 0 12px; }
 .theme-chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 4px 0 12px; }
 .theme-chip { font-size: var(--t-small); font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
