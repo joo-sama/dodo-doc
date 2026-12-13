@@ -492,7 +492,8 @@ button.sq { cursor: pointer; }
 .mode-grid > .mode-card:not(.featured):last-child:nth-child(even) { grid-column: span 2; min-height: 0; }
 .lp-strip > span { white-space: nowrap; }
 .day-date { font-weight: 600; }
-.day-cats { font-size: var(--t-small); color: var(--muted); font-weight: 400; margin-top: 2px; line-height: 1.4; }
+/* Topics under each day: always exactly two lines tall, so every row is the same height. */
+.day-cats { font-size: 0.75rem; color: var(--muted); font-weight: 400; margin-top: 2px; line-height: 1.4; height: 2.8em; overflow: hidden; }
 .hero-cats { margin: 0; font-size: var(--t-small); color: var(--muted); line-height: 1.5; }
 .day-row.locked { opacity: 0.85; }
 .day-row.locked .lp-empty-bed { display: grid; place-items: center; font-size: var(--t-small); border-style: dashed; }

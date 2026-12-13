@@ -106,7 +106,7 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
           <h2>{title}</h2>
           {info && <p>{info.desc}</p>}
           <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
-            {total} rounds, 1 seed per round. Just for fun: mini-games don’t earn a bird or count towards your streak.
+            {total} timed rounds, 1 seed per round. Just for fun: mini-games don’t earn a bird or count towards your streak.
           </p>
           <button className="btn primary block" autoFocus onClick={() => setStarted(true)}>Start</button>
         </div>
@@ -117,7 +117,7 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
           <p className="muted">out of {total} seeds</p>
           <p><span className="hero-timer"><Icon name="clock" size={14} /> New puzzles in {next}</span></p>
           <div className="grid2">
-            <button className="btn primary" onClick={() => navigate('/mini')}>Other mini-games</button>
+            <button className="btn primary" onClick={() => navigate('/mini')}>More games</button>
             <button className="btn" onClick={() => navigate('/')}>Home</button>
           </div>
         </div>
@@ -125,6 +125,45 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
         children
       )}
     </div>
+  );
+}
+
+/** Seconds per round, by how much there is to read and do. */
+const ROUND_SECONDS = { stitch: 30, odds: 15, triadsName: 30, triadsRecall: 45, connections: 30, detective: 45 } as const;
+
+/**
+ * A countdown for one round. Restarts when `roundKey` changes; calls `onExpire` once when time runs out
+ * while `running`. Time keeps going if the player looks away.
+ */
+function useRoundTimer(seconds: number, roundKey: string, running: boolean, onExpire: () => void) {
+  const [clock, setClock] = useState(() => ({ key: roundKey, deadline: Date.now() + seconds * 1000 }));
+  const [now, setNow] = useState(Date.now());
+  const fresh = clock.key !== roundKey;
+  useEffect(() => { if (fresh) setClock({ key: roundKey, deadline: Date.now() + seconds * 1000 }); }, [fresh, roundKey, seconds]);
+  useEffect(() => {
+    if (!running) return;
+    const t = window.setInterval(() => setNow(Date.now()), 200);
+    return () => window.clearInterval(t);
+  }, [running]);
+  const left = fresh ? seconds * 1000 : Math.max(0, clock.deadline - now);
+  const expire = React.useRef(onExpire);
+  expire.current = onExpire;
+  const out = running && !fresh && left === 0;
+  useEffect(() => { if (out) expire.current(); }, [out]);
+  return { left, total: seconds * 1000 };
+}
+
+function RoundTimer({ left, total }: { left: number; total: number }) {
+  const secs = Math.ceil(left / 1000);
+  const level = secs <= 5 ? 'crit' : secs <= 10 ? 'low' : '';
+  return (
+    <>
+      <div className={`timer-bar ${level}`} aria-hidden="true"><div style={{ width: `${Math.max(0, (left / total) * 100)}%` }} /></div>
+      <div className="spread small" style={{ marginBottom: 10 }}>
+        <span className="muted">{level === 'crit' ? 'Hurry!' : 'Time remaining'}</span>
+        <span className={`timer-num ${level}`} role="timer" aria-live={secs <= 5 ? 'assertive' : 'off'} aria-label={`${secs} seconds left`}>{secs}s</span>
+      </div>
+    </>
   );
 }
 
@@ -190,10 +229,12 @@ function Stitch() {
     const pts = ok ? [100, 60, 30][wrong.length] ?? 0 : 0;
     setResult({ ok, pts });
   };
+  const timer = useRoundTimer(ROUND_SECONDS.stitch, String(s.i), !!it && !result, () => end(false));
   return (
     <Shell title="Missing Word" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
+          {!result && <RoundTimer {...timer} />}
           <p className="small muted" style={{ marginTop: 0 }}>One word completes all of these. 3 tries.</p>
           <div className="stack">{it.clues.map((c, i) => <div key={i} className="q-text" >{spell(c)}</div>)}</div>
           {!result && <GuessBox onGuess={guess} />}
@@ -216,10 +257,12 @@ function Odds() {
   const closeBy = it ? Math.round((it.tolerance + Math.max(it.tolerance * 4, (it.max - it.min) / 4) / 2) * 10) / 10 : 0;
   const score = (g: number) => (Math.abs(g - it.answer) <= closeBy ? 100 : 0);
   const current = val ?? Math.round((it?.min + it?.max) / 2);
+  const timer = useRoundTimer(ROUND_SECONDS.odds, String(s.i), !!it && !res, () => setRes({ pts: score(current), guess: current }));
   return (
     <Shell title="Ballpark" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
+          {!res && <RoundTimer {...timer} />}
           <p className="q-text">{spell(it.question)}</p>
           {!res ? (
             <div className="stack mt">
@@ -258,6 +301,7 @@ function Triads() {
   const nameQ = useMemo(() => it && asQuestion(it.id + 'n', [{ term: it.name, aliases: [...it.nameAliases, it.condition] }]), [it]);
   const n = it?.components.length ?? 3;
   const finish = (f: number[], ok: boolean) => setRes({ ok, pts: m === 'recall' ? Math.round((100 * f.length) / n) : ok ? [100, 60, 30][wrong.length] ?? 0 : 0 });
+  const timer = useRoundTimer(m === 'recall' ? ROUND_SECONDS.triadsRecall : ROUND_SECONDS.triadsName, String(s.i), !!it && !res, () => finish(found, false));
   const guess = (t: string) => {
     if (m === 'recall') {
       const r = matchAnswer(t, compQ!, lexicon);
@@ -284,6 +328,7 @@ function Triads() {
     <Shell title="Clinical Triads" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
+          {!res && <RoundTimer {...timer} />}
           {m === 'recall' ? (
             <>
               <p className="small muted" style={{ marginTop: 0 }}>Name the {n} components, in any order. 4 wrong guesses allowed.</p>
@@ -317,10 +362,12 @@ function Connections() {
   const it = s.item;
   const q = useMemo(() => it && asQuestion(it.id, [{ term: it.answer, aliases: it.aliases }]), [it]);
   const end = (ok: boolean) => setRes({ ok, pts: ok ? [100, 60, 30][wrong.length] ?? 0 : 0 });
+  const timer = useRoundTimer(ROUND_SECONDS.connections, String(s.i), !!it && !res, () => end(false));
   return (
     <Shell title="Connections" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
+          {!res && <RoundTimer {...timer} />}
           <p className="small muted" style={{ marginTop: 0 }}>What connects these? 3 tries.</p>
           <div className="grid2">{it.terms.map((t, i) => <div key={i} className="card flat tight center" style={{ fontWeight: 600 }}>{spell(t)}</div>)}</div>
           {!res && <GuessBox onGuess={(t) => { const r = matchAnswer(t, q!, lexicon); if (r.kind === 'accepted') end(true); else { const w = [...wrong, t]; setWrong(w); if (w.length >= 3) setRes({ ok: false, pts: 0 }); } }} />}
@@ -347,10 +394,12 @@ function Detective() {
     if (shown >= it.clues.length) setRes({ ok: false, pts: 0 });
     else setShown(shown + 1);
   };
+  const timer = useRoundTimer(ROUND_SECONDS.detective, String(s.i), !!it && !res, () => setRes({ ok: false, pts: 0 }));
   return (
     <Shell title="Clinical Detective" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
+          {!res && <RoundTimer {...timer} />}
           <p className="small muted" style={{ marginTop: 0 }}>Name the diagnosis before the clues run out. A wrong guess reveals the next clue.</p>
           <ol className="stack" style={{ paddingLeft: 20 }}>
             {it.clues.slice(0, res ? it.clues.length : shown).map((c, i) => <li key={i} className="anim-fade">{spell(c)}</li>)}
