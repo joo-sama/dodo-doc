@@ -181,6 +181,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     if (!g || g.phase === 'done') return null;
     setActiveGame(null);
     if (g.phase === 'intro') return null; // never started: nothing lost
+    // Only today's daily is lost by leaving; any other game counts only once it's finished.
+    if (!g.config.official) return null;
     return recordGame(finishGame(g, Date.now()));
   }, [recordGame, setActiveGame]);
 

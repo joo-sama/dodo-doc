@@ -73,7 +73,7 @@ export function Seg<T extends string | number>({ value, options, onChange, label
   );
 }
 
-export function Modal({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: React.ReactNode }) {
+export function Modal({ open, onClose, title, children, centered = false }: { open: boolean; onClose: () => void; title: string; children: React.ReactNode; centered?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
   // Keep the latest onClose without re-running the focus effect: re-focusing the
   // dialog on every keystroke closed the phone keyboard while typing.
@@ -92,7 +92,7 @@ export function Modal({ open, onClose, title, children }: { open: boolean; onClo
   }, [open]);
   if (!open) return null;
   return (
-    <div className="backdrop" onClick={onClose}>
+    <div className={`backdrop${centered ? ' centered' : ''}`} onClick={onClose}>
       <div className="sheet" role="dialog" aria-modal="true" aria-label={title} tabIndex={-1} ref={ref} onClick={(e) => e.stopPropagation()}>
         <div className="spread" style={{ marginBottom: 8 }}>
           <h2 style={{ margin: 0 }}>{title}</h2>
@@ -145,7 +145,7 @@ export function OverlayProvider({ children }: { children: React.ReactNode }) {
     <ConfirmCtx.Provider value={confirm}>
       <ToastCtx.Provider value={showToast}>
         {children}
-        <Modal open={!!state} onClose={() => close(false)} title={state?.title ?? ''}>
+        <Modal open={!!state} onClose={() => close(false)} title={state?.title ?? ''} centered>
           <div className="stack">
             {state?.body && <div className="muted">{state.body}</div>}
             {state?.typeToConfirm && (

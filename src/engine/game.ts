@@ -248,8 +248,9 @@ export function skipQuestion(state: GameState, now: number): GameState {
   return s;
 }
 
-export function pauseQuestion(state: GameState, now: number): GameState {
-  if (!state.config.allowPause) return state;
+/** Pause the clock. `force` pauses even where the mode doesn't allow it (e.g. while a leave prompt is open). */
+export function pauseQuestion(state: GameState, now: number, force = false): GameState {
+  if (!state.config.allowPause && !force) return state;
   let s = checkExpiry(state, now);
   const run0 = s.runs[s.index];
   if (!run0 || run0.status !== 'active' || run0.deadline == null) return s;

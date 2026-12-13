@@ -10,7 +10,7 @@ import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
 import { Icon } from '../Icons.tsx';
 import { play } from '../sound.ts';
-import { launchDaily, launchPractice, oldestPlayable } from '../launch.ts';
+import { launchDaily, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
 import { useStart } from './Home.tsx';
 import { useShare } from '../share.ts';
@@ -38,7 +38,6 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const prevBest = others.reduce((m, x) => Math.max(m, x.summary.total), 0);
   const isPB = isStandard && s.total > prevBest && others.length > 0;
   const stats = generalStats(data.games, today);
-  const missed = g.runs.filter((r) => r.status !== 'correct').map((r) => r.qid);
 
   const next = nextAnimal(s.normalized);
   const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
@@ -113,10 +112,7 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
 
       <div className="stack mt">
         {canAgain && <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>}
-        <div className="grid2">
-          <button className="btn" disabled={!missed.length} onClick={() => start((a) => launchPractice(a, missed, 'Missed questions'))}>Practise missed</button>
-          <button className="btn" onClick={() => navigate('/')}>Home</button>
-        </div>
+        <button className="btn block" onClick={() => navigate('/')}>Home</button>
       </div>
     </div>
   );

@@ -116,6 +116,8 @@ export function GamePage() {
 function GameTop({ game }: { game: GameState }) {
   const { setActiveGame, qmap } = useApp();
   const confirm = useConfirm();
+  const latestGame = useRef(game);
+  latestGame.current = game;
   const total = game.runs.reduce((n, r) => n + (r.hintUsed || r.revealed ? 0 : r.points), 0);
   const label = game.config.label ?? MODE_LABELS[game.config.mode];
   const isSurvival = game.config.mode === 'survival';
@@ -128,12 +130,20 @@ function GameTop({ game }: { game: GameState }) {
           aria-label="Leave game"
           onClick={async () => {
             const started = game.phase !== 'intro';
-            const ok = !started || await confirm({
+            if (!started) return navigate('/');
+            // Stop the clock while they decide.
+            const wasRunning = game.phase === 'question' && game.runs[game.index]?.status === 'active';
+            if (wasRunning) setActiveGame(pauseQuestion(game, Date.now(), true));
+            const ok = await confirm({
               title: 'Leave this game?',
               body: 'If you leave, you lose this game.',
               confirm: 'Leave',
             });
-            if (ok) navigate('/');
+            if (ok) return navigate('/');
+            if (wasRunning) {
+              const cur = latestGame.current;
+              if (cur) setActiveGame(resumeQuestion(cur, Date.now()));
+            }
           }}
         >
           <Icon name="close" />
@@ -172,7 +182,7 @@ function Intro({ game }: { game: GameState }) {
       )}
       <p className="muted">
         {game.config.mode === 'survival' ? 'Three lives. Answer until they run out.' : `${n} cue${n === 1 ? '' : 's'}`}
-        {t ? ` – ${t} seconds each` : ' – untimed'}
+        {t ? ` · ${t} seconds each` : ' · untimed'}
       </p>
       <p className="small muted" style={{ maxWidth: 420, margin: '0 auto 18px' }}>
         One answer per cue. The rarer your answer, the more seeds it earns. Wrong guesses are free until the time runs out.

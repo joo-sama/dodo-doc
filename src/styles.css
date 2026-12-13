@@ -290,6 +290,9 @@ label.field > span { display: block; font-size: var(--t-body); color: var(--mute
 .backdrop { position: fixed; inset: 0; background: rgba(20, 18, 12, 0.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; animation: fade 0.2s ease; }
 .sheet { background: var(--surface); width: 100%; max-width: 560px; max-height: 88dvh; overflow-y: auto; border-radius: 18px 18px 0 0; padding: 20px 16px calc(20px + var(--safe-b)); box-shadow: 0 -8px 30px rgba(0,0,0,.2); }
 @media (min-width: 600px) { .backdrop { align-items: center; } .sheet { border-radius: 18px; } }
+/* Confirmations sit in the middle of the screen, as a small card. */
+.backdrop.centered { align-items: center; padding: 16px; }
+.backdrop.centered > .sheet { max-width: 400px; border-radius: 18px; padding-bottom: 20px; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--nav-h) + 20px + var(--safe-b)); z-index: 60; background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px; font-size: var(--t-body); font-weight: 600; box-shadow: var(--shadow); max-width: calc(100% - 32px); animation: fade 0.2s ease; }
 
 /* Lists */
