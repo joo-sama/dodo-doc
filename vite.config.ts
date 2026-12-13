@@ -44,9 +44,11 @@ function dailyData(): Plugin {
       for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
         const mod = JSON.parse(readFileSync(join(dir, f), 'utf8'));
         for (const q of Array.isArray(mod) ? mod : mod.questions ?? []) {
-          if (!q?.category || q.reviewStatus === 'Disabled' || !q.answers?.length) continue;
-          index.push({ id: q.id, category: q.category });
+          if (!q?.category || !q.answers?.length) continue;
+          // Retired prompts stay published so days that already used them can still be scored,
+          // but they leave the index, so no new day picks them.
           this.emitFile({ type: 'asset', fileName: `daily/q/${q.id}.json`, source: JSON.stringify(q) });
+          if (q.reviewStatus !== 'Disabled') index.push({ id: q.id, category: q.category });
         }
       }
       index.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
