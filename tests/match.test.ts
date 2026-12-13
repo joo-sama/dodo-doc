@@ -104,3 +104,14 @@ describe('near misses', () => {
     expect(m('hypothyroidsm').kind).not.toBe('accepted');
   });
 });
+
+describe('partial answers', () => {
+  const Q = { ...HTN, id: 'TEST-0010', answers: [
+    { ...HTN.answers[0], canonicalAnswer: 'Social health insurance', aliases: [] },
+    { ...HTN.answers[1], canonicalAnswer: 'Health and Social Care Act', aliases: [] },
+    { ...HTN.answers[2], canonicalAnswer: 'Rio Declaration on Social Determinants', aliases: [] },
+  ], incorrectAnswers: [], vagueAnswers: [] };
+  it('says "too general" for a loose shared word instead of listing the answers', () => {
+    expect(matchAnswer('social', Q).kind).toBe('vague');
+  });
+});

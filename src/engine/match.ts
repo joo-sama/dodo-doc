@@ -303,11 +303,13 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
   if (toks.length) {
     const partial = entries.filter((e) => e.tokens.length > toks.length && toks.every((t) => e.tokens.includes(t)));
     const idx = uniq(partial.map((e) => e.answerIndex));
-    if (idx.length >= 2 && idx.length <= 3) return ambiguous(idx, q);
-    if (idx.length > 3) return { kind: 'vague', message: 'Too general. Can you be more specific?' };
-    if (idx.length === 1) {
-      const e = partial[0];
-      if (e.tokens.length - toks.length === 1 && e.tokens.length >= 3) return ambiguous(idx, q);
+    if (idx.length) {
+      // Only offer "Did you mean…?" when the player typed the main word and just one describing
+      // word is missing ("hyperparathyroidism" → primary or secondary, "Kerley lines" → A or B).
+      // A loose word ("social" → Social health insurance…) would just hand the answers over.
+      const close = partial.filter((e) => e.tokens.length - toks.length === 1 && e.tokens[e.tokens.length - 1] === toks[toks.length - 1]);
+      const closeIdx = uniq(close.map((e) => e.answerIndex));
+      if (closeIdx.length === idx.length && closeIdx.length <= 3 && (closeIdx.length >= 2 || toks.length >= 2)) return ambiguous(closeIdx, q);
       return { kind: 'vague', message: 'Too general. Can you be more specific?' };
     }
   }

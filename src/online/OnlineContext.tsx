@@ -8,7 +8,7 @@ import type { User } from '@supabase/supabase-js';
 import { useApp } from '../ui/AppContext.tsx';
 import { supabase, siteAddress, errorText } from './client.ts';
 import { sync, localOwner, setLocalOwner, type RemoteKey, type SyncStatus } from './sync.ts';
-import { mergeGames, mergeUserData, sameJson, SYNCED_KEYS, dedupeOfficialDailies } from './merge.ts';
+import { mergeGames, mergeSrs, mergeUserData, sameJson, SYNCED_KEYS, dedupeOfficialDailies } from './merge.ts';
 import { emptyData, migrate, type Settings, type UserData } from '../storage/model.ts';
 import type { GameRecord } from '../engine/game.ts';
 import { addDays } from '../engine/dates.ts';
@@ -161,7 +161,21 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
         if (r) sync.setKnown(uid, k, r.updatedAt);
       }
       const changedLocally = owner !== uid || !sameJson(next, a.data) || !!settings;
-      if (changedLocally) await a.replaceData(next, settings);
+      // A game finished while we were pulling isn't in `next`: fold the latest local games back in.
+      const merged = next;
+      let changed = changedLocally;
+      const keepLatest = (cur: UserData): UserData => {
+        const out = owner === uid || !owner
+          ? { ...merged, games: dedupeOfficialDailies(mergeGames(merged.games, cur.games)).games, srs: mergeSrs(merged.srs, cur.srs) }
+          : merged;
+        if (!sameJson(out, cur)) changed = true;
+        next = out;
+        return out;
+      };
+      await a.replaceData((cur) => {
+        const out = keepLatest(cur);
+        return changed ? out : cur;
+      }, settings);
       setLocalOwner(uid);
       sync.start(uid);
       // Upload whatever the account is missing.

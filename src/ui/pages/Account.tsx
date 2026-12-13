@@ -125,11 +125,12 @@ function SignInForm() {
       if (mode === 'up') {
         const r = await online.signUp(email.trim(), password, name);
         if (r.needsConfirm) setSent(true);
-        else toast('Welcome to Fledged!');
+        else { toast('Welcome to Fledged!'); navigate('/'); }
       } else {
         await online.signIn(email.trim(), password);
         online.clearAuthNotice();
         toast('Logged in');
+        navigate('/');
       }
     } catch (err) {
       setError((err as Error).message);
@@ -138,6 +139,26 @@ function SignInForm() {
     }
   };
 
+  // Waiting for the confirmation link (often opened in the mail app's own browser): keep trying
+  // to log in here, so this tab logs in by itself once the email is confirmed.
+  useEffect(() => {
+    if (!sent) return;
+    let stop = false;
+    let trying = false;
+    const started = Date.now();
+    const attempt = () => {
+      if (stop || trying || document.visibilityState !== 'visible' || Date.now() - started > 30 * 60_000) return;
+      trying = true;
+      online.signIn(email.trim(), password).then(
+        () => { if (!stop) { stop = true; toast('Email confirmed. You’re logged in'); navigate('/'); } },
+        () => {},
+      ).finally(() => { trying = false; });
+    };
+    const id = window.setInterval(attempt, 8000);
+    document.addEventListener('visibilitychange', attempt);
+    return () => { stop = true; window.clearInterval(id); document.removeEventListener('visibilitychange', attempt); };
+  }, [sent]); // eslint-disable-line react-hooks/exhaustive-deps
+
   if (forgot) return <ForgotPassword initialEmail={email} onBack={() => { setForgot(false); setMode('in'); }} />;
 
   if (sent) {
@@ -145,7 +166,7 @@ function SignInForm() {
       <div>
         <PageHead title="Check your email" />
         <div className="card stack">
-          <p style={{ margin: 0 }}>We sent a confirmation link to <strong>{email}</strong>. Open it in this browser and you’ll be logged in straight away. Opened it somewhere else? Come back here and log in.</p>
+          <p style={{ margin: 0 }}>We sent a confirmation link to <strong>{email}</strong>. Once you’ve tapped it, come back here and you’ll be logged in.</p>
           <button className="btn" onClick={() => { setSent(false); setMode('in'); }}>Back to log in</button>
         </div>
       </div>

@@ -54,7 +54,8 @@ export interface AppApi {
   saveMiniDay: (game: string, date: string, scores: number[], done: boolean) => void;
   updateAviary: (fn: (a: AviaryState) => Partial<AviaryState>) => void;
   /** Replace everything in this browser (used by account sync; not uploaded again). */
-  replaceData: (d: UserData, settings?: Settings) => Promise<void>;
+  /** Pass a function to build the new data from the very latest data (e.g. keep a game finished mid-sync). */
+  replaceData: (d: UserData | ((current: UserData) => UserData), settings?: Settings) => Promise<void>;
   /** Use the shared official question set for a day, unless that day is already under way. */
   adoptDailySet: (date: string, qids: string[]) => boolean;
 }
@@ -263,10 +264,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   );
 
   const replaceData = useCallback(
-    async (d: UserData, s?: Settings) => {
-      await writeAll(d);
-      dataRef.current = d;
-      setData(d);
+    async (input: UserData | ((current: UserData) => UserData), s?: Settings) => {
+      // Update the app first, from the latest data, then save; nothing can slip in between.
+      const d = typeof input === 'function' ? input(dataRef.current) : input;
+      if (d !== dataRef.current) {
+        dataRef.current = d;
+        setData(d);
+        await writeAll(d);
+      }
       if (s) {
         const next = { ...DEFAULT_SETTINGS, ...s, sound: { ...DEFAULT_SETTINGS.sound, ...(s.sound ?? {}) } };
         if (!next.themeChosen) next.theme = 'light';
