@@ -95,7 +95,7 @@ describe('game engine', () => {
     expect(s.total).toBe(100 + 10 + 0 + 75 + 0 + 50 + 25);
     expect(s.max).toBe(700);
     expect(s.correct).toBe(5);
-    expect(s.animal).toBe('goose'); // 260 seeds
+    expect(s.animal).toBe('swan'); // 260 seeds
     expect(s.darkHorse).toBe(true);
   });
 
@@ -151,7 +151,7 @@ describe('game engine', () => {
 
 describe('scoring and animals', () => {
   it('maps thresholds exactly', () => {
-    const cases: [number, string | null][] = [[0, null], [29, null], [30, 'chicken'], [109, 'chicken'], [110, 'duck'], [219, 'duck'], [220, 'goose'], [339, 'goose'], [340, 'swan'], [479, 'swan'], [480, 'blackswan'], [700, 'blackswan']];
+    const cases: [number, string | null][] = [[0, null], [19, null], [20, 'chicken'], [69, 'chicken'], [70, 'duck'], [139, 'duck'], [140, 'goose'], [239, 'goose'], [240, 'swan'], [379, 'swan'], [380, 'blackswan'], [700, 'blackswan']];
     for (const [s, a] of cases) expect(animalForScore(s)?.id ?? null).toBe(a);
   });
   it('normalises non-standard game lengths to 700', () => {

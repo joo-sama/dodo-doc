@@ -129,7 +129,7 @@ function Shell({ title, children, scores, total, done }: { title: string; childr
 }
 
 /** Seconds per round, by how much there is to read and do. */
-const ROUND_SECONDS = { stitch: 30, odds: 15, triadsName: 30, triadsRecall: 45, connections: 30, detective: 45 } as const;
+const ROUND_SECONDS = { stitch: 30, odds: 20, triadsName: 30, triadsRecall: 45, connections: 40, detective: 60 } as const;
 
 /**
  * A countdown for one round. Restarts when `roundKey` changes; calls `onExpire` once when time runs out
@@ -223,19 +223,15 @@ function Stitch() {
     if (r.kind === 'accepted') return end(true);
     const w = [...wrong, t];
     setWrong(w);
-    if (w.length >= 3) end(false);
   };
-  const end = (ok: boolean) => {
-    const pts = ok ? [100, 60, 30][wrong.length] ?? 0 : 0;
-    setResult({ ok, pts });
-  };
+  const end = (ok: boolean) => setResult({ ok, pts: ok ? 100 : 0 });
   const timer = useRoundTimer(ROUND_SECONDS.stitch, String(s.i), !!it && !result, () => end(false));
   return (
     <Shell title="Missing Word" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           {!result && <RoundTimer {...timer} />}
-          <p className="small muted" style={{ marginTop: 0 }}>One word completes all of these. 3 tries.</p>
+          <p className="small muted" style={{ marginTop: 0 }}>One word completes all of these.</p>
           <div className="stack">{it.clues.map((c, i) => <div key={i} className="q-text" >{spell(c)}</div>)}</div>
           {!result && <GuessBox onGuess={guess} />}
           <Attempts list={wrong} />
@@ -300,7 +296,7 @@ function Triads() {
   const compQ = useMemo(() => it && asQuestion(it.id, it.components.map((c) => ({ term: c.term, aliases: c.aliases }))), [it]);
   const nameQ = useMemo(() => it && asQuestion(it.id + 'n', [{ term: it.name, aliases: [...it.nameAliases, it.condition] }]), [it]);
   const n = it?.components.length ?? 3;
-  const finish = (f: number[], ok: boolean) => setRes({ ok, pts: m === 'recall' ? Math.round((100 * f.length) / n) : ok ? [100, 60, 30][wrong.length] ?? 0 : 0 });
+  const finish = (f: number[], ok: boolean) => setRes({ ok, pts: m === 'recall' ? Math.round((100 * f.length) / n) : ok ? 100 : 0 });
   const timer = useRoundTimer(m === 'recall' ? ROUND_SECONDS.triadsRecall : ROUND_SECONDS.triadsName, String(s.i), !!it && !res, () => finish(found, false));
   const guess = (t: string) => {
     if (m === 'recall') {
@@ -310,18 +306,12 @@ function Triads() {
         setFound(f);
         if (f.length === n) finish(f, true);
       } else {
-        const w = [...wrong, t];
-        setWrong(w);
-        if (w.length >= 4) finish(found, false);
+        setWrong([...wrong, t]);
       }
     } else {
       const r = matchAnswer(t, nameQ!, lexicon);
       if (r.kind === 'accepted') finish([], true);
-      else {
-        const w = [...wrong, t];
-        setWrong(w);
-        if (w.length >= 3) finish([], false);
-      }
+      else setWrong([...wrong, t]);
     }
   };
   return (
@@ -331,7 +321,7 @@ function Triads() {
           {!res && <RoundTimer {...timer} />}
           {m === 'recall' ? (
             <>
-              <p className="small muted" style={{ marginTop: 0 }}>Name the {n} components, in any order. 4 wrong guesses allowed.</p>
+              <p className="small muted" style={{ marginTop: 0 }}>Name the {n} components, in any order.</p>
               <p className="q-text">{spell(it.name)}</p>
               <div className="row wrap mt">
                 {it.components.map((c, i) => <span key={i} className={`pill ${found.includes(i) ? 'green' : ''}`}>{found.includes(i) || res ? spell(c.term) : '?'}</span>)}
@@ -339,7 +329,7 @@ function Triads() {
             </>
           ) : (
             <>
-              <p className="small muted" style={{ marginTop: 0 }}>Name the triad, or the condition it describes. 3 tries.</p>
+              <p className="small muted" style={{ marginTop: 0 }}>Name the triad, or the condition it describes.</p>
               <ul className="stack" style={{ paddingLeft: 18 }}>{it.components.map((c, i) => <li key={i} className="q-text">{spell(c.term)}</li>)}</ul>
             </>
           )}
@@ -361,16 +351,16 @@ function Connections() {
   const [res, setRes] = useState<{ ok: boolean; pts: number } | null>(null);
   const it = s.item;
   const q = useMemo(() => it && asQuestion(it.id, [{ term: it.answer, aliases: it.aliases }]), [it]);
-  const end = (ok: boolean) => setRes({ ok, pts: ok ? [100, 60, 30][wrong.length] ?? 0 : 0 });
+  const end = (ok: boolean) => setRes({ ok, pts: ok ? 100 : 0 });
   const timer = useRoundTimer(ROUND_SECONDS.connections, String(s.i), !!it && !res, () => end(false));
   return (
     <Shell title="Connections" scores={s.scores} total={s.order.length} done={s.done}>
       {it && (
         <div className="card">
           {!res && <RoundTimer {...timer} />}
-          <p className="small muted" style={{ marginTop: 0 }}>What connects these? 3 tries.</p>
+          <p className="small muted" style={{ marginTop: 0 }}>What connects these?</p>
           <div className="grid2">{it.terms.map((t, i) => <div key={i} className="card flat tight center" style={{ fontWeight: 600 }}>{spell(t)}</div>)}</div>
-          {!res && <GuessBox onGuess={(t) => { const r = matchAnswer(t, q!, lexicon); if (r.kind === 'accepted') end(true); else { const w = [...wrong, t]; setWrong(w); if (w.length >= 3) setRes({ ok: false, pts: 0 }); } }} />}
+          {!res && <GuessBox onGuess={(t) => { const r = matchAnswer(t, q!, lexicon); if (r.kind === 'accepted') end(true); else setWrong([...wrong, t]); }} />}
           <Attempts list={wrong} />
           {!res && <button className="btn sm ghost mt" onClick={() => end(false)}>Give up</button>}
           {res && <Reveal ok={res.ok} points={res.pts} answer={it.answer} explanation={it.explanation} onNext={() => { s.finish(res); s.next(); setWrong([]); setRes(null); }} />}
