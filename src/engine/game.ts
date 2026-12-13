@@ -348,6 +348,14 @@ export function finishGame(state: GameState, now: number): GameState {
   return s;
 }
 
+/**
+ * A past-day (or replay) game that was left part-way under the old rules, which saved it with the
+ * rest marked skipped. Leaving such a game now saves nothing, so these records are dropped.
+ */
+export function isAbandoned(g: Pick<GameState, 'config' | 'runs'>): boolean {
+  return !g.config.official && (g.config.mode === 'archive' || g.config.mode === 'daily') && g.runs.some((r) => r.startedAt == null);
+}
+
 /** Whether a mode awards animals. */
 export function awardsAnimals(mode: GameMode): boolean {
   return mode !== 'zen' && mode !== 'survival';

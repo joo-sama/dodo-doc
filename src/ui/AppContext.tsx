@@ -6,7 +6,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import type { Question } from '../engine/types.ts';
 import { SPECIALTIES } from '../engine/types.ts';
 import { lazyLexicon, type Lexicon } from '../engine/match.ts';
-import { finishGame, toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
+import { finishGame, isAbandoned, toRecord, runCounts, type GameRecord, type GameState } from '../engine/game.ts';
 import { updateSrs } from '../engine/srs.ts';
 import { categoriesOf, themedDailySet } from '../engine/selection.ts';
 import { lastSeenFrom } from '../engine/verify.ts';
@@ -342,6 +342,18 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     sync.noteDeletedGames(dataRef.current.games.filter((g) => !keep.includes(g)).map((g) => g.id));
     patchData(() => ({ games: keep }));
   }, [patchData]);
+
+  // Drop past-day games that were left part-way under the old rules (they showed as all skipped).
+  useEffect(() => {
+    if (!ready) return;
+    const gone = dataRef.current.games.filter(isAbandoned);
+    if (!gone.length) return;
+    void (async () => {
+      for (const g of gone) await storeRef.current!.deleteGame(g.id);
+      sync.noteDeletedGames(gone.map((g) => g.id));
+      patchData((d) => ({ games: d.games.filter((g) => !isAbandoned(g)) }));
+    })();
+  }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const resetAll = useCallback(async () => {
     const d = emptyData();

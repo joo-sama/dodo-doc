@@ -10,7 +10,7 @@ import { supabase, siteAddress, errorText } from './client.ts';
 import { sync, localOwner, setLocalOwner, type RemoteKey, type SyncStatus } from './sync.ts';
 import { mergeGames, mergeSrs, mergeUserData, sameJson, SYNCED_KEYS, dedupeOfficialDailies } from './merge.ts';
 import { emptyData, migrate, type Settings, type UserData } from '../storage/model.ts';
-import type { GameRecord } from '../engine/game.ts';
+import { isAbandoned, type GameRecord } from '../engine/game.ts';
 import { addDays } from '../engine/dates.ts';
 import { navigate } from '../ui/router.ts';
 
@@ -166,7 +166,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
       let changed = changedLocally;
       const keepLatest = (cur: UserData): UserData => {
         const out = owner === uid || !owner
-          ? { ...merged, games: dedupeOfficialDailies(mergeGames(merged.games, cur.games)).games, srs: mergeSrs(merged.srs, cur.srs) }
+          ? { ...merged, games: dedupeOfficialDailies(mergeGames(merged.games, cur.games)).games.filter((g) => !isAbandoned(g)), srs: mergeSrs(merged.srs, cur.srs) }
           : merged;
         if (!sameJson(out, cur)) changed = true;
         next = out;
@@ -180,6 +180,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
       sync.start(uid);
       // Upload whatever the account is missing.
       const remoteGames = new Map(remote.games.map((g) => [g.id, g]));
+      sync.noteDeletedGames(remote.games.filter(isAbandoned).map((g) => g.id));
       for (const g of next.games) if (!sameJson(remoteGames.get(g.id), g)) sync.noteGame(g);
       for (const k of SYNCED_KEYS) if (!remote.kv[k] || !sameJson(remote.kv[k]!.value, next[k])) sync.noteKV(k, next[k]);
       if (!remote.kv.settings) sync.noteKV('settings', settings ?? a.settings);
