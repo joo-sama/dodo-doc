@@ -154,3 +154,4 @@ describe('themed daily set', () => {
     expect(themedDailySet('2027-01-05', [HTN, OTHER], new Set(), new Map(), 2)).toHaveLength(2);
   });
 });
+

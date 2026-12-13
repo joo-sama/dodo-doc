@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { officialDailySet, textMatchesAnswer, verifyDaily, type DailyClaim } from '../src/engine/verify.ts';
-import { themedDailySet, isDailyPrompt } from '../src/engine/selection.ts';
+import { themedDailySet, isDailyPrompt, LIGHT_TOPICS } from '../src/engine/selection.ts';
 import { matchAnswer, buildLexicon } from '../src/engine/match.ts';
 import { BUILT_IN } from '../src/data/bank.ts';
 import { TIER_POINTS } from '../src/engine/types.ts';
@@ -37,6 +37,9 @@ describe('server-side daily verification', () => {
       const set = officialDailySet(date, index, history);
       const cats = new Set(set.map((id) => qmap.get(id)!.category!));
       expect(cats.size).toBe(3);
+      // At most one lighter topic a day, and it is never the 3-question main topic.
+      expect([...cats].filter((c) => LIGHT_TOPICS.has(c)).length).toBeLessThanOrEqual(1);
+      expect(LIGHT_TOPICS.has(qmap.get(set[0])!.category!)).toBe(false);
       if (days.length) expect([...cats].filter((c) => days[days.length - 1].has(c))).toEqual([]);
       days.push(cats);
       history.unshift(set);

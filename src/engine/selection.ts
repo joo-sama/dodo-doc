@@ -95,6 +95,9 @@ export function categoriesOf(ids: string[], qmap: Map<string, Question>): string
 /** How many prompts come from each of the day's categories. */
 const THEME_SHAPE = [3, 2, 2];
 
+/** Lighter, less clinical topics: at most one a day, and never the main (3-question) one. */
+export const LIGHT_TOPICS = new Set<string>(['Hospital Life', 'Mixed Bag', 'Terminology', 'Public Health']);
+
 /**
  * Themed daily set: three categories announced in advance, seven prompts drawn
  * 3-2-2 from them, interleaved so consecutive questions differ. Categories take
@@ -120,7 +123,14 @@ export function themedDailySet(date: string, pool: Question[], exclude: Set<stri
   // shuffle above breaks ties.
   const rest = (c: Category) => lastSeen.get(c) ?? Infinity;
   const ranked = [...cats].sort((a, b) => Number(freshCount(b) >= 2) - Number(freshCount(a) >= 2) || rest(b) - rest(a));
-  const chosen = ranked.slice(0, THEME_SHAPE.length);
+  const chosen: Category[] = [];
+  for (const c of ranked) {
+    if (chosen.length >= THEME_SHAPE.length) break;
+    if (LIGHT_TOPICS.has(c) && chosen.some((x) => LIGHT_TOPICS.has(x))) continue;
+    chosen.push(c);
+  }
+  // The lighter topic, if any, takes a 2-question slot.
+  chosen.sort((a, b) => Number(LIGHT_TOPICS.has(a)) - Number(LIGHT_TOPICS.has(b)));
   const picked: Question[] = [];
   const take = (c: Category) => {
     const list = byCat.get(c) ?? [];
