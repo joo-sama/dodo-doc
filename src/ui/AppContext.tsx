@@ -121,6 +121,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const tz = settings.timezone;
   const today = dateKey(now, tz);
+  const todayRef = useRef(today);
+  todayRef.current = today;
   const tzDate = useCallback((ms: number) => dateKey(ms, tz), [tz]);
 
   const persistKV = useCallback((key: KVKey, value: unknown) => {
@@ -194,7 +196,15 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const ensureDailySet = useCallback(
     (date: string) => {
       const existing = dataRef.current.dailySets[date];
-      if (existing?.length) return existing;
+      if (existing?.length) {
+        // Past days keep their set, but a retired two-in-one question is swapped for its
+        // one-ask replacement (ID-A). Today stays as the server set it, so scores still verify.
+        if (date >= todayRef.current) return existing;
+        const swapped = existing.map((id) => (qmap.get(id)?.reviewStatus === 'Disabled' && qmap.has(`${id}-A`) ? `${id}-A` : id));
+        if (swapped.join() === existing.join()) return existing;
+        patchData((d) => ({ dailySets: { ...d.dailySets, [date]: swapped } }));
+        return swapped;
+      }
       const history: string[][] = [];
       for (let i = 1; i <= 60; i++) history.push(dataRef.current.dailySets[addDays(date, -i)] ?? []);
       const recent = new Set(history.flat());

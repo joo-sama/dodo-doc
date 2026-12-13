@@ -285,8 +285,9 @@ function QuestionView({ game, q, now }: { game: GameState; q: Question; now: num
   return (
     <div className="anim-fade">
       <section className="card q-card" aria-labelledby="qtext">
-        <div className="q-meta spread">
-          <span className="q-num">{game.config.mode === 'survival' ? `Question ${game.index + 1}` : `Question ${game.index + 1} of ${game.runs.length}`}</span>
+        <div className="q-meta">
+          {/* The numbered squares above already show progress; survival has none, so it keeps a count. */}
+          {game.config.mode === 'survival' && <span className="q-num">Question {game.index + 1}</span>}
           <span className="q-specialty">{q.category ?? q.subspecialty}</span>
         </div>
         <h2 id="qtext" className="q-text">{spell(q.question)}</h2>

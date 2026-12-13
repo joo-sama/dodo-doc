@@ -22,10 +22,11 @@ function useDaySets(dates: string[]) {
   const missing = dates.filter((d) => !data.dailySets[d]?.length);
   useEffect(() => {
     if (!ready) return;
-    // Oldest first: each day avoids the questions of the days before it.
-    for (const d of [...missing].sort()) ensureDailySet(d);
+    // Oldest first: each day avoids the questions of the days before it. Days that already
+    // have a set are passed too, so retired questions in them get swapped for their replacements.
+    for (const d of [...dates].sort()) ensureDailySet(d);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ready, missing.join()]);
+  }, [ready, dates.join(), missing.join()]);
 }
 
 /** Words separated by dots; each item (and its dot) stays on one line. */
