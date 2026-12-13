@@ -115,3 +115,11 @@ describe('partial answers', () => {
     expect(matchAnswer('social', Q).kind).toBe('vague');
   });
 });
+
+describe('hyphenated short words', () => {
+  const Q = { ...HTN, id: 'TEST-0011', answers: [{ ...HTN.answers[0], canonicalAnswer: 'X-ray', aliases: [] }], incorrectAnswers: [], vagueAnswers: [] };
+  it('accepts "xray" and "x ray" for X-ray', () => {
+    expect(matchAnswer('xray', Q).kind).toBe('accepted');
+    expect(matchAnswer('x ray', Q).kind).toBe('accepted');
+  });
+});

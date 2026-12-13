@@ -56088,7 +56088,11 @@
     },
     {
      "canonicalAnswer": "HIV",
-     "aliases": [],
+     "aliases": [
+      "Retroviral disease",
+      "RVD",
+      "Retroviral infection"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false

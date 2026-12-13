@@ -29278,7 +29278,11 @@
         },
         {
           "canonicalAnswer": "Rotavirus vaccine",
-          "aliases": [],
+          "aliases": [
+            "Rota",
+            "Rota vaccine",
+            "Rotarix"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -31096,6 +31100,16 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mantoux test",
+          "aliases": [
+            "Mantoux",
+            "Tuberculin skin test"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         }
       ],
@@ -52569,6 +52583,15 @@
           "canonicalAnswer": "NHS Test and Trace",
           "aliases": [
             "Test and Trace"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "End Malaria Council",
+          "aliases": [
+            "End Malaria"
           ],
           "tier": "Registrar",
           "points": 50,

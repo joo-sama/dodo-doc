@@ -75,7 +75,8 @@ export function tokens(input: string): string[] {
   return clean(input)
     .split(' ')
     .filter(Boolean)
-    .map((t) => ROMAN[t] ?? t)
+    // Roman numerals become digits ("type II" = "type 2"), but not the X in "X-ray".
+    .map((t, i, all) => (t === 'x' && all[i + 1]?.startsWith('ray') ? t : ROMAN[t] ?? t))
     .map(canonSpelling)
     .map(stem);
 }

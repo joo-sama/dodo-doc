@@ -93,7 +93,8 @@ function makeEntry(term: string, answerIndex: number): Entry | null {
   const toks = contentTokens(term);
   const raw = term.trim();
   const abbreviation =
-    (!/\s/.test(raw) && raw.length <= 5) || (/^[A-Z0-9-]+$/.test(raw.replace(/\s/g, '')) && raw.length <= 8);
+    // Short single words ("ECG", "BCG") are abbreviations; a hyphenated word like "X-ray" isn't.
+    (!/[\s-]/.test(raw) && raw.length <= 5) || (/^[A-Z0-9-]+$/.test(raw.replace(/\s/g, '')) && raw.length <= 8);
   return { answerIndex, term, key, sorted: sortedKey(term), compact: compactKey(term), loose: looseKey(toks), tokens: toks, abbreviation };
 }
 

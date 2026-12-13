@@ -24452,7 +24452,8 @@
     {
      "canonicalAnswer": "Intraventricular haemorrhage",
      "aliases": [
-      "IVH"
+      "IVH",
+      "Intraventricular bleed"
      ],
      "tier": "Registrar",
      "points": 50,

@@ -8826,6 +8826,15 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ORS",
+     "aliases": [
+      "Oral rehydration solution"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -16889,7 +16898,8 @@
      "canonicalAnswer": "Endoscopy suite",
      "aliases": [
       "Endoscopy unit",
-      "Endoscopy"
+      "Endoscopy",
+      "Endoscopy room"
      ],
      "tier": "Registrar",
      "points": 50,

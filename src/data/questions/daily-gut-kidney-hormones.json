@@ -5399,7 +5399,9 @@
     {
      "canonicalAnswer": "Diabetic cystopathy",
      "aliases": [
-      "Neurogenic bladder"
+      "Neurogenic bladder",
+      "Urinary incontinence",
+      "Bladder dysfunction"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -12912,7 +12914,11 @@
       "Kidney function test",
       "Urea",
       "Electrolytes",
-      "Renal function"
+      "Renal function",
+      "E/U/Cr",
+      "EUCr",
+      "E U Cr",
+      "Electrolytes, urea and creatinine"
      ],
      "tier": "Student",
      "points": 10,
