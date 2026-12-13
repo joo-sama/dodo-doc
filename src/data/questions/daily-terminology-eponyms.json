@@ -13711,7 +13711,7 @@
   },
   {
    "id": "TERM-0007",
-   "question": "Name a medical word for a symptom (like 'dyspnoea')",
+   "question": "Name a medical word for a symptom",
    "category": "Terminology",
    "specialty": "Internal Medicine",
    "subspecialty": "Terminology",
