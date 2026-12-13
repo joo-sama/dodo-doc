@@ -164,7 +164,6 @@ export function HomePage() {
       <Section n={3} title="More ways to play">
         <div className="mode-grid">
           <button className="card card-link mode-card featured" onClick={() => navigate('/mini')}>
-            <span className="mode-icon"><Icon name="puzzle" /></span>
             <span style={{ flex: 1 }}>
               <strong>Mini-games</strong>
               <span className="small muted" style={{ display: 'block' }}>3 rounds, 1 seed per round</span>

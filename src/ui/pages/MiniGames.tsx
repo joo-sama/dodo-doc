@@ -48,7 +48,6 @@ export function MiniHub() {
           const sum = day ? day.scores.reduce((a, b) => a + b, 0) : 0;
           return (
             <button key={g.id} className="card card-link row" style={{ display: 'flex' }} onClick={() => navigate(`/mini/${g.id}`)}>
-              <span className="mode-icon" style={{ width: 40, height: 40, borderRadius: 12, display: 'grid', placeItems: 'center', background: 'var(--surface-2)', color: 'var(--green)', flex: 'none' }}><Icon name={g.icon} /></span>
               <span style={{ flex: 1 }}>
                 <strong>{g.name}</strong>
                 <span className="small muted" style={{ display: 'block' }}>{g.desc}</span>

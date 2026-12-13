@@ -30,7 +30,9 @@ function useDaySets(dates: string[]) {
 
 /** Words separated by dots; each item (and its dot) stays on one line. */
 export function DotList({ items }: { items: string[] }) {
-  return <>{items.map((c, i) => <React.Fragment key={c}><span className="nowrap">{c}{i < items.length - 1 ? '\u00a0·' : ''}</span>{i < items.length - 1 ? ' ' : ''}</React.Fragment>)}</>;
+  // Each dot sits before its item; a dot that would start a new line is clipped, so wrapped
+  // lists never end a line with a dangling "·".
+  return <span className="dot-list"><span className="dot-list-in">{items.map((c) => <span key={c} className="dot-item">{c}</span>)}</span></span>;
 }
 
 function Cats({ ids }: { ids?: string[] }) {
