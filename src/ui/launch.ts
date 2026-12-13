@@ -52,6 +52,10 @@ export function oldestPlayable(today: string): string {
 export function launchDaily(api: AppApi, date = api.today): LaunchResult {
   if (date > api.today) return { ok: false, message: 'That day hasn’t happened yet. Come back tomorrow!' };
   if (date < oldestPlayable(api.today)) return { ok: false, message: `Only the last ${PAST_DAYS} days can be played.` };
+  // Each day can be played once: after that you've seen the answers.
+  if (api.data.games.some((g) => (g.config.mode === 'daily' || g.config.mode === 'archive') && g.config.date === date)) {
+    return { ok: false, message: 'You’ve already played this day. Open Review to see the answers.' };
+  }
   const ids = api.ensureDailySet(date);
   const official = date === api.today && !api.officialDaily(date);
   const mode = date === api.today ? 'daily' : 'archive';

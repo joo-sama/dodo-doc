@@ -129,7 +129,6 @@ export function HomePage() {
               {dailyInProgress ? 'Continue' : 'Play'}
             </button>
           )}
-          {done && <button className="link-btn lp-howto hero-replay" onClick={() => start((a) => launchDaily(a))}>Replay as practice</button>}
         </div>
       </section>
 

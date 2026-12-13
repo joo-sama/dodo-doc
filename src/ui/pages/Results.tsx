@@ -10,16 +10,13 @@ import { MODE_LABELS, type GameRecord } from '../../engine/game.ts';
 import { FeedbackView } from '../Feedback.tsx';
 import { Icon } from '../Icons.tsx';
 import { play } from '../sound.ts';
-import { launchDaily, oldestPlayable } from '../launch.ts';
 import { countsForAviary } from '../../engine/aviary.ts';
-import { useStart } from './Home.tsx';
 import { useShare } from '../share.ts';
 import { TIER_LABELS } from '../../engine/types.ts';
 
 export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const api = useApp();
   const { data, qmap, settings, today } = api;
-  const start = useStart();
   const spell = useSpell();
   const g = data.games.find((x) => x.id === id);
   const played = useRef(false);
@@ -40,9 +37,6 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
   const stats = generalStats(data.games, today);
 
   const next = nextAnimal(s.normalized);
-  const replayable = (m: string) => (m === 'daily' || m === 'archive') && !!g.config.date && g.config.date >= oldestPlayable(today);
-  const canAgain = replayable(g.config.mode);
-  const again = () => start((a) => launchDaily(a, g.config.date));
   const keeps = countsForAviary(g);
   const { share } = useShare();
 
@@ -111,8 +105,8 @@ export function ResultsPage({ id, fresh }: { id: string; fresh: boolean }) {
       </div>
 
       <div className="stack mt">
-        {canAgain && <button className="btn primary block" onClick={again}><Icon name="play" size={18} /> Play again</button>}
-        <button className="btn block" onClick={() => navigate('/')}>Home</button>
+        {/* No replays: once you've seen the answers, playing again would just be copying them. */}
+        <button className="btn primary block" onClick={() => navigate('/')}>Home</button>
       </div>
     </div>
   );
