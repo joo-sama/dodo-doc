@@ -858,8 +858,7 @@
     {
      "canonicalAnswer": "Paraphilic disorder",
      "aliases": [
-      "Paraphilia",
-      "Paedophilia"
+      "Paraphilia"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -1548,6 +1547,16 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Paedophilic disorder",
+     "aliases": [
+      "Paedophilia",
+      "Pedophilia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fetishistic disorder",
      "aliases": [
       "Fetishism"
@@ -1570,6 +1579,13 @@
      "aliases": [
       "Masochism"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transvestic disorder",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -1747,6 +1763,13 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Elimination disorder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -4183,6 +4206,13 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amotivation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -5436,8 +5466,7 @@
     {
      "canonicalAnswer": "Acrophobia",
      "aliases": [
-      "Fear of heights",
-      "Fear of itching"
+      "Fear of heights"
      ],
      "tier": "Student",
      "points": 10,
@@ -5498,8 +5527,7 @@
       "Haematophobia",
       "Fear of blood",
       "Hemophobia",
-      "Blood-injury phobia",
-      "Fear of skin disease"
+      "Blood-injury phobia"
      ],
      "tier": "Student",
      "points": 10,
@@ -6098,8 +6126,7 @@
     {
      "canonicalAnswer": "Bathophobia",
      "aliases": [
-      "Fear of depths",
-      "Fear of illness"
+      "Fear of depths"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -6778,8 +6805,7 @@
     {
      "canonicalAnswer": "Sciophobia",
      "aliases": [
-      "Fear of shadows",
-      "Fear of scabies"
+      "Fear of shadows"
      ],
      "tier": "Professor",
      "points": 100,
@@ -6877,6 +6903,25 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Astrophobia",
+     "aliases": [
+      "Fear of stars",
+      "Fear of space"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pathophobia",
+     "aliases": [
+      "Fear of illness"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Bacteriophobia",
      "aliases": [
       "Fear of bacteria"
@@ -6901,6 +6946,34 @@
      ],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acarophobia",
+     "aliases": [
+      "Fear of mites",
+      "Fear of itching"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scabiophobia",
+     "aliases": [
+      "Fear of scabies"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dermatophobia",
+     "aliases": [
+      "Fear of skin disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -6939,9 +7012,90 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Fear of hands",
+     "aliases": [
+      "Chirophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Podophobia",
+     "aliases": [
+      "Fear of feet"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fear of movement",
      "aliases": [
       "Kinetophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tachophobia",
+     "aliases": [
+      "Fear of speed"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of cars",
+     "aliases": [
+      "Motorphobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ochophobia",
+     "aliases": [
+      "Fear of vehicles"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aviatophobia",
+     "aliases": [
+      "Fear of aircraft"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nautophobia",
+     "aliases": [
+      "Fear of ships"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cymophobia",
+     "aliases": [
+      "Fear of waves"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antlophobia",
+     "aliases": [
+      "Fear of floods"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -6966,9 +7120,90 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Fear of heat",
+     "aliases": [
+      "Thermophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of ice",
+     "aliases": [
+      "Pagophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eosophobia",
+     "aliases": [
+      "Fear of dawn"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Noctiphobia",
+     "aliases": [
+      "Fear of the night"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fear of meteors",
      "aliases": [
       "Meteorophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of comets",
+     "aliases": [
+      "Cometophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Uranophobia",
+     "aliases": [
+      "Fear of heaven"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Satanophobia",
+     "aliases": [
+      "Fear of Satan"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hamartophobia",
+     "aliases": [
+      "Fear of sinning"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enosiophobia",
+     "aliases": [
+      "Fear of committing an unpardonable sin"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7005,6 +7240,24 @@
      "canonicalAnswer": "Fear of robbers",
      "aliases": [
       "Harpaxophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of theft",
+     "aliases": [
+      "Kleptophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scelerophobia",
+     "aliases": [
+      "Fear of criminals"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7056,6 +7309,26 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Graphophobia",
+     "aliases": [
+      "Fear of writing"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of novelty",
+     "aliases": [
+      "Kainophobia",
+      "Neophobia",
+      "Fear of new things"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Food neophobia",
      "aliases": [
       "Fear of new foods"
@@ -7074,9 +7347,46 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Tropophobia",
+     "aliases": [
+      "Fear of moving house"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ecophobia",
+     "aliases": [
+      "Fear of home",
+      "Oikophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nostophobia",
+     "aliases": [
+      "Fear of returning home"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Xenoglossophobia",
      "aliases": [
       "Fear of foreign languages"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scorpiophobia",
+     "aliases": [
+      "Fear of scorpions"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7104,6 +7414,31 @@
      "canonicalAnswer": "Fear of feathers",
      "aliases": [
       "Pteronophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Batonophobia",
+     "aliases": [
+      "Fear of plants"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Botanophobia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mycophobia",
+     "aliases": [
+      "Fear of mushrooms"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7174,6 +7509,35 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Paedophobia",
+     "aliases": [
+      "Fear of children",
+      "Pedophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of sex",
+     "aliases": [
+      "Genophobia",
+      "Coitophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gymnophobia",
+     "aliases": [
+      "Fear of nudity"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Medorthophobia",
      "aliases": [
       "Fear of erections"
@@ -7187,6 +7551,22 @@
      "aliases": [
       "Fear of relatives"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scotophobia",
+     "aliases": [
+      "Fear of darkness"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lygophobia",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -7213,6 +7593,15 @@
      "canonicalAnswer": "Nucleomitophobia",
      "aliases": [
       "Fear of nuclear weapons"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of machines",
+     "aliases": [
+      "Mechanophobia"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7256,9 +7645,36 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ideophobia",
+     "aliases": [
+      "Fear of ideas"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Stasibasiphobia",
      "aliases": [
       "Fear of standing or walking"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fear of walking",
+     "aliases": [
+      "Ambulophobia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bathmophobia",
+     "aliases": [
+      "Fear of stairs or slopes"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -7301,6 +7717,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Chemophobia",
+     "aliases": [
+      "Fear of chemicals"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fear of being poisoned",
      "aliases": [
       "Toxiphobia",
@@ -7323,6 +7748,15 @@
      "canonicalAnswer": "Osmophobia",
      "aliases": [
       "Fear of smells"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Geumaphobia",
+     "aliases": [
+      "Fear of taste"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -9284,6 +9718,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Acting in",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Retroflection",
      "aliases": [],
      "tier": "Consultant",
@@ -10736,11 +11177,34 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cognitive bias",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heuristic",
+     "aliases": [
+      "Heuristics"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Motivation",
      "aliases": [
       "Intrinsic motivation",
       "Extrinsic motivation"
      ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Personality",
+     "aliases": [],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -10781,6 +11245,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Memory",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Sensory memory",
      "aliases": [],
      "tier": "Foundation",
@@ -10796,6 +11267,13 @@
     },
     {
      "canonicalAnswer": "Implicit memory",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Explicit memory",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -10950,6 +11428,13 @@
     },
     {
      "canonicalAnswer": "Social loafing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Deindividuation",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -11217,6 +11702,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Stress",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Eustress",
      "aliases": [],
      "tier": "Registrar",
@@ -11445,6 +11937,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Intelligence",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fluid intelligence",
      "aliases": [],
      "tier": "Registrar",
@@ -11535,6 +12034,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Convergent thinking",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Creativity",
      "aliases": [],
      "tier": "Registrar",
@@ -11549,7 +12055,21 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Conditioned stimulus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Conditioned response",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Unconditioned response",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -11817,6 +12337,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ego-dystonic",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Repetition compulsion",
      "aliases": [],
      "tier": "Registrar",
@@ -12059,6 +12586,20 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Consciousness",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Introspection",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Structuralism",
      "aliases": [],
      "tier": "Registrar",
@@ -12074,6 +12615,13 @@
     },
     {
      "canonicalAnswer": "Cognitive psychology",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Positive psychology",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -12188,6 +12736,20 @@
     },
     {
      "canonicalAnswer": "Operational definition",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypothesis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Correlation",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -12721,6 +13283,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Affect",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Habit",
      "aliases": [],
      "tier": "Foundation",
@@ -12732,6 +13301,13 @@
      "aliases": [],
      "tier": "Foundation",
      "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Compulsion",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -12886,6 +13462,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Condensation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Symbolisation",
      "aliases": [
       "Symbolization"
@@ -12948,7 +13531,21 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Depersonalisation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Derealisation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acting in",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -12969,7 +13566,21 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Confluence",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Turning passive into active",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selective inattention",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -14211,10 +14822,7 @@
     },
     {
      "canonicalAnswer": "Secretive eating",
-     "aliases": [
-      "Picky eating",
-      "Fussy eating"
-     ],
+     "aliases": [],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -14983,6 +15591,16 @@
     {
      "canonicalAnswer": "Fear of choking",
      "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selective eating",
+     "aliases": [
+      "Picky eating",
+      "Fussy eating"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -18295,6 +18913,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Clonazolam",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Phenobarbital",
      "aliases": [
       "Phenobarbitone"
@@ -18384,10 +19009,24 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Alpha-PHP",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "MDPV",
      "aliases": [
       "Methylenedioxypyrovalerone"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methylone",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -18400,10 +19039,26 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ethylphenidate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Lisdexamfetamine",
      "aliases": [
       "Vyvanse",
       "Elvanse"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexmethylphenidate",
+     "aliases": [
+      "Focalin"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -18456,6 +19111,13 @@
      "aliases": [
       "DMAA"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Armodafinil",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -18751,6 +19413,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Protonitazene",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Acetylfentanyl",
      "aliases": [],
      "tier": "Consultant",
@@ -18765,6 +19434,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Brorphine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Para-fluorofentanyl",
      "aliases": [],
      "tier": "Consultant",
@@ -18773,6 +19449,13 @@
     },
     {
      "canonicalAnswer": "Medetomidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Delorazepam",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -21305,6 +21988,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Family intervention for psychosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Metacognitive therapy",
      "aliases": [],
      "tier": "Registrar",
@@ -21346,6 +22036,13 @@
      "aliases": [
       "Brief intervention"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cue exposure therapy",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -21534,6 +22231,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Sleep restriction",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Stimulus control therapy",
      "aliases": [],
      "tier": "Registrar",
@@ -21596,6 +22300,13 @@
      "aliases": [
       "IFS"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poetry therapy",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -23100,6 +23811,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cataplexy",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Menstrual-related hypersomnia",
      "aliases": [],
      "tier": "Registrar",
@@ -24144,6 +24862,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Shift work",
+     "aliases": [
+      "Night shifts"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Working late",
      "aliases": [],
      "tier": "Foundation",
@@ -24178,6 +24905,15 @@
     {
      "canonicalAnswer": "Relationship problems",
      "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Worry",
+     "aliases": [
+      "Racing thoughts"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -24357,8 +25093,7 @@
     {
      "canonicalAnswer": "Sleepwalking",
      "aliases": [
-      "Somnambulism",
-      "Somniloquy"
+      "Somnambulism"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -24523,6 +25258,13 @@
     },
     {
      "canonicalAnswer": "Diabetes insipidus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoglycaemia",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -24887,6 +25629,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cannabis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Caffeine withdrawal",
      "aliases": [],
      "tier": "Registrar",
@@ -25027,6 +25776,15 @@
      "aliases": [
       "Bedwetting",
       "Enuresis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep talking",
+     "aliases": [
+      "Somniloquy"
      ],
      "tier": "Student",
      "points": 10,
@@ -25322,6 +26080,13 @@
      ],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cataplexy",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -30562,6 +31327,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Arthritis",
+     "aliases": [
+      "Osteoarthritis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Obesity stigma",
      "aliases": [
       "Weight stigma"
@@ -30779,6 +31553,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Encephalitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Autoimmune encephalitis",
      "aliases": [],
      "tier": "Registrar",
@@ -30928,6 +31709,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cocaine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Methamphetamine",
      "aliases": [],
      "tier": "Registrar",
@@ -30976,6 +31764,13 @@
     },
     {
      "canonicalAnswer": "Hormone replacement therapy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anabolic steroids",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -33935,6 +34730,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Rejection",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Head injury",
      "aliases": [],
      "tier": "Registrar",
@@ -35588,6 +36390,20 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Non-bizarre delusion",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mood-incongruent delusion",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Systematised delusion",
      "aliases": [
       "Systematized delusion"
@@ -35679,6 +36495,13 @@
     },
     {
      "canonicalAnswer": "Suicidal ideation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Homicidal ideation",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -41657,6 +42480,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Aspiration",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Choking on vomit",
      "aliases": [],
      "tier": "Registrar",
@@ -41710,6 +42540,15 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Death",
+     "aliases": [
+      "Premature death"
+     ],
+     "tier": "Student",
+     "points": 10,
      "darkHorse": false
     },
     {
@@ -43579,6 +44418,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Stupor",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Hyporeflexia",
      "aliases": [
       "Reduced reflexes"
@@ -44096,14 +44942,867 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Weight loss",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poor personal hygiene",
+     "aliases": [
+      "Neglected appearance",
+      "Self-neglect"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Missing work",
+     "aliases": [
+      "Absenteeism",
+      "Missing school"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Financial problems",
+     "aliases": [
+      "Money problems",
+      "Borrowing money",
+      "Unexplained debts"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stealing",
+     "aliases": [
+      "Theft"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lying",
+     "aliases": [
+      "Secrecy",
+      "Secretive behaviour"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Social withdrawal",
+     "aliases": [
+      "Isolation",
+      "Withdrawing from friends"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Change of friends",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Relationship problems",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neglecting responsibilities",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loss of interest in hobbies",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Declining work performance",
+     "aliases": [
+      "Falling grades",
+      "Poor school performance"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drug paraphernalia",
+     "aliases": [
+      "Syringes",
+      "Pipes",
+      "Rolled-up banknotes"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tolerance",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Withdrawal symptoms",
+     "aliases": [
+      "Withdrawal"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drink-driving",
+     "aliases": [
+      "Driving under the influence"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Frequent injuries",
+     "aliases": [
+      "Unexplained injuries"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Falls",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Legal problems",
+     "aliases": [
+      "Arrests",
+      "Criminal convictions"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Smell of solvents",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Burnt fingers",
+     "aliases": [
+      "Burns on fingers"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sniffing",
+     "aliases": [
+      "Frequent sniffing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nasal septum perforation",
+     "aliases": [
+      "Perforated septum"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Injection site abscess",
+     "aliases": [
+      "Abscesses",
+      "Skin abscesses"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cellulitis at injection sites",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thrombophlebitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Deep vein thrombosis in the groin",
+     "aliases": [
+      "Femoral DVT",
+      "Groin injection"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Skin popping scars",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wearing long sleeves in hot weather",
+     "aliases": [
+      "Long sleeves"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wearing sunglasses indoors",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Use of eye drops",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Breath mints",
+     "aliases": [
+      "Masking odour"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jaundice",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spider naevi",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palmar erythema",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gynaecomastia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dupuytren contracture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parotid enlargement",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatomegaly",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ascites",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caput medusae",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripheral neuropathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wernicke encephalopathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Korsakoff syndrome",
+     "aliases": [
+      "Wernicke-Korsakoff syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Confabulation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ophthalmoplegia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cerebellar degeneration",
+     "aliases": [
+      "Alcoholic cerebellar degeneration"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Macrocytosis",
+     "aliases": [
+      "Raised MCV"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Raised gamma-GT",
+     "aliases": [
+      "Raised GGT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Raised carbohydrate-deficient transferrin",
+     "aliases": [
+      "CDT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thrombocytopenia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pancreatitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrointestinal bleeding",
+     "aliases": [
+      "Haematemesis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Malnutrition",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poor dentition",
+     "aliases": [
+      "Dental decay",
+      "Meth mouth"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Facial sores",
+     "aliases": [
+      "Skin picking",
+      "Excoriations"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acne",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatitis C",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HIV infection",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Infective endocarditis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Positive urine drug screen",
+     "aliases": [
+      "Positive drug test"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Raised blood alcohol",
+     "aliases": [
+      "Positive breathalyser"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doctor shopping",
+     "aliases": [
+      "Multiple prescribers"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Early prescription requests",
+     "aliases": [
+      "Lost prescriptions"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Forged prescriptions",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drinking alone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Morning drinking",
+     "aliases": [
+      "Eye-opener"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hidden bottles",
+     "aliases": [
+      "Hiding alcohol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Binge drinking",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Frequent hangovers",
+     "aliases": [
+      "Hangover"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Unexplained absences",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Domestic violence",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Homelessness",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic cough",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Burns on the lips",
+     "aliases": [
+      "Pipe burns"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhinitis",
+     "aliases": [
+      "Chronic runny nose"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loss of smell",
+     "aliases": [
+      "Anosmia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiomyopathy",
+     "aliases": [
+      "Alcoholic cardiomyopathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atrial fibrillation",
+     "aliases": [
+      "Holiday heart"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erectile dysfunction",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menstrual irregularity",
+     "aliases": [
+      "Amenorrhoea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatic encephalopathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liver cirrhosis",
+     "aliases": [
+      "Cirrhosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fatty liver",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cannabinoid hyperemesis syndrome",
+     "aliases": [
+      "Hot showers relieving vomiting"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketamine bladder",
+     "aliases": [
+      "Ketamine cystitis",
+      "Ulcerative cystitis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Overdose",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Femoral pseudoaneurysm",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wound botulism",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Necrotising fasciitis at injection sites",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Talc granulomatosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levamisole vasculopathy",
+     "aliases": [
+      "Purpuric ear lesions"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subacute combined degeneration of the cord",
+     "aliases": [
+      "Nitrous oxide myelopathy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vitamin B12 deficiency",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhinophyma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nicotine-stained fingers",
+     "aliases": [
+      "Tar-stained fingers"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Leukoplakia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bullous skin lesions",
+     "aliases": [
+      "Coma blisters"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Compartment syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aspiration pneumonia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wet beriberi",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Central pontine myelinolysis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Marchiafava-Bignami disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pellagra",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fetal alcohol syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Saddle-nose deformity",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palatal perforation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
-    {
-     "answer": "Jaundice",
-     "aliases": [],
-     "explanation": "A sign of liver disease rather than of intoxication or withdrawal itself."
-    },
     {
      "answer": "Rash",
      "aliases": [],
@@ -44121,7 +45820,7 @@
      "prompt": "Dilated or pinpoint?"
     }
    ],
-   "explanation": "Intoxication signs depend on the substance: opioids cause pinpoint pupils and slow breathing, stimulants cause dilated pupils and tachycardia, and alcohol causes slurred speech and ataxia.",
+   "explanation": "Substance misuse shows as signs of intoxication or withdrawal, such as pinpoint pupils with opioids or tremor when alcohol is stopped, and as longer-term changes such as injection marks, weight loss, liver damage and neglect of work or family.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -48045,6 +49744,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "ADHD Rating Scale",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Brown Attention-Deficit Disorder Scales",
      "aliases": [],
      "tier": "Consultant",
@@ -48123,6 +49829,15 @@
      "canonicalAnswer": "16 Personality Factor Questionnaire",
      "aliases": [
       "16PF"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eating Disorder Examination",
+     "aliases": [
+      "EDE"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -49811,6 +51526,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Hypotension",
+     "aliases": [
+      "Low blood pressure"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Hepatitis",
      "aliases": [
       "Drug-induced hepatitis"
@@ -49954,6 +51678,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Anxiety",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Irritability",
      "aliases": [],
      "tier": "Foundation",
@@ -49968,10 +51699,26 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Psychosis",
+     "aliases": [
+      "Paranoia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Aggression",
      "aliases": [
       "Hostility"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Disinhibition",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -51894,6 +53641,13 @@
     },
     {
      "canonicalAnswer": "Chocolate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cheese",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -54261,6 +56015,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Anoxic brain injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Dravet syndrome",
      "aliases": [],
      "tier": "Registrar",
@@ -55767,6 +57528,13 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eclampsia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
      "darkHorse": false
     },
     {
@@ -58667,6 +60435,16 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cassava",
+     "aliases": [
+      "Konzo",
+      "Cassava toxicity"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Lathyrism",
      "aliases": [
       "Grass pea"
@@ -58865,6 +60643,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Fracture",
+     "aliases": [
+      "Broken bone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Laceration",
      "aliases": [
       "Cut nerve"
@@ -58883,15 +60670,6 @@
     {
      "canonicalAnswer": "Lead paint",
      "aliases": [],
-     "tier": "Registrar",
-     "points": 50,
-     "darkHorse": false
-    },
-    {
-     "canonicalAnswer": "Konzo",
-     "aliases": [
-      "Cassava toxicity"
-     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -63858,6 +65636,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ataxia",
+     "aliases": [
+      "Cerebellar ataxia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Resting tremor",
      "aliases": [],
      "tier": "Foundation",
@@ -64041,6 +65828,13 @@
      "aliases": [],
      "tier": "Foundation",
      "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ophthalmoplegia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -65792,8 +67586,7 @@
     {
      "canonicalAnswer": "Erectile dysfunction",
      "aliases": [
-      "Sexual dysfunction",
-      "Difficulty planning"
+      "Sexual dysfunction"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -66448,6 +68241,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Aura",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Soft speech",
      "aliases": [
       "Hypophonia"
@@ -66523,6 +68323,13 @@
      "aliases": [
       "Brachialgia"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Claudication",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -66648,6 +68455,15 @@
      ],
      "tier": "Foundation",
      "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Executive dysfunction",
+     "aliases": [
+      "Difficulty planning"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -69204,6 +71020,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Median nerve palsy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Anterior interosseous nerve syndrome",
      "aliases": [],
      "tier": "Consultant",
@@ -69366,6 +71189,15 @@
     {
      "canonicalAnswer": "X-linked Charcot-Marie-Tooth",
      "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hereditary motor neuropathy",
+     "aliases": [
+      "Distal hereditary motor neuropathy"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -69606,6 +71438,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Glycogen storage disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Phosphofructokinase deficiency",
      "aliases": [
       "Tarui disease"
@@ -69616,6 +71455,13 @@
     },
     {
      "canonicalAnswer": "Lipid storage myopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carnitine deficiency",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -71753,6 +73599,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Startle syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Chronic motor tic disorder",
      "aliases": [],
      "tier": "Registrar",
@@ -71761,6 +73614,13 @@
     },
     {
      "canonicalAnswer": "Stereotypic movement disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hemichorea",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -71785,6 +73645,13 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paroxysmal non-kinesigenic dyskinesia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -73375,6 +75242,13 @@
     },
     {
      "canonicalAnswer": "Incomplete spinal cord injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Complete spinal cord injury",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -75097,6 +76971,13 @@
     },
     {
      "canonicalAnswer": "Incomplete spinal cord injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Complete spinal cord injury",
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
@@ -77081,6 +78962,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Herpes zoster",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Mumps",
      "aliases": [],
      "tier": "Registrar",
@@ -77169,6 +79057,981 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dehydration",
+     "aliases": [
+      "Not drinking enough"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Low blood pressure",
+     "aliases": [
+      "Hypotension"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoglycaemia",
+     "aliases": [
+      "Low blood sugar"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anaemia",
+     "aliases": [
+      "Low blood count"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasovagal syncope",
+     "aliases": [
+      "Fainting",
+      "Simple faint",
+      "Vasovagal episode"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Orthostatic hypotension due to medication",
+     "aliases": [
+      "Antihypertensive drugs",
+      "Blood pressure tablets"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Standing up too quickly",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heat exhaustion",
+     "aliases": [
+      "Overheating",
+      "Hot weather"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperventilation",
+     "aliases": [
+      "Panic attack"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Viral illness",
+     "aliases": [
+      "Flu",
+      "Influenza",
+      "Common cold"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pregnancy",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Arrhythmia",
+     "aliases": [
+      "Irregular heartbeat"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atrial fibrillation",
+     "aliases": [
+      "AF"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bradycardia",
+     "aliases": [
+      "Slow heart rate"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heart block",
+     "aliases": [
+      "Complete heart block",
+      "Atrioventricular block"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sick sinus syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Supraventricular tachycardia",
+     "aliases": [
+      "SVT"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ventricular tachycardia",
+     "aliases": [
+      "VT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aortic stenosis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertrophic cardiomyopathy",
+     "aliases": [
+      "HCM"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heart failure",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myocardial infarction",
+     "aliases": [
+      "Heart attack"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pulmonary embolism",
+     "aliases": [
+      "PE"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carotid sinus hypersensitivity",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Situational syncope",
+     "aliases": [
+      "Cough syncope",
+      "Micturition syncope"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Postural orthostatic tachycardia syndrome",
+     "aliases": [
+      "POTS"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Autonomic neuropathy",
+     "aliases": [
+      "Diabetic autonomic neuropathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blood loss",
+     "aliases": [
+      "Haemorrhage",
+      "Bleeding"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrointestinal bleeding",
+     "aliases": [
+      "GI bleed"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ectopic pregnancy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diabetes",
+     "aliases": [
+      "Diabetes mellitus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperglycaemia",
+     "aliases": [
+      "High blood sugar"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Addison disease",
+     "aliases": [
+      "Adrenal insufficiency"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypothyroidism",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyponatraemia",
+     "aliases": [
+      "Low sodium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokalaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sepsis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertension",
+     "aliases": [
+      "High blood pressure"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertensive crisis",
+     "aliases": [
+      "Malignant hypertension"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alpha-blockers",
+     "aliases": [
+      "Doxazosin",
+      "Tamsulosin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diuretics",
+     "aliases": [
+      "Furosemide overuse"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nitrates",
+     "aliases": [
+      "GTN",
+      "Glyceryl trinitrate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Beta-blockers",
+     "aliases": [
+      "Atenolol",
+      "Bisoprolol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcium channel blockers",
+     "aliases": [
+      "Amlodipine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ACE inhibitors",
+     "aliases": [
+      "Ramipril"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antihistamines",
+     "aliases": [
+      "Sedating antihistamines"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Opioids",
+     "aliases": [
+      "Morphine",
+      "Codeine",
+      "Tramadol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benzodiazepines",
+     "aliases": [
+      "Diazepam"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antidepressants",
+     "aliases": [
+      "Amitriptyline",
+      "Tricyclic antidepressants"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antipsychotics",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gabapentin",
+     "aliases": [
+      "Pregabalin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metronidazole",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sildenafil",
+     "aliases": [
+      "Viagra",
+      "PDE5 inhibitors"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insulin overdose",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfonylureas",
+     "aliases": [
+      "Gliclazide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polypharmacy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hangover",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Recreational drugs",
+     "aliases": [
+      "Illicit drugs"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbon monoxide poisoning",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caffeine withdrawal",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lack of sleep",
+     "aliases": [
+      "Sleep deprivation",
+      "Tiredness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Skipping meals",
+     "aliases": [
+      "Fasting",
+      "Not eating"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Migraine with aura",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tension headache",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypoxia",
+     "aliases": [
+      "Low oxygen"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Altitude sickness",
+     "aliases": [
+      "Acute mountain sickness"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "COVID-19",
+     "aliases": [
+      "Long COVID"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Malaria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Typhoid",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dengue",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meningitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encephalitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vitamin B12 deficiency",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peripheral neuropathy",
+     "aliases": [
+      "Sensory ataxia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parkinson disease",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Multiple system atrophy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cervical spondylosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Whiplash injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Depression",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Generalised anxiety disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypothermia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Severe vomiting",
+     "aliases": [
+      "Gastroenteritis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diarrhoea",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pre-eclampsia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menopause",
+     "aliases": [
+      "Hot flushes"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Premenstrual syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kidney failure",
+     "aliases": [
+      "Uraemia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liver failure",
+     "aliases": [
+      "Hepatic encephalopathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypercalcaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phaeochromocytoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vertebrobasilar transient ischaemic attack",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subarachnoid haemorrhage",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrocephalus",
+     "aliases": [
+      "Normal pressure hydrocephalus"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Idiopathic intracranial hypertension",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spontaneous intracranial hypotension",
+     "aliases": [
+      "Low-pressure headache"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-dural puncture headache",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brugada syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Long QT syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wolff-Parkinson-White syndrome",
+     "aliases": [
+      "WPW"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pacemaker malfunction",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atrial myxoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pulmonary hypertension",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aortic dissection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiac tamponade",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mitral stenosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dumping syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insulinoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lyme disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neurosarcoidosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Refsum disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinocerebellar ataxia",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cerebellar degeneration",
+     "aliases": [
+      "Alcoholic cerebellar degeneration"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Visual impairment",
+     "aliases": [
+      "Poor eyesight",
+      "New glasses",
+      "Cataract"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bifocal or varifocal glasses",
+     "aliases": [
+      "Varifocals"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lithium toxicity",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Digoxin toxicity",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lead poisoning",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Solvent inhalation",
+     "aliases": [
+      "Glue sniffing"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nicotine",
+     "aliases": [
+      "Smoking"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -77189,7 +80052,7 @@
     }
    ],
    "vagueAnswers": [],
-   "explanation": "Vertigo is a false sense of spinning, usually from a problem in the inner ear, such as BPPV, or in the brainstem or cerebellum.",
+   "explanation": "Dizziness covers a spinning sensation (vertigo, often from the inner ear or brain), feeling faint or light-headed (often from low blood pressure, low blood sugar, heart rhythm problems or blood loss) and unsteadiness, so its causes span ear, brain, heart, metabolic and drug-related problems.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -83453,6 +86316,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Hydrocephalus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Paraneoplastic syndrome",
      "aliases": [],
      "tier": "Registrar",
@@ -83653,6 +86523,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Motor neurone disease",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -85417,6 +88294,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Slit-lamp examination",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Pupillometry",
      "aliases": [],
      "tier": "Consultant",
@@ -85763,6 +88647,13 @@
      "aliases": [
       "Modified Ashworth scale"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FOUR score",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -88177,6 +91068,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Organophosphates",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -92196,6 +95094,13 @@
      "aliases": [
       "C9orf72 disease"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Familial frontotemporal dementia",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false

@@ -3133,8 +3133,7 @@
           "canonicalAnswer": "Norovirus infection",
           "aliases": [
             "Norovirus",
-            "Winter vomiting bug",
-            "Echovirus"
+            "Winter vomiting bug"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -4667,6 +4666,15 @@
           ],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Echovirus infection",
+          "aliases": [
+            "Echovirus"
+          ],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -7147,8 +7155,7 @@
           "canonicalAnswer": "Carbapenem-resistant Enterobacteriaceae infection",
           "aliases": [
             "CRE",
-            "CPE infection",
-            "Vancomycin-resistant enterococcus"
+            "CPE infection"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -7170,6 +7177,15 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "VRE infection",
+          "aliases": [
+            "Vancomycin-resistant enterococcus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -13679,9 +13695,7 @@
         {
           "canonicalAnswer": "Nipah virus infection",
           "aliases": [
-            "Nipah",
-            "Zika",
-            "Zika fever"
+            "Nipah"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -14331,9 +14345,7 @@
         {
           "canonicalAnswer": "Murine typhus",
           "aliases": [
-            "Endemic typhus",
-            "Louse-borne typhus",
-            "Typhus"
+            "Endemic typhus"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -14523,6 +14535,16 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Zika virus disease",
+          "aliases": [
+            "Zika",
+            "Zika fever"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Chikungunya",
           "aliases": [
             "Chikungunya fever"
@@ -14575,6 +14597,16 @@
           ],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epidemic typhus",
+          "aliases": [
+            "Louse-borne typhus",
+            "Typhus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -14748,31 +14780,262 @@
           "darkHorse": false
         },
         {
-          "canonicalAnswer": "Fight bite infection",
-          "aliases": [
-            "Human bite infection",
-            "Clenched fist injury infection"
-          ],
-          "tier": "Registrar",
-          "points": 50,
-          "darkHorse": false
-        },
-        {
-          "canonicalAnswer": "Eikenella corrodens infection",
-          "aliases": [
-            "Eikenella infection"
-          ],
-          "tier": "Consultant",
-          "points": 75,
-          "darkHorse": false
-        },
-        {
           "canonicalAnswer": "Tetanus",
           "aliases": [
             "Lockjaw"
           ],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Schistosomiasis",
+          "aliases": [
+            "Bilharzia",
+            "Snail fever"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dracunculiasis",
+          "aliases": [
+            "Guinea worm disease"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tungiasis",
+          "aliases": [
+            "Jiggers",
+            "Chigoe flea"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Myiasis",
+          "aliases": [
+            "Botfly infestation"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Zoonotic scabies",
+          "aliases": [
+            "Animal scabies",
+            "Sarcoptic mange"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Histoplasmosis",
+          "aliases": [
+            "Cave disease"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cryptococcosis",
+          "aliases": [
+            "Pigeon dropping cryptococcosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leprosy",
+          "aliases": [
+            "Armadillo-acquired leprosy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hymenolepiasis",
+          "aliases": [
+            "Dwarf tapeworm infection",
+            "Rat tapeworm"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rhodococcus equi infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Streptococcus zooepidemicus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Simian foamy virus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tanapox",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "European bat lyssavirus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Usutu virus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Jamestown Canyon virus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cysticercosis",
+          "aliases": [
+            "Neurocysticercosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fasciolopsiasis",
+          "aliases": [
+            "Giant intestinal fluke"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reptile-associated salmonellosis",
+          "aliases": [
+            "Turtle salmonella"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bartonella quintana infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Microsporum canis ringworm",
+          "aliases": [
+            "Cat ringworm"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tick-borne lymphadenopathy",
+          "aliases": [
+            "TIBOLA"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vesicular stomatitis virus infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Newcastle disease conjunctivitis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thelaziasis",
+          "aliases": [
+            "Eye worm infection"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pentastomiasis",
+          "aliases": [
+            "Armillifer infection"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intestinal capillariasis",
+          "aliases": [
+            "Capillaria philippinensis infection"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatic capillariasis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Seoul virus infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Puumala virus infection",
+          "aliases": [
+            "Nephropathia epidemica"
+          ],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         }
       ],
@@ -14808,7 +15071,7 @@
           "prompt": "Which animal influenza?"
         }
       ],
-      "explanation": "Zoonoses are infections passed from animals to humans, for example rabies from dog bites and Lassa fever from rat droppings.",
+      "explanation": "Many infections reach people from animals, either directly through bites, contact or food, as with rabies and Lassa fever, or through insects and ticks, as with malaria and Lyme disease.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -15676,8 +15939,7 @@
           "canonicalAnswer": "Norovirus infection",
           "aliases": [
             "Norovirus",
-            "Winter vomiting bug",
-            "Sapovirus"
+            "Winter vomiting bug"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -16458,6 +16720,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Echovirus infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Parechovirus infection",
           "aliases": [],
           "tier": "Consultant",
@@ -16480,6 +16749,15 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sapovirus infection",
+          "aliases": [
+            "Sapovirus"
+          ],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -17680,8 +17958,7 @@
           "canonicalAnswer": "Norovirus infection",
           "aliases": [
             "Norovirus",
-            "Winter vomiting bug",
-            "Sapovirus"
+            "Winter vomiting bug"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -18125,6 +18402,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Sapovirus infection",
+          "aliases": [
+            "Sapovirus"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Astrovirus gastroenteritis",
           "aliases": [
             "Astrovirus"
@@ -18265,16 +18551,154 @@
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Threadworm infection",
+          "aliases": [
+            "Pinworm",
+            "Enterobiasis",
+            "Threadworms"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Guinea worm disease",
+          "aliases": [
+            "Dracunculiasis",
+            "Guinea worm"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Helicobacter pylori infection",
+          "aliases": [
+            "H. pylori"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clostridioides difficile infection",
+          "aliases": [
+            "C. diff",
+            "C. difficile",
+            "Clostridium difficile"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hand, foot and mouth disease",
+          "aliases": [
+            "Coxsackievirus",
+            "Enterovirus infection"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Enteric adenovirus gastroenteritis",
+          "aliases": [
+            "Adenovirus 40/41"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Enteropathogenic E. coli infection",
+          "aliases": [
+            "EPEC"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Enterotoxigenic E. coli infection",
+          "aliases": [
+            "ETEC"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dientamoebiasis",
+          "aliases": [
+            "Dientamoeba fragilis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Blastocystosis",
+          "aliases": [
+            "Blastocystis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Microsporidiosis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dipylidiasis",
+          "aliases": [
+            "Dog tapeworm infection"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Baylisascariasis",
+          "aliases": [
+            "Raccoon roundworm"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trichostrongyliasis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oesophagostomiasis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Amoebic liver abscess",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
         {
           "answer": "Measles",
           "explanation": "Airborne."
-        },
-        {
-          "answer": "HIV",
-          "explanation": "Spread by sex, blood and mother to baby."
         },
         {
           "answer": "Malaria",
@@ -18295,7 +18719,7 @@
           "prompt": "Which worm infection?"
         }
       ],
-      "explanation": "Food-borne infections come from contaminated or undercooked food, such as Salmonella from poultry or Listeria from unpasteurised cheese.",
+      "explanation": "Many infections are caught by swallowing germs, eggs or toxins in contaminated food or water or from dirty hands (the faecal-oral route), such as cholera, typhoid, hepatitis A, tapeworms and roundworms; HIV can also pass to babies through swallowed breast milk.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -19647,6 +20071,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Borrelia mayonii",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Rickettsia australis",
           "aliases": [],
           "tier": "Professor",
@@ -19662,6 +20093,13 @@
         },
         {
           "canonicalAnswer": "Rickettsia sibirica",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rickettsia parkeri",
           "aliases": [],
           "tier": "Professor",
           "points": 100,
@@ -19915,6 +20353,13 @@
         },
         {
           "canonicalAnswer": "Clostridium novyi",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clostridium tertium",
           "aliases": [],
           "tier": "Professor",
           "points": 100,
@@ -21279,6 +21724,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Rocio virus",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Louping ill virus",
           "aliases": [],
           "tier": "Professor",
@@ -21326,6 +21778,13 @@
         },
         {
           "canonicalAnswer": "KI polyomavirus",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "WU polyomavirus",
           "aliases": [],
           "tier": "Professor",
           "points": 100,
@@ -25545,6 +26004,142 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Angular cheilitis",
+          "aliases": [
+            "Angular stomatitis",
+            "Perlèche"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nipple thrush",
+          "aliases": [
+            "Candidal mastitis",
+            "Breast thrush"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fungal meningitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fungal pneumonia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rhinocerebral mucormycosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cryptococcus gattii infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neonatal candidiasis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Congenital cutaneous candidiasis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fungal osteomyelitis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fungal arthritis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aspergillus tracheobronchitis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alternariosis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trichophyton indotineae infection",
+          "aliases": [
+            "Indian tinea epidemic"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trichophyton rubrum infection",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Microsporum canis infection",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Disseminated histoplasmosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cryptococcal skin infection",
+          "aliases": [
+            "Cutaneous cryptococcosis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fungal brain abscess",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -25583,7 +26178,7 @@
           "prompt": "Which mould?"
         }
       ],
-      "explanation": "Fungal infections range from common superficial ones like athlete's foot and thrush to life-threatening invasive disease such as cryptococcal meningitis.",
+      "explanation": "Fungal infections are caused by yeasts and moulds and range from common superficial infections of the skin, nails and mucous membranes, such as thrush and ringworm, to serious invasive infections such as cryptococcosis, aspergillosis and mucormycosis.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -26181,6 +26776,13 @@
             "Malassezia",
             "Pityrosporum"
           ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mucor",
+          "aliases": [],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -39034,7 +39636,21 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Echovirus infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Parechovirus infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sapovirus infection",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -39184,7 +39800,15 @@
         {
           "canonicalAnswer": "Laryngitis",
           "aliases": [
-            "Viral laryngitis",
+            "Viral laryngitis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Viral pharyngitis",
+          "aliases": [
             "Viral sore throat"
           ],
           "tier": "Foundation",
@@ -40879,6 +41503,13 @@
           "aliases": [
             "Infectious mononucleosis"
           ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Malaria",
+          "aliases": [],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -49428,6 +50059,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Needle",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Tdap vaccine",
           "aliases": [
             "Tetanus, diphtheria and acellular pertussis vaccine"
@@ -49564,6 +50202,15 @@
           "aliases": [
             "PEP",
             "Rabies post-exposure prophylaxis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaccine-preventable diseases",
+          "aliases": [
+            "VPD"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -52671,6 +53318,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Incidence rate",
+          "aliases": [
+            "Incidence density"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Point prevalence",
           "aliases": [],
           "tier": "Registrar",
@@ -52702,6 +53358,13 @@
         },
         {
           "canonicalAnswer": "Age-specific mortality rate",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cause-specific mortality rate",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -52890,6 +53553,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Bias",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Validity",
           "aliases": [],
           "tier": "Foundation",
@@ -52995,6 +53665,13 @@
           ],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Host",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -53396,7 +54073,21 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Hypoendemic",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Epizootic",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Enzootic",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -54420,7 +55111,15 @@
         {
           "canonicalAnswer": "One-tailed test",
           "aliases": [
-            "One-sided test",
+            "One-sided test"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Two-tailed test",
+          "aliases": [
             "Two-sided test"
           ],
           "tier": "Registrar",
@@ -54594,6 +55293,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Fixed effects model",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "I-squared",
           "aliases": [
             "I2 statistic"
@@ -54690,6 +55396,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Log-normal distribution",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Central limit theorem",
           "aliases": [],
           "tier": "Registrar",
@@ -54701,6 +55414,20 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Probability",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Odds",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -54751,6 +55478,13 @@
         },
         {
           "canonicalAnswer": "Kurtosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bimodal distribution",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -55540,6 +56274,13 @@
           "aliases": [
             "Multicenter trial"
           ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Non-randomised controlled trial",
+          "aliases": [],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -65087,9 +65828,7 @@
         },
         {
           "canonicalAnswer": "Occupational cancer",
-          "aliases": [
-            "Oil acne"
-          ],
+          "aliases": [],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -66080,6 +66819,15 @@
         {
           "canonicalAnswer": "Hepatitis E",
           "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Occupational acne",
+          "aliases": [
+            "Oil acne"
+          ],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -69291,6 +70039,16 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Hernia",
+          "aliases": [
+            "Incisional hernia",
+            "Umbilical hernia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Obesity",
           "aliases": [],
           "tier": "Student",
@@ -69654,6 +70412,438 @@
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung cancer",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "COPD",
+          "aliases": [
+            "Chronic obstructive pulmonary disease",
+            "Emphysema",
+            "Chronic bronchitis"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcohol-related liver disease",
+          "aliases": [
+            "Alcoholic liver disease",
+            "Alcoholic hepatitis",
+            "Alcoholic fatty liver"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcohol dependence",
+          "aliases": [
+            "Alcoholism",
+            "Alcohol use disorder"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nicotine dependence",
+          "aliases": [
+            "Tobacco addiction"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Drug addiction",
+          "aliases": [
+            "Substance use disorder",
+            "Drug dependence"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mouth cancer",
+          "aliases": [
+            "Oral cancer"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Throat cancer",
+          "aliases": [
+            "Laryngeal cancer"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngeal cancer",
+          "aliases": [
+            "Oropharyngeal cancer"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bladder cancer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical cancer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Skin cancer",
+          "aliases": [
+            "Non-melanoma skin cancer",
+            "Basal cell carcinoma",
+            "Squamous cell carcinoma of the skin"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Malignant melanoma",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Peptic ulcer disease",
+          "aliases": [
+            "Stomach ulcer",
+            "Peptic ulcer"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic pancreatitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcoholic cardiomyopathy",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Abdominal aortic aneurysm",
+          "aliases": [
+            "AAA"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Buerger disease",
+          "aliases": [
+            "Thromboangiitis obliterans"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cataract",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Age-related macular degeneration",
+          "aliases": [
+            "Macular degeneration"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fetal alcohol syndrome",
+          "aliases": [
+            "Fetal alcohol spectrum disorder"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Korsakoff syndrome",
+          "aliases": [
+            "Wernicke-Korsakoff syndrome"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcoholic peripheral neuropathy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ketamine cystitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cannabis-induced psychosis",
+          "aliases": [
+            "Drug-induced psychosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cannabinoid hyperemesis syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Noise-induced hearing loss",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sunburn",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Photoageing",
+          "aliases": [
+            "Skin ageing"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sarcopenia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diabetic retinopathy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diabetic nephropathy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diabetic foot ulcer",
+          "aliases": [
+            "Diabetic foot"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mesenteric ischaemia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Repetitive strain injury",
+          "aliases": [
+            "RSI"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gingivitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oral leukoplakia",
+          "aliases": [
+            "Leukoplakia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oral submucous fibrosis",
+          "aliases": [
+            "Betel nut chewing"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Acute alcohol poisoning",
+          "aliases": [
+            "Alcohol poisoning"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Holiday heart syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcoholic myopathy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypertensive retinopathy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oesophageal varices",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Popcorn lung",
+          "aliases": [
+            "Bronchiolitis obliterans from vaping"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaping-associated lung injury",
+          "aliases": [
+            "EVALI"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Desquamative interstitial pneumonia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary Langerhans cell histiocytosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Osteonecrosis of the femoral head",
+          "aliases": [
+            "Avascular necrosis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Secondary polycythaemia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypertensive kidney disease",
+          "aliases": [
+            "Hypertensive nephropathy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lacunar stroke",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subarachnoid haemorrhage",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intracerebral haemorrhage",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -69684,7 +70874,7 @@
           "prompt": "Which liver disease?"
         }
       ],
-      "explanation": "Obesity raises the risk of type 2 diabetes, heart disease, stroke, osteoarthritis, sleep apnoea, fatty liver and at least a dozen cancers.",
+      "explanation": "Smoking, alcohol, poor diet, obesity and physical inactivity drive many chronic diseases, including type 2 diabetes, heart disease, stroke, COPD, liver disease and several cancers.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -72226,6 +73416,13 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sapovirus infection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -75380,6 +76577,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Depression",
+          "aliases": [
+            "PHQ-9"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Anxiety",
           "aliases": [
             "GAD-7"
@@ -75673,6 +76879,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "LCHAD deficiency",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Suicide risk",
           "aliases": [],
           "tier": "Registrar",
@@ -75690,6 +76903,13 @@
         },
         {
           "canonicalAnswer": "Weight",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Height",
           "aliases": [],
           "tier": "Student",
           "points": 10,
@@ -75730,6 +76950,13 @@
             "Visual acuity",
             "Eye test"
           ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hearing",
+          "aliases": [],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -89359,6 +90586,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Healthy Child Programme",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Family Nurse Partnership",
           "aliases": [],
           "tier": "Consultant",
@@ -89948,6 +91182,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "World COPD Day",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "World Obesity Day",
           "aliases": [],
           "tier": "Registrar",
@@ -89969,7 +91210,21 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "World Food Day",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "World Sight Day",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "World Hearing Day",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -91143,6 +92398,15 @@
         {
           "canonicalAnswer": "Family and Medical Leave Act",
           "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Prohibition",
+          "aliases": [
+            "18th Amendment"
+          ],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -103300,6 +104564,522 @@
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Postnatal care",
+          "aliases": [
+            "Postnatal check",
+            "Postpartum care"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Down syndrome screening",
+          "aliases": [
+            "Combined test",
+            "Nuchal translucency scan"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Non-invasive prenatal testing",
+          "aliases": [
+            "NIPT",
+            "Cell-free DNA screening"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Genetic counselling",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatitis C testing in pregnancy",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Screening for sickle cell and thalassaemia",
+          "aliases": [
+            "Haemoglobinopathy screening"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Blood group antibody screening",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pre-pregnancy weight optimisation",
+          "aliases": [
+            "Healthy weight before pregnancy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Optimising chronic conditions before pregnancy",
+          "aliases": [
+            "Pre-pregnancy counselling"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Switching from valproate",
+          "aliases": [
+            "Avoiding valproate"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reviewing medicines before pregnancy",
+          "aliases": [
+            "Medication review"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding teratogenic drugs",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epilepsy care in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thyroxine dose adjustment in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "High-dose folic acid",
+          "aliases": [
+            "5 mg folic acid"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding unpasteurised milk",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding pâté",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Washing fruit and vegetables",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding contact with sick people",
+          "aliases": [
+            "Avoiding chickenpox exposure"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding Zika areas",
+          "aliases": [
+            "Avoiding travel to Zika areas"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mosquito repellent",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Indoor residual spraying",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mosquito-proof screens",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding sheep during lambing",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding painting and solvents",
+          "aliases": [
+            "Avoiding chemical exposure"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding pesticides",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Workplace risk assessment",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Maternity leave",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Teenage pregnancy prevention",
+          "aliases": [
+            "Delaying first pregnancy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding early marriage",
+          "aliases": [
+            "Ending child marriage"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ending female genital mutilation",
+          "aliases": [
+            "Stopping FGM"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Girls' education",
+          "aliases": [
+            "Female education"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Women's empowerment",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Health insurance for pregnant women",
+          "aliases": [
+            "National health insurance"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Male involvement in antenatal care",
+          "aliases": [
+            "Partner involvement"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Antenatal home visits",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mobile phone reminders",
+          "aliases": [
+            "mHealth messaging"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Antenatal booking bloods",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Urine culture in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Growth scans",
+          "aliases": [
+            "Serial growth scans"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine artery Doppler",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Placental localisation scan",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical screening before pregnancy",
+          "aliases": [
+            "Smear test"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaccination before pregnancy",
+          "aliases": [
+            "Pre-pregnancy vaccination"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Varicella vaccination before pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "HPV vaccination",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatitis B vaccination",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Contraception after birth",
+          "aliases": [
+            "Postpartum family planning"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Planning delivery for twins",
+          "aliases": [
+            "Twin pregnancy care"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Specialist care for high-risk pregnancy",
+          "aliases": [
+            "Consultant-led care"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Labetalol",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nifedipine",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Methyldopa",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Insulin in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Metformin in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Progesterone for preterm birth prevention",
+          "aliases": [
+            "Vaginal progesterone"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Antibiotics for preterm rupture of membranes",
+          "aliases": [
+            "Erythromycin"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Treating urinary tract infection in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Treating bacterial vaginosis in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Syphilis treatment in pregnancy",
+          "aliases": [
+            "Benzathine penicillin"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Treating malaria in pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding long-haul flights in late pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Staying active",
+          "aliases": [
+            "Walking"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding contact sports",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Avoiding scuba diving",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -103326,7 +105106,7 @@
           "prompt": "Antenatal or postnatal care?"
         }
       ],
-      "explanation": "Good antenatal care includes early booking, regular checks of blood pressure and urine, screening tests, supplements such as folic acid, and avoiding alcohol and smoking.",
+      "explanation": "Pregnancy is made safer by care before, during and after birth: good preconception and antenatal care with screening, vaccines and supplements, healthy habits, preventing infections such as malaria, and skilled care during labour with prompt treatment of complications.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -108268,6 +110048,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Dysentery",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Amoebiasis",
           "aliases": [
             "Amoebic dysentery"
@@ -108334,6 +110121,13 @@
           "aliases": [
             "Trihalomethanes"
           ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chloramination",
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -109935,9 +111729,7 @@
         },
         {
           "canonicalAnswer": "Food hygiene",
-          "aliases": [
-            "Washing feet"
-          ],
+          "aliases": [],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -109952,6 +111744,15 @@
         {
           "canonicalAnswer": "Personal hygiene",
           "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hair washing",
+          "aliases": [
+            "Shampoo"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -109981,6 +111782,13 @@
           "points": 25,
           "darkHorse": false,
           "explanation": "Prevents trachoma"
+        },
+        {
+          "canonicalAnswer": "Shoe wearing",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
         },
         {
           "canonicalAnswer": "Household cleaning",
@@ -110230,6 +112038,16 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Foot hygiene",
+          "aliases": [
+            "Washing feet",
+            "Foot care"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -110500,6 +112318,322 @@
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Combing hair",
+          "aliases": [
+            "Hair care"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Haircut",
+          "aliases": [
+            "Barbing",
+            "Cutting hair"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Floor sweeping",
+          "aliases": [
+            "Sweeping",
+            "Broom"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mopping",
+          "aliases": [
+            "Mop"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dusting",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vacuuming",
+          "aliases": [
+            "Vacuum cleaner"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Detergent",
+          "aliases": [
+            "Washing powder"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Antiseptic",
+          "aliases": [
+            "Dettol",
+            "Savlon"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chlorhexidine",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcohol wipes",
+          "aliases": [
+            "Alcohol swabs"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Water chlorination",
+          "aliases": [
+            "Chlorine",
+            "Water purification tablets"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Boiling water",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Water filter",
+          "aliases": [
+            "Water filtration"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Autoclave",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bottle sterilising",
+          "aliases": [
+            "Sterilising baby bottles"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cord care",
+          "aliases": [
+            "Umbilical cord care"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tampons",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Wound care",
+          "aliases": [
+            "Wound cleaning"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Head lice infestation",
+          "aliases": [
+            "Head lice",
+            "Lice",
+            "Nits",
+            "Pediculosis capitis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Scabies",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Body lice",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pubic lice",
+          "aliases": [
+            "Crabs"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Impetigo",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Athlete's foot",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Louse-borne typhus",
+          "aliases": [
+            "Epidemic typhus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Conjunctivitis",
+          "aliases": [
+            "Pink eye"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Food poisoning",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hospital-acquired infection",
+          "aliases": [
+            "Healthcare-associated infection",
+            "Nosocomial infection"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "MRSA",
+          "aliases": [
+            "Meticillin-resistant Staphylococcus aureus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clostridioides difficile",
+          "aliases": [
+            "C. difficile",
+            "C diff"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ventilation",
+          "aliases": [
+            "Fresh air"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Overcrowding",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pasteurisation",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Checking expiry dates",
+          "aliases": [
+            "Use-by dates"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Global Handwashing Day",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cleanliness",
+          "aliases": [
+            "Being clean"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Germs",
+          "aliases": [
+            "Microbes"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -110522,7 +112656,7 @@
           "prompt": "Which hygiene practice?"
         }
       ],
-      "explanation": "Sanitation means the safe management of human waste, from latrines and septic tanks to sewers and treatment plants, to break the faecal-oral route of disease.",
+      "explanation": "Hygiene covers the practices and conditions that keep people and their surroundings clean and prevent disease, including handwashing, personal and menstrual hygiene, food and water safety, sanitation, waste disposal and infection control in healthcare.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -110668,9 +112802,7 @@
         },
         {
           "canonicalAnswer": "Food hygiene",
-          "aliases": [
-            "Washing feet"
-          ],
+          "aliases": [],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -110977,6 +113109,15 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Foot hygiene",
+          "aliases": [
+            "Washing feet"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {

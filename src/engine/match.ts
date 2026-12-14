@@ -42,6 +42,7 @@ interface Entry {
 const CONTRAST_PAIRS: [string, string][] = [
   ['hyper', 'hypo'],
   ['enophthalm', 'exophthalm'],
+  ['ostomy', 'otomy'],
   ['esotrop', 'exotrop'],
   ['esophor', 'exophor'],
   ['hypertropia', 'hypermetropia'],
@@ -288,7 +289,10 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
       if (e.tokens.some((t) => t.length === 1 && !toks.includes(t)) || toks.some((t) => t.length === 1 && !e.tokens.includes(t))) continue;
       if (contrastConflict(key, e.key)) continue;
       // Also compare without generic words, so "guillian barre" finds "Guillain-Barré syndrome".
-      const d = Math.min(osaDistance(key, e.key, th), osaDistance(cKey, e.compact, th), e.loose !== e.key ? osaDistance(lKey, e.loose, th) : Infinity);
+      // The shortened form gets the allowance for its own (shorter) length, so "fibroid" can't pass for "thyroid".
+      const thLoose = fuzzyThreshold(Math.min(lKey.length, e.loose.length));
+      const dLoose = e.loose !== e.key && thLoose > 0 ? osaDistance(lKey, e.loose, thLoose) : Infinity;
+      const d = Math.min(osaDistance(key, e.key, th), osaDistance(cKey, e.compact, th), dLoose <= thLoose ? dLoose : Infinity);
       if (d > th) continue;
       if (d < best) {
         best = d;
@@ -364,10 +368,12 @@ function suggestions(key: string, cKey: string, lKey: string, toks: string[], en
     if (e.tokens.some((t) => t.length === 1 && !toks.includes(t)) || toks.some((t) => t.length === 1 && !e.tokens.includes(t))) continue;
     if (contrastConflict(key, e.key)) continue;
     const lim = fuzzyThreshold(Math.min(key.length, e.key.length)) + 1;
+    const limLoose = fuzzyThreshold(Math.min(lKey.length, e.loose.length)) + 1;
+    const dLoose = e.loose !== e.key ? osaDistance(lKey, e.loose, limLoose) : Infinity;
     const d = Math.min(
       osaDistance(key, e.key, lim),
       osaDistance(cKey, e.compact, lim),
-      e.loose !== e.key ? osaDistance(lKey, e.loose, lim) : Infinity,
+      dLoose <= limLoose ? dLoose : Infinity,
     );
     if (d <= lim) { scored.push({ d, i: e.answerIndex }); continue; }
     // Sounds-alike: same consonants in the same order ("gulian bare" ~ "Guillain-Barré").

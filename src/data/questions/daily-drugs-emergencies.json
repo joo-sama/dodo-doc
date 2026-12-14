@@ -606,9 +606,7 @@
     },
     {
      "canonicalAnswer": "Norfloxacin",
-     "aliases": [
-      "Baytril"
-     ],
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -1449,6 +1447,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ornidazole",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Nimorazole",
      "aliases": [],
      "tier": "Consultant",
@@ -1500,12 +1505,40 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Dibekacin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Chlortetracycline",
      "aliases": [
       "Aureomycin"
      ],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methacycline",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rolitetracycline",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meclocycline",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     },
     {
@@ -1517,6 +1550,27 @@
     },
     {
      "canonicalAnswer": "Bacampicillin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Talampicillin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hetacillin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Azidocillin",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -1551,6 +1605,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Enoxacin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fleroxacin",
      "aliases": [],
      "tier": "Professor",
@@ -1573,6 +1634,20 @@
     },
     {
      "canonicalAnswer": "Temafloxacin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Besifloxacin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Finafloxacin",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -1649,6 +1724,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Nadifloxacin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Lascufloxacin",
      "aliases": [],
      "tier": "Professor",
@@ -1712,6 +1794,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Sulfamethizole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Sulfadimidine",
      "aliases": [
       "Sulfamethazine"
@@ -1759,6 +1848,13 @@
     },
     {
      "canonicalAnswer": "Sulfathiazole",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sulfamerazine",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -1925,6 +2021,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Cefroxadine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Cefapirin",
      "aliases": [
       "Cephapirin"
@@ -1990,6 +2093,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Enrofloxacin",
+     "aliases": [
+      "Baytril"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Marbofloxacin",
      "aliases": [],
      "tier": "Professor",
@@ -2005,6 +2117,13 @@
     },
     {
      "canonicalAnswer": "Tilmicosin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tulathromycin",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -2039,6 +2158,20 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Danofloxacin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Apramycin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Fusidic acid cream",
      "aliases": [
       "Fucidin cream"
@@ -2056,6 +2189,13 @@
     },
     {
      "canonicalAnswer": "Sulfamethoxypyridazine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bekanamycin",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -2632,8 +2772,7 @@
     {
      "canonicalAnswer": "Miconazole",
      "aliases": [
-      "Daktarin",
-      "Trosyd"
+      "Daktarin"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -3959,6 +4098,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Tioconazole",
+     "aliases": [
+      "Trosyd"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Isoconazole",
      "aliases": [],
      "tier": "Consultant",
@@ -3973,6 +4121,27 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Butoconazole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Terconazole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bifonazole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Omoconazole",
      "aliases": [],
      "tier": "Professor",
@@ -3981,6 +4150,13 @@
     },
     {
      "canonicalAnswer": "Eberconazole",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flutrimazole",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -4380,6 +4556,20 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Niridazole",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flubendazole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -7246,6 +7436,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Hydroflumethiazide",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Methyclothiazide",
      "aliases": [],
      "tier": "Professor",
@@ -7297,6 +7494,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Enalaprilat",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Esaxerenone",
      "aliases": [],
      "tier": "Professor",
@@ -7333,6 +7537,20 @@
     },
     {
      "canonicalAnswer": "Pinacidil",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dihydralazine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Endralazine",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -8031,6 +8249,13 @@
     },
     {
      "canonicalAnswer": "Inogatran",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Melagatran",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -9145,6 +9370,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Encainide",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Cibenzoline",
      "aliases": [],
      "tier": "Professor",
@@ -9419,6 +9651,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Desirudin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Hirudin",
      "aliases": [],
      "tier": "Consultant",
@@ -9455,6 +9694,13 @@
     },
     {
      "canonicalAnswer": "Parnaparin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reviparin",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -9734,6 +9980,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Melagatran",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Efegatran",
      "aliases": [],
      "tier": "Professor",
@@ -9819,6 +10072,693 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methyldopa",
+     "aliases": [
+      "Aldomet"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Labetalol",
+     "aliases": [
+      "Trandate"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doxazosin",
+     "aliases": [
+      "Cardura"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prazosin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Terazosin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Indoramin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clonidine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Moxonidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rilmenidine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Guanfacine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reserpine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Guanethidine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Minoxidil",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium nitroprusside",
+     "aliases": [
+      "Nitroprusside"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phentolamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenoxybenzamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diazoxide",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fenoldopam",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urapidil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketanserin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trimetaphan",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Indapamide",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amiloride",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Triamterene",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Xipamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chlorothiazide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyclopenthiazide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ethacrynic acid",
+     "aliases": [
+      "Etacrynic acid"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Irbesartan",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Telmisartan",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Olmesartan",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eprosartan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Azilsartan",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aliskiren",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benazepril",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Imidapril",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Moexipril",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cilazapril",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zofenopril",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lercanidipine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lacidipine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nicardipine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clevidipine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Isradipine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nimodipine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nisoldipine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Celiprolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pindolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acebutolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxprenolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Betaxolol",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Timolol",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasopressin",
+     "aliases": [
+      "Antidiuretic hormone",
+      "Pitressin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Terlipressin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenylephrine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metaraminol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ephedrine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Midodrine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angiotensin II",
+     "aliases": [
+      "Giapreza"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Droxidopa",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bosentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ambrisentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Macitentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sildenafil for pulmonary hypertension",
+     "aliases": [
+      "Sildenafil",
+      "Revatio"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tadalafil for pulmonary hypertension",
+     "aliases": [
+      "Tadalafil",
+      "Adcirca"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Riociguat",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selexipag",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Treprostinil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sotatercept",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bezafibrate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Colesevelam",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Colestipol",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Omega-3 acid ethyl esters",
+     "aliases": [
+      "Omacor"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Probucol",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obicetrapib",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pelacarsen",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Olpasiran",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Volanesorsen",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Plozasiran",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Patisiran",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eplontersen",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inotersen",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aprocitentan",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Baxdrostat",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zilebesiran",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Idarucizumab",
+     "aliases": [
+      "Praxbind"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Andexanet alfa",
+     "aliases": [
+      "Andexxa",
+      "Ondexxya"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Protamine sulfate",
+     "aliases": [
+      "Protamine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Digoxin-specific antibody fragments",
+     "aliases": [
+      "Digibind",
+      "DigiFab",
+      "Digoxin immune Fab"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pentoxifylline",
+     "aliases": [
+      "Oxpentifylline"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Naftidrofuryl",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ajmaline",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desmoteplase",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -9881,7 +10821,7 @@
      "prompt": "Which thrombolytic?"
     }
    ],
-   "explanation": "Heart disease is treated with drugs for angina, heart failure and abnormal rhythms, plus aspirin and statins to prevent further heart attacks.",
+   "explanation": "Cardiovascular drugs act on the heart and blood vessels or blood clotting, and include antihypertensives, anti-anginals, antiarrhythmics, heart failure drugs, lipid-lowering drugs, inotropes and vasopressors, anticoagulants, antiplatelets and thrombolytics.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -12099,6 +13039,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Flufenamic acid",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Niflumic acid",
      "aliases": [],
      "tier": "Professor",
@@ -12275,6 +13222,13 @@
     },
     {
      "canonicalAnswer": "Cebranopadol",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eptazocine",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -12483,9 +13437,7 @@
     },
     {
      "canonicalAnswer": "Prilocaine",
-     "aliases": [
-      "Pramoxine"
-     ],
+     "aliases": [],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -12515,11 +13467,7 @@
     },
     {
      "canonicalAnswer": "Levobupivacaine",
-     "aliases": [
-      "Hyperbaric bupivacaine",
-      "Bupivacaine heavy",
-      "Marcaine heavy"
-     ],
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -12839,6 +13787,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Pramocaine",
+     "aliases": [
+      "Pramoxine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Butacaine",
      "aliases": [],
      "tier": "Professor",
@@ -12938,6 +13895,24 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Fomocaine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heavy bupivacaine",
+     "aliases": [
+      "Hyperbaric bupivacaine",
+      "Bupivacaine heavy",
+      "Marcaine heavy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Prilocaine with felypressin",
      "aliases": [
       "Citanest"
@@ -12954,6 +13929,1078 @@
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fentanyl",
+     "aliases": [
+      "Sublimaze"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Morphine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Remifentanil",
+     "aliases": [
+      "Ultiva"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alfentanil",
+     "aliases": [
+      "Rapifen"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sufentanil",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxycodone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diamorphine",
+     "aliases": [
+      "Heroin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pethidine",
+     "aliases": [
+      "Meperidine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydromorphone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tramadol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Codeine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Buprenorphine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methadone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paracetamol",
+     "aliases": [
+      "Acetaminophen",
+      "IV paracetamol"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ibuprofen",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diclofenac",
+     "aliases": [
+      "Voltarol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parecoxib",
+     "aliases": [
+      "Dynastat"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketorolac",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metamizole",
+     "aliases": [
+      "Dipyrone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Magnesium sulfate",
+     "aliases": [
+      "Magnesium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clonidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gabapentin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pregabalin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suxamethonium",
+     "aliases": [
+      "Succinylcholine",
+      "Scoline"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rocuronium",
+     "aliases": [
+      "Esmeron"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atracurium",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cisatracurium",
+     "aliases": [
+      "Nimbex"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vecuronium",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pancuronium",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mivacurium",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tubocurarine",
+     "aliases": [
+      "Curare"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neostigmine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sugammadex",
+     "aliases": [
+      "Bridion"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glycopyrronium",
+     "aliases": [
+      "Glycopyrrolate"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atropine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Edrophonium",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ondansetron",
+     "aliases": [
+      "Zofran"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexamethasone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyclizine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metoclopramide",
+     "aliases": [
+      "Maxolon"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prochlorperazine",
+     "aliases": [
+      "Stemetil"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Droperidol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Granisetron",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aprepitant",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palonosetron",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haloperidol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Promethazine",
+     "aliases": [
+      "Phenergan"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Naloxone",
+     "aliases": [
+      "Narcan"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flumazenil",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adrenaline",
+     "aliases": [
+      "IV adrenaline",
+      "Epinephrine",
+      "IV epinephrine"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Noradrenaline",
+     "aliases": [
+      "Norepinephrine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ephedrine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenylephrine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metaraminol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasopressin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dobutamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dopamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Isoprenaline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Milrinone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Labetalol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Esmolol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metoprolol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glyceryl trinitrate",
+     "aliases": [
+      "GTN"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydralazine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium nitroprusside",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amiodarone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adenosine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Digoxin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcium chloride",
+     "aliases": [
+      "Calcium gluconate"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium bicarbonate",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Potassium chloride",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hartmann's solution",
+     "aliases": [
+      "Compound sodium lactate",
+      "Ringer's lactate"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Normal saline",
+     "aliases": [
+      "Sodium chloride 0.9%",
+      "Saline"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Plasma-Lyte",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gelofusine",
+     "aliases": [
+      "Gelatin solution"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Albumin",
+     "aliases": [
+      "Human albumin solution"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glucose",
+     "aliases": [
+      "Dextrose"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxygen",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heparin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Protamine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tranexamic acid",
+     "aliases": [
+      "TXA"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enoxaparin",
+     "aliases": [
+      "Low molecular weight heparin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fibrinogen concentrate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prothrombin complex concentrate",
+     "aliases": [
+      "Beriplex",
+      "Octaplex"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vitamin K",
+     "aliases": [
+      "Phytomenadione"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desmopressin",
+     "aliases": [
+      "DDAVP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aprotinin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insulin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrocortisone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cefuroxime",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cefazolin",
+     "aliases": [
+      "Cephazolin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Co-amoxiclav",
+     "aliases": [
+      "Augmentin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gentamicin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metronidazole",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Teicoplanin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vancomycin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flucloxacillin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clindamycin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ceftriaxone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amoxicillin",
+     "aliases": [
+      "Ampicillin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chlorhexidine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Povidone-iodine",
+     "aliases": [
+      "Betadine",
+      "Iodine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxytocin",
+     "aliases": [
+      "Syntocinon"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ergometrine",
+     "aliases": [
+      "Syntometrine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carboprost",
+     "aliases": [
+      "Hemabate"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Misoprostol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbetocin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Terbutaline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Salbutamol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dantrolene",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intralipid",
+     "aliases": [
+      "Lipid emulsion"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methylene blue",
+     "aliases": [
+      "Methylthioninium chloride"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Indocyanine green",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Patent blue dye",
+     "aliases": [
+      "Isosulfan blue"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Radiocontrast",
+     "aliases": [
+      "Contrast medium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyaluronidase",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mannitol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Furosemide",
+     "aliases": [
+      "Frusemide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phenytoin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levetiracetam",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glucagon",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyoscine butylbromide",
+     "aliases": [
+      "Buscopan"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diazepam",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lorazepam",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Temazepam",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chlorphenamine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Famotidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Omeprazole",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium citrate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Physostigmine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methoxamine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nimodipine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levosimendan",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mitomycin C",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fibrin sealant",
+     "aliases": [
+      "Tisseel"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Botulinum toxin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Triamcinolone injection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methylprednisolone",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -12961,23 +15008,6 @@
      "answer": "Prednisolone",
      "aliases": [],
      "explanation": "A steroid, not classed as an analgesic."
-    },
-    {
-     "answer": "Naloxone",
-     "aliases": [],
-     "explanation": "Reverses opioids and can precipitate pain."
-    },
-    {
-     "answer": "Promethazine",
-     "aliases": [
-      "Phenergan"
-     ],
-     "explanation": "An antihistamine that sedates but gives no analgesia."
-    },
-    {
-     "answer": "Amoxicillin",
-     "aliases": [],
-     "explanation": "Treats infection, not pain itself."
     }
    ],
    "vagueAnswers": [
@@ -12994,7 +15024,7 @@
      "prompt": "Which one?"
     }
    ],
-   "explanation": "General anaesthetics such as propofol and sevoflurane cause unconsciousness, while local anaesthetics such as lidocaine block nerve conduction in one area.",
+   "explanation": "Theatre drugs include general and local anaesthetics, opioids, muscle relaxants and their reversal agents, antiemetics, drugs to support blood pressure, antibiotics given as prophylaxis and drugs that control bleeding.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -17345,6 +19375,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Armodafinil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Mazindol",
      "aliases": [],
      "tier": "Professor",
@@ -17370,6 +19407,20 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexmethylphenidate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbidopa",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -21577,6 +23628,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Spartalizumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Sasanlimab",
      "aliases": [],
      "tier": "Professor",
@@ -21676,6 +23734,13 @@
     },
     {
      "canonicalAnswer": "Telisotuzumab vedotin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Disitamab vedotin",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -21822,6 +23887,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Namilumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Gefurulimab",
      "aliases": [],
      "tier": "Professor",
@@ -21892,6 +23964,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Racotumomab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Pemtumomab",
      "aliases": [],
      "tier": "Professor",
@@ -21941,6 +24020,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Dalotuzumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Onartuzumab",
      "aliases": [],
      "tier": "Professor",
@@ -21969,6 +24055,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Lirilumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Monalizumab",
      "aliases": [],
      "tier": "Professor",
@@ -21984,6 +24077,13 @@
     },
     {
      "canonicalAnswer": "Urelumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Varlilumab",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -22025,6 +24125,27 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Tabalumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Epratuzumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ocaratuzumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Veltuzumab",
      "aliases": [],
      "tier": "Professor",
@@ -22046,6 +24167,20 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Matuzumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ertumaxomab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Pexelizumab",
      "aliases": [],
      "tier": "Professor",
@@ -22054,6 +24189,13 @@
     },
     {
      "canonicalAnswer": "Sifalimumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rontalizumab",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -22074,6 +24216,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ponezumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Quilizumab",
      "aliases": [],
      "tier": "Professor",
@@ -22082,6 +24231,13 @@
     },
     {
      "canonicalAnswer": "Ligelizumab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dacetuzumab",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -22103,6 +24259,13 @@
     },
     {
      "canonicalAnswer": "Inolimomab",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Siplizumab",
      "aliases": [],
      "tier": "Professor",
      "points": 100,
@@ -22262,6 +24425,13 @@
      "aliases": [
       "Cablivi"
      ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nimotuzumab",
+     "aliases": [],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -27114,9 +29284,7 @@
     },
     {
      "canonicalAnswer": "Lovastatin",
-     "aliases": [
-      "Compactin"
-     ],
+     "aliases": [],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false,
@@ -27607,6 +29775,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Viomycin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Novobiocin",
      "aliases": [],
      "tier": "Professor",
@@ -27688,6 +29863,15 @@
     {
      "canonicalAnswer": "Pentostatin",
      "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mevastatin",
+     "aliases": [
+      "Compactin"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
@@ -31891,6 +34075,20 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ampicillin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cloxacillin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Cefalexin",
      "aliases": [
       "Cephalexin",
@@ -32224,6 +34422,15 @@
      "canonicalAnswer": "Ascoril",
      "aliases": [
       "Salbutamol-bromhexine-guaifenesin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bromhexine",
+     "aliases": [
+      "Bisolvon"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -34872,7 +37079,15 @@
     {
      "canonicalAnswer": "Sitagliptin-metformin",
      "aliases": [
-      "Janumet",
+      "Janumet"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vildagliptin-metformin",
+     "aliases": [
       "Galvus Met",
       "Eucreas"
      ],
@@ -34892,8 +37107,7 @@
     {
      "canonicalAnswer": "Dapagliflozin-metformin",
      "aliases": [
-      "Xigduo",
-      "Synjardy"
+      "Xigduo"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -34903,6 +37117,15 @@
      "canonicalAnswer": "Empagliflozin-linagliptin",
      "aliases": [
       "Glyxambi"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Empagliflozin-metformin",
+     "aliases": [
+      "Synjardy"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -35278,6 +37501,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Elagolix",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Anastrozole",
      "aliases": [],
      "tier": "Registrar",
@@ -35493,6 +37723,13 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nilutamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -35790,6 +38027,869 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levothyroxine",
+     "aliases": [
+      "Thyroxine",
+      "Eltroxin",
+      "L-thyroxine",
+      "Synthroid"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liothyronine",
+     "aliases": [
+      "T3",
+      "Cytomel"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desiccated thyroid extract",
+     "aliases": [
+      "Armour Thyroid"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thyrotropin alfa",
+     "aliases": [
+      "Recombinant TSH",
+      "Thyrogen"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Radioactive iodine",
+     "aliases": [
+      "Radioiodine",
+      "Iodine-131",
+      "I-131"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrocortisone",
+     "aliases": [
+      "Plenadren",
+      "Efmody"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prednisolone",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prednisone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexamethasone",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fludrocortisone",
+     "aliases": [
+      "Florinef"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methylprednisolone",
+     "aliases": [
+      "Solu-Medrol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cortisone acetate",
+     "aliases": [
+      "Cortisone"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Betamethasone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tetracosactide",
+     "aliases": [
+      "Synacthen",
+      "Cosyntropin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Testosterone",
+     "aliases": [
+      "Sustanon",
+      "Nebido",
+      "Testogel",
+      "Testosterone undecanoate",
+      "Testosterone enanthate"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oestradiol",
+     "aliases": [
+      "Estradiol",
+      "Estrogen",
+      "Oestrogen"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Conjugated oestrogens",
+     "aliases": [
+      "Premarin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ethinylestradiol",
+     "aliases": [
+      "Ethinyl estradiol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Progesterone",
+     "aliases": [
+      "Utrogestan",
+      "Cyclogest"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Medroxyprogesterone acetate",
+     "aliases": [
+      "Provera",
+      "Depo-Provera",
+      "Sayana Press"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Norethisterone",
+     "aliases": [
+      "Norethindrone",
+      "Primolut N"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levonorgestrel",
+     "aliases": [
+      "Mirena"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desogestrel",
+     "aliases": [
+      "Cerazette"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Etonogestrel",
+     "aliases": [
+      "Nexplanon",
+      "Implanon"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dydrogesterone",
+     "aliases": [
+      "Duphaston"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drospirenone",
+     "aliases": [
+      "Yasmin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dienogest",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tibolone",
+     "aliases": [
+      "Livial"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Megestrol acetate",
+     "aliases": [
+      "Megace"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fezolinetant",
+     "aliases": [
+      "Veoza"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Elinzanetant",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Somatropin",
+     "aliases": [
+      "Growth hormone",
+      "Genotropin",
+      "Norditropin",
+      "Humatrope"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Somapacitan",
+     "aliases": [
+      "Sogroya"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Somatrogon",
+     "aliases": [
+      "Ngenla"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lonapegsomatropin",
+     "aliases": [
+      "Skytrofa"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mecasermin",
+     "aliases": [
+      "Increlex",
+      "IGF-1"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tesamorelin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Macimorelin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasopressin",
+     "aliases": [
+      "Antidiuretic hormone",
+      "ADH",
+      "Pitressin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxytocin",
+     "aliases": [
+      "Syntocinon"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbetocin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glucagon",
+     "aliases": [
+      "GlucaGen",
+      "Baqsimi"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dasiglucagon",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alendronic acid",
+     "aliases": [
+      "Alendronate",
+      "Fosamax"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zoledronic acid",
+     "aliases": [
+      "Zoledronate",
+      "Aclasta",
+      "Zometa"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Risedronate",
+     "aliases": [
+      "Actonel"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ibandronic acid",
+     "aliases": [
+      "Ibandronate",
+      "Bonviva"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pamidronate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Denosumab",
+     "aliases": [
+      "Prolia",
+      "Xgeva"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Teriparatide",
+     "aliases": [
+      "Forteo",
+      "Forsteo"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Abaloparatide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Romosozumab",
+     "aliases": [
+      "Evenity"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Strontium ranelate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcitonin",
+     "aliases": [
+      "Salmon calcitonin",
+      "Miacalcic"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcitriol",
+     "aliases": [
+      "Rocaltrol"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alfacalcidol",
+     "aliases": [
+      "One-Alpha"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Colecalciferol",
+     "aliases": [
+      "Cholecalciferol",
+      "Vitamin D3"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ergocalciferol",
+     "aliases": [
+      "Vitamin D2"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paricalcitol",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcium gluconate",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Burosumab",
+     "aliases": [
+      "Crysvita"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parathyroid hormone",
+     "aliases": [
+      "Natpara"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palopegteriparatide",
+     "aliases": [
+      "Yorvipath"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encaleret",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Asfotase alfa",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gonadorelin",
+     "aliases": [
+      "GnRH"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nafarelin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Buserelin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Histrelin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Human chorionic gonadotrophin",
+     "aliases": [
+      "hCG",
+      "Pregnyl",
+      "Ovitrelle"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Follitropin alfa",
+     "aliases": [
+      "FSH injections",
+      "Gonal-f"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menotrophin",
+     "aliases": [
+      "hMG",
+      "Menopur"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lutropin alfa",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corifollitropin alfa",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metyrosine",
+     "aliases": [
+      "Metirosine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doxazosin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Setmelanotide",
+     "aliases": [
+      "Imcivree"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Metreleptin",
+     "aliases": [
+      "Myalept"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Orlistat",
+     "aliases": [
+      "Xenical"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phentermine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selenium",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Telotristat ethyl",
+     "aliases": [
+      "Xermelo"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lutetium-177 dotatate",
+     "aliases": [
+      "Lutathera"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Everolimus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Streptozocin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paltusotine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lenvatinib",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sorafenib",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vandetanib",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cabozantinib",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selpercatinib",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dehydroepiandrosterone",
+     "aliases": [
+      "DHEA",
+      "Prasterone"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxandrolone",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nandrolone",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methyltestosterone",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Protirelin",
+     "aliases": [
+      "TRH"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corticorelin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tildacerfont",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydroxyprogesterone caproate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ethinylestradiol-cyproterone",
+     "aliases": [
+      "Dianette",
+      "Co-cyprindiol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -35827,7 +38927,7 @@
      "prompt": "Which one?"
     }
    ],
-   "explanation": "Metformin is the usual first drug for type 2 diabetes, while people with type 1 diabetes need insulin to survive.",
+   "explanation": "Endocrine drugs treat disorders of the hormone glands and metabolism, including diabetes, thyroid, adrenal, pituitary, sex hormone and bone disorders; many are hormones or hormone replacements, such as insulin, levothyroxine and hydrocortisone, or drugs that block hormone production or action.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -36256,6 +39356,13 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nilutamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -38385,6 +41492,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Umeclidinium",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Flutiform",
      "aliases": [
       "Fluticasone-formoterol"
@@ -38455,6 +41569,13 @@
       "Ipratropium-salbutamol",
       "Duolin"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prednisone",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -38558,6 +41679,567 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Umeclidinium bromide",
+     "aliases": [
+      "Incruse"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aclidinium",
+     "aliases": [
+      "Eklira",
+      "Tudorza"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Revefenacin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Olodaterol",
+     "aliases": [
+      "Striverdi"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anoro",
+     "aliases": [
+      "Umeclidinium-vilanterol"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ultibro",
+     "aliases": [
+      "Indacaterol-glycopyrronium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duaklir",
+     "aliases": [
+      "Aclidinium-formoterol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spiolto",
+     "aliases": [
+      "Tiotropium-olodaterol",
+      "Stiolto"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bevespi",
+     "aliases": [
+      "Glycopyrronium-formoterol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Breztri",
+     "aliases": [
+      "Trixeo",
+      "Budesonide-glycopyrronium-formoterol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Roflumilast",
+     "aliases": [
+      "Daxas"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ensifentrine",
+     "aliases": [
+      "Ohtuvayre"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Carbocisteine",
+     "aliases": [
+      "Carbocysteine",
+      "Mucodyne"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erdosteine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acetylcysteine",
+     "aliases": [
+      "N-acetylcysteine",
+      "NAC"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dornase alfa",
+     "aliases": [
+      "Pulmozyme",
+      "DNase"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertonic saline",
+     "aliases": [
+      "Nebulised hypertonic saline"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Codeine linctus",
+     "aliases": [
+      "Codeine cough syrup"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dextromethorphan",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pholcodine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Guaifenesin",
+     "aliases": [
+      "Guaiphenesin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bromhexine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ambroxol",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benzonatate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Noscapine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gefapixant",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Simple linctus",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Levodropropizine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Butamirate",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pirfenidone",
+     "aliases": [
+      "Esbriet"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nintedanib",
+     "aliases": [
+      "Ofev"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nerandomilast",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bosentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ambrisentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Macitentan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sildenafil for pulmonary hypertension",
+     "aliases": [
+      "Sildenafil",
+      "Revatio"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tadalafil for pulmonary hypertension",
+     "aliases": [
+      "Tadalafil",
+      "Adcirca"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Riociguat",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Selexipag",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Epoprostenol",
+     "aliases": [
+      "Flolan"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Treprostinil",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Iloprost",
+     "aliases": [
+      "Ventavis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sotatercept",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ivacaftor",
+     "aliases": [
+      "Kalydeco"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lumacaftor-ivacaftor",
+     "aliases": [
+      "Orkambi"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tezacaftor-ivacaftor",
+     "aliases": [
+      "Symkevi",
+      "Symdeko"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Elexacaftor-tezacaftor-ivacaftor",
+     "aliases": [
+      "Kaftrio",
+      "Trikafta"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vanzacaftor-tezacaftor-deutivacaftor",
+     "aliases": [
+      "Alyftrek"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inhaled mannitol",
+     "aliases": [
+      "Bronchitol"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inhaled tobramycin",
+     "aliases": [
+      "Tobi",
+      "Nebulised tobramycin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inhaled aztreonam",
+     "aliases": [
+      "Cayston"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nebulised colistimethate",
+     "aliases": [
+      "Promixin",
+      "Inhaled colistin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doxapram",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caffeine citrate",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Almitrine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poractant alfa",
+     "aliases": [
+      "Curosurf"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Beractant",
+     "aliases": [
+      "Survanta"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calfactant",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pulmonary surfactant",
+     "aliases": [
+      "Surfactant"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alpha-1 antitrypsin augmentation",
+     "aliases": [
+      "Alpha-1 proteinase inhibitor",
+      "Prolastin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inhaled nitric oxide",
+     "aliases": [
+      "Nitric oxide",
+      "iNO"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pseudoephedrine",
+     "aliases": [
+      "Sudafed"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Xylometazoline",
+     "aliases": [
+      "Otrivine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oxymetazoline",
+     "aliases": [
+      "Afrin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Azelastine nasal spray",
+     "aliases": [
+      "Azelastine",
+      "Dymista"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oral salbutamol",
+     "aliases": [
+      "Salbutamol syrup"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -38603,7 +42285,7 @@
      "prompt": "Which ingredient?"
     }
    ],
-   "explanation": "Asthma treatment combines inhaled steroids to control airway inflammation with bronchodilators such as salbutamol for quick relief.",
+   "explanation": "Respiratory drugs treat diseases of the airways and lungs, including bronchodilators and inhaled steroids for asthma and COPD, cough and mucus medicines, antifibrotics, pulmonary hypertension drugs, cystic fibrosis modulators, surfactant and respiratory stimulants.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -38681,9 +42363,7 @@
      "canonicalAnswer": "Chlorphenamine",
      "aliases": [
       "Chlorpheniramine",
-      "Piriton",
-      "Dexchlorphenamine",
-      "Polaramine"
+      "Piriton"
      ],
      "tier": "Student",
      "points": 10,
@@ -39035,6 +42715,16 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Dexchlorpheniramine",
+     "aliases": [
+      "Dexchlorphenamine",
+      "Polaramine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Chlorcyclizine",
      "aliases": [],
      "tier": "Professor",
@@ -39181,6 +42871,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Prednisone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Dupilumab",
      "aliases": [
       "Dupixent"
@@ -39259,6 +42956,202 @@
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Salbutamol",
+     "aliases": [
+      "Albuterol",
+      "Ventolin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clobetasone",
+     "aliases": [
+      "Eumovate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Betamethasone valerate cream",
+     "aliases": [
+      "Betnovate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clobetasol",
+     "aliases": [
+      "Dermovate"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calamine lotion",
+     "aliases": [
+      "Calamine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Budesonide orodispersible tablets",
+     "aliases": [
+      "Jorveza"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cromoglicate eye drops",
+     "aliases": [
+      "Opticrom"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketotifen eye drops",
+     "aliases": [
+      "Zaditen"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antazoline eye drops",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dexamethasone eye drops",
+     "aliases": [
+      "Maxidex"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loteprednol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fluorometholone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cimetidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nizatidine",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zafirlukast",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pranlukast",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zileuton",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Doxepin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cetirizine eye drops",
+     "aliases": [
+      "Zerviate"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sodium cromoglicate oral",
+     "aliases": [
+      "Nalcrom"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cetirizine-pseudoephedrine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loratadine-pseudoephedrine",
+     "aliases": [
+      "Clarinase"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fexofenadine-pseudoephedrine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Saline nasal rinse",
+     "aliases": [
+      "Nasal douching",
+      "Sinus rinse"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -39304,7 +43197,7 @@
      "prompt": "Which ingredient?"
     }
    ],
-   "explanation": "Antihistamines treat mild allergies, but adrenaline injected into the thigh muscle is the first-line treatment for anaphylaxis.",
+   "explanation": "Antihistamines, steroid nasal sprays and anti-allergy eye drops treat hay fever and mild reactions, while adrenaline injected into the thigh muscle is the first-line treatment for anaphylaxis.",
    "references": [],
    "reviewStatus": "Unreviewed",
    "lastReviewed": null
@@ -42160,6 +46053,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Ornidazole",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Iodoquinol",
      "aliases": [],
      "tier": "Professor",
@@ -42241,6 +46141,13 @@
      ],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrocortisone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -42336,8 +46243,7 @@
      "canonicalAnswer": "Chlorphenamine",
      "aliases": [
       "Chlorpheniramine",
-      "Piriton",
-      "Polaramine"
+      "Piriton"
      ],
      "tier": "Student",
      "points": 10,
@@ -43707,6 +47613,15 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Dexchlorpheniramine",
+     "aliases": [
+      "Polaramine"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Pheniramine",
      "aliases": [],
      "tier": "Consultant",
@@ -43847,6 +47762,34 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prazepam",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Medazepam",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ketazolam",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clotiazepam",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     },
     {
@@ -50236,6 +54179,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Dexchlorpheniramine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Alimemazine",
      "aliases": [
       "Trimeprazine"
@@ -50409,6 +54359,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Armodafinil",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -54550,6 +58507,15 @@
      "canonicalAnswer": "Pulse oximeter",
      "aliases": [
       "Check oxygen levels"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rest",
+     "aliases": [
+      "Rest the injury"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -62246,8 +66212,7 @@
     {
      "canonicalAnswer": "Novichok",
      "aliases": [
-      "Nerve agent",
-      "VX"
+      "Nerve agent"
      ],
      "tier": "Professor",
      "points": 100,
@@ -62784,6 +66749,15 @@
      ],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VX nerve agent",
+     "aliases": [
+      "VX"
+     ],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     },
     {
@@ -67496,6 +71470,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Donkey",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Hamster",
      "aliases": [],
      "tier": "Consultant",
@@ -69245,8 +73226,7 @@
     {
      "canonicalAnswer": "Swallowing a coin",
      "aliases": [
-      "Coin ingestion",
-      "Safety pin"
+      "Coin ingestion"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -70242,6 +74222,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Baseball",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "American football",
      "aliases": [],
      "tier": "Consultant",
@@ -70903,6 +74890,15 @@
      ],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Swallowing a pin",
+     "aliases": [
+      "Safety pin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     },
     {
@@ -73112,6 +77108,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Needle holder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Dressing trolley",
      "aliases": [],
      "tier": "Registrar",
@@ -73389,6 +77392,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ice machine",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     },
     {
@@ -76800,6 +80810,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Homicidal thoughts",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -80546,6 +84563,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Triceps tendon rupture",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Patellar tendon rupture",
      "aliases": [],
      "tier": "Consultant",
@@ -80554,6 +84578,13 @@
     },
     {
      "canonicalAnswer": "Quadriceps tendon rupture",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ankle dislocation",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -80750,6 +84781,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Neck laceration",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Penetrating neck injury",
      "aliases": [],
      "tier": "Registrar",
@@ -80820,6 +84858,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Scrotal haematoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Friction burn",
      "aliases": [],
      "tier": "Registrar",
@@ -80831,6 +84876,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haematoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {
@@ -88765,6 +92817,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Speech",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "Gait",
      "aliases": [],
      "tier": "Registrar",
@@ -89057,6 +93116,13 @@
     },
     {
      "canonicalAnswer": "Posturing",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Height",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -91136,6 +95202,13 @@
      "aliases": [
       "Tetanus"
      ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cellulitis",
+     "aliases": [],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -94324,6 +98397,13 @@
      "darkHorse": false
     },
     {
+     "canonicalAnswer": "Aneurysm clipping",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
      "canonicalAnswer": "ERCP",
      "aliases": [],
      "tier": "Registrar",
@@ -94632,6 +98712,13 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enema",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     },
     {

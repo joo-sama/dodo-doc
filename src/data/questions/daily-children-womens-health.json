@@ -1542,9 +1542,7 @@
           "canonicalAnswer": "Ears",
           "aliases": [
             "Ear shape",
-            "Low-set ears",
-            "Skull shape",
-            "Moulding"
+            "Low-set ears"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -2261,6 +2259,25 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Colour",
+          "aliases": [
+            "Cyanosis",
+            "Pallor"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mouth",
+          "aliases": [
+            "Mouth examination"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Nose",
           "aliases": [
             "Nostrils"
@@ -2273,6 +2290,15 @@
           "canonicalAnswer": "Face",
           "aliases": [
             "Facial symmetry"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neck",
+          "aliases": [
+            "Neck examination"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -2326,6 +2352,16 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Head shape",
+          "aliases": [
+            "Skull shape",
+            "Moulding"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Birthmarks",
           "aliases": [
             "Birthmark"
@@ -2347,6 +2383,15 @@
         {
           "canonicalAnswer": "Posture",
           "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Movements",
+          "aliases": [
+            "Spontaneous movements"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -2503,6 +2548,15 @@
           "canonicalAnswer": "Sternocleidomastoid tumour",
           "aliases": [
             "Torticollis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nipples",
+          "aliases": [
+            "Nipple spacing"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -2703,6 +2757,15 @@
           "canonicalAnswer": "Arm movements",
           "aliases": [
             "Symmetrical arm movements"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fractures",
+          "aliases": [
+            "Birth injuries"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -3009,6 +3072,22 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Gestational age",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stools",
+          "aliases": [
+            "Stool colour"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Urine colour",
           "aliases": [],
           "tier": "Registrar",
@@ -3059,6 +3138,16 @@
         {
           "canonicalAnswer": "Respiratory distress",
           "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Haemoglobin",
+          "aliases": [
+            "Full blood count",
+            "FBC"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -3231,9 +3320,7 @@
         },
         {
           "canonicalAnswer": "Ear position",
-          "aliases": [
-            "Dextrocardia"
-          ],
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -3706,6 +3793,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Heart position",
+          "aliases": [
+            "Dextrocardia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Precordial thrill",
           "aliases": [
             "Thrill"
@@ -3753,6 +3849,13 @@
         },
         {
           "canonicalAnswer": "Ammonia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Newborn eye screening",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -4058,6 +4161,13 @@
           "aliases": [
             "MUAC"
           ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest circumference",
+          "aliases": [],
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
@@ -4594,9 +4704,7 @@
           "aliases": [
             "Hearing test",
             "Hearing screening",
-            "Otoacoustic emissions",
-            "Auditory brainstem response",
-            "ABR"
+            "Otoacoustic emissions"
           ],
           "tier": "Student",
           "points": 10,
@@ -5084,6 +5192,16 @@
           "canonicalAnswer": "Cranial ultrasound",
           "aliases": [
             "Head ultrasound"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hearing re-test",
+          "aliases": [
+            "Auditory brainstem response",
+            "ABR"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -8647,8 +8765,7 @@
         {
           "canonicalAnswer": "Multiple endocrine neoplasia type 2B",
           "aliases": [
-            "MEN2B",
-            "MEN2A"
+            "MEN2B"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -9042,8 +9159,7 @@
         {
           "canonicalAnswer": "48,XXXY syndrome",
           "aliases": [
-            "XXXY syndrome",
-            "XXYY syndrome"
+            "XXXY syndrome"
           ],
           "tier": "Professor",
           "points": 100,
@@ -9349,8 +9465,7 @@
           "canonicalAnswer": "Medium-chain acyl-CoA dehydrogenase deficiency",
           "aliases": [
             "MCADD",
-            "MCAD deficiency",
-            "Long-chain 3-hydroxyacyl-CoA dehydrogenase deficiency"
+            "MCAD deficiency"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -9506,6 +9621,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Haemochromatosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Ornithine transcarbamylase deficiency",
           "aliases": [
             "OTC deficiency"
@@ -9592,6 +9714,15 @@
           "canonicalAnswer": "Multiple endocrine neoplasia type 1",
           "aliases": [
             "MEN1"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Multiple endocrine neoplasia type 2A",
+          "aliases": [
+            "MEN2A"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -9903,13 +10034,6 @@
         },
         {
           "canonicalAnswer": "Fraser syndrome",
-          "aliases": [],
-          "tier": "Consultant",
-          "points": 75,
-          "darkHorse": false
-        },
-        {
-          "canonicalAnswer": "Opitz G/BBB syndrome",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -10244,6 +10368,15 @@
           "canonicalAnswer": "Very long-chain acyl-CoA dehydrogenase deficiency",
           "aliases": [
             "VLCADD"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "LCHAD deficiency",
+          "aliases": [
+            "Long-chain 3-hydroxyacyl-CoA dehydrogenase deficiency"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -10609,6 +10742,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "KBG syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Wiedemann-Steiner syndrome",
           "aliases": [],
           "tier": "Consultant",
@@ -10781,6 +10921,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "48,XXYY syndrome",
+          "aliases": [
+            "XXYY syndrome"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Pentasomy X",
           "aliases": [
             "49,XXXXX"
@@ -10927,6 +11076,13 @@
         },
         {
           "canonicalAnswer": "Blue rubber bleb naevus syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "CLOVES syndrome",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -11187,6 +11343,13 @@
         },
         {
           "canonicalAnswer": "Neu-Laxova syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Roberts syndrome",
           "aliases": [],
           "tier": "Professor",
           "points": 100,
@@ -12875,6 +13038,20 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Tracheal agenesis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary agenesis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Lung cyst",
           "aliases": [],
           "tier": "Registrar",
@@ -13333,6 +13510,13 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Exencephaly",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -13807,6 +13991,13 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Absent ribs",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -15134,6 +15325,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Eating",
+          "aliases": [
+            "Feeding"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Swimming",
           "aliases": [],
           "tier": "Student",
@@ -15142,6 +15342,13 @@
         },
         {
           "canonicalAnswer": "Dancing",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Playing",
           "aliases": [],
           "tier": "Student",
           "points": 10,
@@ -15159,6 +15366,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Climbing",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         },
         {
@@ -15199,6 +15413,27 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Kicking",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Throwing",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Catching",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Jumping off a step",
           "aliases": [],
           "tier": "Foundation",
@@ -15214,6 +15449,13 @@
         },
         {
           "canonicalAnswer": "Stopping and turning when running",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balancing",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
@@ -15295,6 +15537,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Painting",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         },
         {
@@ -15715,6 +15964,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Knowing age",
+          "aliases": [
+            "Saying age"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Knowing first and last name",
           "aliases": [],
           "tier": "Foundation",
@@ -15778,6 +16036,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Asking for the toilet",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Saying own name",
           "aliases": [],
           "tier": "Foundation",
@@ -15798,6 +16063,20 @@
           ],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nodding",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shaking head",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         },
         {
@@ -16129,6 +16408,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Screwing a lid",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Using a zipper",
           "aliases": [],
           "tier": "Foundation",
@@ -16191,6 +16477,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pedalling",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         },
         {
@@ -16258,6 +16551,13 @@
         },
         {
           "canonicalAnswer": "Playing football",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Batting a ball",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
@@ -18970,6 +19270,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Sweat rash",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Seborrhoeic dermatitis of the scalp",
           "aliases": [],
           "tier": "Registrar",
@@ -19647,6 +19954,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lip eczema",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -21045,6 +21359,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Abscess",
+          "aliases": [
+            "Skin abscess"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Boils",
           "aliases": [
             "Furuncle"
@@ -21297,6 +21620,16 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Streptococcal infection",
+          "aliases": [
+            "Group A strep",
+            "GAS"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Invasive group A streptococcal infection",
           "aliases": [
             "iGAS"
@@ -21331,6 +21664,20 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gingivostomatitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stomatitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -21717,6 +22064,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Fabricated illness",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Cocaine poisoning",
           "aliases": [],
           "tier": "Consultant",
@@ -21836,6 +22190,13 @@
           ],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Schistosomiasis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -23198,6 +23559,20 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Status epilepticus",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neonatal seizures",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Breakthrough seizures",
           "aliases": [
             "Missed antiepileptic doses",
@@ -23648,6 +24023,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epileptic encephalopathy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -25370,6 +25752,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Congenital HIV",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Cytomegalovirus",
           "aliases": [
             "CMV"
@@ -25429,6 +25818,13 @@
         },
         {
           "canonicalAnswer": "Calcium deficiency",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Iodine deficiency disorders",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -28742,6 +29138,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "HIV",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Sepsis",
           "aliases": [],
           "tier": "Foundation",
@@ -28831,6 +29234,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Isoniazid",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -28989,6 +29399,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cholecystitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -31325,6 +31742,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Hip dislocation",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Metatarsus adductus",
           "aliases": [],
           "tier": "Registrar",
@@ -31703,6 +32127,15 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Haemangioma",
+          "aliases": [
+            "Strawberry naevus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -33641,6 +34074,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Buccal cellulitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Infected wound",
           "aliases": [],
           "tier": "Foundation",
@@ -34307,6 +34747,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Congenital adrenal hyperplasia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Hyperglycaemic hyperosmolar state",
           "aliases": [],
           "tier": "Consultant",
@@ -34362,6 +34809,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lymphoma",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -34428,6 +34882,13 @@
         },
         {
           "canonicalAnswer": "Juvenile dermatomyositis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vasculitis",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -36297,6 +36758,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Streptococcal infection",
+          "aliases": [
+            "Group A streptococcus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Invasive group A streptococcal infection",
           "aliases": [
             "iGAS"
@@ -36346,6 +36816,20 @@
         },
         {
           "canonicalAnswer": "Gonorrhoea",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chlamydia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Syphilis",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
@@ -36468,6 +36952,20 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Parvovirus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bocavirus",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Avian influenza",
           "aliases": [
             "Bird flu"
@@ -36528,6 +37026,13 @@
         },
         {
           "canonicalAnswer": "Burn wound infection",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bite wound infection",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -36604,6 +37109,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Pericarditis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Lymphadenitis",
           "aliases": [],
           "tier": "Foundation",
@@ -36629,6 +37141,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Orchitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -39467,6 +39986,13 @@
         },
         {
           "canonicalAnswer": "Duodenal ulcer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oesophagitis",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
@@ -44957,6 +45483,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Pyogenic granuloma of the gum",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Sebaceous naevus",
           "aliases": [],
           "tier": "Consultant",
@@ -47517,6 +48050,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Dislocation",
+          "aliases": [
+            "Dislocated joint"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Broken arm",
           "aliases": [
             "Arm fracture"
@@ -47707,6 +48249,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Hip dislocation",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Anterior cruciate ligament injury",
           "aliases": [
             "ACL tear"
@@ -47808,6 +48357,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Apophysitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -48376,6 +48932,15 @@
         {
           "canonicalAnswer": "Sesamoiditis",
           "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Calve disease",
+          "aliases": [
+            "Vertebra plana"
+          ],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -49633,6 +50198,13 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Peritonitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -52010,10 +52582,24 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Corneal ulcer",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Measles blindness",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Eye injury",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -54064,7 +54650,12 @@
             "COCP",
             "Microgynon",
             "Rigevidon",
-            "Yasmin"
+            "Yasmin",
+            "Logynon",
+            "Loestrin",
+            "Femodene",
+            "Cilest",
+            "Marvelon"
           ],
           "tier": "Student",
           "points": 10,
@@ -54089,7 +54680,8 @@
             "Implant",
             "Implanon",
             "Nexplanon",
-            "Jadelle"
+            "Jadelle",
+            "Etonogestrel implant"
           ],
           "tier": "Student",
           "points": 10,
@@ -54140,7 +54732,10 @@
         },
         {
           "canonicalAnswer": "Abstinence",
-          "aliases": [],
+          "aliases": [
+            "Celibacy",
+            "Periodic abstinence"
+          ],
           "tier": "Student",
           "points": 10,
           "darkHorse": false
@@ -54193,7 +54788,9 @@
         },
         {
           "canonicalAnswer": "Diaphragm",
-          "aliases": [],
+          "aliases": [
+            "Caya"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -54223,7 +54820,9 @@
           "aliases": [
             "Evra",
             "Transdermal patch",
-            "Patch"
+            "Patch",
+            "Xulane",
+            "Twirla"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -54233,7 +54832,9 @@
           "canonicalAnswer": "Vaginal ring",
           "aliases": [
             "NuvaRing",
-            "Contraceptive ring"
+            "Contraceptive ring",
+            "Ornibel",
+            "Etonogestrel ring"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -54634,6 +55235,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Bimonthly injectable",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Lunelle",
           "aliases": [],
           "tier": "Registrar",
@@ -54645,6 +55253,13 @@
           "aliases": [
             "VCF"
           ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Contraceptive gel",
+          "aliases": [],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -54802,6 +55417,131 @@
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Internal condom",
+          "aliases": [
+            "FC2"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Norplant",
+          "aliases": [
+            "Six-rod implant"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Monophasic pill",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Biphasic pill",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Copper T380A",
+          "aliases": [
+            "CuT380A",
+            "Copper T"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mona Lisa IUD",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Benilexa",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spermicidal pessary",
+          "aliases": [
+            "Spermicidal suppository",
+            "Spermicidal vaginal tablet"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spermicidal gel",
+          "aliases": [
+            "Spermicidal jelly"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovulation predictor kit",
+          "aliases": [
+            "LH ovulation test",
+            "Ovulation test strips"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical position method",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mesigyna",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dimethandrolone undecanoate",
+          "aliases": [
+            "DMAU",
+            "Male pill"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Testosterone undecanoate male contraception",
+          "aliases": [
+            "Hormonal male injection"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hysteroscopic tubal occlusion",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -54853,7 +55593,7 @@
           "prompt": "Which drug?"
         }
       ],
-      "explanation": "Contraception ranges from barrier methods and hormonal pills, implants and injections to coils, sterilisation and fertility awareness methods.",
+      "explanation": "Contraception covers any method used to prevent pregnancy, including barrier methods, hormonal pills, patches, rings, injections and implants, intrauterine devices, fertility awareness methods, emergency contraception and sterilisation.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -55564,6 +56304,15 @@
         {
           "canonicalAnswer": "Sodium citrate",
           "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pyridoxine",
+          "aliases": [
+            "Vitamin B6"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -57017,6 +57766,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Estriol",
+          "aliases": [
+            "Ovestin"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Conjugated oestrogens",
           "aliases": [
             "Premarin"
@@ -57475,6 +58233,15 @@
         {
           "canonicalAnswer": "Dinoprostone",
           "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lidocaine",
+          "aliases": [
+            "Lignocaine"
+          ],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -58689,9 +59456,7 @@
         },
         {
           "canonicalAnswer": "Cervical pregnancy",
-          "aliases": [
-            "Biochemical pregnancy"
-          ],
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -58906,6 +59671,15 @@
           ],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chemical pregnancy",
+          "aliases": [
+            "Biochemical pregnancy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -62523,6 +63297,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Decreased libido",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Anxiety",
           "aliases": [],
           "tier": "Foundation",
@@ -62559,6 +63340,13 @@
         },
         {
           "canonicalAnswer": "Contact lens intolerance",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thicker nails",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -62865,6 +63653,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Raised aldosterone",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Raised ACTH",
           "aliases": [],
           "tier": "Consultant",
@@ -62959,6 +63754,13 @@
         },
         {
           "canonicalAnswer": "Water retention",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Increased body water",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -65835,6 +66637,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Placental growth factor",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Fetal karyotyping",
           "aliases": [],
           "tier": "Consultant",
@@ -68367,6 +69176,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Humeral fracture",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Ophthalmia neonatorum",
           "aliases": [],
           "tier": "Registrar",
@@ -70686,6 +71502,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Stethoscope",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Cannula",
           "aliases": [
             "IV cannula"
@@ -70707,6 +71530,15 @@
         {
           "canonicalAnswer": "Wheelchair",
           "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trolley",
+          "aliases": [
+            "Stretcher"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -71345,6 +72177,13 @@
         },
         {
           "canonicalAnswer": "Doyen retractor",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Retractors",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -72018,6 +72857,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Forceps",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Needle holder",
           "aliases": [],
           "tier": "Foundation",
@@ -72372,6 +73218,15 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Biopsy punch",
+          "aliases": [
+            "Keyes punch"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -74335,6 +75190,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Endometriosis",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Retained products of conception",
           "aliases": [],
           "tier": "Foundation",
@@ -74444,6 +75306,13 @@
         },
         {
           "canonicalAnswer": "Intramural fibroid",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subserosal fibroid",
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
@@ -74704,6 +75573,13 @@
           "aliases": [
             "Uterine agenesis"
           ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical agenesis",
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -75252,6 +76128,13 @@
         },
         {
           "canonicalAnswer": "Autoimmune oophoritis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oophoritis",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -77239,9 +78122,7 @@
         },
         {
           "canonicalAnswer": "Vaginal adhesions",
-          "aliases": [
-            "Labial fusion"
-          ],
+          "aliases": [],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -77316,6 +78197,13 @@
           "aliases": [],
           "tier": "Foundation",
           "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal endometrioma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         },
         {
@@ -77416,6 +78304,13 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal haematoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         },
         {
@@ -77583,6 +78478,15 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Labial adhesions",
+          "aliases": [
+            "Labial fusion"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Clitoromegaly",
           "aliases": [],
           "tier": "Registrar",
@@ -77607,9 +78511,7 @@
         },
         {
           "canonicalAnswer": "Vulval haematoma",
-          "aliases": [
-            "Melanoma"
-          ],
+          "aliases": [],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -77785,6 +78687,15 @@
           "aliases": [
             "Vulval elephantiasis",
             "Filariasis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval melanoma",
+          "aliases": [
+            "Melanoma"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -77968,6 +78879,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Vulval haemangioma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Angiokeratoma of the vulva",
           "aliases": [],
           "tier": "Professor",
@@ -77997,6 +78915,13 @@
           ],
           "tier": "Student",
           "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval eczema",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         },
         {
@@ -78151,6 +79076,13 @@
         },
         {
           "canonicalAnswer": "Vulval sarcoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval lymphoma",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -78366,6 +79298,131 @@
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Abnormal vaginal discharge",
+          "aliases": [
+            "Vaginal discharge",
+            "Leucorrhoea"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Superficial dyspareunia",
+          "aliases": [
+            "Dyspareunia",
+            "Painful sex"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Perineal tear",
+          "aliases": [
+            "Perineal laceration",
+            "Obstetric perineal tear"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Episiotomy infection",
+          "aliases": [
+            "Infected episiotomy",
+            "Episiotomy breakdown"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Paravaginal haematoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal vault haematoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal cuff cellulitis",
+          "aliases": [
+            "Vault cellulitis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Androgen insensitivity syndrome",
+          "aliases": [
+            "AIS"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Amoebic vulvovaginitis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gonococcal vulvovaginitis in children",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hymenal cyst",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stevens-Johnson syndrome of the vulva",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Graft-versus-host disease of the vulva",
+          "aliases": [
+            "Vulvovaginal GVHD"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dermatitis artefacta of the vulva",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval contact urticaria",
+          "aliases": [
+            "Vulval angioedema"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -78410,7 +79467,7 @@
           "prompt": "Which cyst?"
         }
       ],
-      "explanation": "Vaginal conditions include infections such as thrush and bacterial vaginosis, prolapse, atrophy after the menopause, fistulas and congenital anomalies.",
+      "explanation": "The vulva and vagina can be affected by infections such as thrush and bacterial vaginosis, skin conditions such as lichen sclerosus, cysts, prolapse, fistulas, injuries, congenital anomalies and cancers.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -79028,6 +80085,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Vulval eczema",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Vulval psoriasis",
           "aliases": [],
           "tier": "Foundation",
@@ -79179,6 +80243,13 @@
         },
         {
           "canonicalAnswer": "Vulval sarcoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval lymphoma",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -80763,6 +81834,13 @@
         },
         {
           "canonicalAnswer": "Rectal cancer",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Proctitis",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -84071,6 +85149,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Breast haemangioma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Breast leiomyoma",
           "aliases": [],
           "tier": "Registrar",
@@ -85369,9 +86454,7 @@
         {
           "canonicalAnswer": "Hypothyroidism",
           "aliases": [
-            "Thyroid disease",
-            "Uterine fibroids",
-            "Leiomyoma"
+            "Thyroid disease"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -85672,8 +86755,7 @@
         {
           "canonicalAnswer": "Androgen-secreting tumour",
           "aliases": [
-            "Sertoli-Leydig cell tumour",
-            "Granulosa cell tumour"
+            "Sertoli-Leydig cell tumour"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -85975,6 +87057,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Cervical agenesis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Constitutional delay of puberty",
           "aliases": [],
           "tier": "Foundation",
@@ -85983,6 +87072,20 @@
         },
         {
           "canonicalAnswer": "Hypogonadotrophic hypogonadism",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypergonadotrophic hypogonadism",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gonadal dysgenesis",
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
@@ -86027,6 +87130,13 @@
         },
         {
           "canonicalAnswer": "Isolated GnRH deficiency",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leptin deficiency",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -86095,6 +87205,13 @@
           "aliases": [
             "HIV"
           ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tuberculosis",
+          "aliases": [],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -86178,6 +87295,17 @@
           ],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fibroids",
+          "aliases": [
+            "Uterine fibroids",
+            "Leiomyoma",
+            "Myoma"
+          ],
+          "tier": "Student",
+          "points": 10,
           "darkHorse": false
         },
         {
@@ -86414,6 +87542,15 @@
           ],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oestrogen-secreting tumour",
+          "aliases": [
+            "Granulosa cell tumour"
+          ],
+          "tier": "Professor",
+          "points": 100,
           "darkHorse": false
         },
         {
@@ -86662,6 +87799,300 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian cysts",
+          "aliases": [
+            "Functional ovarian cyst",
+            "Ovarian cyst"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Corpus luteum cyst",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical polyp",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical ectropion",
+          "aliases": [
+            "Cervical erosion"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical cancer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian cancer",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chlamydia",
+          "aliases": [
+            "Chlamydial infection"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gonorrhoea",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sexually transmitted infection",
+          "aliases": [
+            "STI"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Emergency contraception",
+          "aliases": [
+            "Morning-after pill",
+            "Levonorgestrel emergency pill"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ulipristal acetate",
+          "aliases": [
+            "ellaOne"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Missed contraceptive pills",
+          "aliases": [
+            "Missed pills"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Contraceptive vaginal ring",
+          "aliases": [
+            "NuvaRing"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Contraceptive patch",
+          "aliases": [
+            "Evra"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Norethisterone",
+          "aliases": [
+            "Period delay tablets"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Weight gain",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Insulin resistance",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Smoking",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shift work",
+          "aliases": [
+            "Night shifts"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Jet lag",
+          "aliases": [
+            "Travel"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Molar pregnancy",
+          "aliases": [
+            "Hydatidiform mole",
+            "Gestational trophoblastic disease"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Choriocarcinoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Corticosteroids",
+          "aliases": [
+            "Steroids",
+            "Prednisolone"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sickle cell disease",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lymphoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Schistosomiasis",
+          "aliases": [
+            "Female genital schistosomiasis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epilepsy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hydroxyurea",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thyroid hormone overreplacement",
+          "aliases": [
+            "Levothyroxine excess"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Threatened miscarriage",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Implantation bleeding",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bereavement",
+          "aliases": [
+            "Grief"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Post-traumatic stress disorder",
+          "aliases": [
+            "PTSD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bipolar disorder",
+          "aliases": [
+            "Lithium"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypothalamic tumour",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Brain tumour",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -86708,7 +88139,7 @@
           "prompt": "Which infection?"
         }
       ],
-      "explanation": "Pregnancy is the commonest cause of absent periods (amenorrhoea); others include PCOS, low body weight, high prolactin, thyroid disease and early ovarian failure.",
+      "explanation": "Periods can be abnormal by being absent, irregular, heavy, prolonged or by bleeding between periods; causes include pregnancy, hormonal problems (such as PCOS and thyroid disease), contraception, uterine conditions such as fibroids and polyps, bleeding disorders, and lifestyle factors such as stress and weight loss.",
       "references": [],
       "reviewStatus": "Unreviewed",
       "lastReviewed": null
@@ -88492,6 +89923,13 @@
           "aliases": [
             "OAT syndrome"
           ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aspermia",
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -91808,6 +93246,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Excision of endometrioma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Presacral neurectomy",
           "aliases": [],
           "tier": "Consultant",
@@ -94040,6 +95485,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Vaginal soreness",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Swollen vulva",
           "aliases": [
             "Vulval swelling"
@@ -95651,6 +97103,13 @@
         },
         {
           "canonicalAnswer": "Supraventricular tachycardia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiomyopathy",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -97342,6 +98801,13 @@
           "darkHorse": false
         },
         {
+          "canonicalAnswer": "Exencephaly",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
           "canonicalAnswer": "Craniosynostosis",
           "aliases": [],
           "tier": "Registrar",
@@ -97863,6 +99329,13 @@
         },
         {
           "canonicalAnswer": "Fetal situs inversus",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fetal chylothorax",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
