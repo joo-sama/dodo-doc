@@ -23,6 +23,24 @@ const resetPending = () => {
 };
 const clearResetPending = () => { try { localStorage.removeItem(RESET_KEY); } catch { /* ignore */ } };
 
+
+// Remembers which day sets came from the server, so a day can still be played offline.
+const SERVER_SETS_KEY = 'fledged:serverSets';
+function readServerSets(): Record<string, string> {
+  try { return JSON.parse(localStorage.getItem(SERVER_SETS_KEY) ?? '{}') ?? {}; } catch { return {}; }
+}
+function rememberServerSet(date: string, qids: string[]) {
+  try {
+    const all = readServerSets();
+    all[date] = qids.join();
+    const keep = Object.keys(all).sort().slice(-40);
+    localStorage.setItem(SERVER_SETS_KEY, JSON.stringify(Object.fromEntries(keep.map((k) => [k, all[k]]))));
+  } catch { /* storage unavailable */ }
+}
+function serverSetMatches(date: string, qids: string[]): boolean {
+  return readServerSets()[date] === qids.join();
+}
+
 export interface Group {
   id: string;
   name: string;
@@ -74,7 +92,8 @@ export interface OnlineApi {
   leaveGroup: (id: string) => Promise<void>;
   board: (groupId: string, date: string) => Promise<BoardRow[]>;
   /** Waits (a few seconds at most) for the day's official questions from the server. */
-  dailySetReady: (date: string) => Promise<void>;
+  /** Loads the server's official questions for a day; false if they couldn't be loaded. */
+  dailySetReady: (date: string) => Promise<boolean>;
 }
 
 const Ctx = createContext<OnlineApi | null>(null);
@@ -267,8 +286,8 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
   }, [user, reconcile]);
 
   // Everyone plays the same official questions each day: they come from the server.
-  const setLoads = useRef(new Map<string, Promise<void>>());
-  const loadServerSet = useCallback((date: string): Promise<void> => {
+  const setLoads = useRef(new Map<string, Promise<boolean>>());
+  const loadServerSet = useCallback((date: string): Promise<boolean> => {
     const hit = setLoads.current.get(date);
     if (hit) return hit;
     const p = (async () => {
@@ -287,8 +306,11 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
           throw new Error('unknown questions');
         }
         apiRef.current.adoptDailySet(date, qids);
+        rememberServerSet(date, qids);
+        return true;
       } catch {
         setLoads.current.delete(date); // offline or failed: try again next time
+        return false;
       }
     })();
     setLoads.current.set(date, p);
@@ -300,7 +322,13 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     void loadServerSet(api.today).then(() => loadServerSet(addDays(api.today, 1)));
   }, [api.ready, api.today, loadServerSet]);
   const dailySetReady = useCallback(
-    (date: string) => Promise.race([loadServerSet(date), new Promise<void>((r) => setTimeout(r, 6000))]),
+    async (date: string) => {
+      const ok = await Promise.race([loadServerSet(date), new Promise<boolean>((r) => setTimeout(() => r(false), 10000))]);
+      if (ok) return true;
+      // Offline: fine if the set saved here is the one the server gave earlier.
+      const local = apiRef.current.data.dailySets[date] ?? [];
+      return local.length > 0 && serverSetMatches(date, local);
+    },
     [loadServerSet],
   );
 

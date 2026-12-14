@@ -5,8 +5,9 @@ import { AnimalArt } from '../Animals.tsx';
 import { PageHead } from '../components.tsx';
 import { addDays, formatDateKey } from '../../engine/dates.ts';
 import { categoriesOf } from '../../engine/selection.ts';
-import { launchDaily, oldestPlayable, PAST_DAYS } from '../launch.ts';
-import { useStart } from './Home.tsx';
+import { oldestPlayable, PAST_DAYS } from '../launch.ts';
+import { useStartDay } from './Home.tsx';
+import { useOnline } from '../../online/OnlineContext.tsx';
 
 /** Past days, newest first, back to the oldest playable day. */
 export function pastDays(today: string, limit = PAST_DAYS): string[] {
@@ -19,12 +20,15 @@ export function pastDays(today: string, limit = PAST_DAYS): string[] {
 /** Makes sure each past day has its question set, so its categories can be previewed. */
 function useDaySets(dates: string[]) {
   const { ensureDailySet, ready, data } = useApp();
+  const online = useOnline();
   const missing = dates.filter((d) => !data.dailySets[d]?.length);
   useEffect(() => {
     if (!ready) return;
     // Oldest first: each day avoids the questions of the days before it. Days that already
     // have a set are passed too, so retired questions in them get swapped for their replacements.
     for (const d of [...dates].sort()) ensureDailySet(d);
+    // Then swap in the server's official sets, so every player sees the same days.
+    for (const d of dates) void online.dailySetReady(d);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, dates.join(), missing.join()]);
 }
@@ -46,7 +50,7 @@ function Cats({ ids }: { ids?: string[] }) {
 /** A list of days with a categories preview: tomorrow (locked), then past days to play or review. */
 export function DayList({ dates, showTomorrow = false, opensIn }: { dates: string[]; showTomorrow?: boolean; opensIn?: string }) {
   const { today, data, officialDaily } = useApp();
-  const start = useStart();
+  const { startDay, opening } = useStartDay();
   useDaySets(dates);
   const tomorrow = addDays(today, 1);
   return (
@@ -77,7 +81,7 @@ export function DayList({ dates, showTomorrow = false, opensIn }: { dates: strin
             <div className="row" style={{ gap: 6, flex: 'none' }}>
               {shown
                 ? <button className="btn sm" onClick={() => navigate(`/results/${shown.id}`)}>Review</button>
-                : <button className="btn sm" onClick={() => start((a) => launchDaily(a, d))}>Play</button>}
+                : <button className="btn sm" disabled={!!opening} onClick={() => void startDay(d)}>{opening === d ? 'Loading…' : 'Play'}</button>}
             </div>
           </li>
         );

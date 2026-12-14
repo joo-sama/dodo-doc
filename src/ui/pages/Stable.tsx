@@ -52,7 +52,7 @@ export function StablePage({ focus }: { focus?: string }) {
           <Stat label="Streak" v={st.currentStreak} />
           <Stat label="Best score" v={best} />
           <Stat label="Birds" v={birds} />
-          <Stat label="Ultra-rare answers" v={professor} />
+          <Stat label="Professor answers" v={professor} />
         </div>
       </Section>
 

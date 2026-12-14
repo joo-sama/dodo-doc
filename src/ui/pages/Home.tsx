@@ -42,6 +42,26 @@ export function useStart() {
   };
 }
 
+/** Start a day's challenge once the server's questions for it are in, so everyone plays the same set. */
+export function useStartDay() {
+  const start = useStart();
+  const online = useOnline();
+  const toast = useToast();
+  const [opening, setOpening] = useState<string | null>(null);
+  const startDay = async (date: string) => {
+    if (opening) return;
+    setOpening(date);
+    const ok = await online.dailySetReady(date);
+    setOpening(null);
+    if (!ok) {
+      toast('Couldn’t load the day’s questions. Check your connection and try again.');
+      return;
+    }
+    start((a) => launchDaily(a, date));
+  };
+  return { startDay, opening };
+}
+
 export function HomePage() {
   const api = useApp();
   const { today, data, officialDaily, activeGame, qmap, ready, settings } = api;
@@ -54,7 +74,8 @@ export function HomePage() {
   const resumable = activeGame && activeGame.phase !== 'done';
   const dailyInProgress = resumable && activeGame!.config.official && activeGame!.config.date === today;
   const [dailyIds, setDailyIds] = useState<string[]>([]);
-  const [opening, setOpening] = useState(false);
+  const { startDay, opening: openingDay } = useStartDay();
+  const opening = openingDay === today;
   const { updateAviary } = api;
   useEffect(() => {
     if (ready) setDailyIds(api.ensureDailySet(today));
@@ -131,11 +152,8 @@ export function HomePage() {
               disabled={opening}
               onClick={async () => {
                 if (dailyInProgress) return navigate('/game');
-                // Everyone gets the server's questions: wait for them (a few seconds at most) before starting.
-                setOpening(true);
-                await online.dailySetReady(today);
-                setOpening(false);
-                start((a) => launchDaily(a));
+                // Everyone gets the server's questions: wait for them before starting.
+                await startDay(today);
               }}
             >
               {dailyInProgress ? 'Continue' : opening ? 'Loading…' : 'Play'}
