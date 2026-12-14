@@ -119,11 +119,11 @@ export function HatchedCard({ bird }: { bird: AnimalInfo }) {
 }
 
 const TIER_LINE: Record<Tier, string> = {
-  Student: 'A medical student answer',
-  Foundation: 'A junior registrar answer',
-  Registrar: 'A senior registrar answer',
-  Consultant: 'A consultant answer',
-  Professor: 'A professor answer',
+  Student: 'A common answer',
+  Foundation: 'An uncommon answer',
+  Registrar: 'A rare answer',
+  Consultant: 'A very rare answer',
+  Professor: 'An ultra-rare answer',
 };
 export function tierLine(t: Tier): string {
   return TIER_LINE[t];

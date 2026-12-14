@@ -89,6 +89,8 @@ export function verifyDaily(qids: string[], questions: Map<string, Question>, cl
 export interface DailyIndexEntry {
   id: string;
   category: Category;
+  /** How many answers the prompt accepts. */
+  n?: number;
 }
 
 /**
@@ -109,7 +111,8 @@ export function lastSeenFrom(sets: string[][], categoryOf: Map<string, string | 
 }
 
 export function officialDailySet(date: string, index: DailyIndexEntry[], recent: string[][], yesterday: string[] = []): string[] {
-  const pool = index.map((e) => ({ id: e.id, category: e.category, reviewStatus: 'Approved', answers: [{}] }) as unknown as Question);
+  // The index carries each prompt's answer count (n), so the server can favour broad prompts like the app does.
+  const pool = index.map((e) => ({ id: e.id, category: e.category, reviewStatus: 'Approved', answers: new Array(e.n ?? 1).fill({}) }) as unknown as Question);
   const byId = new Map(index.map((e) => [e.id, e.category]));
   const exclude = new Set(recent.flat());
   return themedDailySet(date, pool, exclude, lastSeenFrom([yesterday, ...recent], byId));

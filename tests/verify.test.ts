@@ -9,7 +9,7 @@ import { bundleEngine, FUNCTION_ENGINE_OUT } from '../scripts/sync-function-engi
 import { HTN } from './fixtures.ts';
 
 const prompts = BUILT_IN.questions.filter(isDailyPrompt);
-const index = prompts.map((q) => ({ id: q.id, category: q.category! }));
+const index = prompts.map((q) => ({ id: q.id, category: q.category!, n: q.answers.length }));
 const qmap = new Map(BUILT_IN.questions.map((q) => [q.id, q]));
 
 describe('server-side daily verification', () => {

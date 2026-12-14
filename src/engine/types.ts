@@ -9,11 +9,11 @@ export const TIERS = ['Student', 'Foundation', 'Registrar', 'Consultant', 'Profe
 export type Tier = (typeof TIERS)[number];
 /** What players see for each tier. The ids above stay as they are in the question data. */
 export const TIER_LABELS: Record<Tier, string> = {
-  Student: 'Medical Student',
-  Foundation: 'Junior Registrar',
-  Registrar: 'Senior Registrar',
-  Consultant: 'Consultant',
-  Professor: 'Professor',
+  Student: 'Common',
+  Foundation: 'Uncommon',
+  Registrar: 'Rare',
+  Consultant: 'Very rare',
+  Professor: 'Ultra rare',
 };
 
 export const TIER_POINTS: Record<Tier, number> = {

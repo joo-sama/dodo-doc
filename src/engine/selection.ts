@@ -107,6 +107,10 @@ export const LIGHT_TOPICS = new Set<string>(['Hospital Life', 'Mixed Bag', 'Term
  * Deterministic for a given date and pool. Falls back to the classic mixed set
  * when there are not enough category prompts.
  */
+/** A daily prompt with plenty of accepted answers: anything sensible off the top of your head should count. */
+export const BROAD_MIN_ANSWERS = 100;
+const isBroad = (q: Question) => q.answers.length >= BROAD_MIN_ANSWERS;
+
 export function themedDailySet(date: string, pool: Question[], exclude: Set<string> = new Set(), lastSeen: Map<string, number> = new Map(), n = 7): string[] {
   const prompts = pool.filter(isDailyPrompt).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   if (prompts.length < n) return dailySet(date, pool, exclude, n);
@@ -117,6 +121,8 @@ export function themedDailySet(date: string, pool: Question[], exclude: Set<stri
     list.push(q);
     byCat.set(q.category!, list);
   }
+  // Broad prompts first: the more right answers there are, the more ways players have to score.
+  for (const [c, list] of byCat) byCat.set(c, [...list.filter(isBroad), ...list.filter((q) => !isBroad(q))]);
   const freshCount = (c: Category) => (byCat.get(c) ?? []).filter((q) => !exclude.has(q.id)).length;
   const cats = shuffle([...byCat.keys()], rnd);
   // Longest-rested categories with enough fresh prompts first; the seeded
