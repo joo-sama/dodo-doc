@@ -25249,7 +25249,9 @@
     {
      "canonicalAnswer": "Wernicke encephalopathy",
      "aliases": [
-      "Thiamine deficiency"
+      "Thiamine deficiency",
+      "Vitamin B1 deficiency",
+      "Vitamin B deficiency"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -36652,7 +36654,10 @@
     },
     {
      "canonicalAnswer": "Meningitis",
-     "aliases": [],
+     "aliases": [
+      "Bacterial meningitis",
+      "Acute bacterial meningitis"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -42423,6 +42428,15 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anisocoria",
+     "aliases": [
+      "Unequal pupils"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],

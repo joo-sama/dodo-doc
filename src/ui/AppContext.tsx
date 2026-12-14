@@ -198,14 +198,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       const existing = dataRef.current.dailySets[date];
       if (existing?.length) {
         // Past days keep their set, but a retired two-in-one question is swapped for its
-        // one-ask replacement (ID-A). Today stays as the server set it, so scores still verify.
-        if (date >= todayRef.current) return existing;
+        // one-ask replacement (ID-A). The server only hands out one-ask questions, so this agrees with it.
         const d0 = dataRef.current;
         const played = d0.games.some((g) => (g.config.mode === 'daily' || g.config.mode === 'archive') && g.config.date === date);
         const ag = loadActiveGame();
         const underway = !!ag && ag.phase !== 'done' && ag.config.date === date;
         // Sets saved by older versions can span 4-5 topics; an unplayed past day is rebuilt to today's 3-topic shape.
-        const oldShape = categoriesOf(existing, qmap).length > 3;
+        const oldShape = date < todayRef.current && categoriesOf(existing, qmap).length > 3;
         if (!(oldShape && !played && !underway)) {
           const swapped = existing.map((id) => (qmap.get(id)?.reviewStatus === 'Disabled' && qmap.has(`${id}-A`) ? `${id}-A` : id));
           if (swapped.join() === existing.join()) return existing;

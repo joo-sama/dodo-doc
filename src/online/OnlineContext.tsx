@@ -13,6 +13,7 @@ import { emptyData, migrate, type Settings, type UserData } from '../storage/mod
 import { isAbandoned, type GameRecord } from '../engine/game.ts';
 import { addDays } from '../engine/dates.ts';
 import { navigate } from '../ui/router.ts';
+import { updateIfNewer } from '../update.ts';
 
 const goToAccount = () => navigate('/account', true);
 /** Set when someone asks for a reset email, so the link that comes back is treated as a reset. */
@@ -72,6 +73,8 @@ export interface OnlineApi {
   joinGroup: (code: string) => Promise<Group>;
   leaveGroup: (id: string) => Promise<void>;
   board: (groupId: string, date: string) => Promise<BoardRow[]>;
+  /** Waits (a few seconds at most) for the day's official questions from the server. */
+  dailySetReady: (date: string) => Promise<void>;
 }
 
 const Ctx = createContext<OnlineApi | null>(null);
@@ -263,31 +266,43 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
     return () => document.removeEventListener('visibilitychange', on);
   }, [user, reconcile]);
 
-  // Everyone plays the same official questions each day.
-  useEffect(() => {
-    if (!api.ready) return;
-    let cancelled = false;
-    (async () => {
-      // Today first, then tomorrow (only its categories are shown, as a preview).
-      for (const date of [api.today, addDays(api.today, 1)]) {
-        try {
-          const db = supabase();
-          const row = await db.from('daily_sets').select('qids').eq('date', date).maybeSingle();
-          let qids = row.data?.qids as string[] | undefined;
-          if (!qids) {
-            const res = await db.functions.invoke('daily', { body: { action: 'set', date } });
-            qids = res.data?.qids;
-          }
-          if (!cancelled && qids?.length) apiRef.current.adoptDailySet(date, qids);
-        } catch {
-          /* offline: the app picks its own set */
+  // Everyone plays the same official questions each day: they come from the server.
+  const setLoads = useRef(new Map<string, Promise<void>>());
+  const loadServerSet = useCallback((date: string): Promise<void> => {
+    const hit = setLoads.current.get(date);
+    if (hit) return hit;
+    const p = (async () => {
+      try {
+        const db = supabase();
+        const row = await db.from('daily_sets').select('qids').eq('date', date).maybeSingle();
+        let qids = row.data?.qids as string[] | undefined;
+        if (!qids) {
+          const res = await db.functions.invoke('daily', { body: { action: 'set', date } });
+          qids = res.data?.qids;
         }
+        if (!qids?.length) throw new Error('no set');
+        // Questions this copy of the app doesn't know mean a newer version is out: load it.
+        if (!qids.every((id) => apiRef.current.qmap.has(id))) {
+          await updateIfNewer();
+          throw new Error('unknown questions');
+        }
+        apiRef.current.adoptDailySet(date, qids);
+      } catch {
+        setLoads.current.delete(date); // offline or failed: try again next time
       }
     })();
-    return () => {
-      cancelled = true;
-    };
-  }, [api.ready, api.today]);
+    setLoads.current.set(date, p);
+    return p;
+  }, []);
+  useEffect(() => {
+    if (!api.ready) return;
+    // Today first, then tomorrow (only its categories are shown, as a preview).
+    void loadServerSet(api.today).then(() => loadServerSet(addDays(api.today, 1)));
+  }, [api.ready, api.today, loadServerSet]);
+  const dailySetReady = useCallback(
+    (date: string) => Promise.race([loadServerSet(date), new Promise<void>((r) => setTimeout(r, 6000))]),
+    [loadServerSet],
+  );
 
   // Post official daily results to the leaderboard (server re-scores them).
   const submitting = useRef(new Set<string>());
@@ -415,7 +430,7 @@ export function OnlineProvider({ children }: { children: React.ReactNode }) {
 
   const value: OnlineApi = {
     status, user, displayName, syncStatus, syncError, syncing, submissions,
-    signUp, signIn, signInWithGoogle, signOut, deleteAccount, rename, groups, createGroup, joinGroup, leaveGroup, board,
+    signUp, signIn, signInWithGoogle, signOut, deleteAccount, rename, groups, createGroup, joinGroup, leaveGroup, board, dailySetReady,
     authNotice, clearAuthNotice, recovery, requestPasswordReset, setNewPassword,
   };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

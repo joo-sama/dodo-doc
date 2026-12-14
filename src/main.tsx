@@ -7,6 +7,7 @@ import { AppProvider } from './ui/AppContext.tsx';
 import { OverlayProvider } from './ui/components.tsx';
 import { App } from './ui/App.tsx';
 import { OnlineProvider } from './online/OnlineContext.tsx';
+import { watchForUpdates } from './update.ts';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
@@ -19,6 +20,8 @@ createRoot(document.getElementById('root')!).render(
     </AppProvider>
   </React.StrictMode>,
 );
+
+watchForUpdates();
 
 // Website mode: remove the offline worker and caches that older versions installed,
 // so every visit loads the latest version.

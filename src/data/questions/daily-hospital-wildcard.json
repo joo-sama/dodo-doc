@@ -95,7 +95,8 @@
      "aliases": [
       "BP machine",
       "Blood pressure machine",
-      "BP cuff"
+      "BP cuff",
+      "Blood pressure cuff"
      ],
      "tier": "Student",
      "points": 10,
@@ -11723,6 +11724,15 @@
      ],
      "tier": "Student",
      "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EEG",
+     "aliases": [
+      "Electroencephalogram"
+     ],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],

@@ -57,9 +57,22 @@ function dailyData(): Plugin {
   };
 }
 
+/** Identifies this build, so an app left open for days can tell a newer one is out. */
+const BUILD_ID = String(Date.now());
+function versionFile(): Plugin {
+  return {
+    name: 'dodo-version',
+    apply: 'build',
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ id: BUILD_ID }) });
+    },
+  };
+}
+
 export default defineConfig(({ mode }) => ({
   base: './',
-  plugins: mode === 'single' ? [react(), viteSingleFile()] : [react(), retireServiceWorker(), dailyData()],
+  define: { __BUILD_ID__: JSON.stringify(BUILD_ID) },
+  plugins: mode === 'single' ? [react(), viteSingleFile()] : [react(), retireServiceWorker(), dailyData(), versionFile()],
   json: { stringify: true },
   build: {
     outDir: mode === 'single' ? 'dist-single' : 'dist',

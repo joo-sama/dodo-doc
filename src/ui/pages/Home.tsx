@@ -54,6 +54,7 @@ export function HomePage() {
   const resumable = activeGame && activeGame.phase !== 'done';
   const dailyInProgress = resumable && activeGame!.config.official && activeGame!.config.date === today;
   const [dailyIds, setDailyIds] = useState<string[]>([]);
+  const [opening, setOpening] = useState(false);
   const { updateAviary } = api;
   useEffect(() => {
     if (ready) setDailyIds(api.ensureDailySet(today));
@@ -125,8 +126,19 @@ export function HomePage() {
           {done ? (
             <button className="btn on-hero block hero-play" onClick={() => navigate(`/results/${done.id}`)}>Results</button>
           ) : (
-            <button className="btn on-hero block hero-play" onClick={() => (dailyInProgress ? navigate('/game') : start((a) => launchDaily(a)))}>
-              {dailyInProgress ? 'Continue' : 'Play'}
+            <button
+              className="btn on-hero block hero-play"
+              disabled={opening}
+              onClick={async () => {
+                if (dailyInProgress) return navigate('/game');
+                // Everyone gets the server's questions: wait for them (a few seconds at most) before starting.
+                setOpening(true);
+                await online.dailySetReady(today);
+                setOpening(false);
+                start((a) => launchDaily(a));
+              }}
+            >
+              {dailyInProgress ? 'Continue' : opening ? 'Loading…' : 'Play'}
             </button>
           )}
         </div>

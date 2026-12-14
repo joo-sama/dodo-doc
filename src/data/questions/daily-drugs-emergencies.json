@@ -47601,7 +47601,9 @@
       "MI",
       "Coronary artery disease",
       "Ischaemic heart disease",
-      "IHD"
+      "IHD",
+      "Coronary artery blockage",
+      "Blocked coronary artery"
      ],
      "tier": "Student",
      "points": 10,
@@ -48611,7 +48613,10 @@
     },
     {
      "canonicalAnswer": "Takotsubo cardiomyopathy",
-     "aliases": [],
+     "aliases": [
+      "Broken heart syndrome",
+      "Heartbreak syndrome"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
