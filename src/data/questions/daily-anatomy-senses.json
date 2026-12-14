@@ -14742,7 +14742,7 @@
     },
     {
       "id": "BODY-0006-A",
-      "question": "Name a joint in the human body",
+      "question": "Name a part of the musculoskeletal system",
       "category": "Anatomy",
       "specialty": "Anatomy",
       "subspecialty": "Musculoskeletal anatomy",
@@ -15465,6 +15465,1327 @@
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior cruciate ligament",
+          "aliases": [
+            "ACL"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior cruciate ligament",
+          "aliases": [
+            "PCL"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Medial collateral ligament",
+          "aliases": [
+            "MCL",
+            "Tibial collateral ligament"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral collateral ligament",
+          "aliases": [
+            "LCL",
+            "Fibular collateral ligament"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Patellar ligament",
+          "aliases": [
+            "Patellar tendon"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior talofibular ligament",
+          "aliases": [
+            "ATFL"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Deltoid ligament",
+          "aliases": [
+            "Medial ligament of the ankle"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Calcaneofibular ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior talofibular ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Iliofemoral ligament",
+          "aliases": [
+            "Y ligament of Bigelow"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of the head of the femur",
+          "aliases": [
+            "Ligamentum teres femoris"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spring ligament",
+          "aliases": [
+            "Plantar calcaneonavicular ligament"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Long plantar ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lisfranc ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior inferior tibiofibular ligament",
+          "aliases": [
+            "AITFL"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Medial patellofemoral ligament",
+          "aliases": [
+            "MPFL"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse acetabular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bifurcate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oblique popliteal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arcuate popliteal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Short plantar ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterolateral ligament of the knee",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Lateral knee band linked to the Segond fracture."
+        },
+        {
+          "canonicalAnswer": "Ligament of Wrisberg",
+          "aliases": [
+            "Posterior meniscofemoral ligament"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Humphrey",
+          "aliases": [
+            "Anterior meniscofemoral ligament"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse carpal ligament",
+          "aliases": [
+            "Flexor retinaculum of the wrist",
+            "Flexor retinaculum"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coracoclavicular ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Acromioclavicular ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Annular ligament of the radius",
+          "aliases": [
+            "Annular ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coracoacromial ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coracohumeral ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Glenohumeral ligaments",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ulnar collateral ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Scapholunate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lunotriquetral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse humeral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Triangular fibrocartilage complex",
+          "aliases": [
+            "TFCC"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Struthers",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Band from a supracondylar spur that can trap the median nerve."
+        },
+        {
+          "canonicalAnswer": "Grayson ligament",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Digital band in front of the finger neurovascular bundle; involved in Dupuytren disease."
+        },
+        {
+          "canonicalAnswer": "Cleland ligament",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oblique retinacular ligament",
+          "aliases": [
+            "Ligament of Landsmeer"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Inguinal ligament",
+          "aliases": [
+            "Poupart ligament"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Broad ligament",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Round ligament of the uterus",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Falciform ligament",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligamentum flavum",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior longitudinal ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior longitudinal ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Supraspinous ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interspinous ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligamentum teres of the liver",
+          "aliases": [
+            "Round ligament of the liver",
+            "Ligamentum teres hepatis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligamentum arteriosum",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligamentum venosum",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sacrotuberous ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Suspensory ligament of the ovary",
+          "aliases": [
+            "Infundibulopelvic ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardinal ligament",
+          "aliases": [
+            "Mackenrodt ligament",
+            "Transverse cervical ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterosacral ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatoduodenal ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gastrosplenic ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Splenorenal ligament",
+          "aliases": [
+            "Lienorenal ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse ligament of the atlas",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligamentum nuchae",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatogastric ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gastrocolic ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Phrenicocolic ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lacunar ligament",
+          "aliases": [
+            "Gimbernat ligament"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pectineal ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Suspensory ligaments of the breast",
+          "aliases": [
+            "Cooper's ligaments"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Zonules of Zinn",
+          "aliases": [
+            "Suspensory ligament of the lens",
+            "Zonular fibres",
+            "Lockwood ligament"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stylohyoid ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sphenomandibular ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stylomandibular ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Periodontal ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vocal ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cricothyroid ligament",
+          "aliases": [
+            "Cricothyroid membrane"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Median umbilical ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pubocervical ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Treitz",
+          "aliases": [
+            "Suspensory muscle of the duodenum"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Berry",
+          "aliases": [
+            "Posterior suspensory ligament of the thyroid"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Ties the thyroid to the trachea, beside the recurrent laryngeal nerve."
+        },
+        {
+          "canonicalAnswer": "Tectorial membrane of the spine",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Apical ligament of the dens",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Iliolumbar ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Median arcuate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral arcuate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interclavicular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Denticulate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary ligament of the liver",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Triangular ligaments of the liver",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior inferior tibiofibular ligament",
+          "aliases": [
+            "PITFL"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interosseous tibiofibular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Inferior transverse tibiofibular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tibiocalcaneal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tibionavicular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior tibiotalar ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior tibiotalar ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interosseous talocalcaneal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical ligament of the foot",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dorsal calcaneocuboid ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Plantar tarsometatarsal ligaments",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Deep transverse metatarsal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse ligament of the knee",
+          "aliases": [
+            "Intermeniscal ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary ligament of the knee",
+          "aliases": [
+            "Meniscotibial ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Popliteofibular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Medial patellotibial ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral patellofemoral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Patellar retinaculum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Zona orbicularis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Superior glenohumeral ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Middle glenohumeral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Inferior glenohumeral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Conoid ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trapezoid ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Superior transverse scapular ligament",
+          "aliases": [
+            "Suprascapular ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Inferior transverse scapular ligament",
+          "aliases": [
+            "Spinoglenoid ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior bundle of the ulnar collateral ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral ulnar collateral ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Quadrate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oblique cord",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dorsal radiocarpal ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Palmar radiocarpal ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radioscaphocapitate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Long radiolunate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Short radiolunate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ulnolunate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dorsal intercarpal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pisohamate ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pisometacarpal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ulnar collateral ligament of the thumb",
+          "aliases": [
+            "Gamekeeper ligament",
+            "Skier thumb ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radial collateral ligament of the thumb",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Volar plate",
+          "aliases": [
+            "Palmar plate"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior oblique ligament of the thumb",
+          "aliases": [
+            "Beak ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Extensor retinaculum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Palmar carpal ligament",
+          "aliases": [
+            "Volar carpal ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Deep transverse metacarpal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Natatory ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transverse retinacular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intertransverse ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cruciform ligament of the atlas",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior atlanto-occipital membrane",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior atlanto-occipital membrane",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radiate ligament of the rib head",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Costotransverse ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radiate sternocostal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Costoxiphoid ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior sacroiliac ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior sacroiliac ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interosseous sacroiliac ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior sacrococcygeal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Superior pubic ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arcuate pubic ligament",
+          "aliases": [
+            "Inferior pubic ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reflected inguinal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Puboprostatic ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hepatorenal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Splenocolic ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Suspensory ligament of the clitoris",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Medial palpebral ligament",
+          "aliases": [
+            "Medial canthal tendon"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral palpebral ligament",
+          "aliases": [
+            "Lateral canthal tendon"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Whitnall ligament",
+          "aliases": [
+            "Superior transverse ligament of the eye"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Temporomandibular ligament",
+          "aliases": [
+            "Lateral ligament of the TMJ"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thyrohyoid membrane",
+          "aliases": [
+            "Thyrohyoid ligament"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Median thyrohyoid ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hyoepiglottic ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vestibular ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cricotracheal ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Petroclinoid ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interclinoid ligament",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Weitbrecht",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Testut",
+          "aliases": [
+            "Radioscapholunate ligament"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hesselbach ligament",
+          "aliases": [
+            "Interfoveolar ligament"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Gruber petrosphenoid",
+          "aliases": [
+            "Petrosphenoidal ligament"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Hey",
+          "aliases": [
+            "Femoral ligament of Hey"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ligament of Thompson",
+          "aliases": [
+            "Iliopubic tract"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -15505,10 +16826,6 @@
         {
           "term": "Cruciate ligament",
           "prompt": "Anterior or posterior?"
-        },
-        {
-          "term": "Cooper ligament",
-          "prompt": "The pectineal ligament or the suspensory ligaments of the breast?"
         },
         {
           "term": "Round ligament",
@@ -16975,8 +18292,9 @@
       ],
       "explanation": "Ligaments are bands of tough connective tissue that join bone to bone or hold organs in place, such as the falciform ligament of the liver.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "BODY-0006-A"
     },
     {
       "id": "BODY-0007",
@@ -23282,7 +24600,9 @@
         },
         {
           "canonicalAnswer": "Arytenoid cartilage",
-          "aliases": [],
+          "aliases": [
+            "Arytenoid"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -23616,7 +24936,9 @@
         },
         {
           "canonicalAnswer": "Laryngeal inlet",
-          "aliases": [],
+          "aliases": [
+            "Laryngeal aditus"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -23655,6 +24977,398 @@
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tonsils",
+          "aliases": [
+            "Palatine tonsils"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Adenoids",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uvula",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nasopharynx",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fossa of Rosenmuller",
+          "aliases": [
+            "Pharyngeal recess"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Torus tubarius",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lingual tonsil",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Waldeyer ring",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tonsillar fossa",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior pillar",
+          "aliases": [
+            "Palatoglossal arch"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior pillar",
+          "aliases": [
+            "Palatopharyngeal arch"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ventricle of the larynx",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Conus elasticus",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reinke space",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior commissure of the larynx",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Laimer triangle",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fauces",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Soft palate",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Back of the throat",
+          "aliases": [
+            "Posterior pharyngeal wall"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oesophageal inlet",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngeal constrictor muscles",
+          "aliases": [
+            "Superior constrictor"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Middle constrictor",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Inferior constrictor",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Levator veli palatini",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tensor veli palatini",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngobasilar fascia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Buccopharyngeal fascia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngeal raphe",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngeal tubercle",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Salpingopharyngeal fold",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Base of the tongue",
+          "aliases": [
+            "Tongue base"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior third of the tongue",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Glossoepiglottic folds",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Median glossoepiglottic fold",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pharyngoepiglottic fold",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vocal process of the arytenoid",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Muscular process of the arytenoid",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vocalis muscle",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interarytenoid muscle",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior commissure of the larynx",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interarytenoid space",
+          "aliases": [
+            "Postcricoid area"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thyroid notch",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tubal tonsil",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Velum",
+          "aliases": [
+            "Velopharynx"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nasopharyngeal isthmus",
+          "aliases": [
+            "Pharyngeal isthmus",
+            "Isthmus of the fauces"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tonsillar crypts",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tonsillar capsule",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Plica triangularis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Supratonsillar fossa",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Passavant ridge",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Petiole of the epiglottis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pre-epiglottic space",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Paraglottic space",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -23677,6 +25391,16 @@
           "answer": "Scapula",
           "aliases": [],
           "explanation": "A shoulder blade on the back of the chest."
+        },
+        {
+          "answer": "Cornea",
+          "aliases": [],
+          "explanation": "Part of the eye."
+        },
+        {
+          "answer": "Retina",
+          "aliases": [],
+          "explanation": "Part of the eye."
         }
       ],
       "vagueAnswers": [
@@ -23699,6 +25423,18 @@
         {
           "term": "Suture",
           "prompt": "Which suture?"
+        },
+        {
+          "term": "Turbinate",
+          "prompt": "Which one?"
+        },
+        {
+          "term": "Cartilage",
+          "prompt": "Which cartilage?"
+        },
+        {
+          "term": "Bone",
+          "prompt": "Which bone?"
         }
       ],
       "explanation": "The neck carries the airway, gullet, carotid arteries, jugular veins and thyroid gland between the head and chest.",
@@ -43226,7 +44962,7 @@
     },
     {
       "id": "BODY-0012-B",
-      "question": "Name a part of the male reproductive system",
+      "question": "Name a part of the reproductive system",
       "category": "Anatomy",
       "specialty": "Anatomy",
       "subspecialty": "Pelvic anatomy",
@@ -43546,7 +45282,8 @@
         {
           "canonicalAnswer": "Appendix testis",
           "aliases": [
-            "Hydatid of Morgagni"
+            "Hydatid of Morgagni",
+            "Appendix vesiculosa"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -43706,7 +45443,8 @@
         {
           "canonicalAnswer": "External urethral meatus",
           "aliases": [
-            "Urethral meatus"
+            "Urethral meatus",
+            "External urethral orifice"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -43867,6 +45605,692 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dorsal nerve of the clitoris",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine artery",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal artery",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spiral arteries",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine venous plexus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Broad ligament",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Round ligament of the uterus",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Suspensory ligament of the ovary",
+          "aliases": [
+            "Infundibulopelvic ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardinal ligament",
+          "aliases": [
+            "Mackenrodt ligament",
+            "Transverse cervical ligament"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterosacral ligament",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pubocervical ligament",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterus",
+          "aliases": [
+            "Womb"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovary",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fallopian tube",
+          "aliases": [
+            "Uterine tube",
+            "Oviduct"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vagina",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervix",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoris",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Labia majora",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulva",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrium",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Myometrium",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hymen",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bartholin gland",
+          "aliases": [
+            "Greater vestibular gland"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fornix of the vagina",
+          "aliases": [
+            "Vaginal fornix"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ampulla of the fallopian tube",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fimbriae",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Isthmus of the fallopian tube",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fundus of the uterus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Internal os",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "External os",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mons pubis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vestibule of the vagina",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine cervix transformation zone",
+          "aliases": [
+            "Transformation zone"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Paraurethral glands",
+          "aliases": [
+            "Skene glands"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mesosalpinx",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mesovarium",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bulb of the vestibule",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fourchette",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epoophoron",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Mesonephric remnant in the mesosalpinx."
+        },
+        {
+          "canonicalAnswer": "Paroophoron",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian fossa",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Breast",
+          "aliases": [
+            "Mammary gland"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian follicle",
+          "aliases": [
+            "Follicle"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Graafian follicle",
+          "aliases": [
+            "Dominant follicle"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Corpus luteum",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Corpus albicans",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oocyte",
+          "aliases": [
+            "Egg",
+            "Ovum"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Granulosa cells",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Theca cells",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Infundibulum of the fallopian tube",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interstitial part of the fallopian tube",
+          "aliases": [
+            "Intramural part of the fallopian tube"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ostium of the fallopian tube",
+          "aliases": [
+            "Tubal ostium"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Body of the uterus",
+          "aliases": [
+            "Corpus uteri"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Isthmus of the uterus",
+          "aliases": [
+            "Lower uterine segment"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine cavity",
+          "aliases": [
+            "Endometrial cavity"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cornua of the uterus",
+          "aliases": [
+            "Uterine horn"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Perimetrium",
+          "aliases": [
+            "Serosa of the uterus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endocervix",
+          "aliases": [
+            "Endocervical canal"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical canal",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nabothian cysts",
+          "aliases": [
+            "Nabothian glands"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Squamocolumnar junction",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cervical glands",
+          "aliases": [
+            "Cervical crypts"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anterior fornix",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior fornix",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lateral fornix",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal rugae",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal introitus",
+          "aliases": [
+            "Introitus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoral hood",
+          "aliases": [
+            "Prepuce of the clitoris"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Glans of the clitoris",
+          "aliases": [
+            "Glans clitoris"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Crura of the clitoris",
+          "aliases": [
+            "Clitoral crura"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Body of the clitoris",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Frenulum of the clitoris",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Perineum",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Perineal body",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hymenal caruncles",
+          "aliases": [
+            "Carunculae myrtiformes"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vestibular glands",
+          "aliases": [
+            "Lesser vestibular glands"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rectouterine pouch",
+          "aliases": [
+            "Pouch of Douglas"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vesicouterine pouch",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian artery",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ovarian vein",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pampiniform plexus of the ovary",
+          "aliases": [
+            "Ovarian venous plexus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arcuate arteries of the uterus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radial arteries of the uterus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Basal layer of the endometrium",
+          "aliases": [
+            "Stratum basalis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Functional layer of the endometrium",
+          "aliases": [
+            "Stratum functionalis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gartner duct",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine tube fimbria ovarica",
+          "aliases": [
+            "Fimbria ovarica"
+          ],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         }
       ],
@@ -44696,8 +47120,9 @@
       ],
       "explanation": "The female reproductive tract runs from the ovaries and fallopian tubes through the uterus and cervix to the vagina and vulva.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "BODY-0012-B"
     },
     {
       "id": "BODY-0013",
@@ -50105,8 +52530,9 @@
       ],
       "explanation": "A duct is a tube that carries a secretion or fluid, such as the common bile duct carrying bile from the liver to the duodenum.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "BODY-0014-A"
     },
     {
       "id": "BODY-0015",
@@ -51696,7 +54122,7 @@
     },
     {
       "id": "BODY-0015-A",
-      "question": "Name an opening in the skull",
+      "question": "Name an opening in the body",
       "category": "Anatomy",
       "specialty": "Anatomy",
       "subspecialty": "Regional anatomy",
@@ -66776,7 +69202,9 @@
         },
         {
           "canonicalAnswer": "Nail psoriasis",
-          "aliases": [],
+          "aliases": [
+            "Psoriatic nail disease"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -67072,7 +69500,8 @@
         {
           "canonicalAnswer": "Tinea unguium",
           "aliases": [
-            "Onychomycosis"
+            "Onychomycosis",
+            "Fungal nail infection"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -67717,7 +70146,9 @@
         },
         {
           "canonicalAnswer": "Subungual melanoma",
-          "aliases": [],
+          "aliases": [
+            "Nail melanoma"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -68121,6 +70552,642 @@
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Finger clubbing",
+          "aliases": [
+            "Clubbing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Koilonychia",
+          "aliases": [
+            "Spoon nails"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Splinter haemorrhages",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Half-and-half nails",
+          "aliases": [
+            "Lindsay nails"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Terry nails",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Muehrcke lines",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Beau lines",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mees lines",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Blue lunulae",
+          "aliases": [
+            "Azure lunulae"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail fold capillary changes",
+          "aliases": [
+            "Dilated nail fold capillaries"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hutchinson sign of melanoma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "Pigment spreading onto the nail fold from a subungual melanoma."
+        },
+        {
+          "canonicalAnswer": "Ingrown toenail",
+          "aliases": [
+            "Onychocryptosis",
+            "Ram horn nail"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leukonychia",
+          "aliases": [
+            "White nails"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onycholysis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail pitting",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Longitudinal melanonychia",
+          "aliases": [
+            "Melanonychia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Yellow nail syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail-patella syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pincer nail",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pterygium unguis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Trachyonychia",
+          "aliases": [
+            "Twenty-nail dystrophy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Median canaliform dystrophy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Habit-tic deformity",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Green nail syndrome",
+          "aliases": [
+            "Pseudomonas nail infection"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lichen planus of nails",
+          "aliases": [
+            "Nail lichen planus"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pachyonychia congenita",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Racquet nail",
+          "aliases": [
+            "Brachyonychia"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hapalonychia",
+          "aliases": [
+            "Soft nails"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Brittle nails",
+          "aliases": [
+            "Onychoschizia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychophagia",
+          "aliases": [
+            "Nail biting"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hangnail",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bruised nail",
+          "aliases": [
+            "Black toenail"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thickened nails",
+          "aliases": [
+            "Onychauxis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail ridges",
+          "aliases": [
+            "Longitudinal ridging"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychomadesis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychorrhexis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pachyonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychoatrophy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Micronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic paronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Acute paronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Candidal paronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Felon",
+          "aliases": [
+            "Pulp space infection"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Periungual warts",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subungual wart",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subungual exostosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subungual keratosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subungual squamous cell carcinoma",
+          "aliases": [
+            "Nail bed SCC"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychopapilloma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Onychomatricoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Koenen tumour",
+          "aliases": [
+            "Periungual fibroma"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pyogenic granuloma of the nail fold",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail bed injury",
+          "aliases": [
+            "Nail bed laceration"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail avulsion",
+          "aliases": [
+            "Avulsed nail"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Distal subungual onychomycosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "White superficial onychomycosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Proximal subungual onychomycosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Candida onychomycosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oil drop sign",
+          "aliases": [
+            "Salmon patch of the nail"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail eczema",
+          "aliases": [
+            "Eczematous nail dystrophy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Drug-induced nail changes",
+          "aliases": [
+            "Chemotherapy nails"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Photo-onycholysis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail discoloration from smoking",
+          "aliases": [
+            "Nicotine staining"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail varnish staining",
+          "aliases": [
+            "Yellow nails from nail polish"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Apparent leukonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Punctate leukonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Striate leukonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Total leukonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chromonychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Erythronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Melanonychia striata",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shell nail syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Retronychia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypothyroid nails",
+          "aliases": [
+            "Brittle slow-growing nails"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Plummer nails",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nail dystrophy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Congenital malalignment of the great toenail",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dyskeratosis congenita",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Iso-Kikuchi syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subungual abscess",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Runner toe",
+          "aliases": [
+            "Jogger toe"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tennis toe",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -68138,6 +71205,11 @@
           "answer": "Pallor",
           "aliases": [],
           "explanation": "A sign of anaemia or poor perfusion."
+        },
+        {
+          "answer": "Tonsillitis",
+          "aliases": [],
+          "explanation": "A throat condition rather than the mouth itself."
         }
       ],
       "vagueAnswers": [
@@ -68160,6 +71232,26 @@
         {
           "term": "Tinea",
           "prompt": "Which site?"
+        },
+        {
+          "term": "Alopecia",
+          "prompt": "Which type of alopecia?"
+        },
+        {
+          "term": "Hair loss",
+          "prompt": "Which cause or type?"
+        },
+        {
+          "term": "Baldness",
+          "prompt": "Which type?"
+        },
+        {
+          "term": "Nail changes",
+          "prompt": "Which nail change?"
+        },
+        {
+          "term": "Mouth sores",
+          "prompt": "Which kind?"
         }
       ],
       "explanation": "Skin disease spans inflammatory, infective, pigmentary, blistering, neoplastic and genetic conditions; in Nigeria fungal infections, scabies, eczema and bleaching-cream damage are very common.",
@@ -81841,8 +84933,9 @@
       ],
       "explanation": "Nail changes such as clubbing, koilonychia and splinter haemorrhages can be clues to systemic disease, not just local nail problems.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "SENS-0001"
     },
     {
       "id": "SENS-0006-B",
@@ -111735,8 +114828,9 @@
       ],
       "explanation": "The throat includes the pharynx and larynx, where structures such as the epiglottis and vocal cords protect the airway and make voice.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "BODY-0007-B"
     },
     {
       "id": "SENS-0018",

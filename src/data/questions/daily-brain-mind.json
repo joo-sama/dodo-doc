@@ -9346,8 +9346,9 @@
    "vagueAnswers": [],
    "explanation": "Defence mechanisms are unconscious ways the mind protects itself from distress, first described by Sigmund Freud and his daughter Anna.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "MIND-0004-B"
   },
   {
    "id": "MIND-0004-B",
@@ -12845,6 +12846,133 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Minimisation",
+     "aliases": [
+      "Minimization"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Repudiation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Psychotic denial",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Denial of external reality",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fixation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Symbolisation",
+     "aliases": [
+      "Symbolization"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Internalisation",
+     "aliases": [
+      "Internalization"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blaming others",
+     "aliases": [
+      "Scapegoating"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Disavowal",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Negation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Substitution",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primitive denial",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reparation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Derealisation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Retroflection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Deflection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Turning passive into active",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -23294,8 +23422,9 @@
    "vagueAnswers": [],
    "explanation": "Sleep disorders include insomnia, sleep-related breathing disorders, hypersomnias, circadian rhythm disorders, parasomnias and sleep-related movement disorders.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "MIND-0008-B"
   },
   {
    "id": "MIND-0008-B",
@@ -24227,7 +24356,10 @@
     },
     {
      "canonicalAnswer": "Sleepwalking",
-     "aliases": [],
+     "aliases": [
+      "Somnambulism",
+      "Somniloquy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -24250,7 +24382,9 @@
     },
     {
      "canonicalAnswer": "REM sleep behaviour disorder",
-     "aliases": [],
+     "aliases": [
+      "RBD"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -24845,6 +24979,638 @@
     {
      "canonicalAnswer": "Wheezing",
      "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insomnia",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Narcolepsy",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nightmare disorder",
+     "aliases": [
+      "Nightmares"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep terrors",
+     "aliases": [
+      "Pavor nocturnus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Snoring",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nocturnal enuresis",
+     "aliases": [
+      "Bedwetting",
+      "Enuresis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep bruxism",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Idiopathic hypersomnia",
+     "aliases": [
+      "Hypersomnia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Delayed sleep phase syndrome",
+     "aliases": [
+      "Delayed sleep-wake phase disorder"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obesity hypoventilation syndrome",
+     "aliases": [
+      "Pickwickian syndrome"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Confusional arousals",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Advanced sleep phase syndrome",
+     "aliases": [
+      "Advanced sleep-wake phase disorder"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related eating disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sexsomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kleine-Levin syndrome",
+     "aliases": [
+      "Sleeping Beauty syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cheyne-Stokes respiration",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Upper airway resistance syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Non-24-hour sleep-wake disorder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Irregular sleep-wake rhythm disorder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fatal familial insomnia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related hypermotor epilepsy",
+     "aliases": [
+      "Nocturnal frontal lobe epilepsy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhythmic movement disorder",
+     "aliases": [
+      "Head banging",
+      "Jactatio capitis nocturna"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paradoxical insomnia",
+     "aliases": [
+      "Sleep state misperception"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Congenital central hypoventilation syndrome",
+     "aliases": [
+      "Ondine curse"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insufficient sleep syndrome",
+     "aliases": [
+      "Sleep deprivation"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Behavioural insomnia of childhood",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Exploding head syndrome",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "darkHorseNote": "A sudden imagined loud bang at the moment of falling asleep: alarming but harmless."
+    },
+    {
+     "canonicalAnswer": "Catathrenia",
+     "aliases": [
+      "Sleep-related groaning"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related laryngospasm",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related painful erections",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Propriospinal myoclonus at sleep onset",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Excessive fragmentary myoclonus",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parasomnia",
+     "aliases": [
+      "Parasomnias"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Circadian rhythm disorder",
+     "aliases": [
+      "Circadian rhythm sleep disorder",
+      "Body clock disruption"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic insomnia disorder",
+     "aliases": [
+      "Chronic insomnia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Short-term insomnia",
+     "aliases": [
+      "Acute insomnia",
+      "Adjustment insomnia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Psychophysiological insomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Idiopathic insomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inadequate sleep hygiene",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drug-induced insomnia",
+     "aliases": [
+      "Substance-induced insomnia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Narcolepsy type 1",
+     "aliases": [
+      "Narcolepsy with cataplexy"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Narcolepsy type 2",
+     "aliases": [
+      "Narcolepsy without cataplexy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menstrual-related hypersomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obstructive sleep apnoea in children",
+     "aliases": [
+      "Paediatric obstructive sleep apnoea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obstructive sleep apnoea-hypopnoea syndrome",
+     "aliases": [
+      "OSAHS"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Central sleep apnoea with Cheyne-Stokes breathing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Treatment-emergent central sleep apnoea",
+     "aliases": [
+      "Complex sleep apnoea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "High-altitude periodic breathing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Central sleep apnoea due to a medication",
+     "aliases": [
+      "Opioid-induced central sleep apnoea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary central sleep apnoea",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary central sleep apnoea of infancy",
+     "aliases": [
+      "Apnoea of prematurity"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related hypoventilation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related hypoxaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benign sleep myoclonus of infancy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypnic jerks",
+     "aliases": [
+      "Sleep starts"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Recurrent isolated sleep paralysis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related hallucinations",
+     "aliases": [
+      "Hypnagogic hallucinations",
+      "Hypnopompic hallucinations"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Parasomnia overlap disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Status dissociatus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related dissociative disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Night eating syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Agrypnia excitata",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related epilepsy",
+     "aliases": [
+      "Nocturnal seizures"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related gastro-oesophageal reflux",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related abnormal swallowing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related choking syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Social jet lag",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-onset association disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Limit-setting sleep disorder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Morvan syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anti-IgLON5 disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-disordered breathing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rapid eye movement sleep without atonia",
+     "aliases": [
+      "REM sleep without atonia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep drunkenness",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypnagogic foot tremor",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alternating leg muscle activation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Positional sleep apnoea",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypersomnia due to a medical condition",
+     "aliases": [
+      "Secondary hypersomnia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encephalitis lethargica",
+     "aliases": [
+      "Von Economo disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleep-related headache",
+     "aliases": [
+      "Hypnic headache"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -41885,7 +42651,7 @@
   },
   {
    "id": "MIND-0016-A",
-   "question": "Name a sign of substance intoxication",
+   "question": "Name a sign of substance misuse",
    "category": "Psychiatry",
    "specialty": "Psychiatry",
    "subspecialty": "Addiction psychiatry",
@@ -41916,7 +42682,8 @@
     {
      "canonicalAnswer": "Vomiting",
      "aliases": [
-      "Nausea"
+      "Nausea",
+      "Feeling sick"
      ],
      "tier": "Student",
      "points": 10,
@@ -41932,7 +42699,8 @@
     {
      "canonicalAnswer": "Tremor",
      "aliases": [
-      "Shakes"
+      "Shakes",
+      "Shaking hands"
      ],
      "tier": "Student",
      "points": 10,
@@ -42832,6 +43600,502 @@
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Craving",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Yawning",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Runny nose",
+     "aliases": [
+      "Rhinorrhoea"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Watery eyes",
+     "aliases": [
+      "Lacrimation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Goosebumps",
+     "aliases": [
+      "Piloerection"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diarrhoea",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Abdominal cramps",
+     "aliases": [
+      "Stomach pains"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Muscle aches",
+     "aliases": [
+      "Myalgia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Low mood",
+     "aliases": [
+      "Depression",
+      "Tearfulness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fatigue",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypersomnia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Delirium tremens",
+     "aliases": [
+      "DTs"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Headache",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Shivering",
+     "aliases": [
+      "Chills"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vivid dreams",
+     "aliases": [
+      "Nightmares",
+      "Vivid nightmares"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anhedonia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suicidal thoughts",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Photophobia",
+     "aliases": [
+      "Light sensitivity"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rebound insomnia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hot and cold flushes",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sneezing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mood swings",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neonatal abstinence syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-acute withdrawal syndrome",
+     "aliases": [
+      "Protracted withdrawal"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alcoholic hallucinosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperalgesia",
+     "aliases": [
+      "Increased pain sensitivity"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperacusis",
+     "aliases": [
+      "Noise sensitivity"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clammy skin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Night sweats",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Retching",
+     "aliases": [
+      "Dry heaves"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Loss of appetite",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bone pain",
+     "aliases": [
+      "Aching bones"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Restless legs",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Muscle stiffness",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Weakness",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Memory problems",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brain fog",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dizziness",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fainting",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tinnitus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tingling",
+     "aliases": [
+      "Pins and needles"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Electric shock sensations",
+     "aliases": [
+      "Brain zaps"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chest tightness",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Shortness of breath",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Flu-like symptoms",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anger",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Disorientation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tonic-clonic seizures",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Startle response",
+     "aliases": [
+      "Exaggerated startle"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Increased dreaming",
+     "aliases": [
+      "REM rebound"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drug-seeking behaviour",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Facial flushing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spontaneous ejaculation",
+     "aliases": [
+      "Spontaneous orgasm"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokalaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypomagnesaemia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Status epilepticus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Visual hallucinations",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tactile hallucinations",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Auditory hallucinations",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paranoid delusions",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hunger",
+     "aliases": [
+      "Overeating"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rapid breathing",
+     "aliases": [
+      "Tachypnoea"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suicide attempt",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Withdrawal seizures",
+     "aliases": [
+      "Rum fits"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -43625,8 +44889,9 @@
    ],
    "explanation": "Withdrawal from alcohol or drugs can cause tremor, sweating, anxiety and seizures, while opioid withdrawal classically causes yawning, runny nose, goosebumps and dilated pupils.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "MIND-0016-A"
   },
   {
    "id": "MIND-0017",
@@ -72487,8 +73752,9 @@
    ],
    "explanation": "The spinal cord can be damaged by injury, compression, inflammation, infection or poor blood supply, often causing weakness and numbness below the level of the damage.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "NERV-0010-B"
   },
   {
    "id": "NERV-0010-B",
@@ -72670,7 +73936,8 @@
      "aliases": [
       "Vertebral metastases",
       "Metastases",
-      "Bone metastases"
+      "Bone metastases",
+      "Metastatic spinal disease"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -72990,7 +74257,12 @@
     },
     {
      "canonicalAnswer": "Spinal cord injury",
-     "aliases": [],
+     "aliases": [
+      "Spinal cord trauma",
+      "Paraplegia",
+      "Tetraplegia",
+      "Quadriplegia"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -73329,7 +74601,9 @@
     },
     {
      "canonicalAnswer": "Syringomyelia",
-     "aliases": [],
+     "aliases": [
+      "Syrinx"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -73475,6 +74749,633 @@
     },
     {
      "canonicalAnswer": "Atlanto-occipital dislocation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord compression",
+     "aliases": [
+      "Cord compression",
+      "Metastatic spinal cord compression",
+      "MSCC"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Multiple sclerosis",
+     "aliases": [
+      "MS"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poliomyelitis",
+     "aliases": [
+      "Polio"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transverse myelitis",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Motor neurone disease",
+     "aliases": [
+      "MND",
+      "ALS"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subacute combined degeneration of the cord",
+     "aliases": [
+      "SACD",
+      "B12 deficiency",
+      "Subacute combined degeneration"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cervical spondylotic myelopathy",
+     "aliases": [
+      "Degenerative cervical myelopathy",
+      "DCM"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tropical spastic paraparesis",
+     "aliases": [
+      "HTLV-1-associated myelopathy",
+      "HAM/TSP"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brown-Séquard syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord infarction",
+     "aliases": [
+      "Anterior spinal artery syndrome",
+      "Anterior cord syndrome"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Central cord syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tabes dorsalis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neuromyelitis optica",
+     "aliases": [
+      "NMO",
+      "Devic disease"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Friedreich ataxia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal muscular atrophy",
+     "aliases": [
+      "SMA"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hereditary spastic paraplegia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal shock",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Posterior cord syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Conus medullaris syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord ependymoma",
+     "aliases": [
+      "Ependymoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal meningioma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HIV vacuolar myelopathy",
+     "aliases": [
+      "Vacuolar myelopathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Schistosomal myelopathy",
+     "aliases": [
+      "Spinal schistosomiasis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nitrous oxide myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal dural arteriovenous fistula",
+     "aliases": [
+      "Dural AV fistula",
+      "Foix-Alajouanine syndrome",
+      "Spinal AVM"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Radiation myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sarcoid myelopathy",
+     "aliases": [
+      "Neurosarcoidosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lupus myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adrenomyeloneuropathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord astrocytoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Varicella zoster myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Decompression sickness",
+     "aliases": [
+      "The bends"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "In divers the spinal cord is the commonest site of neurological decompression sickness."
+    },
+    {
+     "canonicalAnswer": "Neurolathyrism",
+     "aliases": [
+      "Lathyrism"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Grass pea neurotoxin damages the corticospinal tracts, causing spastic paraparesis."
+    },
+    {
+     "canonicalAnswer": "Copper deficiency myelopathy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diastematomyelia",
+     "aliases": [
+      "Split cord malformation"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haematomyelia",
+     "aliases": [
+      "Spinal cord haemorrhage"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord cavernoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paraneoplastic myelopathy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Surfer's myelopathy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Non-traumatic cord infarction in novice surfers from prolonged back hyperextension."
+    },
+    {
+     "canonicalAnswer": "Spinal cord concussion",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SCIWORA",
+     "aliases": [
+      "Spinal cord injury without radiographic abnormality"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Incomplete spinal cord injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Autonomic dysreflexia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acute flaccid myelitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Viral myelitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Herpes simplex myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cytomegalovirus myelitis",
+     "aliases": [
+      "CMV myelitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enterovirus myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "West Nile myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tuberculous myelitis",
+     "aliases": [
+      "Tuberculous radiculomyelitis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord abscess",
+     "aliases": [
+      "Intramedullary abscess"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Syphilitic myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acute disseminated encephalomyelitis",
+     "aliases": [
+      "ADEM"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MOG antibody disease",
+     "aliases": [
+      "MOGAD"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sjögren myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Behçet myelitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary progressive multiple sclerosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary lateral sclerosis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kennedy disease",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intramedullary metastasis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haemangioblastoma",
+     "aliases": [
+      "Von Hippel-Lindau disease"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lipoma of the spinal cord",
+     "aliases": [
+      "Spinal lipoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Arachnoid cyst",
+     "aliases": [
+      "Spinal arachnoid cyst"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydromyelia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meningocele",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lipomyelomeningocele",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vitamin E deficiency myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Konzo",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fluorosis myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aortic dissection",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal cord herniation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Superficial siderosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heroin myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intrathecal methotrexate myelopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Juvenile muscular atrophy of the distal upper extremity",
+     "aliases": [
+      "Hirayama disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-polio syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal muscular atrophy type 1",
+     "aliases": [
+      "Werdnig-Hoffmann disease"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Progressive muscular atrophy",
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
@@ -74558,7 +76459,7 @@
   },
   {
    "id": "NERV-0011-A",
-   "question": "Name a cause of vertigo",
+   "question": "Name a cause of dizziness",
    "category": "Neurology",
    "specialty": "Otorhinolaryngology",
    "subspecialty": "Neuro-otology",

@@ -76717,7 +76717,7 @@
     },
     {
       "id": "OBGY-0009-A",
-      "question": "Name a condition affecting the vagina",
+      "question": "Name a vulvovaginal condition",
       "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Gynaecology",
@@ -77239,7 +77239,9 @@
         },
         {
           "canonicalAnswer": "Vaginal adhesions",
-          "aliases": [],
+          "aliases": [
+            "Labial fusion"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -77341,7 +77343,10 @@
         },
         {
           "canonicalAnswer": "Female genital mutilation",
-          "aliases": [],
+          "aliases": [
+            "FGM",
+            "Female circumcision"
+          ],
           "tier": "Foundation",
           "points": 25,
           "darkHorse": false
@@ -77469,6 +77474,898 @@
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bartholin cyst",
+          "aliases": [
+            "Bartholin abscess"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Allergy to soap",
+          "aliases": [
+            "Contact dermatitis",
+            "Irritant dermatitis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lichen sclerosus",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pubic lice",
+          "aliases": [
+            "Crabs",
+            "Phthirus pubis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Scabies",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulvodynia",
+          "aliases": [
+            "Vestibulodynia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Syphilis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lichen planus",
+          "aliases": [
+            "Erosive lichen planus"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lichen simplex chronicus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Eczema",
+          "aliases": [
+            "Atopic dermatitis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Psoriasis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval intraepithelial neoplasia",
+          "aliases": [
+            "VIN"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval cancer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoromegaly",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ambiguous genitalia",
+          "aliases": [
+            "Congenital adrenal hyperplasia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval varicosities",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval haematoma",
+          "aliases": [
+            "Melanoma"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Epidermal inclusion cyst",
+          "aliases": [
+            "Inclusion cyst"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sebaceous cyst",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hidradenitis suppurativa",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Folliculitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vitiligo",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval abscess",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cellulitis of the vulva",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Skin tags",
+          "aliases": [
+            "Acrochordon"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval oedema",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ingrown hairs",
+          "aliases": [
+            "Shaving rash"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intertrigo",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Molluscum contagiosum",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lymphogranuloma venereum",
+          "aliases": [
+            "LGV"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chancroid",
+          "aliases": [
+            "Haemophilus ducreyi"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Donovanosis",
+          "aliases": [
+            "Granuloma inguinale"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fixed drug eruption",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Extramammary Paget disease",
+          "aliases": [
+            "Vulval Paget disease",
+            "Paget's disease of the vulva"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Labial hypertrophy",
+          "aliases": [
+            "Labial enlargement"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Skene gland cyst",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Behcet disease",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mpox",
+          "aliases": [
+            "Monkeypox"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval lymphoedema",
+          "aliases": [
+            "Vulval elephantiasis",
+            "Filariasis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fournier gangrene",
+          "aliases": [
+            "Necrotising fasciitis"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vestibular papillomatosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fordyce spots",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shingles of the vulva",
+          "aliases": [
+            "Herpes zoster"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Seborrhoeic keratosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lipoma of the vulva",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fibroepithelial polyp",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Erythrasma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Seborrhoeic dermatitis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval melanosis",
+          "aliases": [
+            "Pigmented vulval lesions"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Crohn disease of the vulva",
+          "aliases": [
+            "Vulval Crohn disease"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tinea cruris",
+          "aliases": [
+            "Ringworm of the groin"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lipschutz ulcer",
+          "aliases": [
+            "Acute genital ulcer"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "darkHorseNote": "Sudden, painful vulval ulcers in young girls, often after a viral illness such as glandular fever, and not sexually transmitted."
+        },
+        {
+          "canonicalAnswer": "Vulval tuberculosis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aggressive angiomyxoma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Basal cell carcinoma of the vulva",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Verrucous carcinoma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bartholin gland carcinoma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoral cyst",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "A recognised late complication of FGM."
+        },
+        {
+          "canonicalAnswer": "Vulval keloid",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pemphigus vulgaris",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mucous membrane pemphigoid",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Zoon vulvitis",
+          "aliases": [
+            "Plasma cell vulvitis"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Angiokeratoma of the vulva",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Genital piercing infection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval itching",
+          "aliases": [
+            "Pruritus vulvae"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Boil on the vulva",
+          "aliases": [
+            "Vulval boil"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval psoriasis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Irritant vulvitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Allergic contact dermatitis of the vulva",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval candidiasis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval ulcer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aphthous ulcers of the vulva",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Primary genital herpes",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Recurrent genital herpes",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Secondary syphilis condylomata lata",
+          "aliases": [
+            "Condylomata lata"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Impetigo of the vulva",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval furunculosis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mucinous vestibular cyst",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Canal of Nuck cyst",
+          "aliases": [
+            "Hydrocele of the canal of Nuck"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval endometriosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval trauma",
+          "aliases": [
+            "Straddle injury"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoral adhesions",
+          "aliases": [
+            "Clitoral phimosis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoral hood hypertrophy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clitoral pain",
+          "aliases": [
+            "Clitorodynia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Labial tear",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval squamous cell carcinoma",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval sarcoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lentigo of the vulva",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval naevus",
+          "aliases": [
+            "Genital mole"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hidradenoma papilliferum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Syringoma of the vulva",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval granular cell tumour",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval neurofibroma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Threadworm vulvitis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Urethral prolapse",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Urethral caruncle",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Urethral diverticulum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Skene gland abscess",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vestibulitis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Provoked vestibulodynia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Generalised vulvodynia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pudendal neuralgia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Female genital mutilation type 3",
+          "aliases": [
+            "Infibulation"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval burns",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval lymphangioma circumscriptum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval sarcoidosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hailey-Hailey disease",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Darier disease",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval acanthosis nigricans",
+          "aliases": [
+            "Acanthosis nigricans"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pseudofolliculitis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval atrophy",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Posterior fourchette tear",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval amyloidosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Differentiated vulval intraepithelial neoplasia",
+          "aliases": [
+            "dVIN"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval metastases",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vulval fissuring",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -77507,10 +78404,6 @@
         {
           "term": "Cancer",
           "prompt": "Which cancer?"
-        },
-        {
-          "term": "Prolapse",
-          "prompt": "Which compartment?"
         },
         {
           "term": "Cyst",
@@ -78553,8 +79446,9 @@
       ],
       "explanation": "The vulva is the external female genital area and can be affected by skin diseases such as lichen sclerosus, infections, cysts and cancers.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "OBGY-0009-A"
     },
     {
       "id": "OBGY-0010",
@@ -84344,7 +85238,7 @@
     },
     {
       "id": "OBGY-0013-A",
-      "question": "Name a cause of absent periods",
+      "question": "Name a cause of abnormal periods",
       "category": "ObGyn",
       "specialty": "Obstetrics & Gynaecology",
       "subspecialty": "Menstrual disorders",
@@ -84475,7 +85369,9 @@
         {
           "canonicalAnswer": "Hypothyroidism",
           "aliases": [
-            "Thyroid disease"
+            "Thyroid disease",
+            "Uterine fibroids",
+            "Leiomyoma"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -84776,7 +85672,8 @@
         {
           "canonicalAnswer": "Androgen-secreting tumour",
           "aliases": [
-            "Sertoli-Leydig cell tumour"
+            "Sertoli-Leydig cell tumour",
+            "Granulosa cell tumour"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -85281,6 +86178,489 @@
           ],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometriosis",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Adenomyosis",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pelvic inflammatory disease",
+          "aliases": [
+            "PID"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Copper coil",
+          "aliases": [
+            "Copper IUD",
+            "IUD",
+            "Coil"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrial polyp",
+          "aliases": [
+            "Uterine polyp",
+            "Polyp"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Von Willebrand disease",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrial hyperplasia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrial cancer",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Puberty",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Early cycles are often anovulatory and heavy."
+        },
+        {
+          "canonicalAnswer": "Perimenopause",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anticoagulants",
+          "aliases": [
+            "Warfarin",
+            "Blood thinners"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bleeding disorder",
+          "aliases": [
+            "Coagulopathy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic endometritis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Immune thrombocytopenic purpura",
+          "aliases": [
+            "ITP",
+            "Thrombocytopenia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Haemophilia carrier",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leukaemia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Caesarean scar niche",
+          "aliases": [
+            "Isthmocele"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine arteriovenous malformation",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Platelet function disorder",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Factor deficiency",
+          "aliases": [
+            "Factor XI deficiency"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Selective serotonin reuptake inhibitors",
+          "aliases": [
+            "SSRIs"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine sarcoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Miscarriage",
+          "aliases": [
+            "Early pregnancy loss"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Glanzmann thrombasthenia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bernard-Soulier syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ehlers-Danlos syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrial bleeding disorder",
+          "aliases": [
+            "Endometrial dysfunction"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Herbal supplements",
+          "aliases": [
+            "Ginkgo",
+            "Ginseng"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hereditary haemorrhagic telangiectasia",
+          "aliases": [
+            "HHT"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vitamin K deficiency",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Scurvy",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Adenomyoma",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Submucosal fibroid",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intramural fibroid",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Direct oral anticoagulants",
+          "aliases": [
+            "DOACs",
+            "Rivaroxaban",
+            "Apixaban"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Heparin",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aspirin",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Clopidogrel",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tuberculous endometritis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Factor VII deficiency",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Factor X deficiency",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fibrinogen deficiency",
+          "aliases": [
+            "Afibrinogenaemia",
+            "Hypofibrinogenaemia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Prothrombin deficiency",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Storage pool disorder",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endometrial stromal sarcoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diffuse uterine leiomyomatosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Noonan syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gaucher disease",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hermansky-Pudlak syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hormone replacement therapy",
+          "aliases": [
+            "HRT"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Unopposed oestrogen",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chemotherapy-induced thrombocytopenia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Retained products of conception",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bicornuate uterus",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aplastic anaemia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Myelodysplastic syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thrombotic thrombocytopenic purpura",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leiomyosarcoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dengue",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine pseudoaneurysm",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fish oil supplements",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Garlic supplements",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Venlafaxine",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
           "darkHorse": false
         }
       ],
@@ -85989,8 +87369,9 @@
       ],
       "explanation": "Heavy periods may be due to fibroids, polyps, adenomyosis, a copper coil, bleeding disorders, anticoagulants or irregular ovulation.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "OBGY-0013-A"
     },
     {
       "id": "OBGY-0014",

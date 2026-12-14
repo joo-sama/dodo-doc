@@ -3371,7 +3371,7 @@
   },
   {
    "id": "SURG-0002-A",
-   "question": "Name an operation ending in '-otomy'",
+   "question": "Name a surgical operation",
    "category": "Surgery",
    "specialty": "Surgery",
    "subspecialty": "Operations",
@@ -3385,7 +3385,9 @@
     {
      "canonicalAnswer": "Laparotomy",
      "aliases": [
-      "Coeliotomy"
+      "Coeliotomy",
+      "Open abdomen",
+      "Peritoneostomy"
      ],
      "tier": "Student",
      "points": 10,
@@ -3407,7 +3409,9 @@
     },
     {
      "canonicalAnswer": "Thoracotomy",
-     "aliases": [],
+     "aliases": [
+      "Tube thoracostomy"
+     ],
      "tier": "Student",
      "points": 10,
      "darkHorse": false
@@ -3492,21 +3496,30 @@
     },
     {
      "canonicalAnswer": "Gastrotomy",
-     "aliases": [],
+     "aliases": [
+      "PEG",
+      "Percutaneous endoscopic gastrostomy",
+      "RIG",
+      "Radiologically inserted gastrostomy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Enterotomy",
-     "aliases": [],
+     "aliases": [
+      "Enteroenterostomy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Cystotomy",
-     "aliases": [],
+     "aliases": [
+      "Suprapubic cystostomy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -3516,7 +3529,8 @@
      "aliases": [
       "Nephrolithotomy",
       "PCNL",
-      "Percutaneous nephrolithotomy"
+      "Percutaneous nephrolithotomy",
+      "Percutaneous nephrostomy"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -3623,7 +3637,10 @@
     },
     {
      "canonicalAnswer": "Colotomy",
-     "aliases": [],
+     "aliases": [
+      "Loop colostomy",
+      "End colostomy"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -3648,7 +3665,9 @@
       "Endoscopic ureterotomy",
       "Optical urethrotomy",
       "Internal urethrotomy",
-      "DVIU"
+      "DVIU",
+      "Cutaneous ureterostomy",
+      "Perineal urethrostomy"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -4075,7 +4094,9 @@
      "canonicalAnswer": "Oesophagotomy",
      "aliases": [
       "Esophagotomy",
-      "Foreign body oesophagotomy"
+      "Foreign body oesophagotomy",
+      "Cervical oesophagostomy",
+      "Spit fistula"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -4171,7 +4192,10 @@
     },
     {
      "canonicalAnswer": "Ventriculotomy",
-     "aliases": [],
+     "aliases": [
+      "Endoscopic third ventriculostomy",
+      "ETV"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -4188,7 +4212,9 @@
     {
      "canonicalAnswer": "Antrotomy",
      "aliases": [
-      "Mastoid antrotomy"
+      "Mastoid antrotomy",
+      "Middle meatal antrostomy",
+      "Maxillary antrostomy"
      ],
      "tier": "Professor",
      "points": 100,
@@ -4294,6 +4320,1096 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ileostomy",
+     "aliases": [
+      "Loop ileostomy",
+      "End ileostomy",
+      "Kock pouch",
+      "Continent ileostomy"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrojejunostomy",
+     "aliases": [
+      "Gastroenterostomy",
+      "Roux-en-Y gastrojejunostomy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urostomy",
+     "aliases": [
+      "Ileal conduit"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledochoduodenostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepaticojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dacryocystorhinostomy",
+     "aliases": [
+      "DCR"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pancreaticojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vesicostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Esophagogastrostomy",
+     "aliases": [
+      "Oesophagogastrostomy",
+      "Oesophagogastric anastomosis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oesophagojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholecystojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholecystoduodenostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cystogastrostomy",
+     "aliases": [
+      "Pancreatic pseudocyst drainage"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastroduodenostomy",
+     "aliases": [
+      "Billroth I"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ureteroureterostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ureteroneocystostomy",
+     "aliases": [
+      "Ureteric reimplantation",
+      "Ureterocystostomy",
+      "Pyeloureterostomy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ureterosigmoidostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transureteroureterostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasovasostomy",
+     "aliases": [
+      "Vasectomy reversal"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vasoepididymostomy",
+     "aliases": [
+      "Epididymovasostomy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cochleostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Septostomy",
+     "aliases": [
+      "Balloon atrial septostomy",
+      "Rashkind procedure"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledochojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Portoenterostomy",
+     "aliases": [
+      "Kasai procedure"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "The Kasai operation drains bile in biliary atresia."
+    },
+    {
+     "canonicalAnswer": "Appendicostomy",
+     "aliases": [
+      "Malone procedure",
+      "MACE"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "The appendix is brought out as a channel for antegrade colonic washouts."
+    },
+    {
+     "canonicalAnswer": "Mitrofanoff appendicovesicostomy",
+     "aliases": [
+      "Mitrofanoff"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "The appendix forms a catheterisable channel to the bladder."
+    },
+    {
+     "canonicalAnswer": "Sigmoidostomy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A stoma made from the sigmoid colon."
+    },
+    {
+     "canonicalAnswer": "Transversostomy",
+     "aliases": [
+      "Transverse colostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ureterocalicostomy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Joining the ureter directly to a lower pole calyx."
+    },
+    {
+     "canonicalAnswer": "Pleurostomy",
+     "aliases": [
+      "Open window thoracostomy",
+      "Eloesser flap"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "An open drainage window for chronic empyema."
+    },
+    {
+     "canonicalAnswer": "Ileocolostomy",
+     "aliases": [
+      "Ileocolic ileocolostomy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ileorectostomy",
+     "aliases": [
+      "Ileoproctostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Colocolostomy",
+     "aliases": [
+      "Colonic colocolostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duodenojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duodenoduodenostomy",
+     "aliases": [
+      "Kimura procedure",
+      "Diamond duodenoduodenostomy"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepaticoduodenostomy",
+     "aliases": [
+      "Bile duct hepaticoduodenostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledochocholedochostomy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pancreaticogastrostomy",
+     "aliases": [
+      "Pancreatogastrostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Conjunctivodacryocystorhinostomy",
+     "aliases": [
+      "CDCR",
+      "Jones tube"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ventriculocisternostomy",
+     "aliases": [
+      "Torkildsen procedure"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cisternostomy",
+     "aliases": [
+      "Basal cisternostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ileovesicostomy",
+     "aliases": [
+      "Incontinent ileovesicostomy"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhinoplasty",
+     "aliases": [
+      "Nose job"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angioplasty",
+     "aliases": [
+      "Balloon angioplasty",
+      "PCI"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Abdominoplasty",
+     "aliases": [
+      "Tummy tuck"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urethroplasty",
+     "aliases": [
+      "Joint replacement",
+      "Hip replacement",
+      "Knee replacement"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mammoplasty",
+     "aliases": [
+      "Breast reduction",
+      "Breast augmentation",
+      "Mastoplasty",
+      "Augmentation mammoplasty",
+      "Reduction mammoplasty",
+      "Vertical banded gastroplasty",
+      "Augmentation cystoplasty",
+      "Clam cystoplasty",
+      "Enterocystoplasty",
+      "Bladder augmentation cystoplasty"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tympanoplasty",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hernioplasty",
+     "aliases": [
+      "Mesh repair",
+      "Chin surgery"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyeloplasty",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Otoplasty",
+     "aliases": [
+      "Ear pinning",
+      "Pinnaplasty",
+      "Osteochondroplasty",
+      "Subclavian flap aortoplasty"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Septoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blepharoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Valvuloplasty",
+     "aliases": [
+      "Balloon valvuloplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phalloplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vaginoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meatoplasty",
+     "aliases": [
+      "Corneal transplant",
+      "Uterine septum resection"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Labiaplasty",
+     "aliases": [
+      "Labioplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hymenoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Laryngoplasty",
+     "aliases": [
+      "Medialisation laryngoplasty",
+      "Thyroplasty",
+      "Bronchial thermoplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tracheoplasty",
+     "aliases": [
+      "Slide tracheoplasty",
+      "Arm lift"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Turbinoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Laminoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cranioplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duroplasty",
+     "aliases": [
+      "Salpingoplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Annuloplasty",
+     "aliases": [
+      "Mitral annuloplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acromioplasty",
+     "aliases": [
+      "Subacromial decompression"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sphincteroplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thoracoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thighplasty",
+     "aliases": [
+      "Thigh lift"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scrotoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clitoroplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glanuloplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Z-plasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kyphoplasty",
+     "aliases": [
+      "Vertebroplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Uvulopalatopharyngoplasty",
+     "aliases": [
+      "UPPP"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cheiloplasty",
+     "aliases": [
+      "Cleft lip repair"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Palatoplasty",
+     "aliases": [
+      "Cleft palate repair"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trabeculoplasty",
+     "aliases": [
+      "Laser trabeculoplasty",
+      "SLT"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Septorhinoplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ossiculoplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myringoplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Canaloplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sialodochoplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Velopharyngoplasty",
+     "aliases": [
+      "Sphincter pharyngoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alveoloplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vestibuloplasty",
+     "aliases": [
+      "Dor procedure"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pulmonary arterioplasty",
+     "aliases": [
+      "Arterioplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glenoplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledochoplasty",
+     "aliases": [
+      "Ductoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Strictureplasty",
+     "aliases": [
+      "Stricturoplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Widens Crohn strictures without resecting bowel."
+    },
+    {
+     "canonicalAnswer": "Heineke-Mikulicz pyloroplasty",
+     "aliases": [
+      "Pyloroplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Widens the pylorus, classically after truncal vagotomy."
+    },
+    {
+     "canonicalAnswer": "Iridoplasty",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Uranoplasty",
+     "aliases": [
+      "Uranostaphyloplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Old names for cleft palate repair."
+    },
+    {
+     "canonicalAnswer": "Bronchoplasty",
+     "aliases": [
+      "Sleeve bronchoplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hemiarthroplasty",
+     "aliases": [
+      "Hip hemiarthroplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anorectoplasty",
+     "aliases": [
+      "PSARP",
+      "Posterior sagittal anorectoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Umbilicoplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lipoplasty",
+     "aliases": [
+      "Suction-assisted lipoplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Uvulopalatoplasty",
+     "aliases": [
+      "Laser-assisted uvulopalatoplasty",
+      "LAUP"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhytidoplasty",
+     "aliases": [
+      "Facelift rhytidoplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Laryngotracheoplasty",
+     "aliases": [
+      "Laryngotracheal reconstruction"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Profundaplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Capsuloplasty",
+     "aliases": [
+      "Shoulder capsuloplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Notchplasty",
+     "aliases": [
+      "Knee notchplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chondroplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acetabuloplasty",
+     "aliases": [
+      "Dega acetabuloplasty",
+      "Shelf acetabuloplasty",
+      "Pelvic acetabuloplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corporoplasty",
+     "aliases": [
+      "Nesbit procedure",
+      "Penile corporoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Preputioplasty",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Perineoplasty",
+     "aliases": [
+      "Fenton procedure"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vulvoplasty",
+     "aliases": [
+      "Vulvar vulvoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "W-plasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "V-Y plasty",
+     "aliases": [
+      "V-Y advancement flap"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gluteoplasty",
+     "aliases": [
+      "Buttock augmentation",
+      "Buttock gluteoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Malarplasty",
+     "aliases": [
+      "Cheekbone malarplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Platysmaplasty",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lobuloplasty",
+     "aliases": [
+      "Earlobe repair",
+      "Earlobe lobuloplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gingivoplasty",
+     "aliases": [
+      "Gum gingivoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Frenuloplasty",
+     "aliases": [
+      "Tongue-tie frenuloplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enameloplasty",
+     "aliases": [
+      "Odontoplasty",
+      "Dental enameloplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sinuplasty",
+     "aliases": [
+      "Balloon sinuplasty"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nucleoplasty",
+     "aliases": [
+      "Disc nucleoplasty"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sacroplasty",
+     "aliases": [
+      "Sacral sacroplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cementoplasty",
+     "aliases": [
+      "Percutaneous cementoplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myoplasty",
+     "aliases": [
+      "Amputation myoplasty"
+     ],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     }
    ],
@@ -4941,8 +6057,9 @@
    ],
    "explanation": "The suffix '-ostomy' means creating an opening, either to the skin (as in a colostomy) or between two hollow organs.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "SURG-0002-A"
   },
   {
    "id": "SURG-0002-C",
@@ -5796,8 +6913,9 @@
    ],
    "explanation": "The suffix '-plasty' means surgical repair or reshaping, as in rhinoplasty (reshaping the nose).",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "SURG-0002-A"
   },
   {
    "id": "SURG-0003",
@@ -10167,7 +11285,7 @@
   },
   {
    "id": "SURG-0004-A",
-   "question": "Name something used to close a wound",
+   "question": "Name something used in wound care",
    "category": "Surgery",
    "specialty": "Surgery",
    "subspecialty": "Wound care",
@@ -10820,7 +11938,10 @@
      "aliases": [
       "Vacuum-assisted closure",
       "VAC",
-      "NPWT"
+      "NPWT",
+      "VAC dressing",
+      "Vacuum dressing",
+      "Topical negative pressure"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -10956,6 +12077,642 @@
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bandage",
+     "aliases": [
+      "Roller bandage"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gauze",
+     "aliases": [
+      "Gauze swab",
+      "Gauze dressing"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Plaster",
+     "aliases": [
+      "Sticking plaster",
+      "Band-Aid",
+      "Elastoplast"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paraffin gauze",
+     "aliases": [
+      "Tulle gras",
+      "Jelonet",
+      "Vaseline gauze"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Crepe bandage",
+     "aliases": [
+      "Elastic bandage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrocolloid dressing",
+     "aliases": [
+      "Duoderm",
+      "Hydrocolloid",
+      "Granuflex",
+      "Comfeel"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alginate dressing",
+     "aliases": [
+      "Kaltostat",
+      "Calcium alginate",
+      "Alginate",
+      "Sorbsan",
+      "Seaweed dressing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Foam dressing",
+     "aliases": [
+      "Allevyn",
+      "Mepilex",
+      "Lyofoam"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrogel",
+     "aliases": [
+      "Intrasite"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transparent film dressing",
+     "aliases": [
+      "Tegaderm",
+      "Opsite",
+      "Film dressing",
+      "IV3000"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Silver dressing",
+     "aliases": [
+      "Acticoat",
+      "Aquacel Ag",
+      "Bolster dressing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Honey",
+     "aliases": [
+      "Medical honey",
+      "Medihoney",
+      "Manuka honey",
+      "Activon"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Silver sulfadiazine",
+     "aliases": [
+      "Flamazine",
+      "SSD"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Compression bandage",
+     "aliases": [
+      "Four-layer bandage"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Non-adherent dressing",
+     "aliases": [
+      "Melolin",
+      "Mepitel"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adhesive dressing",
+     "aliases": [
+      "Mepore",
+      "Primapore",
+      "Dressing",
+      "Wound dressing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sugar dressing",
+     "aliases": [
+      "Granulated sugar"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Sugar draws out fluid and inhibits bacteria; a cheap dressing used in Nigeria."
+    },
+    {
+     "canonicalAnswer": "Cadexomer iodine",
+     "aliases": [
+      "Iodosorb"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrofibre dressing",
+     "aliases": [
+      "Aquacel"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Charcoal dressing",
+     "aliases": [
+      "Activated charcoal dressing",
+      "Actisorb"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PHMB dressing",
+     "aliases": [
+      "Polyhexanide",
+      "Prontosan"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Collagen dressing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zinc oxide paste bandage",
+     "aliases": [
+      "Paste bandage",
+      "Unna boot"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biological dressing",
+     "aliases": [
+      "Amniotic membrane",
+      "Allograft skin",
+      "Xenograft",
+      "Pig skin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wet-to-dry dressing",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haemostatic dressing",
+     "aliases": [
+      "QuikClot",
+      "Celox"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pressure dressing",
+     "aliases": [
+      "Pressure bandage"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyaluronic acid dressing",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chitosan dressing",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tilapia skin",
+     "aliases": [
+      "Fish skin graft",
+      "Kerecis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Iodoform gauze",
+     "aliases": [
+      "BIPP",
+      "Bismuth iodoform paraffin paste"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ribbon gauze",
+     "aliases": [
+      "Packing"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Aloe vera",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Papaya dressing",
+     "aliases": [
+      "Pawpaw dressing"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Mashed unripe pawpaw is used in some African burns units for enzymatic debridement."
+    },
+    {
+     "canonicalAnswer": "Banana leaf dressing",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Boiled banana leaves have been used as a cheap burns dressing in low-resource settings."
+    },
+    {
+     "canonicalAnswer": "Spider web",
+     "aliases": [
+      "Cobwebs"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Ancient Greeks and Romans packed wounds with cobwebs."
+    },
+    {
+     "canonicalAnswer": "Sphagnum moss",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Used as an absorbent antiseptic wound dressing in the First World War."
+    },
+    {
+     "canonicalAnswer": "Lint",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Boracic lint",
+     "aliases": [
+      "Boric acid"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cling film",
+     "aliases": [
+      "Clingfilm"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cotton wool",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gamgee",
+     "aliases": [
+      "Gamgee tissue"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Abdominal pad",
+     "aliases": [
+      "ABD pad",
+      "Combine dressing"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bactigras",
+     "aliases": [
+      "Chlorhexidine tulle"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Povidone-iodine dressing",
+     "aliases": [
+      "Betadine dressing",
+      "Iodine dressing"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Silicone dressing",
+     "aliases": [
+      "Soft silicone dressing"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Superabsorbent dressing",
+     "aliases": [
+      "Zetuvit"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tubular bandage",
+     "aliases": [
+      "Tubigrip",
+      "Tubifast"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Triangular bandage",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Conforming bandage",
+     "aliases": [
+      "K-Band"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cohesive bandage",
+     "aliases": [
+      "Coban"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biobrane",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suprathel",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Petroleum jelly",
+     "aliases": [
+      "Vaseline"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eusol",
+     "aliases": [
+      "Eusol soaks"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Saline-soaked gauze",
+     "aliases": [
+      "Saline soaks",
+      "Wet saline dressing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acetic acid dressing",
+     "aliases": [
+      "Vinegar soaks"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dakin's solution",
+     "aliases": [
+      "Sodium hypochlorite dressing"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Larval therapy",
+     "aliases": [
+      "Maggot therapy",
+      "Maggots"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lipidocolloid dressing",
+     "aliases": [
+      "Urgotul",
+      "UrgoStart"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Protease-modulating dressing",
+     "aliases": [
+      "Promogran"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Potato peel dressing",
+     "aliases": [
+      "Potato peel"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stockinette",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Orthopaedic padding",
+     "aliases": [
+      "Velband",
+      "Soffban",
+      "Cast padding",
+      "Undercast padding"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eye pad",
+     "aliases": [
+      "Eye patch"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adhesive tape",
+     "aliases": [
+      "Micropore",
+      "Hypafix",
+      "Medical tape"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polymeric membrane dressing",
+     "aliases": [
+      "PolyMem"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Skin substitute",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -10978,23 +12735,8 @@
    ],
    "vagueAnswers": [
     {
-     "term": "Absorbable suture",
-     "prompt": "Which one? Name the material, e.g. Vicryl."
-    },
-    {
      "term": "Non-absorbable suture",
      "prompt": "Which one? Name the material, e.g. nylon."
-    },
-    {
-     "term": "Stitch",
-     "prompt": "Name the material or the technique.",
-     "aliases": [
-      "Suture"
-     ]
-    },
-    {
-     "term": "Dressing",
-     "prompt": "Which dressing? Name the type."
     },
     {
      "term": "Antiseptic",
@@ -11726,8 +13468,9 @@
    ],
    "explanation": "A wound dressing protects the wound and keeps the right level of moisture; types include gauze, foams, alginates, hydrocolloids and films.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "SURG-0004-A"
   },
   {
    "id": "SURG-0005",
@@ -25887,8 +27630,9 @@
    ],
    "explanation": "Abdominal signs such as Murphy sign, rebound tenderness and Cullen sign help point to the cause of abdominal pain.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GUTS-0011-C"
   },
   {
    "id": "SURG-0009-B",
@@ -33431,7 +35175,7 @@
   },
   {
    "id": "SURG-0012-A",
-   "question": "Name a cause of a lump in the neck",
+   "question": "Name a cause of a lump",
    "category": "Surgery",
    "specialty": "Surgery",
    "subspecialty": "Head and neck surgery",
@@ -34014,7 +35758,9 @@
     },
     {
      "canonicalAnswer": "Burkitt lymphoma",
-     "aliases": [],
+     "aliases": [
+      "Jaw tumour"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -34176,7 +35922,8 @@
     {
      "canonicalAnswer": "Dental abscess",
      "aliases": [
-      "Tooth abscess"
+      "Tooth abscess",
+      "Facial swelling from tooth abscess"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -34433,6 +36180,611 @@
      ],
      "tier": "Foundation",
      "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Scalp haematoma",
+     "aliases": [
+      "Cephalhaematoma",
+      "Bruise"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caput succedaneum",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Head injury haematoma",
+     "aliases": [
+      "Egg on the head",
+      "Goose egg"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mastoiditis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Preauricular sinus",
+     "aliases": [
+      "Preauricular cyst"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ear keloid",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stye",
+     "aliases": [
+      "Hordeolum"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chalazion",
+     "aliases": [
+      "Meibomian cyst"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wart",
+     "aliases": [
+      "Verruca"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Basal cell carcinoma",
+     "aliases": [
+      "BCC",
+      "Rodent ulcer"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Masseteric hypertrophy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pott puffy tumour",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false,
+     "explanation": "Frontal bone osteomyelitis with subperiosteal abscess from sinusitis."
+    },
+    {
+     "canonicalAnswer": "Mucopyocele",
+     "aliases": [
+      "Frontal mucocele"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dermoid cyst of the orbit",
+     "aliases": [
+      "External angular dermoid"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nasal dermoid",
+     "aliases": [
+      "Nasal glioma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encephalocele",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyogenic granuloma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rhinophyma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Melanoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Actinic keratosis",
+     "aliases": [
+      "Solar keratosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cutaneous horn",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Osteoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fibrous dysplasia of the skull",
+     "aliases": [
+      "Fibrous dysplasia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Skull metastasis",
+     "aliases": [
+      "Calvarial metastasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Arteriovenous malformation of the scalp",
+     "aliases": [
+      "Cirsoid aneurysm"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Superficial temporal artery aneurysm",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Venous lake",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sinus pericranii",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Kerion",
+     "aliases": [
+      "Tinea capitis kerion"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Proliferating trichilemmal tumour",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Facial tribal marks keloid",
+     "aliases": [
+      "Tribal mark keloid"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Keloids forming on traditional facial scarification marks."
+    },
+    {
+     "canonicalAnswer": "Pilar cyst",
+     "aliases": [
+      "Trichilemmal cyst"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Keratoacanthoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subgaleal haematoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Folliculitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cystic acne",
+     "aliases": [
+      "Acne cyst"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dissecting cellulitis of the scalp",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acne keloidalis nuchae",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Razor bumps",
+     "aliases": [
+      "Pseudofolliculitis barbae"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Seborrhoeic keratosis",
+     "aliases": [
+      "Seborrheic keratosis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mole",
+     "aliases": [
+      "Naevus",
+      "Nevus"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Milia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Xanthelasma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Syringoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sebaceous hyperplasia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Trichoepithelioma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cylindroma",
+     "aliases": [
+      "Turban tumour"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Squamous cell carcinoma",
+     "aliases": [
+      "SCC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Merkel cell carcinoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angiosarcoma of the scalp",
+     "aliases": [
+      "Angiosarcoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dermatofibrosarcoma protuberans",
+     "aliases": [
+      "DFSP"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Atypical fibroxanthoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Molluscum contagiosum",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Naevus sebaceous",
+     "aliases": [
+      "Nevus sebaceus"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spitz naevus",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Occipital lymphadenopathy",
+     "aliases": [
+      "Occipital lymph node"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Postauricular lymphadenopathy",
+     "aliases": [
+      "Postauricular lymph node"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Preauricular lymphadenopathy",
+     "aliases": [
+      "Preauricular lymph node"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paget disease of the skull",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myeloma of the skull",
+     "aliases": [
+      "Multiple myeloma"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Eosinophilic granuloma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dentigerous cyst",
+     "aliases": [
+      "Jaw cyst"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ameloblastoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cauliflower ear",
+     "aliases": [
+      "Auricular haematoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chondrodermatitis nodularis helicis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Accessory auricle",
+     "aliases": [
+      "Preauricular skin tag"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dacryocystitis",
+     "aliases": [
+      "Lacrimal sac swelling"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cutaneous leishmaniasis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lepromatous leprosy",
+     "aliases": [
+      "Leprosy nodules"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Onchocercoma",
+     "aliases": [
+      "Onchocerciasis nodule"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cysticercosis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Myiasis",
+     "aliases": [
+      "Tumbu fly",
+      "Furuncular myiasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calabar swelling",
+     "aliases": [
+      "Loa loa",
+      "Loiasis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gouty tophus",
+     "aliases": [
+      "Ear tophus",
+      "Tophus"
+     ],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -35267,8 +37619,9 @@
    ],
    "explanation": "Lumps on the scalp and face include cysts, lipomas, haematomas, skin cancers and swellings of the parotid gland.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "SURG-0012-A"
   },
   {
    "id": "SURG-0013",
@@ -37671,12 +40024,13 @@
    ],
    "explanation": "A catheter is a thin flexible tube put into the body to drain fluid or give treatment, such as a urinary catheter or central venous catheter.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "SURG-0013-B"
   },
   {
    "id": "SURG-0013-B",
-   "question": "Name a type of tube placed in a patient",
+   "question": "Name a tube placed in a patient",
    "category": "Surgery",
    "specialty": "Surgery",
    "subspecialty": "Perioperative care",
@@ -38154,7 +40508,11 @@
      "canonicalAnswer": "Urinary catheter",
      "aliases": [
       "Foley catheter",
-      "Urethral catheter"
+      "Urethral catheter",
+      "Indwelling catheter",
+      "Self-retaining catheter",
+      "Retention catheter",
+      "Open-ended ureteric catheter"
      ],
      "tier": "Student",
      "points": 10,
@@ -38248,7 +40606,8 @@
      "canonicalAnswer": "Ureteric stent",
      "aliases": [
       "JJ stent",
-      "Double-J stent"
+      "Double-J stent",
+      "Double-J catheter"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -38298,7 +40657,8 @@
     {
      "canonicalAnswer": "External ventricular drain",
      "aliases": [
-      "EVD"
+      "EVD",
+      "Ventricular catheter"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38306,7 +40666,9 @@
     },
     {
      "canonicalAnswer": "Lumbar drain",
-     "aliases": [],
+     "aliases": [
+      "Lumbar catheter"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -38380,7 +40742,8 @@
      "canonicalAnswer": "Haemodialysis catheter",
      "aliases": [
       "Vascath",
-      "Dialysis line"
+      "Dialysis line",
+      "Dialysis catheter"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38398,7 +40761,8 @@
     {
      "canonicalAnswer": "PICC line",
      "aliases": [
-      "Peripherally inserted central catheter"
+      "Peripherally inserted central catheter",
+      "PICC"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38407,7 +40771,8 @@
     {
      "canonicalAnswer": "Hickman line",
      "aliases": [
-      "Tunnelled line"
+      "Tunnelled line",
+      "Tunnelled central line"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38416,7 +40781,8 @@
     {
      "canonicalAnswer": "Implantable port",
      "aliases": [
-      "Portacath"
+      "Portacath",
+      "Port"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38449,7 +40815,8 @@
     {
      "canonicalAnswer": "Indwelling pleural catheter",
      "aliases": [
-      "PleurX"
+      "PleurX",
+      "Tunnelled pleural catheter"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -38495,6 +40862,564 @@
      ],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cannula",
+     "aliases": [
+      "IV cannula",
+      "Intravenous cannula",
+      "Venflon",
+      "Peripheral cannula"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Three-way catheter",
+     "aliases": [
+      "Irrigation catheter",
+      "Three-way Foley"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suction catheter",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Midline catheter",
+     "aliases": [
+      "Midline"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Swan-Ganz catheter",
+     "aliases": [
+      "Pulmonary artery catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Umbilical venous catheter",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Condom catheter",
+     "aliases": [
+      "Sheath catheter",
+      "Uridome",
+      "Coude tip catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nelaton catheter",
+     "aliases": [
+      "Intermittent self-catheter",
+      "Intermittent catheter",
+      "Straight catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mallecot catheter",
+     "aliases": [
+      "Malecot catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Femoral line",
+     "aliases": [
+      "Femoral venous catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subclavian line",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Internal jugular line",
+     "aliases": [
+      "Jugular line"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Umbilical arterial catheter",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Long line",
+     "aliases": [
+      "Neonatal long line",
+      "Neonatal PICC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cardiac catheter",
+     "aliases": [
+      "Angiography catheter",
+      "Coronary catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thrombolysis catheter",
+     "aliases": [
+      "Catheter-directed thrombolysis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intrauterine pressure catheter",
+     "aliases": [
+      "IUPC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fogarty catheter",
+     "aliases": [
+      "Embolectomy catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rapid infusion catheter",
+     "aliases": [
+      "RIC line"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spinal catheter",
+     "aliases": [
+      "Intrathecal catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intercostal catheter for nerve block",
+     "aliases": [
+      "Wound infusion catheter",
+      "Paravertebral catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydrophilic catheter",
+     "aliases": [
+      "SpeediCath"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Silicone catheter",
+     "aliases": [
+      "Silver-coated catheter",
+      "Latex catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Council-tip catheter",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Filiforms and followers",
+     "aliases": [
+      "Filiform catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peritoneal lavage catheter",
+     "aliases": [
+      "DPL catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rectus sheath catheter",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Femoral nerve catheter",
+     "aliases": [
+      "Perineural catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Groshong catheter",
+     "aliases": [
+      "Groshong line"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Broviac catheter",
+     "aliases": [
+      "Broviac line"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Permcath",
+     "aliases": [
+      "Tunnelled dialysis catheter",
+      "Tesio catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Jugular bulb catheter",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tiemann catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A curved-tip catheter for difficult male urethras."
+    },
+    {
+     "canonicalAnswer": "Pezzer catheter",
+     "aliases": [
+      "Mushroom catheter"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A self-retaining mushroom-tipped catheter."
+    },
+    {
+     "canonicalAnswer": "Goose quill catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Early catheters were made from feathers, reeds and silver."
+    },
+    {
+     "canonicalAnswer": "Silver catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Silver catheters were used for centuries before rubber."
+    },
+    {
+     "canonicalAnswer": "Gum elastic catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nephrostomy catheter",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angioplasty balloon catheter",
+     "aliases": [
+      "Balloon angioplasty catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angiographic guiding catheter",
+     "aliases": [
+      "Guiding catheter",
+      "Guide catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Judkins coronary catheter",
+     "aliases": [
+      "Judkins catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amplatz catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cobra angiographic catheter",
+     "aliases": [
+      "Cobra catheter"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Simmons angiographic catheter",
+     "aliases": [
+      "Simmons catheter"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Microcatheter",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intra-aortic balloon pump",
+     "aliases": [
+      "IABP"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Impella",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Electrophysiology catheter",
+     "aliases": [
+      "EP catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intracranial pressure monitor catheter",
+     "aliases": [
+      "ICP bolt",
+      "ICP catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cervical ripening balloon catheter",
+     "aliases": [
+      "Cook catheter",
+      "Foley induction catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Embryo transfer catheter",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insemination catheter",
+     "aliases": [
+      "IUI catheter"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urodynamic catheter",
+     "aliases": [
+      "Urodynamics catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nasal oxygen catheter",
+     "aliases": [
+      "Nasal catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Percutaneous drainage catheter",
+     "aliases": [
+      "Abscess drainage catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary drainage catheter",
+     "aliases": [
+      "PTBD catheter",
+      "PTC drain"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vascular sheath",
+     "aliases": [
+      "Introducer sheath"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rectal balloon catheter",
+     "aliases": [
+      "Rectal catheter"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Short female urinary catheter",
+     "aliases": [
+      "Female catheter",
+      "Short female catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Red rubber catheter",
+     "aliases": [
+      "Robinson catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Airway exchange catheter",
+     "aliases": [
+      "Aintree catheter"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Butterfly needle",
+     "aliases": [
+      "Butterfly cannula",
+      "Scalp vein set"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oesophageal manometry catheter",
+     "aliases": [
+      "Manometry catheter"
+     ],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     }
    ],
@@ -56958,7 +59883,7 @@
   },
   {
    "id": "BLCA-0003-A",
-   "question": "Name a test used to diagnose cancer",
+   "question": "Name a test used in cancer care",
    "category": "HaemOnc",
    "specialty": "Pathology",
    "subspecialty": "Oncology",
@@ -57732,7 +60657,8 @@
      "canonicalAnswer": "PSA test",
      "aliases": [
       "Prostate-specific antigen",
-      "PSA"
+      "PSA",
+      "Free PSA"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -57740,7 +60666,9 @@
     },
     {
      "canonicalAnswer": "CA-125",
-     "aliases": [],
+     "aliases": [
+      "Cancer antigen 125"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -57766,7 +60694,9 @@
     {
      "canonicalAnswer": "Beta-hCG",
      "aliases": [
-      "hCG"
+      "hCG",
+      "Human chorionic gonadotrophin",
+      "bHCG"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -57776,7 +60706,10 @@
      "canonicalAnswer": "Serum protein electrophoresis",
      "aliases": [
       "SPEP",
-      "Paraprotein"
+      "Paraprotein",
+      "M protein",
+      "Monoclonal band",
+      "Protein electrophoresis"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -57842,7 +60775,8 @@
     {
      "canonicalAnswer": "Octreotide scan",
      "aliases": [
-      "Somatostatin receptor scintigraphy"
+      "Somatostatin receptor scintigraphy",
+      "OctreoScan"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -57851,7 +60785,8 @@
     {
      "canonicalAnswer": "Thyroid scan",
      "aliases": [
-      "Radioiodine scan"
+      "Radioiodine scan",
+      "Whole-body iodine scan"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -58013,7 +60948,8 @@
     {
      "canonicalAnswer": "Urinary 5-HIAA",
      "aliases": [
-      "5-HIAA"
+      "5-HIAA",
+      "5-hydroxyindoleacetic acid"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -58021,7 +60957,9 @@
     },
     {
      "canonicalAnswer": "Chromogranin A",
-     "aliases": [],
+     "aliases": [
+      "CgA"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -58059,6 +60997,889 @@
      ],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 19-9",
+     "aliases": [
+      "CA19-9",
+      "Carbohydrate antigen 19-9"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 15-3",
+     "aliases": [
+      "CA15-3"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "LDH",
+     "aliases": [
+      "Lactate dehydrogenase"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thyroglobulin",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Beta-2 microglobulin",
+     "aliases": [
+      "B2M"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary catecholamines",
+     "aliases": [
+      "Metanephrines",
+      "VMA",
+      "Vanillylmandelic acid"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 27-29",
+     "aliases": [
+      "CA27-29"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neuron-specific enolase",
+     "aliases": [
+      "NSE"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HE4",
+     "aliases": [
+      "Human epididymis protein 4"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Placental alkaline phosphatase",
+     "aliases": [
+      "PLAP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alkaline phosphatase",
+     "aliases": [
+      "ALP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Inhibin",
+     "aliases": [
+      "Inhibin B"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oestradiol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Insulin",
+     "aliases": [
+      "C-peptide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ferritin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CYFRA 21-1",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Squamous cell carcinoma antigen",
+     "aliases": [
+      "SCC antigen",
+      "SCCA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Homovanillic acid",
+     "aliases": [
+      "HVA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pro-gastrin-releasing peptide",
+     "aliases": [
+      "ProGRP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cortisol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ACTH",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PTHrP",
+     "aliases": [
+      "Parathyroid hormone-related peptide"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prolactin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thymidine kinase",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Des-gamma-carboxy prothrombin",
+     "aliases": [
+      "DCP",
+      "PIVKA-II"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 72-4",
+     "aliases": [
+      "CA72-4"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 50",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glucagon",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "VIP",
+     "aliases": [
+      "Vasoactive intestinal peptide"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Somatostatin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pancreatic polypeptide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Serotonin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "AFP-L3",
+     "aliases": [
+      "AFP-L3 fraction"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mesothelin",
+     "aliases": [
+      "Soluble mesothelin-related peptide"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Osteopontin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary NMP22",
+     "aliases": [
+      "NMP22"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PCA3",
+     "aliases": [
+      "Prostate cancer antigen 3"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HER2 shed antigen",
+     "aliases": [
+      "Serum HER2"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Erythropoietin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lysozyme",
+     "aliases": [
+      "Muramidase"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Raised in monocytic leukaemias."
+    },
+    {
+     "canonicalAnswer": "Hydroxyproline",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Beta-core fragment",
+     "aliases": [
+      "hCG beta core fragment"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tissue polypeptide specific antigen",
+     "aliases": [
+      "TPS"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Regan isoenzyme",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "A placental-like alkaline phosphatase made by some tumours, named after the first patient.",
+     "darkHorseNote": "The Regan isoenzyme is named after Mr Regan, a patient with lung cancer, making it one of the few markers named after a patient rather than a scientist."
+    },
+    {
+     "canonicalAnswer": "Mucin-like carcinoma-associated antigen",
+     "aliases": [
+      "MCA"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HER2 receptor status",
+     "aliases": [
+      "HER2 status",
+      "HER2 overexpression"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oestrogen receptor",
+     "aliases": [
+      "ER status",
+      "Estrogen receptor"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Progesterone receptor",
+     "aliases": [
+      "PR status"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ki-67",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PD-L1",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EGFR mutation",
+     "aliases": [
+      "EGFR"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ALK rearrangement",
+     "aliases": [
+      "ALK"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "KRAS mutation",
+     "aliases": [
+      "KRAS",
+      "BRAF"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "BCR-ABL",
+     "aliases": [
+      "Philadelphia chromosome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "JAK2 mutation",
+     "aliases": [
+      "JAK2"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CD20",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CD117",
+     "aliases": [
+      "c-KIT"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "S-100",
+     "aliases": [
+      "S100"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Melan-A",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HMB-45",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cytokeratin",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TTF-1",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CDX2",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "p53",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vimentin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Desmin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CD30",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CD34",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "WT1",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "PAX8",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "GATA3",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Synaptophysin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Microsatellite instability",
+     "aliases": [
+      "MSI"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Circulating tumour cells",
+     "aliases": [
+      "CTC"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prostatic acid phosphatase",
+     "aliases": [
+      "PAP",
+      "Acid phosphatase"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 242",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anti-Mullerian hormone",
+     "aliases": [
+      "AMH"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tryptase",
+     "aliases": [
+      "Serum tryptase"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "CA 549",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Methylated SEPT9",
+     "aliases": [
+      "SEPT9"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calretinin",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Oncotype DX",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Skeletal survey",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallium-68 DOTATATE PET",
+     "aliases": [
+      "DOTATATE PET"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Staging CT",
+     "aliases": [
+      "CT chest abdomen pelvis",
+      "CT CAP"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphoscintigraphy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diffusion-weighted MRI",
+     "aliases": [
+      "Whole-body MRI"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fluciclovine PET",
+     "aliases": [
+      "Axumin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choline PET",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FES PET",
+     "aliases": [
+      "Fluoroestradiol PET"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "FDOPA PET",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphangiography",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Contrast injected into lymphatics, once used to stage lymphoma."
+    },
+    {
+     "canonicalAnswer": "Gallium scan",
+     "aliases": [
+      "Gallium-67 scan"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Liver function tests",
+     "aliases": [
+      "LFTs"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Calcium",
+     "aliases": [
+      "Serum calcium"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Albumin",
+     "aliases": [
+      "Serum albumin"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Renal function",
+     "aliases": [
+      "Urea and electrolytes",
+      "U&Es",
+      "Creatinine"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Examination under anaesthesia",
+     "aliases": [
+      "EUA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Axillary ultrasound",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Axillary node clearance",
+     "aliases": [
+      "Axillary dissection"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neck dissection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pelvic lymphadenectomy",
+     "aliases": [
+      "Pelvic node dissection"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Molecular profiling",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Endorectal ultrasound",
+     "aliases": [
+      "Endoanal ultrasound"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SPECT-CT",
+     "aliases": [
+      "SPECT"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pleural biopsy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -58921,8 +62742,9 @@
    ],
    "explanation": "Tumour markers are substances made by some cancers, such as PSA in prostate cancer and CA-125 in ovarian cancer, and are mainly used to monitor treatment.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "BLCA-0003-A"
   },
   {
    "id": "BLCA-0003-C",
@@ -59599,8 +63421,9 @@
    ],
    "explanation": "Staging tests such as CT, PET and sentinel lymph node biopsy show how far a cancer has spread, which guides treatment and prognosis.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "BLCA-0003-A"
   },
   {
    "id": "BLCA-0004",
@@ -83818,7 +87641,7 @@
   },
   {
    "id": "BLCA-0015-A",
-   "question": "Name a type of leukaemia",
+   "question": "Name a type of blood cancer",
    "category": "HaemOnc",
    "specialty": "Internal Medicine",
    "subspecialty": "Haemato-oncology",
@@ -84329,6 +88152,628 @@
      "canonicalAnswer": "Chronic lymphoproliferative disorder of NK cells",
      "aliases": [
       "NK-cell LGL leukaemia"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hodgkin lymphoma",
+     "aliases": [
+      "Hodgkin disease",
+      "NHL"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Burkitt lymphoma",
+     "aliases": [
+      "Burkitt"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diffuse large B-cell lymphoma",
+     "aliases": [
+      "DLBCL"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Follicular lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mantle cell lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "T-cell lymphoma",
+     "aliases": [
+      "Peripheral T-cell lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Small lymphocytic lymphoma",
+     "aliases": [
+      "SLL"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Marginal zone lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "MALT lymphoma",
+     "aliases": [
+      "Gastric MALT lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Waldenstrom macroglobulinaemia",
+     "aliases": [
+      "Lymphoplasmacytic lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Endemic Burkitt lymphoma",
+     "aliases": [
+      "African Burkitt lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sporadic Burkitt lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Immunodeficiency-associated Burkitt lymphoma",
+     "aliases": [
+      "HIV-associated Burkitt"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Classical Hodgkin lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nodular sclerosis Hodgkin lymphoma",
+     "aliases": [
+      "Nodular sclerosing Hodgkin"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mixed cellularity Hodgkin lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphocyte-rich Hodgkin lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphocyte-depleted Hodgkin lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nodular lymphocyte-predominant Hodgkin lymphoma",
+     "aliases": [
+      "NLPHL"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary CNS lymphoma",
+     "aliases": [
+      "Cerebral lymphoma",
+      "Bone lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cutaneous T-cell lymphoma",
+     "aliases": [
+      "Mycosis fungoides"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sezary syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphoblastic lymphoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anaplastic large cell lymphoma",
+     "aliases": [
+      "ALCL"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Extranodal NK/T-cell lymphoma, nasal type",
+     "aliases": [
+      "NK/T-cell lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enteropathy-associated T-cell lymphoma",
+     "aliases": [
+      "EATL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatosplenic T-cell lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Angioimmunoblastic T-cell lymphoma",
+     "aliases": [
+      "AITL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subcutaneous panniculitis-like T-cell lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary mediastinal B-cell lymphoma",
+     "aliases": [
+      "PMBL"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary effusion lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Plasmablastic lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "High-grade B-cell lymphoma",
+     "aliases": [
+      "Double-hit lymphoma",
+      "Triple-hit lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Splenic marginal zone lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nodal marginal zone lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary cutaneous B-cell lymphoma",
+     "aliases": [
+      "Cutaneous B-cell lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intravascular large B-cell lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "T-cell/histiocyte-rich large B-cell lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "EBV-positive DLBCL",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-transplant lymphoproliferative disorder",
+     "aliases": [
+      "PTLD"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary testicular lymphoma",
+     "aliases": [
+      "Testicular lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Richter transformation",
+     "aliases": [
+      "Richter syndrome"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Immunoproliferative small intestinal disease",
+     "aliases": [
+      "IPSID",
+      "Mediterranean lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Splenic diffuse red pulp lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Burkitt-like lymphoma with 11q aberration",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Paediatric-type follicular lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duodenal-type follicular lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary cutaneous anaplastic large cell lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Breast implant-associated ALCL",
+     "aliases": [
+      "BIA-ALCL"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gamma-delta T-cell lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Monomorphic epitheliotropic intestinal T-cell lymphoma",
+     "aliases": [
+      "MEITL"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphomatoid granulomatosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "ALK-positive large B-cell lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HHV-8-positive DLBCL",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary vitreoretinal lymphoma",
+     "aliases": [
+      "Intraocular lymphoma"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ocular adnexal lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Composite lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Grey zone lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lennert lymphoma",
+     "aliases": [
+      "Lymphoepithelioid lymphoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A variant of peripheral T-cell lymphoma rich in epithelioid histiocytes."
+    },
+    {
+     "canonicalAnswer": "Pyothorax-associated lymphoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A lymphoma arising after decades of chronic pleural infection, described in Japan."
+    },
+    {
+     "canonicalAnswer": "Fibrin-associated DLBCL",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": true,
+     "explanation": "A tiny EBV-driven lymphoma found inside cardiac myxomas, valve prostheses or cysts.",
+     "darkHorseNote": "Fibrin-associated large B-cell lymphoma is so indolent it is usually found by chance inside a heart valve or myxoma removed for other reasons."
+    },
+    {
+     "canonicalAnswer": "Systemic EBV-positive T-cell lymphoma of childhood",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dural MALT lymphoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thyroid lymphoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary cutaneous follicle centre lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary cutaneous DLBCL, leg type",
+     "aliases": [
+      "Leg-type lymphoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphomatoid papulosis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydroa vacciniforme-like lymphoproliferative disorder",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Follicular T-cell lymphoma",
+     "aliases": [
+      "Nodal T-follicular helper cell lymphoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blastoid mantle cell lymphoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Leukaemic non-nodal mantle cell lymphoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "In situ follicular neoplasia",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Transformed follicular lymphoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Large B-cell lymphoma with IRF4 rearrangement",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Heavy chain disease",
+     "aliases": [
+      "Alpha heavy chain disease"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "HIV-associated lymphoma",
+     "aliases": [
+      "AIDS-related lymphoma"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pulmonary MALT lymphoma",
+     "aliases": [
+      "BALT lymphoma"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reticulum cell sarcoma",
+     "aliases": [
+      "Lymphosarcoma"
      ],
      "tier": "Professor",
      "points": 100,
@@ -85087,8 +89532,9 @@
    ],
    "explanation": "Lymphomas are cancers of lymphocytes that usually start in lymph nodes, and are divided into Hodgkin and non-Hodgkin types.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "BLCA-0015-A"
   },
   {
    "id": "BLCA-0016",

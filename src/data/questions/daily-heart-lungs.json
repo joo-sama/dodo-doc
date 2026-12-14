@@ -159,7 +159,8 @@
         {
           "canonicalAnswer": "Dilated cardiomyopathy",
           "aliases": [
-            "DCM"
+            "DCM",
+            "Familial dilated cardiomyopathy"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -432,7 +433,8 @@
         {
           "canonicalAnswer": "Long QT syndrome",
           "aliases": [
-            "LQTS"
+            "LQTS",
+            "Congenital long QT"
           ],
           "tier": "Registrar",
           "points": 50,
@@ -450,7 +452,9 @@
         },
         {
           "canonicalAnswer": "Restrictive cardiomyopathy",
-          "aliases": [],
+          "aliases": [
+            "Familial restrictive cardiomyopathy"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -1842,7 +1846,9 @@
         },
         {
           "canonicalAnswer": "Williams syndrome",
-          "aliases": [],
+          "aliases": [
+            "Williams-Beuren syndrome"
+          ],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -2065,6 +2071,506 @@
           "tier": "Professor",
           "points": 100,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial hypercholesterolaemia",
+          "aliases": [
+            "FH"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Down syndrome",
+          "aliases": [
+            "Trisomy 21"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Around 40-50% have heart defects, especially AVSD."
+        },
+        {
+          "canonicalAnswer": "Turner syndrome",
+          "aliases": [
+            "Mucopolysaccharidosis",
+            "Mucopolysaccharidosis type II"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Associated with coarctation and bicuspid aortic valve."
+        },
+        {
+          "canonicalAnswer": "Duchenne muscular dystrophy",
+          "aliases": [
+            "Muscular dystrophy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "DiGeorge syndrome",
+          "aliases": [
+            "22q11 deletion",
+            "Velocardiofacial syndrome"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Edwards syndrome",
+          "aliases": [
+            "Trisomy 18",
+            "Noonan syndrome with multiple lentigines"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Patau syndrome",
+          "aliases": [
+            "Trisomy 13"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ehlers-Danlos syndrome",
+          "aliases": [
+            "Vascular Ehlers-Danlos syndrome"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hereditary haemochromatosis",
+          "aliases": [
+            "Haemochromatosis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Kartagener syndrome",
+          "aliases": [
+            "Primary ciliary dyskinesia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tuberous sclerosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Causes cardiac rhabdomyomas in babies."
+        },
+        {
+          "canonicalAnswer": "Raised lipoprotein(a)",
+          "aliases": [
+            "Lipoprotein a",
+            "Lp(a)"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Loeys-Dietz syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial thoracic aortic aneurysm",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hereditary transthyretin amyloidosis",
+          "aliases": [
+            "Hereditary ATTR amyloidosis",
+            "V122I amyloidosis",
+            "ATTR V122I"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "A TTR variant carried by about 3-4% of people of West African descent."
+        },
+        {
+          "canonicalAnswer": "Emery-Dreifuss muscular dystrophy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alagille syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "CHARGE syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ellis-van Creveld syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Classically a common atrium."
+        },
+        {
+          "canonicalAnswer": "Carney complex",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Familial cardiac myxomas."
+        },
+        {
+          "canonicalAnswer": "Kearns-Sayre syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "Mitochondrial disease causing heart block."
+        },
+        {
+          "canonicalAnswer": "Familial atrial fibrillation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Homocystinuria",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pseudoxanthoma elasticum",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Jacobsen syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "11q deletion associated with hypoplastic left heart."
+        },
+        {
+          "canonicalAnswer": "Costello syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiofaciocutaneous syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Kabuki syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sickle cell disease",
+          "aliases": [
+            "Sickle cell anaemia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thalassaemia",
+          "aliases": [
+            "Beta thalassaemia major"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Osteogenesis imperfecta",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial combined hyperlipidaemia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial dysbetalipoproteinaemia",
+          "aliases": [
+            "Remnant hyperlipidaemia",
+            "Type III hyperlipoproteinaemia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sitosterolaemia",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tangier disease",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "PRKAG2 syndrome",
+          "aliases": [
+            "PRKAG2 cardiomyopathy"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lamin A/C cardiomyopathy",
+          "aliases": [
+            "LMNA cardiomyopathy",
+            "Laminopathy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Titin cardiomyopathy",
+          "aliases": [
+            "TTN cardiomyopathy"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Desmin-related myopathy",
+          "aliases": [
+            "Desminopathy"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Limb-girdle muscular dystrophy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "MELAS",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "MERRF",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Morquio syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Maroteaux-Lamy syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Primary carnitine deficiency",
+          "aliases": [
+            "Systemic carnitine deficiency"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Very long-chain acyl-CoA dehydrogenase deficiency",
+          "aliases": [
+            "VLCADD"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Propionic acidaemia",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alkaptonuria",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hereditary haemorrhagic telangiectasia",
+          "aliases": [
+            "HHT",
+            "Osler-Weber-Rendu syndrome"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neurofibromatosis type 1",
+          "aliases": [
+            "NF1",
+            "Von Recklinghausen disease"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cri du chat syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "1p36 deletion syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Smith-Lemli-Opitz syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cornelia de Lange syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rubinstein-Taybi syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Adams-Oliver syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arterial tortuosity syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cutis laxa",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shprintzen-Goldberg syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alström syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Progeria",
+          "aliases": [
+            "Hutchinson-Gilford progeria"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Carvajal syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [
@@ -2087,6 +2593,10 @@
         {
           "answer": "Pneumonia",
           "explanation": "A lung infection."
+        },
+        {
+          "answer": "Cyanosis",
+          "explanation": "A sign, not a condition."
         }
       ],
       "vagueAnswers": [
@@ -2098,28 +2608,15 @@
           "prompt": "Which heart disease? Name a specific condition."
         },
         {
-          "term": "Cardiomyopathy",
-          "prompt": "Which type of cardiomyopathy?"
+          "term": "Valve defect",
+          "prompt": "Which valve, and what lesion?"
         },
         {
-          "term": "Valvular heart disease",
+          "term": "Channelopathy",
           "aliases": [
-            "Valve disease",
-            "Heart valve disease"
+            "Arrhythmia"
           ],
-          "prompt": "Which valve lesion?"
-        },
-        {
-          "term": "Arrhythmia",
-          "aliases": [
-            "Dysrhythmia",
-            "Irregular heartbeat"
-          ],
-          "prompt": "Which arrhythmia?"
-        },
-        {
-          "term": "Congenital heart disease",
-          "prompt": "Which congenital defect?"
+          "prompt": "Which one?"
         }
       ],
       "explanation": "The heart can be affected in its muscle, valves, pericardium, coronary arteries and conducting system. Rheumatic heart disease, hypertensive heart disease, peripartum cardiomyopathy and endomyocardial fibrosis are especially important in Nigeria.",
@@ -14226,7 +14723,7 @@
     },
     {
       "id": "HART-0009-A",
-      "question": "Name a congenital heart defect",
+      "question": "Name a congenital heart condition",
       "category": "Cardiology",
       "specialty": "Paediatrics",
       "subspecialty": "Congenital & inherited heart disease",
@@ -15662,8 +16159,9 @@
       ],
       "explanation": "Many genetic conditions affect the heart, from cardiomyopathies and channelopathies such as long QT to syndromes such as Marfan and Down syndrome.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "HART-0001"
     },
     {
       "id": "HART-0010",
@@ -18026,7 +18524,7 @@
     },
     {
       "id": "HART-0011-A",
-      "question": "Name a heart operation",
+      "question": "Name a cardiac procedure",
       "category": "Cardiology",
       "specialty": "Surgery",
       "subspecialty": "Cardiology & Cardiac Surgery",
@@ -18105,7 +18603,8 @@
           "aliases": [
             "Duct ligation",
             "Ductal closure",
-            "PDA ligation"
+            "PDA ligation",
+            "Patent foramen ovale closure"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -18116,7 +18615,9 @@
           "aliases": [
             "VSD closure",
             "Atrial septal defect repair",
-            "Atrioventricular septal defect repair"
+            "Atrioventricular septal defect repair",
+            "Amplatzer septal occluder",
+            "Device closure"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -18134,7 +18635,8 @@
         {
           "canonicalAnswer": "Coarctation repair",
           "aliases": [
-            "Coarctation stenting"
+            "Coarctation stenting",
+            "Aortic coarctation stent"
           ],
           "tier": "Foundation",
           "points": 25,
@@ -18758,6 +19260,608 @@
           "aliases": [],
           "tier": "Registrar",
           "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stent",
+          "aliases": [
+            "Coronary stent",
+            "Angioplasty",
+            "PCI",
+            "Percutaneous coronary intervention"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pacemaker",
+          "aliases": [
+            "Permanent pacemaker"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Implantable cardioverter-defibrillator",
+          "aliases": [
+            "ICD"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary angiography",
+          "aliases": [
+            "Angiogram",
+            "Cardiac catheterisation"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "TAVI",
+          "aliases": [
+            "TAVR",
+            "Transcatheter aortic valve implantation"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Catheter ablation",
+          "aliases": [
+            "Radiofrequency ablation",
+            "Ablation"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pericardiocentesis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon valvuloplasty",
+          "aliases": [
+            "Balloon mitral valvotomy",
+            "Percutaneous mitral commissurotomy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Temporary pacing wire",
+          "aliases": [
+            "Temporary pacemaker",
+            "Transvenous pacing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiac resynchronisation therapy",
+          "aliases": [
+            "CRT",
+            "Biventricular pacemaker"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intra-aortic balloon pump",
+          "aliases": [
+            "IABP",
+            "Balloon pump"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Primary PCI",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "MitraClip",
+          "aliases": [
+            "Transcatheter edge-to-edge repair",
+            "TEER"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Left atrial appendage occlusion",
+          "aliases": [
+            "Watchman device",
+            "LAA closure",
+            "Watchman"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon atrial septostomy",
+          "aliases": [
+            "Rashkind procedure",
+            "Septostomy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary valvuloplasty",
+          "aliases": [
+            "Pulmonary balloon valvuloplasty"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cryoablation",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary vein isolation",
+          "aliases": [
+            "PVI"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "AV node ablation",
+          "aliases": [
+            "Ablate and pace"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Leadless pacemaker",
+          "aliases": [
+            "Micra"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Subcutaneous ICD",
+          "aliases": [
+            "S-ICD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Implantable loop recorder",
+          "aliases": [
+            "ILR"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rotational atherectomy",
+          "aliases": [
+            "Rotablation",
+            "Ventricular tachycardia ablation"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intravascular lithotripsy",
+          "aliases": [
+            "Shockwave lithotripsy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fractional flow reserve",
+          "aliases": [
+            "FFR"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Impella",
+          "aliases": [
+            "Percutaneous ventricular assist device"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcohol septal ablation",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transcatheter pulmonary valve",
+          "aliases": [
+            "Melody valve"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transcatheter mitral valve replacement",
+          "aliases": [
+            "TMVR"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transcatheter tricuspid repair",
+          "aliases": [
+            "TriClip"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Valve-in-valve TAVI",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Paravalvular leak closure",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary sinus reducer",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic total occlusion PCI",
+          "aliases": [
+            "CTO PCI"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Renal denervation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false,
+          "explanation": "A catheter procedure for resistant hypertension."
+        },
+        {
+          "canonicalAnswer": "His bundle pacing",
+          "aliases": [
+            "Conduction system pacing",
+            "Left bundle branch area pacing"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiac contractility modulation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pacemaker generator change",
+          "aliases": [
+            "Box change"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lead extraction",
+          "aliases": [
+            "Pacemaker lead extraction"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Drug-coated balloon angioplasty",
+          "aliases": [
+            "Drug-coated balloon",
+            "Drug-eluting balloon"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thrombectomy",
+          "aliases": [
+            "Aspiration thrombectomy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intravascular ultrasound",
+          "aliases": [
+            "IVUS"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Optical coherence tomography",
+          "aliases": [
+            "OCT"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Instantaneous wave-free ratio",
+          "aliases": [
+            "iFR"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Right heart catheterisation",
+          "aliases": [
+            "Right heart catheter",
+            "Swan-Ganz"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Left ventriculography",
+          "aliases": [
+            "Ventriculogram"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aortography",
+          "aliases": [
+            "Aortogram"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endomyocardial biopsy",
+          "aliases": [
+            "Cardiac biopsy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Electrophysiology study",
+          "aliases": [
+            "EP study"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Index of microcirculatory resistance",
+          "aliases": [
+            "IMR",
+            "Coronary flow reserve"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary vasospasm provocation test",
+          "aliases": [
+            "Acetylcholine provocation test"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary arteriogram",
+          "aliases": [
+            "Pulmonary angiography"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon pulmonary angioplasty",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Duct occlusion",
+          "aliases": [
+            "Patent ductus arteriosus device closure"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ventricular septal defect device closure",
+          "aliases": [
+            "VSD occluder"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary artery stenting",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "ECMO cannulation",
+          "aliases": [
+            "ECMO"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulsed field ablation",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cavotricuspid isthmus ablation",
+          "aliases": [
+            "Flutter ablation"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Transseptal puncture",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Renal artery stenting",
+          "aliases": [
+            "Renal angioplasty"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Peripheral angioplasty",
+          "aliases": [
+            "Peripheral angiogram"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Carotid stenting",
+          "aliases": [
+            "Carotid artery stenting"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intravascular foreign body retrieval",
+          "aliases": [
+            "Snare retrieval"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coronary artery fistula embolisation",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary vasoreactivity testing",
+          "aliases": [
+            "Vasodilator challenge"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon pericardiotomy",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pacing lead revision",
+          "aliases": [
+            "Lead revision"
+          ],
+          "tier": "Consultant",
+          "points": 75,
           "darkHorse": false
         }
       ],
@@ -19490,8 +20594,9 @@
       ],
       "explanation": "In the cardiac catheter lab, wires and catheters passed through an artery or vein are used for angiograms, stents, ablations, device implants and valve procedures.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "HART-0011-A"
     },
     {
       "id": "HART-0012",
@@ -28594,7 +29699,7 @@
     },
     {
       "id": "HART-0016-A",
-      "question": "Name a cause of a slow heart rate",
+      "question": "Name a cause of an abnormal heart rhythm",
       "category": "Cardiology",
       "specialty": "Internal Medicine",
       "subspecialty": "Cardiology",
@@ -28854,7 +29959,9 @@
         },
         {
           "canonicalAnswer": "Acute rheumatic fever",
-          "aliases": [],
+          "aliases": [
+            "Rheumatic fever"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -28900,7 +30007,9 @@
         },
         {
           "canonicalAnswer": "Flecainide",
-          "aliases": [],
+          "aliases": [
+            "Proarrhythmia"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -29402,6 +30511,480 @@
           ],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Atrial fibrillation",
+          "aliases": [
+            "AF"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ectopic beats",
+          "aliases": [
+            "Ectopics",
+            "Extrasystoles",
+            "Missed beats",
+            "Ventricular ectopics"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alcohol",
+          "aliases": [
+            "Holiday heart syndrome"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Caffeine",
+          "aliases": [
+            "Coffee"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypertension",
+          "aliases": [
+            "High blood pressure"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hyperthyroidism",
+          "aliases": [
+            "Thyrotoxicosis",
+            "Overactive thyroid"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypokalaemia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mitral stenosis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mitral regurgitation",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rheumatic heart disease",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Heart failure",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pneumonia",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sepsis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary embolism",
+          "aliases": [
+            "PE"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Atrial flutter with variable block",
+          "aliases": [
+            "Atrial flutter"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sinus arrhythmia",
+          "aliases": [
+            "Breathing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "Heart rate normally speeds on inspiration and slows on expiration."
+        },
+        {
+          "canonicalAnswer": "Smoking",
+          "aliases": [
+            "Nicotine"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stress",
+          "aliases": [
+            "Anxiety"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sleep deprivation",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiomyopathy",
+          "aliases": [
+            "Dilated cardiomyopathy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypomagnesaemia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Post-operative atrial fibrillation",
+          "aliases": [
+            "After cardiac surgery",
+            "After heart surgery"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pericarditis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic obstructive pulmonary disease",
+          "aliases": [
+            "COPD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung cancer",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Obesity",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diabetes",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chronic kidney disease",
+          "aliases": [
+            "CKD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Atrial septal defect",
+          "aliases": [
+            "ASD"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Wolff-Parkinson-White syndrome",
+          "aliases": [
+            "WPW"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mitral valve prolapse",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypertrophic cardiomyopathy",
+          "aliases": [
+            "HCM"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Amphetamines",
+          "aliases": [
+            "Cocaine",
+            "Stimulants"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Multifocal atrial tachycardia",
+          "aliases": [
+            "MAT"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ventricular bigeminy",
+          "aliases": [
+            "Bigeminy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial atrial fibrillation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Atrial myxoma",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Wandering atrial pacemaker",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Salbutamol",
+          "aliases": [
+            "Beta-agonists"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Theophylline",
+          "aliases": [
+            "Aminophylline"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tricyclic antidepressants",
+          "aliases": [
+            "Amitriptyline"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Decongestants",
+          "aliases": [
+            "Pseudoephedrine"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Excess thyroxine",
+          "aliases": [
+            "Levothyroxine overdose"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ibrutinib",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cannabis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypocalcaemia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypoglycaemia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dehydration",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pregnancy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aortic stenosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary hypertension",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ebstein anomaly",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Arrhythmogenic right ventricular cardiomyopathy",
+          "aliases": [
+            "ARVC"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Long QT syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Torsades de pointes",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pacemaker malfunction",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Phaeochromocytoma",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Carbon monoxide poisoning",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aluminium phosphide poisoning",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
           "darkHorse": false
         }
       ],
@@ -30185,8 +31768,9 @@
       ],
       "explanation": "An irregular heartbeat is most often due to atrial fibrillation or ectopic beats, which can be triggered by alcohol, caffeine, thyroid disease or heart disease.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "HART-0016-A"
     },
     {
       "id": "HART-0017",
@@ -40107,12 +41691,13 @@
       ],
       "explanation": "The cardinal respiratory symptoms are cough, breathlessness, wheeze, chest pain and haemoptysis, with weight loss and night sweats raising concern for cancer or tuberculosis.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "LUNG-0004-B"
     },
     {
       "id": "LUNG-0004-B",
-      "question": "Name a sign of lung disease on examination",
+      "question": "Name a feature of lung disease",
       "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Clinical examination",
@@ -40956,7 +42541,9 @@
         },
         {
           "canonicalAnswer": "Purulent sputum",
-          "aliases": [],
+          "aliases": [
+            "Green sputum"
+          ],
           "tier": "Registrar",
           "points": 50,
           "darkHorse": false
@@ -41085,6 +42672,486 @@
           "aliases": [
             "Salbutamol tremor"
           ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cough",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Breathlessness",
+          "aliases": [
+            "Shortness of breath",
+            "Dyspnoea",
+            "SOB"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest pain",
+          "aliases": [
+            "Pleuritic chest pain"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Coughing up blood",
+          "aliases": [
+            "Haemoptysis"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sputum",
+          "aliases": [
+            "Phlegm",
+            "Productive cough"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Weight loss",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Night sweats",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Fatigue",
+          "aliases": [
+            "Tiredness"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest tightness",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Orthopnoea",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hoarse voice",
+          "aliases": [
+            "Hoarseness"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Snoring",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Daytime sleepiness",
+          "aliases": [
+            "Excessive daytime sleepiness"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Morning headache",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false,
+          "explanation": "A clue to night-time CO2 retention."
+        },
+        {
+          "canonicalAnswer": "Rusty sputum",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Frothy sputum",
+          "aliases": [
+            "Pink frothy sputum"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Apnoea",
+          "aliases": [
+            "Pauses in breathing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Loss of appetite",
+          "aliases": [
+            "Anorexia"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dry cough",
+          "aliases": [
+            "Non-productive cough"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Barking cough",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Whoop",
+          "aliases": [
+            "Inspiratory whoop"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hiccups",
+          "aliases": [
+            "Singultus"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bendopnoea",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Breathlessness on bending forward."
+        },
+        {
+          "canonicalAnswer": "Platypnoea",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Breathlessness on sitting up, relieved by lying down."
+        },
+        {
+          "canonicalAnswer": "Trepopnoea",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Breathlessness lying on one side."
+        },
+        {
+          "canonicalAnswer": "Paroxysmal nocturnal dyspnoea",
+          "aliases": [
+            "PND"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sighing breathing",
+          "aliases": [
+            "Sighing dyspnoea"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Wheeze on exertion",
+          "aliases": [
+            "Exercise-induced wheeze"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchorrhoea",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false,
+          "explanation": "Copious watery sputum, classic of mucinous adenocarcinoma."
+        },
+        {
+          "canonicalAnswer": "Coughing up stones",
+          "aliases": [
+            "Lithoptysis",
+            "Broncholith"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Feeding difficulty in babies",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sputum plugs",
+          "aliases": [
+            "Casts"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypercalcaemia symptoms",
+          "aliases": [
+            "Hypercalcaemia"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Proximal muscle weakness",
+          "aliases": [
+            "Lambert-Eaton syndrome"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Reduced exercise tolerance",
+          "aliases": [
+            "Exercise intolerance"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rattly chest",
+          "aliases": [
+            "Chest congestion",
+            "Noisy breathing"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Shoulder pain",
+          "aliases": [
+            "Arm pain"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Facial swelling",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Difficulty swallowing",
+          "aliases": [
+            "Dysphagia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bone pain",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Joint pain",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Palpitations",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Dizziness",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Exertional fainting",
+          "aliases": [
+            "Exertional syncope"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Malaise",
+          "aliases": [
+            "Feeling unwell"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rigors",
+          "aliases": [
+            "Chills"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nocturnal cough",
+          "aliases": [
+            "Cough at night"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Blue lips",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anxiety",
+          "aliases": [
+            "Panic"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Poor sleep",
+          "aliases": [
+            "Insomnia"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nocturia",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nocturnal choking",
+          "aliases": [
+            "Waking up choking"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bad breath",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Foul-smelling sputum",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Recurrent chest infections",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Failure to thrive",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cough syncope",
+          "aliases": [
+            "Fainting after coughing"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stress incontinence on coughing",
+          "aliases": [],
           "tier": "Consultant",
           "points": 75,
           "darkHorse": false
@@ -46096,7 +48163,7 @@
     },
     {
       "id": "LUNG-0007-A",
-      "question": "Name a device used to help with breathing",
+      "question": "Name a treatment for lung disease",
       "category": "Respiratory",
       "specialty": "Anaesthesia & Critical Care",
       "subspecialty": "Respiratory support",
@@ -46170,7 +48237,8 @@
           "canonicalAnswer": "Mechanical ventilator",
           "aliases": [
             "Ventilator",
-            "Mechanical ventilation"
+            "Mechanical ventilation",
+            "Intubation and ventilation"
           ],
           "tier": "Student",
           "points": 10,
@@ -46696,6 +48764,498 @@
           "aliases": [],
           "tier": "Professor",
           "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung transplant",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleural aspiration",
+          "aliases": [
+            "Thoracentesis",
+            "Pleural tap"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lobectomy",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pneumonectomy",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleurodesis",
+          "aliases": [
+            "Talc pleurodesis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Needle decompression",
+          "aliases": [
+            "Needle thoracocentesis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchoscopy",
+          "aliases": [
+            "Therapeutic bronchoscopy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Video-assisted thoracoscopic surgery",
+          "aliases": [
+            "VATS"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Wedge resection",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Segmentectomy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung volume reduction surgery",
+          "aliases": [
+            "LVRS"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchial thermoplasty",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Decortication",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bullectomy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thoracotomy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchial artery embolisation",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Stereotactic radiotherapy",
+          "aliases": [
+            "SABR",
+            "Radiotherapy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleurectomy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rigid bronchoscopy",
+          "aliases": [
+            "Foreign body removal"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thoracoplasty",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Whole-lung lavage",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary endarterectomy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon pulmonary angioplasty",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endobronchial cryotherapy",
+          "aliases": [
+            "Cryotherapy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endobronchial laser therapy",
+          "aliases": [
+            "Laser"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endobronchial brachytherapy",
+          "aliases": [
+            "Brachytherapy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Thoracic duct ligation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sleeve resection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tracheal resection",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Robotic-assisted thoracic surgery",
+          "aliases": [
+            "Robotic lobectomy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchoscopic lung volume reduction",
+          "aliases": [
+            "Endobronchial coils"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleuroperitoneal shunt",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Plombage",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false,
+          "explanation": "A historic TB treatment packing the chest with ping-pong balls or wax to collapse the lung."
+        },
+        {
+          "canonicalAnswer": "Artificial pneumothorax",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": true,
+          "explanation": "Deliberately collapsing a lung to treat TB.",
+          "darkHorseNote": "Before antibiotics, doctors injected air into the pleural space to rest a tuberculous lung, a treatment that won its pioneer, Carlo Forlanini, lasting fame."
+        },
+        {
+          "canonicalAnswer": "Phrenic nerve crush",
+          "aliases": [
+            "Phrenic crush"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Medical thoracoscopy",
+          "aliases": [
+            "Pleuroscopy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Finger thoracostomy",
+          "aliases": [
+            "Thoracostomy"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Photodynamic therapy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Argon plasma coagulation",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Endobronchial electrocautery",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Microwave ablation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Radiofrequency ablation",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Targeted lung denervation",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary metastasectomy",
+          "aliases": [
+            "Metastasectomy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest wall resection",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Eloesser flap",
+          "aliases": [
+            "Open window thoracostomy"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung abscess drainage",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Diaphragm plication",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tracheal balloon dilatation",
+          "aliases": [
+            "Airway dilatation"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Heart-lung transplant",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Living donor lobar lung transplant",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Surgical pulmonary embolectomy",
+          "aliases": [
+            "Pulmonary embolectomy"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Catheter-directed thrombolysis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Balloon atrial septostomy",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Prone positioning",
+          "aliases": [
+            "Proning"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest physiotherapy",
+          "aliases": [
+            "Airway clearance",
+            "Postural drainage"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary rehabilitation",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Oxygen therapy",
+          "aliases": [
+            "Home oxygen"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchoscopic thermal vapour ablation",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intrapleural fibrinolysis",
+          "aliases": [
+            "Intrapleural tPA and DNase"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Therapeutic pneumoperitoneum",
+          "aliases": [
+            "Pneumoperitoneum"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nebulisation",
+          "aliases": [
+            "Nebuliser therapy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
           "darkHorse": false
         }
       ],
@@ -47377,8 +49937,9 @@
       ],
       "explanation": "Procedures for lung disease include chest drains, pleural aspiration, pleurodesis, bronchoscopic interventions and surgery such as lobectomy or lung transplant.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "LUNG-0007-A"
     },
     {
       "id": "LUNG-0008",
@@ -50648,8 +53209,9 @@
       ],
       "explanation": "Stridor is a harsh, high-pitched noise caused by narrowing of the upper airway, such as the larynx or trachea.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "LUNG-0009-B"
     },
     {
       "id": "LUNG-0009-B",
@@ -51737,6 +54299,20 @@
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Laryngopharyngeal reflux",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spasmodic croup",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
           "darkHorse": false
         }
       ],
@@ -63859,7 +66435,7 @@
     },
     {
       "id": "LUNG-0017-A",
-      "question": "Name a cause of fluid around the lung",
+      "question": "Name a cause of pleural disease",
       "category": "Respiratory",
       "specialty": "Internal Medicine",
       "subspecialty": "Respiratory Medicine",
@@ -64337,7 +66913,8 @@
         {
           "canonicalAnswer": "Granulomatosis with polyangiitis",
           "aliases": [
-            "GPA"
+            "GPA",
+            "Wegener granulomatosis"
           ],
           "tier": "Consultant",
           "points": 75,
@@ -64721,6 +67298,453 @@
         },
         {
           "canonicalAnswer": "Hydrops fetalis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Spontaneous pneumothorax",
+          "aliases": [
+            "Primary spontaneous pneumothorax"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "COPD",
+          "aliases": [
+            "Emphysema"
+          ],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Asthma",
+          "aliases": [],
+          "tier": "Student",
+          "points": 10,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Lung biopsy",
+          "aliases": [
+            "Pleural biopsy"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Mechanical ventilation",
+          "aliases": [
+            "Barotrauma"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cystic fibrosis",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pneumocystis pneumonia",
+          "aliases": [
+            "PCP"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tall thin body",
+          "aliases": [
+            "Tall slim young men"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Smoking",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cannabis smoking",
+          "aliases": [],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pleural aspiration",
+          "aliases": [
+            "Thoracentesis"
+          ],
+          "tier": "Foundation",
+          "points": 25,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Whooping cough",
+          "aliases": [
+            "Pertussis"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bullous lung disease",
+          "aliases": [
+            "Bullae"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Marfan syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Ehlers-Danlos syndrome",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Staphylococcal pneumonia",
+          "aliases": [
+            "Pneumatocele rupture"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Scuba diving",
+          "aliases": [
+            "Diving"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary fibrosis",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pacemaker insertion",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Nasogastric tube misplacement",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchoscopy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Pulmonary Langerhans cell histiocytosis",
+          "aliases": [
+            "Histiocytosis X"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Birt-Hogg-Dubé syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alpha-1 antitrypsin deficiency",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cocaine smoking",
+          "aliases": [
+            "Crack cocaine"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Valsalva",
+          "aliases": [
+            "Straining",
+            "Playing wind instruments"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchopleural fistula",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Iatrogenic pneumothorax",
+          "aliases": [
+            "Iatrogenic",
+            "Acupuncture"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Neonatal pneumothorax",
+          "aliases": [
+            "Pneumothorax in newborns"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cardiopulmonary resuscitation",
+          "aliases": [
+            "CPR",
+            "Chest compressions"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Liver biopsy",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Brachial plexus block",
+          "aliases": [
+            "Supraclavicular block",
+            "Interscalene block"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intercostal nerve block",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tracheostomy",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Laparoscopic surgery",
+          "aliases": [
+            "Capnothorax"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Non-invasive ventilation",
+          "aliases": [
+            "NIV",
+            "CPAP"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bag-mask ventilation",
+          "aliases": [
+            "Overzealous bagging"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Necrotising pneumonia",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Septic pulmonary emboli",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Aspergillosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Rheumatoid nodules",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Bronchiectasis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Silicosis",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Respiratory distress syndrome of the newborn",
+          "aliases": [
+            "Hyaline membrane disease"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Meconium aspiration syndrome",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Homocystinuria",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Tuberous sclerosis",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Cutis laxa",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Loeys-Dietz syndrome",
+          "aliases": [],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Air travel",
+          "aliases": [
+            "Flying"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Severe coughing",
+          "aliases": [
+            "Coughing fit"
+          ],
+          "tier": "Registrar",
+          "points": 50,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Blast injury",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Labour",
+          "aliases": [
+            "Pushing in labour"
+          ],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Familial spontaneous pneumothorax",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chest drain removal",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 75,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Chemotherapy for lung metastases",
           "aliases": [],
           "tier": "Consultant",
           "points": 75,
@@ -65422,8 +68446,9 @@
       ],
       "explanation": "A pneumothorax is air in the pleural space; it can be spontaneous, linked to lung disease, or caused by injury or procedures.",
       "references": [],
-      "reviewStatus": "Unreviewed",
-      "lastReviewed": null
+      "reviewStatus": "Disabled",
+      "lastReviewed": null,
+      "replacedBy": "LUNG-0017-A"
     },
     {
       "id": "LUNG-0018",

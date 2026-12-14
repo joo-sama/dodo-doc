@@ -198,7 +198,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       const existing = dataRef.current.dailySets[date];
       if (existing?.length) {
         // Past days keep their set, but a retired two-in-one question is swapped for its
-        // one-ask replacement (ID-A). The server only hands out one-ask questions, so this agrees with it.
+        // replacement (replacedBy, or ID-A). The server only hands out one-ask questions, so this agrees with it.
         const d0 = dataRef.current;
         const played = d0.games.some((g) => (g.config.mode === 'daily' || g.config.mode === 'archive') && g.config.date === date);
         const ag = loadActiveGame();
@@ -206,7 +206,16 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         // Sets saved by older versions can span 4-5 topics; an unplayed past day is rebuilt to today's 3-topic shape.
         const oldShape = date < todayRef.current && categoriesOf(existing, qmap).length > 3;
         if (!(oldShape && !played && !underway)) {
-          const swapped = existing.map((id) => (qmap.get(id)?.reviewStatus === 'Disabled' && qmap.has(`${id}-A`) ? `${id}-A` : id));
+          const swapped: string[] = [];
+          for (const id of existing) {
+            const q = qmap.get(id);
+            let next = id;
+            if (q?.reviewStatus === 'Disabled') {
+              const to = q.replacedBy ?? `${id}-A`;
+              if (qmap.has(to) && !existing.includes(to) && !swapped.includes(to)) next = to;
+            }
+            swapped.push(next);
+          }
           if (swapped.join() === existing.join()) return existing;
           patchData((d) => ({ dailySets: { ...d.dailySets, [date]: swapped } }));
           return swapped;

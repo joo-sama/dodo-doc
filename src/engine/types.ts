@@ -148,6 +148,8 @@ export interface Question {
   explanation: string;
   references: Reference[];
   reviewStatus: ReviewStatus;
+  /** For a retired question: the question that took its place in past days' sets. */
+  replacedBy?: string;
   lastReviewed?: string | null;
   /** Jurisdiction note where guidance differs by country. */
   jurisdiction?: string;

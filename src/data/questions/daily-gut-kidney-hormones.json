@@ -15982,8 +15982,9 @@
    ],
    "explanation": "The thyroid can be underactive, overactive, enlarged or affected by nodules and cancer.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GLND-0008-B"
   },
   {
    "id": "GLND-0008-B",
@@ -18356,6 +18357,22 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-radioiodine hypothyroidism",
+     "aliases": [
+      "Hypothyroidism after radioiodine"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-thyroidectomy hypothyroidism",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -18388,10 +18405,6 @@
     {
      "term": "Thyroid disease",
      "prompt": "Which thyroid disease? Name it."
-    },
-    {
-     "term": "Adrenal tumour",
-     "prompt": "Which tumour? Name it."
     },
     {
      "term": "Brain tumour",
@@ -23057,12 +23070,13 @@
    ],
    "explanation": "Polyuria is commonly caused by diabetes mellitus, diuretics or diabetes insipidus, where the kidneys cannot concentrate urine.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GLND-0010-B"
   },
   {
    "id": "GLND-0010-B",
-   "question": "Name a cause of passing too little urine",
+   "question": "Name a cause of abnormal urine output",
    "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
@@ -24292,6 +24306,716 @@
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diabetes mellitus",
+     "aliases": [
+      "Diabetes",
+      "Hyperglycaemia",
+      "High blood sugar",
+      "Type 1 diabetes",
+      "Type 2 diabetes"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cranial diabetes insipidus",
+     "aliases": [
+      "Diabetes insipidus"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diuretics",
+     "aliases": [
+      "Furosemide"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Excess fluid intake",
+     "aliases": [
+      "Drinking too much"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alcohol",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caffeine",
+     "aliases": [
+      "Coffee"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nephrogenic diabetes insipidus",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Psychogenic polydipsia",
+     "aliases": [
+      "Primary polydipsia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypercalcaemia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokalaemia",
+     "aliases": [
+      "Low potassium"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lithium",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diuretic phase of ATN",
+     "aliases": [
+      "Recovery from AKI"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-obstructive diuresis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic kidney disease",
+     "aliases": [
+      "CKD"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sickle cell nephropathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "SGLT2 inhibitors",
+     "aliases": [
+      "Dapagliflozin",
+      "Empagliflozin"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mannitol",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary hyperaldosteronism",
+     "aliases": [
+      "Conn syndrome",
+      "Hyperaldosteronism"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Head injury",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pituitary surgery",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tubulointerstitial nephritis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acetazolamide",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "IV fluids",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cold diuresis",
+     "aliases": [
+      "Hypothermia"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperthyroidism",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bartter syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gitelman syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fanconi syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Demeclocycline",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sjogren syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Amyloidosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Polycystic kidney disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nephronophthisis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cerebral salt wasting",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sheehan syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Craniopharyngioma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wolfram syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Langerhans cell histiocytosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sarcoidosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gestational diabetes insipidus",
+     "aliases": [
+      "Vasopressinase"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cystinosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "High-protein tube feeds",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Beer potomania",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Theophylline",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obstructive sleep apnoea",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypokalaemic nephropathy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thiazide diuretics",
+     "aliases": [
+      "Bendroflumethiazide",
+      "Indapamide"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Spironolactone",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tea",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Energy drinks",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tolvaptan",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Corticosteroids",
+     "aliases": [
+      "Steroids"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cushing syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acromegaly",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary hyperparathyroidism",
+     "aliases": [
+      "Hyperparathyroidism"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Multiple myeloma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bone metastases",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pituitary tumour",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brain tumour",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pituitary apoplexy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Renal tubular acidosis",
+     "aliases": [
+      "RTA"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic pyelonephritis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Partial urinary tract obstruction",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-transplant diuresis",
+     "aliases": [
+      "Kidney transplant"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertonic saline",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "High salt intake",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Supraventricular tachycardia",
+     "aliases": [
+      "SVT"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Nocturnal polyuria",
+     "aliases": [
+      "Ageing"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diuretic abuse",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Meningitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Encephalitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Subarachnoid haemorrhage",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brain death",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Germinoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphocytic hypophysitis",
+     "aliases": [
+      "Hypophysitis"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Brain metastases",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Tuberculous meningitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vitamin D toxicity",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Milk-alkali syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reflux nephropathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Medullary cystic kidney disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Renal glycosuria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urea",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Contrast media",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phaeochromocytoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ifosfamide",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Foscarnet",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypothalamic tumour",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anorexia nervosa",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cidofovir",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Congenital nephrogenic diabetes insipidus",
+     "aliases": [
+      "Aquaporin-2 mutation",
+      "V2 receptor mutation"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Glycerol",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hereditary central diabetes insipidus",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Septo-optic dysplasia",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
     }
    ],
    "incorrectAnswers": [
@@ -24307,10 +25031,6 @@
     }
    ],
    "vagueAnswers": [
-    {
-     "term": "Diabetes",
-     "prompt": "Mellitus or insipidus?"
-    },
     {
      "term": "Kidney disease",
      "prompt": "Which kidney disease? Name it."
@@ -25230,7 +25950,7 @@
   },
   {
    "id": "GLND-0011-A",
-   "question": "Name a sign of kidney disease",
+   "question": "Name a feature of urinary tract disease",
    "category": "Nephrology",
    "specialty": "Internal Medicine",
    "subspecialty": "Nephrology",
@@ -26346,7 +27066,9 @@
     },
     {
      "canonicalAnswer": "Recurrent infections",
-     "aliases": [],
+     "aliases": [
+      "Recurrent UTIs"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -26429,6 +27151,440 @@
      ],
      "tier": "Foundation",
      "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dysuria",
+     "aliases": [
+      "Pain passing urine",
+      "Burning urine",
+      "Burning when passing urine",
+      "Pain when passing urine",
+      "Pain on urination"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Frequency",
+     "aliases": [
+      "Frequent urination"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urgency",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary incontinence",
+     "aliases": [
+      "Incontinence"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cloudy urine",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Foul-smelling urine",
+     "aliases": [
+      "Smelly urine"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Suprapubic pain",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hesitancy",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Poor stream",
+     "aliases": [
+      "Weak stream"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-micturition dribbling",
+     "aliases": [
+      "Terminal dribbling"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Incomplete emptying",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Straining",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urinary retention",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bedwetting",
+     "aliases": [
+      "Enuresis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urethral discharge",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intermittency",
+     "aliases": [
+      "Intermittent stream"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Perineal pain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bladder spasm",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Overflow incontinence",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Terminal haematuria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bladder pain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pneumaturia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Faecaluria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chyluria",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Strangury",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Double voiding",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clots in urine",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lower abdominal pain",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Back pain",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stress incontinence",
+     "aliases": [
+      "Leaking when coughing"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urge incontinence",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pain in the penis",
+     "aliases": [
+      "Penile pain"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Testicular pain",
+     "aliases": [
+      "Scrotal pain"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pelvic pain",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chills",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Feeling unwell",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Itching around the urethra",
+     "aliases": [
+      "Urethral itching"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pain on ejaculation",
+     "aliases": [
+      "Painful ejaculation"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blood in semen",
+     "aliases": [
+      "Haematospermia"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sediment in urine",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Split stream",
+     "aliases": [
+      "Spraying stream"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Puffy face",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bladder fullness",
+     "aliases": [
+      "Distended bladder"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Constant leaking",
+     "aliases": [
+      "Continuous incontinence"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Functional incontinence",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Prolonged micturition",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urethral pain",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urethral bleeding",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Initial haematuria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clot colic",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Purple urine bag syndrome",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Daytime wetting",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ballooning of the foreskin",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Urine leak through the vagina",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pain after drinking alcohol",
+     "aliases": [
+      "Dietl crisis"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vincent curtsy",
+     "aliases": [
+      "Holding manoeuvres"
+     ],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     }
    ],
@@ -27101,8 +28257,9 @@
    ],
    "explanation": "Urinary tract problems cause symptoms such as pain passing urine, frequency, urgency, a poor stream or blood in the urine.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GLND-0011-A"
   },
   {
    "id": "GLND-0012",
@@ -48361,7 +49518,7 @@
   },
   {
    "id": "GUTS-0001-B",
-   "question": "Name a condition affecting the pancreas",
+   "question": "Name a pancreaticobiliary condition",
    "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Hepatology",
@@ -49082,6 +50239,758 @@
      "aliases": [],
      "tier": "Registrar",
      "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallstones",
+     "aliases": [
+      "Cholelithiasis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acute cholecystitis",
+     "aliases": [
+      "Cholecystitis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary colic",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder cancer",
+     "aliases": [
+      "Carcinoma of the gallbladder"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary biliary cholangitis",
+     "aliases": [
+      "PBC",
+      "Primary biliary cirrhosis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Primary sclerosing cholangitis",
+     "aliases": [
+      "PSC"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Empyema of the gallbladder",
+     "aliases": [
+      "Gallbladder empyema"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mucocele of the gallbladder",
+     "aliases": [
+      "Hydrops of the gallbladder"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder polyps",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledocholithiasis",
+     "aliases": [
+      "Common bile duct stones"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ascending cholangitis",
+     "aliases": [
+      "Acute cholangitis",
+      "Cholangitis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholangiocarcinoma",
+     "aliases": [
+      "Bile duct cancer"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary atresia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acalculous cholecystitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Emphysematous cholecystitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Porcelain gallbladder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder perforation",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mirizzi syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallstone ileus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary stricture",
+     "aliases": [
+      "Bile duct stricture"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Choledochal cyst",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary ascariasis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alagille syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caroli disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Congenital hepatic fibrosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary dyskinesia",
+     "aliases": [
+      "Functional gallbladder disorder"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Adenomyomatosis of the gallbladder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholesterolosis",
+     "aliases": [
+      "Strawberry gallbladder"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "IgG4-related sclerosing cholangitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "AIDS cholangiopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Fascioliasis",
+     "aliases": [
+      "Fasciola hepatica",
+      "Sheep liver fluke"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Clonorchiasis",
+     "aliases": [
+      "Chinese liver fluke"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic typhoid carriage",
+     "aliases": [
+      "Typhoid carrier"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Salmonella Typhi persists in the gallbladder, often with gallstones."
+    },
+    {
+     "canonicalAnswer": "Xanthogranulomatous cholecystitis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder volvulus",
+     "aliases": [
+      "Gallbladder torsion"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder agenesis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ischaemic cholangiopathy",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Obstructive jaundice",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chronic cholecystitis",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder sludge",
+     "aliases": [
+      "Biliary sludge"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-cholecystectomy syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bile leak",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bile duct injury",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Retained common bile duct stone",
+     "aliases": [
+      "Retained stones"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholangitis from stent blockage",
+     "aliases": [
+      "Blocked biliary stent"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Recurrent pyogenic cholangitis",
+     "aliases": [
+      "Oriental cholangiohepatitis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hepatolithiasis",
+     "aliases": [
+      "Intrahepatic stones"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder adenoma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neonatal cholestasis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary hypoplasia",
+     "aliases": [
+      "Paucity of interlobular bile ducts"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Progressive familial intrahepatic cholestasis",
+     "aliases": [
+      "PFIC"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Benign recurrent intrahepatic cholestasis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intrahepatic cholestasis of pregnancy",
+     "aliases": [
+      "Obstetric cholestasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Drug-induced cholestasis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Secondary sclerosing cholangitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Autoimmune cholangitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Vanishing bile duct syndrome",
+     "aliases": [
+      "Ductopenia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sclerosing cholangitis in critically ill patients",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Recurrent cholangitis after hepaticojejunostomy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anastomotic biliary stricture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary cast syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Haemobilia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bilhaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biloma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bile peritonitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholecystoenteric fistula",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cholecystocutaneous fistula",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bouveret syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ampullary stenosis",
+     "aliases": [
+      "Papillary stenosis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duodenal diverticulum obstructing the bile duct",
+     "aliases": [
+      "Lemmel syndrome"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hilar cholangiocarcinoma",
+     "aliases": [
+      "Klatskin tumour"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Intrahepatic cholangiocarcinoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary papillomatosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary cystadenoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder metastases",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Neuroendocrine tumour of the gallbladder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Duplicated gallbladder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ectopic gallbladder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Floating gallbladder",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anomalous pancreaticobiliary junction",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cystic duct remnant",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cystic duct stone",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hydatid cyst rupture into the biliary tree",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Opisthorchiasis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary cryptosporidiosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Typhoid cholecystitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Leptospiral cholecystitis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pigment gallstones",
+     "aliases": [
+      "Sickle cell gallstones"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ceftriaxone pseudolithiasis",
+     "aliases": [
+      "Biliary pseudolithiasis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Octreotide-induced gallstones",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "TPN-associated gallstones",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gallbladder haemorrhage",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gangrenous cholecystitis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pericholecystic abscess",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Postoperative biliary stricture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Portal biliopathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary tuberculosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Biliary atresia splenic malformation syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
      "darkHorse": false
     }
    ],
@@ -49962,8 +51871,9 @@
    ],
    "explanation": "The biliary system is the gallbladder and bile ducts, and gallstones are by far its most common problem.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GUTS-0001-B"
   },
   {
    "id": "GUTS-0002",
@@ -58160,7 +60070,7 @@
   },
   {
    "id": "GUTS-0006-A",
-   "question": "Name a condition affecting the oesophagus",
+   "question": "Name a condition affecting the upper gut",
    "category": "Gastroenterology",
    "specialty": "Internal Medicine",
    "subspecialty": "Gastroenterology",
@@ -58966,6 +60876,930 @@
      "aliases": [],
      "tier": "Professor",
      "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Peptic ulcer disease",
+     "aliases": [
+      "Peptic ulcer"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric ulcer",
+     "aliases": [
+      "Stomach ulcer"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastritis",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric cancer",
+     "aliases": [
+      "Stomach cancer",
+      "Gastric carcinoma",
+      "Gastric adenocarcinoma"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Helicobacter pylori infection",
+     "aliases": [
+      "H. pylori"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyloric stenosis",
+     "aliases": [
+      "Infantile hypertrophic pyloric stenosis"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastroenteritis",
+     "aliases": [],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric outlet obstruction",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastroparesis",
+     "aliases": [
+      "Diabetic gastroparesis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Perforated peptic ulcer",
+     "aliases": [
+      "Perforated ulcer"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Zollinger-Ellison syndrome",
+     "aliases": [
+      "Gastrinoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric lymphoma",
+     "aliases": [
+      "MALT lymphoma"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrointestinal stromal tumour",
+     "aliases": [
+      "GIST"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Autoimmune gastritis",
+     "aliases": [
+      "Pernicious anaemia",
+      "Atrophic gastritis"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric polyps",
+     "aliases": [
+      "Fundic gland polyps"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric volvulus",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dumping syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dieulafoy lesion",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric antral vascular ectasia",
+     "aliases": [
+      "GAVE",
+      "Watermelon stomach"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Portal hypertensive gastropathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bezoar",
+     "aliases": [
+      "Trichobezoar",
+      "Phytobezoar"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric varices",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Stress ulcer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Caustic gastric injury",
+     "aliases": [
+      "Corrosive gastritis"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "NSAID gastropathy",
+     "aliases": [
+      "Chemical gastropathy"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alcoholic gastritis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Menetrier disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Acute gastric dilatation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Curling ulcer",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Linitis plastica",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric neuroendocrine tumour",
+     "aliases": [
+      "Gastric carcinoid"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cameron lesion",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric diverticulum",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bile reflux gastritis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric adenoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric Kaposi sarcoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Anisakiasis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric Crohn disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rapunzel syndrome",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bouveret syndrome",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "A gallstone impacts in the duodenum, causing gastric outlet obstruction."
+    },
+    {
+     "canonicalAnswer": "Eosinophilic gastritis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric antral web",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Phlegmonous gastritis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Emphysematous gastritis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric xanthoma",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric tuberculosis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric syphilis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric atresia",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Microgastria",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lymphocytic gastritis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Collagenous gastritis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric amyloidosis",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Indigestion",
+     "aliases": [
+      "Dyspepsia"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Functional dyspepsia",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Food poisoning",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric metastases",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Sleeve gastrectomy complications",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Post-gastrectomy syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric band slippage",
+     "aliases": [
+      "Gastric band complications"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Marginal ulcer",
+     "aliases": [
+      "Anastomotic ulcer"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric bypass complications",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric perforation",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric trauma",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hyperemesis gravidarum",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cyclical vomiting syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rumination syndrome",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric foreign body",
+     "aliases": [],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric hyperplastic polyp",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric intestinal metaplasia",
+     "aliases": [
+      "Intestinal metaplasia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric dysplasia",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Early gastric cancer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Signet ring cell carcinoma",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hereditary diffuse gastric cancer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric leiomyoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric schwannoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric glomus tumour",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric squamous cell carcinoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ectopic pancreas in the stomach",
+     "aliases": [
+      "Pancreatic rest"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric duplication cyst",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric teratoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Congenital pyloric atresia",
+     "aliases": [
+      "Pyloric atresia"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Antral web",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric hamartoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hypertrophic gastropathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Achlorhydria",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Diffuse large B-cell lymphoma of the stomach",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric plasmacytoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric sarcoidosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric Behcet disease",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric GVHD",
+     "aliases": [
+      "Graft-versus-host disease of the stomach"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric CMV infection",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric candidiasis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric mucormycosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric ischaemia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric necrosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric infarction",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric pneumatosis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric rupture",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Superior mesenteric artery syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric bezoar from medications",
+     "aliases": [
+      "Pharmacobezoar"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lactobezoar",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Iron pill gastritis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Radiation gastritis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Chemotherapy gastritis",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Reactive gastropathy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Uraemic gastropathy",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric amyloid",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric angiodysplasia",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric arteriovenous malformation",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric fistula",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrocolic fistula",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrocutaneous fistula",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Pyloric channel ulcer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Giant gastric ulcer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Afferent loop syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Efferent loop syndrome",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Blind loop syndrome",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Alkaline reflux gastritis",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric stump cancer",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastrojejunal anastomotic stricture",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric leak after sleeve gastrectomy",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric neuroendocrine carcinoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Gastric carcinosarcoma",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Rapid gastric emptying",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
      "darkHorse": false
     }
    ],
@@ -60006,8 +62840,9 @@
    ],
    "explanation": "Stomach conditions include gastritis and peptic ulcers, many of which are caused by Helicobacter pylori infection or anti-inflammatory painkillers.",
    "references": [],
-   "reviewStatus": "Unreviewed",
-   "lastReviewed": null
+   "reviewStatus": "Disabled",
+   "lastReviewed": null,
+   "replacedBy": "GUTS-0006-A"
   },
   {
    "id": "GUTS-0007",
@@ -70849,7 +73684,8 @@
     {
      "canonicalAnswer": "Rebound tenderness",
      "aliases": [
-      "Blumberg sign"
+      "Blumberg sign",
+      "Blumberg"
      ],
      "tier": "Student",
      "points": 10,
@@ -70858,7 +73694,8 @@
     {
      "canonicalAnswer": "Abdominal distension",
      "aliases": [
-      "Distension"
+      "Distension",
+      "Distended abdomen"
      ],
      "tier": "Student",
      "points": 10,
@@ -70867,7 +73704,8 @@
     {
      "canonicalAnswer": "Hepatomegaly",
      "aliases": [
-      "Enlarged liver"
+      "Enlarged liver",
+      "Palpable liver"
      ],
      "tier": "Student",
      "points": 10,
@@ -70876,7 +73714,8 @@
     {
      "canonicalAnswer": "Splenomegaly",
      "aliases": [
-      "Enlarged spleen"
+      "Enlarged spleen",
+      "Palpable spleen"
      ],
      "tier": "Student",
      "points": 10,
@@ -70901,7 +73740,8 @@
     {
      "canonicalAnswer": "Abdominal mass",
      "aliases": [
-      "Mass"
+      "Mass",
+      "Palpable mass"
      ],
      "tier": "Student",
      "points": 10,
@@ -70918,28 +73758,38 @@
     },
     {
      "canonicalAnswer": "Murphy sign",
-     "aliases": [],
+     "aliases": [
+      "Murphy"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Rovsing sign",
-     "aliases": [],
+     "aliases": [
+      "Rovsing"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "McBurney point tenderness",
-     "aliases": [],
+     "aliases": [
+      "McBurney sign",
+      "McBurney point",
+      "Right iliac fossa tenderness"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Caput medusae",
-     "aliases": [],
+     "aliases": [
+      "Dilated abdominal wall veins"
+     ],
      "tier": "Foundation",
      "points": 25,
      "darkHorse": false
@@ -70986,7 +73836,8 @@
     {
      "canonicalAnswer": "Pulsatile mass",
      "aliases": [
-      "Pulsatile abdominal mass"
+      "Pulsatile abdominal mass",
+      "Expansile mass"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -71022,7 +73873,8 @@
     {
      "canonicalAnswer": "Striae",
      "aliases": [
-      "Stretch marks"
+      "Stretch marks",
+      "Striae gravidarum"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -71031,7 +73883,8 @@
     {
      "canonicalAnswer": "Psoas sign",
      "aliases": [
-      "Iliopsoas sign"
+      "Iliopsoas sign",
+      "Psoas stretch sign"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -71039,7 +73892,9 @@
     },
     {
      "canonicalAnswer": "Obturator sign",
-     "aliases": [],
+     "aliases": [
+      "Cope sign"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -71062,14 +73917,18 @@
     },
     {
      "canonicalAnswer": "Cullen sign",
-     "aliases": [],
+     "aliases": [
+      "Cullen"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Grey Turner sign",
-     "aliases": [],
+     "aliases": [
+      "Grey Turner"
+     ],
      "tier": "Registrar",
      "points": 50,
      "darkHorse": false
@@ -71095,7 +73954,8 @@
     {
      "canonicalAnswer": "Pyloric olive",
      "aliases": [
-      "Olive-shaped mass"
+      "Olive-shaped mass",
+      "Pyloric tumour"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -71111,7 +73971,8 @@
     {
      "canonicalAnswer": "Rectus diastasis",
      "aliases": [
-      "Divarication of recti"
+      "Divarication of recti",
+      "Diastasis recti"
      ],
      "tier": "Registrar",
      "points": 50,
@@ -71126,7 +73987,9 @@
     },
     {
      "canonicalAnswer": "Dunphy sign",
-     "aliases": [],
+     "aliases": [
+      "Cough sign"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false,
@@ -71134,7 +73997,9 @@
     },
     {
      "canonicalAnswer": "Kehr sign",
-     "aliases": [],
+     "aliases": [
+      "Kehr"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false,
@@ -71142,7 +74007,9 @@
     },
     {
      "canonicalAnswer": "Carnett sign",
-     "aliases": [],
+     "aliases": [
+      "Carnett"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false,
@@ -71183,7 +74050,9 @@
     {
      "canonicalAnswer": "Heel drop sign",
      "aliases": [
-      "Markle sign"
+      "Markle sign",
+      "Heel drop test",
+      "Jar sign"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -71199,7 +74068,9 @@
     },
     {
      "canonicalAnswer": "Dance sign",
-     "aliases": [],
+     "aliases": [
+      "Dance"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false,
@@ -71226,7 +74097,9 @@
     },
     {
      "canonicalAnswer": "Ten Horn sign",
-     "aliases": [],
+     "aliases": [
+      "Ten Horn"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false,
@@ -71242,7 +74115,8 @@
     {
      "canonicalAnswer": "Increased bowel sounds",
      "aliases": [
-      "Hyperactive bowel sounds"
+      "Hyperactive bowel sounds",
+      "Borborygmi"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -71441,7 +74315,8 @@
     {
      "canonicalAnswer": "Palpable uterus",
      "aliases": [
-      "Gravid uterus"
+      "Gravid uterus",
+      "Fundal height"
      ],
      "tier": "Foundation",
      "points": 25,
@@ -71485,7 +74360,8 @@
     {
      "canonicalAnswer": "Troisier sign",
      "aliases": [
-      "Virchow node"
+      "Virchow node",
+      "Troisier"
      ],
      "tier": "Consultant",
      "points": 75,
@@ -71717,28 +74593,36 @@
     },
     {
      "canonicalAnswer": "Aaron sign",
-     "aliases": [],
+     "aliases": [
+      "Aaron"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Ballance sign",
-     "aliases": [],
+     "aliases": [
+      "Ballance"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Boas sign",
-     "aliases": [],
+     "aliases": [
+      "Boas"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
     },
     {
      "canonicalAnswer": "Fothergill sign",
-     "aliases": [],
+     "aliases": [
+      "Fothergill"
+     ],
      "tier": "Professor",
      "points": 100,
      "darkHorse": false
@@ -71766,7 +74650,9 @@
     },
     {
      "canonicalAnswer": "Sherren triangle",
-     "aliases": [],
+     "aliases": [
+      "Sherren"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -71808,7 +74694,9 @@
     },
     {
      "canonicalAnswer": "Fox sign",
-     "aliases": [],
+     "aliases": [
+      "Fox"
+     ],
      "tier": "Consultant",
      "points": 75,
      "darkHorse": false
@@ -71818,6 +74706,196 @@
      "aliases": [],
      "tier": "Consultant",
      "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Cough impulse",
+     "aliases": [
+      "Cough impulse test"
+     ],
+     "tier": "Student",
+     "points": 10,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Murphy punch",
+     "aliases": [
+      "Renal punch",
+      "Costovertebral angle tenderness"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Silk glove sign",
+     "aliases": [
+      "Silk sign"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Deep ring occlusion test",
+     "aliases": [
+      "Ring occlusion test"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Ballottement",
+     "aliases": [
+      "Renal ballottement"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Lloyd sign",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Dieulafoy triad",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Hyperaesthesia, tenderness and guarding at McBurney point in appendicitis."
+    },
+    {
+     "canonicalAnswer": "Hochenegg sign",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Wahl sign",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Local distension of the bowel proximal to an obstruction."
+    },
+    {
+     "canonicalAnswer": "Schlange sign",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Hannington-Kiff sign",
+     "aliases": [],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false,
+     "explanation": "Absent adductor reflex with an intact patellar reflex in obturator hernia."
+    },
+    {
+     "canonicalAnswer": "Blumer shelf",
+     "aliases": [
+      "Rectal shelf"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Mayo-Robson point",
+     "aliases": [
+      "Mayo-Robson sign"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Tenderness at the left costovertebral angle in pancreatitis."
+    },
+    {
+     "canonicalAnswer": "Rosenstein sign",
+     "aliases": [
+      "Sitkovskiy sign"
+     ],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false,
+     "explanation": "Increased right iliac fossa pain when lying on the left side in appendicitis."
+    },
+    {
+     "canonicalAnswer": "Tympanic percussion note",
+     "aliases": [
+      "Tympany"
+     ],
+     "tier": "Foundation",
+     "points": 25,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Enlarged gallbladder",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Friction rub",
+     "aliases": [
+      "Hepatic rub",
+      "Splenic rub"
+     ],
+     "tier": "Consultant",
+     "points": 75,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Craggy liver",
+     "aliases": [
+      "Nodular liver"
+     ],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bulging flanks",
+     "aliases": [],
+     "tier": "Registrar",
+     "points": 50,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Bastedo sign",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Thornton sign",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Claybrook sign",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Danforth sign",
+     "aliases": [],
+     "tier": "Professor",
+     "points": 100,
      "darkHorse": false
     }
    ],
@@ -71841,6 +74919,10 @@
      "answer": "Battle sign",
      "aliases": [],
      "explanation": "Mastoid bruising suggests basal skull fracture."
+    },
+    {
+     "answer": "Romberg test",
+     "explanation": "Romberg tests proprioception and is a neurological examination test."
     }
    ],
    "vagueAnswers": [
@@ -71851,6 +74933,10 @@
     {
      "term": "Bowel sounds",
      "prompt": "What about them? Absent, tinkling...?"
+    },
+    {
+     "term": "Triad",
+     "prompt": "Whose triad?"
     }
    ],
    "explanation": "Abdominal examination looks for signs such as tenderness, guarding, organ enlargement and shifting dullness from ascites.",

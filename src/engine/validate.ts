@@ -133,14 +133,15 @@ export function validateBank(questions: unknown[]): BankValidation {
       issues.push({ id: q.id, level: 'error', message: 'duplicate id' });
       continue;
     }
-    const t = normalize(q.question);
-    if (texts.has(t)) {
+    // A retired question may share its text with the question that replaced it.
+    const t = q.reviewStatus === 'Disabled' ? '' : normalize(q.question);
+    if (t && texts.has(t)) {
       duplicateTexts.push(q.id);
       issues.push({ id: q.id, level: 'error', message: 'duplicate question text' });
       continue;
     }
     ids.add(q.id);
-    texts.add(t);
+    if (t) texts.add(t);
     valid.push(q);
   }
   return { valid, issues, duplicateIds, duplicateTexts };
