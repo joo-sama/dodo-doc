@@ -24,7 +24,7 @@
             "Haematocrit"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Detects anaemia early so it can be treated before delivery."
         },
@@ -37,7 +37,7 @@
             "Blood grouping"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Identifies RhD-negative women needing anti-D prophylaxis and aids transfusion planning."
         },
@@ -49,7 +49,7 @@
             "RVS"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Opt-out testing allows antiretroviral therapy to prevent mother-to-child transmission."
         },
@@ -60,7 +60,7 @@
             "Dipstick urinalysis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Screens for proteinuria and glycosuria at booking and subsequent visits."
         },
@@ -73,7 +73,7 @@
             "Haemoglobinopathy screening"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Identifies sickle cell disease or trait; partner testing assesses fetal risk, very relevant in Nigeria."
         },
@@ -84,7 +84,7 @@
             "Hepatitis B screening"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Positive mothers need neonatal vaccine and immunoglobulin, with antivirals if viral load is high."
         },
@@ -97,7 +97,7 @@
             "Syphilis screening"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Treating maternal syphilis with penicillin prevents congenital syphilis and stillbirth."
         },
@@ -109,7 +109,7 @@
             "MSU culture"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Detects asymptomatic bacteriuria, which predisposes to pyelonephritis and preterm birth."
         },
@@ -121,7 +121,7 @@
             "Booking scan"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Establishes gestational age, viability and number of fetuses."
         },
@@ -133,7 +133,7 @@
             "Indirect Coombs test"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Detects alloantibodies that may cause haemolytic disease of the fetus and newborn."
         },
@@ -145,7 +145,7 @@
             "First-trimester combined screening"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Nuchal translucency, beta-hCG and PAPP-A estimate the chance of trisomies 21, 18 and 13."
         }
@@ -202,7 +202,7 @@
             "Increased blood volume"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Plasma volume rises by about 40-50%, peaking in the late second to early third trimester."
         },
@@ -214,7 +214,7 @@
             "Physiological anaemia of pregnancy"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Plasma volume rises more than red cell mass, so haemoglobin concentration falls."
         },
@@ -224,7 +224,7 @@
             "Raised cardiac output"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Rises by 30-50%, through both increased stroke volume and heart rate."
         },
@@ -236,7 +236,7 @@
             "Vasodilatation"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Progesterone and nitric oxide mediated vasodilatation lowers blood pressure in the second trimester."
         },
@@ -248,7 +248,7 @@
             "Increased renal blood flow"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "GFR rises about 50%, so urea and creatinine fall below non-pregnant ranges."
         },
@@ -259,7 +259,7 @@
             "Hyperventilation of pregnancy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Progesterone drives ventilation, mainly through larger tidal volumes."
         },
@@ -271,7 +271,7 @@
             "Low PaCO2"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Increased ventilation lowers PaCO2, with renal bicarbonate loss compensating."
         },
@@ -282,7 +282,7 @@
             "Decreased FRC"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "The gravid uterus elevates the diaphragm, reducing oxygen reserve during anaesthesia."
         },
@@ -294,7 +294,7 @@
             "Raised fibrinogen"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Raised fibrinogen and factors VII, VIII and X protect against haemorrhage but raise thrombosis risk."
         },
@@ -304,7 +304,7 @@
             "Reduced insulin sensitivity"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Placental hormones such as human placental lactogen antagonise insulin in later pregnancy."
         },
@@ -316,7 +316,7 @@
             "Delayed gastric emptying"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Progesterone relaxes smooth muscle, causing reflux and constipation."
         },
@@ -327,7 +327,7 @@
             "Placental alkaline phosphatase"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "The placenta produces alkaline phosphatase, so levels may rise two- to fourfold."
         },
@@ -338,7 +338,7 @@
             "Hydroureter"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Progesterone and uterine compression dilate the ureters, more often on the right."
         },
@@ -348,7 +348,7 @@
             "Raised TBG"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Oestrogen raises TBG, so total T4 rises while free T4 stays near normal."
         },
@@ -358,7 +358,7 @@
             "Raised erythrocyte sedimentation rate"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Raised fibrinogen and globulins elevate ESR, limiting its usefulness in pregnancy."
         }
@@ -419,7 +419,7 @@
             "Primiparity"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A moderate risk factor in NICE guidance, thought to reflect limited prior exposure to paternal antigens."
         },
@@ -430,7 +430,7 @@
             "Previous hypertensive disease in pregnancy"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A high-risk factor; low-dose aspirin from 12 weeks is recommended."
         },
@@ -441,7 +441,7 @@
             "Essential hypertension"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Pre-existing hypertension is a high-risk factor for superimposed pre-eclampsia."
         },
@@ -452,7 +452,7 @@
             "Twins"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Larger placental mass is associated with increased risk."
         },
@@ -464,7 +464,7 @@
             "Type 2 diabetes"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A high-risk factor; endothelial dysfunction predisposes to abnormal placentation."
         },
@@ -475,7 +475,7 @@
             "Renal disease"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A high-risk factor; it can also make superimposed pre-eclampsia hard to diagnose."
         },
@@ -486,7 +486,7 @@
             "Raised BMI"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A BMI of 35 or more is a moderate risk factor."
         },
@@ -497,7 +497,7 @@
             "Older mother"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Maternal age of 40 or more is a moderate risk factor."
         },
@@ -508,7 +508,7 @@
             "Antiphospholipid antibody syndrome"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Autoimmune placental thrombosis and inflammation impair placentation."
         },
@@ -519,7 +519,7 @@
             "Lupus"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Autoimmune disease is a high-risk factor; lupus nephritis flare can mimic pre-eclampsia."
         },
@@ -529,7 +529,7 @@
             "Mother or sister with pre-eclampsia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pre-eclampsia in a first-degree relative is a moderate risk factor."
         },
@@ -540,7 +540,7 @@
             "Interpregnancy interval over 10 years"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A moderate risk factor in NICE guidance, possibly reflecting loss of a protective effect of prior pregnancy."
         },
@@ -551,7 +551,7 @@
             "Gestational trophoblastic disease"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Excess trophoblast can cause pre-eclampsia before 20 weeks, a classic clue to molar pregnancy."
         },
@@ -609,7 +609,7 @@
             "Zuspan regimen"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Drug of choice for treating and preventing eclamptic seizures, superior to diazepam and phenytoin."
         },
@@ -619,7 +619,7 @@
             "IV labetalol"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "First-line antihypertensive for severe hypertension, given orally or intravenously."
         },
@@ -630,7 +630,7 @@
             "Apresoline"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An intravenous vasodilator for severe hypertension; fluid preloading may reduce hypotension."
         },
@@ -641,7 +641,7 @@
             "Adalat"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Oral modified-release nifedipine rapidly lowers severe blood pressure and is widely available."
         },
@@ -651,7 +651,7 @@
             "10% calcium gluconate"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Antidote for magnesium toxicity, given for respiratory depression or loss of reflexes."
         }
@@ -721,7 +721,7 @@
             "Raised BMI"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A BMI above 30 kg/m2 is a NICE indication for an oral glucose tolerance test."
         },
@@ -731,7 +731,7 @@
             "Previous GDM"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Recurrence is common; NICE offers early self-monitoring or an early OGTT."
         },
@@ -742,7 +742,7 @@
             "Previous large baby"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A previous baby weighing 4.5 kg or more suggests undiagnosed hyperglycaemia."
         },
@@ -752,7 +752,7 @@
             "First-degree relative with diabetes"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Diabetes in a first-degree relative reflects shared genetic and lifestyle risk."
         },
@@ -764,7 +764,7 @@
             "Middle Eastern ethnicity"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Ethnic groups with high diabetes prevalence are screened under NICE guidance."
         },
@@ -774,7 +774,7 @@
             "Glycosuria"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Glycosuria of 2+ once or 1+ twice should prompt testing."
         },
@@ -784,7 +784,7 @@
             "PCOS"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Insulin resistance predisposes to GDM; many guidelines outside NICE list it."
         },
@@ -794,7 +794,7 @@
             "Excess amniotic fluid"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fetal polyuria from hyperglycaemia can cause polyhydramnios."
         },
@@ -805,7 +805,7 @@
             "Suspected macrosomia in current pregnancy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A large fetus in the current pregnancy should prompt glucose testing."
         },
@@ -815,7 +815,7 @@
             "Previous stillbirth"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Included in several international screening guidelines as a marker of possible past hyperglycaemia."
         },
@@ -826,7 +826,7 @@
             "Older mother"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used as a risk factor in some international and Nigerian protocols, though not in NICE."
         }
@@ -871,7 +871,7 @@
             "LGA"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Fetal hyperinsulinaemia in response to maternal hyperglycaemia drives excess growth."
         },
@@ -881,7 +881,7 @@
             "Hypoglycaemia in the newborn"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Fetal hyperinsulinaemia persists after the maternal glucose supply stops at birth."
         },
@@ -889,7 +889,7 @@
           "canonicalAnswer": "Shoulder dystocia",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Macrosomia with disproportionately large shoulders and trunk increases risk."
         },
@@ -900,7 +900,7 @@
             "IUFD"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Risk rises particularly in late pregnancy, prompting planned earlier delivery."
         },
@@ -912,7 +912,7 @@
             "Ventricular septal defect"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hyperglycaemia at organogenesis causes anomalies; a feature of pre-existing rather than gestational diabetes."
         },
@@ -923,7 +923,7 @@
             "Anencephaly"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Pre-existing diabetes warrants high-dose folic acid (5 mg) before conception."
         },
@@ -934,7 +934,7 @@
             "Surfactant deficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Fetal hyperinsulinaemia delays surfactant production."
         },
@@ -942,7 +942,7 @@
           "canonicalAnswer": "Polyhydramnios",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fetal osmotic diuresis increases amniotic fluid volume."
         },
@@ -952,7 +952,7 @@
             "Neonatal hyperbilirubinaemia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Polycythaemia and immature hepatic conjugation increase bilirubin."
         },
@@ -962,7 +962,7 @@
             "Neonatal polycythaemia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Chronic fetal hypoxia stimulates erythropoietin production."
         },
@@ -972,7 +972,7 @@
             "Hypocalcaemia"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Linked to transient neonatal hypoparathyroidism and hypomagnesaemia in infants of diabetic mothers."
         },
@@ -983,7 +983,7 @@
             "Septal hypertrophy"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Insulin-driven septal hypertrophy is usually transient and resolves within months."
         },
@@ -1054,7 +1054,7 @@
             "Low-lying placenta"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Painless, often recurrent bleeding from a placenta implanted in the lower segment."
         },
@@ -1065,7 +1065,7 @@
             "Accidental haemorrhage"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Premature separation of a normally sited placenta, usually with pain and a tender uterus."
         },
@@ -1075,7 +1075,7 @@
             "Ruptured uterus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Usually in labour, with a scarred uterus or obstructed labour; bleeding may be mostly concealed."
         },
@@ -1085,7 +1085,7 @@
             "Cervical erosion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A local cause; often postcoital spotting from exposed columnar epithelium."
         },
@@ -1095,7 +1095,7 @@
             "Endocervical polyp"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A benign local cause of light bleeding, often after intercourse."
         },
@@ -1105,7 +1105,7 @@
             "Carcinoma of the cervix"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An important local cause; inspect the cervix once placenta praevia is excluded."
         },
@@ -1115,7 +1115,7 @@
             "Bloody show"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Blood-stained mucus at the onset of labour as the cervix effaces."
         },
@@ -1126,7 +1126,7 @@
             "Cervicitis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Inflamed friable tissue can cause light bleeding."
         },
@@ -1136,7 +1136,7 @@
             "Velamentous vessels over the os"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fetal vessels rupture at membrane rupture; the bleeding is fetal, so mortality is high."
         },
@@ -1146,7 +1146,7 @@
             "Marginal sinus rupture"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Bleeding from the placental edge; often diagnosed only after delivery."
         },
@@ -1154,7 +1154,7 @@
           "canonicalAnswer": "Circumvallate placenta",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "An abnormal placental shape associated with APH and preterm birth."
         }
@@ -1204,7 +1204,7 @@
             "Constant abdominal pain"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Abruption is classically painful; praevia classically painless."
         },
@@ -1214,7 +1214,7 @@
             "Uterine tenderness"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Blood tracking into the myometrium makes the uterus tender."
         },
@@ -1226,7 +1226,7 @@
             "Increased uterine tone"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Increased tone and irritability from retroplacental blood."
         },
@@ -1238,7 +1238,7 @@
             "Fetal heart rate abnormality"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Placental separation reduces gas exchange; fetal compromise is less typical in praevia initially."
         },
@@ -1249,7 +1249,7 @@
             "Pregnancy-induced hypertension"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hypertensive disease is a major risk factor for abruption."
         },
@@ -1260,7 +1260,7 @@
             "Road traffic accident"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Shear forces can separate the placenta."
         },
@@ -1271,7 +1271,7 @@
             "Concealed bleeding"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Retroplacental clot hides blood loss in concealed abruption."
         },
@@ -1282,7 +1282,7 @@
             "Cephalic engaged"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A low placenta in praevia keeps the head high or causes malpresentation."
         },
@@ -1293,7 +1293,7 @@
             "Consumptive coagulopathy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Release of tissue factor from the placental bed triggers coagulopathy."
         },
@@ -1303,7 +1303,7 @@
             "Cocaine"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Vasoconstriction causes placental ischaemia and separation."
         }
@@ -1355,7 +1355,7 @@
             "IM oxytocin"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "10 IU IM oxytocin is the WHO-recommended first-line uterotonic."
         },
@@ -1366,7 +1366,7 @@
             "Brandt-Andrews manoeuvre"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Traction with counter-pressure above the pubis helps deliver the separated placenta."
         },
@@ -1377,7 +1377,7 @@
             "Methylergometrine"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An alternative uterotonic; avoid in hypertension and pre-eclampsia."
         },
@@ -1387,7 +1387,7 @@
             "Ergometrine-oxytocin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A combined preparation used for PPH prophylaxis, mainly in the UK."
         },
@@ -1398,7 +1398,7 @@
             "Oral misoprostol"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Heat-stable oral prostaglandin, useful where oxytocin or a cold chain is unavailable."
         },
@@ -1409,7 +1409,7 @@
             "Fundal massage"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Postpartum abdominal tonus assessment is recommended; sustained massage is not needed if oxytocin was given."
         },
@@ -1420,7 +1420,7 @@
             "Late cord clamping"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "WHO recommends clamping after 1-3 minutes, improving infant iron stores."
         },
@@ -1431,7 +1431,7 @@
             "Pabal"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Long-acting oxytocin analogue; the heat-stable form suits settings without refrigeration."
         }
@@ -1479,7 +1479,7 @@
             "CPD"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Mismatch between fetal head and maternal pelvis; a leading cause of obstruction."
         },
@@ -1491,7 +1491,7 @@
             "Hypotonic uterine activity"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The powers: the commonest cause of delay, especially in primigravidae."
         },
@@ -1503,7 +1503,7 @@
             "Occipitoposterior position"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A deflexed head presents larger diameters and slows descent."
         },
@@ -1514,7 +1514,7 @@
             "Neglected transverse lie"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cannot deliver vaginally; neglected cases cause uterine rupture."
         },
@@ -1525,7 +1525,7 @@
             "Macrosomia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A large fetus creates relative disproportion."
         },
@@ -1533,7 +1533,7 @@
           "canonicalAnswer": "Brow presentation",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mentovertical diameter of about 13 cm is too large for vaginal delivery at term."
         },
@@ -1543,7 +1543,7 @@
             "Mentoposterior face presentation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Persistent mentoposterior position cannot deliver vaginally."
         },
@@ -1553,7 +1553,7 @@
             "Hydrocephalus"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An enlarged fetal head causes absolute disproportion."
         },
@@ -1563,7 +1563,7 @@
             "Distended bladder"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A distended bladder can impede descent; empty it during labour."
         },
@@ -1575,7 +1575,7 @@
             "Pelvic fracture deformity"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Childhood malnutrition, rickets or old fractures reduce pelvic capacity."
         },
@@ -1586,7 +1586,7 @@
             "Ovarian tumour in the pelvis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A mass in the pelvis can obstruct the birth canal."
         },
@@ -1598,7 +1598,7 @@
             "Type 3 FGM"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Scarring of the vulva and introitus can obstruct the second stage; deinfibulation may be needed."
         },
@@ -1663,7 +1663,7 @@
             "Poor uterine tone"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Tone: the commonest cause, accounting for most primary PPH."
         },
@@ -1675,7 +1675,7 @@
             "RPOC"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Tissue: retained fragments prevent effective uterine contraction."
         },
@@ -1687,7 +1687,7 @@
             "Perineal laceration"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Trauma: inspect the perineum and vagina when the uterus is well contracted."
         },
@@ -1697,7 +1697,7 @@
             "Cervical laceration"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Trauma, especially after rapid or instrumental delivery; requires speculum examination."
         },
@@ -1707,7 +1707,7 @@
             "Ruptured uterus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Trauma after obstructed labour, previous caesarean section or oxytocin misuse."
         },
@@ -1718,7 +1718,7 @@
             "Consumptive coagulopathy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Thrombin: complicates abruption, amniotic fluid embolism, sepsis or massive haemorrhage."
         },
@@ -1728,7 +1728,7 @@
             "Inverted uterus"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Often from cord traction on an unseparated fundal placenta; causes shock out of proportion."
         },
@@ -1741,7 +1741,7 @@
             "Placenta percreta"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Abnormally invasive placenta, linked to previous caesarean scar with placenta praevia."
         },
@@ -1753,7 +1753,7 @@
             "Broad ligament haematoma"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Concealed bleeding presenting with pain and shock after delivery."
         },
@@ -1763,7 +1763,7 @@
             "vWD"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Factor VIII and VWF rise in pregnancy but fall after delivery, risking PPH."
         }
@@ -1819,7 +1819,7 @@
             "Syntocinon"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "First-line uterotonic, given as a bolus then infusion."
         },
@@ -1829,7 +1829,7 @@
             "Bimanual compression"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A temporising manoeuvre while drugs and theatre are organised."
         },
@@ -1839,7 +1839,7 @@
             "Ergonovine"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes sustained contraction; contraindicated in hypertension."
         },
@@ -1849,7 +1849,7 @@
             "Cytotec"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Rectal or sublingual prostaglandin E1, useful in low-resource settings."
         },
@@ -1860,7 +1860,7 @@
             "Cyklokapron"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "WOMAN trial: 1 g IV within 3 hours reduces death from bleeding."
         },
@@ -1871,7 +1871,7 @@
             "Caesarean hysterectomy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Definitive life-saving treatment when other measures fail."
         },
@@ -1882,7 +1882,7 @@
             "15-methyl prostaglandin F2 alpha"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Intramuscular prostaglandin; avoid in asthma."
         },
@@ -1894,7 +1894,7 @@
             "Balloon tamponade"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A condom catheter is a cheap, effective option in low-resource settings."
         },
@@ -1905,7 +1905,7 @@
             "O'Leary sutures"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reduces uterine perfusion while preserving fertility."
         },
@@ -1916,7 +1916,7 @@
             "Brace suture"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A uterine compression suture placed at laparotomy."
         },
@@ -1926,7 +1926,7 @@
             "Hypogastric artery ligation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Reduces pelvic pulse pressure; technically demanding."
         },
@@ -1937,7 +1937,7 @@
             "Interventional radiology embolisation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Interventional radiology option in a stable patient where available."
         },
@@ -1947,7 +1947,7 @@
             "Aortic compression"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Temporising first aid by compressing the aorta above the umbilicus."
         },
@@ -2014,7 +2014,7 @@
             "McRoberts"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Hyperflexing the maternal hips flattens the lumbosacral angle; resolves many cases."
         },
@@ -2025,7 +2025,7 @@
             "Mazzanti manoeuvre"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Pressure behind the anterior shoulder adducts it under the symphysis."
         },
@@ -2036,7 +2036,7 @@
             "Barnum manoeuvre"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reduces the bisacromial diameter; highly effective internal manoeuvre."
         },
@@ -2044,7 +2044,7 @@
           "canonicalAnswer": "Episiotomy",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Does not relieve bony impaction but may give room for internal manoeuvres."
         },
@@ -2054,7 +2054,7 @@
             "Rubin II"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pressure on the back of the posterior aspect of the anterior shoulder to adduct it."
         },
@@ -2065,7 +2065,7 @@
             "Woods corkscrew manoeuvre"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pressure on the anterior aspect of the posterior shoulder rotates the fetus."
         },
@@ -2075,7 +2075,7 @@
             "Gaskin manoeuvre"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Rolling onto hands and knees changes pelvic dimensions."
         },
@@ -2085,7 +2085,7 @@
             "Reverse Woods"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Rotates the fetus in the opposite direction to Woods screw."
         },
@@ -2095,7 +2095,7 @@
             "Cephalic replacement"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Replacing the head followed by caesarean section; last resort."
         },
@@ -2103,7 +2103,7 @@
           "canonicalAnswer": "Symphysiotomy",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Division of the symphysis pubis; last resort, still discussed in low-resource settings."
         },
@@ -2173,7 +2173,7 @@
             "Footling breech"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Footling breech especially leaves gaps around the presenting part."
         },
@@ -2181,7 +2181,7 @@
           "canonicalAnswer": "Polyhydramnios",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Excess fluid gushes at membrane rupture, carrying the cord."
         },
@@ -2192,7 +2192,7 @@
             "Unstable lie"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "No presenting part fills the pelvis."
         },
@@ -2203,7 +2203,7 @@
             "Amniotomy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Especially with a high, unengaged presenting part."
         },
@@ -2214,7 +2214,7 @@
             "Preterm birth"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Small fetus and unengaged presenting part."
         },
@@ -2225,7 +2225,7 @@
             "Multiple pregnancy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "The second twin often has an unstable lie after the first is delivered."
         },
@@ -2236,7 +2236,7 @@
             "High head"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Leaves room for the cord to slip past."
         },
@@ -2246,7 +2246,7 @@
             "Grand multiparity"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Lax uterus and abdominal wall predispose to unstable lie."
         },
@@ -2256,7 +2256,7 @@
             "Small baby"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A small presenting part does not fill the pelvis."
         },
@@ -2264,7 +2264,7 @@
           "canonicalAnswer": "Low-lying placenta",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Prevents engagement of the presenting part."
         },
@@ -2274,7 +2274,7 @@
             "ECV"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Procedural manipulation can displace the cord."
         },
@@ -2282,7 +2282,7 @@
           "canonicalAnswer": "Internal podalic version",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used for second twins; manipulation risks cord prolapse."
         },
@@ -2290,7 +2290,7 @@
           "canonicalAnswer": "Long umbilical cord",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A longer cord is more likely to prolapse."
         },
@@ -2300,7 +2300,7 @@
             "Fetal anomaly"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Anomalies are associated with malpresentation and polyhydramnios."
         }
@@ -2350,7 +2350,7 @@
             "Caesarean section"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The definitive management when vaginal delivery is not imminent."
         },
@@ -2361,7 +2361,7 @@
             "Elevate the presenting part"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Pushing the presenting part up relieves cord compression."
         },
@@ -2371,7 +2371,7 @@
             "Knee chest"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Gravity moves the presenting part off the cord."
         },
@@ -2381,7 +2381,7 @@
             "Head-down tilt"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Head-down tilt reduces pressure on the cord."
         },
@@ -2391,7 +2391,7 @@
             "Avoid handling the cord"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Handling causes vasospasm; keep the cord warm and moist if outside."
         },
@@ -2402,7 +2402,7 @@
             "Exaggerated left lateral"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Left lateral with a pillow under the hip; useful during transfer."
         },
@@ -2413,7 +2413,7 @@
             "Acute tocolysis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Subcutaneous terbutaline reduces contractions while awaiting delivery."
         },
@@ -2424,7 +2424,7 @@
             "Fill the bladder"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "About 500 ml saline via catheter elevates the presenting part, useful in long transfers."
         }
@@ -2468,7 +2468,7 @@
             "Caesarean scar"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest risk in high-income settings; classical scars carry the highest risk."
         },
@@ -2478,7 +2478,7 @@
             "Prolonged obstructed labour"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest cause in low-resource settings, including much of Nigeria."
         },
@@ -2489,7 +2489,7 @@
             "Injudicious oxytocin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Excessive or unsupervised oxytocin causes hyperstimulation."
         },
@@ -2499,7 +2499,7 @@
             "Multiparity"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A thinned, less muscular uterine wall."
         },
@@ -2509,7 +2509,7 @@
             "Myomectomy scar"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Especially when the cavity was breached."
         },
@@ -2520,7 +2520,7 @@
             "Prostaglandin use"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Prostaglandins in women with a uterine scar increase rupture risk."
         },
@@ -2530,7 +2530,7 @@
             "Neglected shoulder presentation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Unrelieved obstruction thins the lower segment until it ruptures."
         },
@@ -2540,7 +2540,7 @@
             "Short interpregnancy interval"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An interval under 18 months after caesarean impairs scar healing."
         },
@@ -2550,7 +2550,7 @@
             "Kristeller manoeuvre"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Forceful fundal pressure can rupture the uterus."
         },
@@ -2561,7 +2561,7 @@
             "Mullerian anomaly"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Abnormal uterine walls may be thin or poorly developed."
         },
@@ -2569,7 +2569,7 @@
           "canonicalAnswer": "Placenta percreta",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Trophoblast invasion through the myometrium can cause spontaneous rupture."
         },
@@ -2577,7 +2577,7 @@
           "canonicalAnswer": "Internal podalic version",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Intrauterine manipulation can tear the uterine wall."
         },
@@ -2642,7 +2642,7 @@
             "Uterine infection"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest cause, especially after caesarean section or prolonged rupture of membranes."
         },
@@ -2654,7 +2654,7 @@
             "Cystitis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Catheterisation and stasis increase risk."
         },
@@ -2666,7 +2666,7 @@
             "Surgical site infection"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Infection of the caesarean or episiotomy wound."
         },
@@ -2677,7 +2677,7 @@
             "Puerperal mastitis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Usually Staphylococcus aureus, often in the second to third postnatal week."
         },
@@ -2687,7 +2687,7 @@
             "Engorgement"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes low-grade fever around day 3-4 as milk comes in."
         },
@@ -2697,7 +2697,7 @@
             "Puerperal malaria"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A common cause in Nigeria; pregnancy-related immunity changes persist into the puerperium."
         },
@@ -2708,7 +2708,7 @@
             "Retained placental tissue"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A nidus for infection and secondary PPH."
         },
@@ -2719,7 +2719,7 @@
             "Aspiration pneumonia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Especially after general anaesthesia."
         },
@@ -2729,7 +2729,7 @@
             "DVT"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "May cause low-grade pyrexia."
         },
@@ -2737,7 +2737,7 @@
           "canonicalAnswer": "Pelvic abscess",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Swinging fever after caesarean section or endometritis."
         },
@@ -2747,7 +2747,7 @@
             "Ovarian vein thrombosis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Fever persisting despite antibiotics; responds to anticoagulation."
         },
@@ -2809,7 +2809,7 @@
             "Manic depression"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The strongest risk factor; risk of postpartum episode is roughly 1 in 4."
         },
@@ -2819,7 +2819,7 @@
             "Previous postpartum psychosis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Recurrence risk is around 50% in subsequent pregnancies."
         },
@@ -2830,7 +2830,7 @@
             "First-degree relative with puerperal psychosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A first-degree relative with bipolar disorder or postpartum psychosis increases risk."
         },
@@ -2841,7 +2841,7 @@
             "Primigravida"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Most cases follow a first birth."
         },
@@ -2849,7 +2849,7 @@
           "canonicalAnswer": "Schizoaffective disorder",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Related affective psychoses also increase risk."
         },
@@ -2860,7 +2860,7 @@
             "Stopping lithium"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Abrupt cessation of lithium in pregnancy greatly raises relapse risk."
         },
@@ -2870,7 +2870,7 @@
             "Sleep loss"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Disrupted sleep may trigger mania in susceptible women."
         }
@@ -2919,7 +2919,7 @@
             "Obstetric haemorrhage"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The leading direct cause of maternal death globally and in Nigeria."
         },
@@ -2930,7 +2930,7 @@
             "Hypertensive disorders of pregnancy"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Hypertensive disorders are a leading cause, with eclampsia prominent in northern Nigeria."
         },
@@ -2941,7 +2941,7 @@
             "Sepsis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Linked to prolonged labour, unhygienic delivery and unsafe abortion."
         },
@@ -2952,7 +2952,7 @@
             "Abortion complications"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Restrictive abortion laws contribute to septic and haemorrhagic deaths."
         },
@@ -2962,7 +2962,7 @@
             "Prolonged labour"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes uterine rupture and sepsis where emergency caesarean section is unavailable."
         },
@@ -2972,7 +2972,7 @@
             "Severe anaemia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An important indirect cause that worsens tolerance of haemorrhage."
         },
@@ -2980,7 +2980,7 @@
           "canonicalAnswer": "Malaria",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An indirect cause through severe anaemia and cerebral malaria."
         },
@@ -2991,7 +2991,7 @@
             "AIDS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A major indirect cause, especially in southern and eastern Africa."
         },
@@ -3001,7 +3001,7 @@
             "Ruptured ectopic pregnancy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Early pregnancy haemorrhage; late presentation increases mortality."
         },
@@ -3011,7 +3011,7 @@
             "HbSS"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Crises, infection and thromboembolism raise maternal mortality in Nigeria."
         },
@@ -3021,7 +3021,7 @@
             "Mitral stenosis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pregnancy haemodynamics can precipitate pulmonary oedema."
         },
@@ -3032,7 +3032,7 @@
             "VTE"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A leading direct cause in high-income countries; under-recognised in Africa."
         },
@@ -3042,7 +3042,7 @@
             "PPCM"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Especially common in northern Nigeria, possibly linked to customs such as high salt intake."
         },
@@ -3050,7 +3050,7 @@
           "canonicalAnswer": "Amniotic fluid embolism",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Rare but highly lethal, causing collapse and DIC."
         },
@@ -3114,7 +3114,7 @@
             "Iron deficiency anaemia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The commonest cause; increased demand plus poor diet."
         },
@@ -3124,7 +3124,7 @@
             "Plasmodium falciparum"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Haemolysis and placental sequestration cause anaemia, especially in primigravidae."
         },
@@ -3135,7 +3135,7 @@
             "Megaloblastic anaemia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Increased demand, worse in multiple pregnancy and haemolytic states."
         },
@@ -3147,7 +3147,7 @@
             "Necator americanus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Chronic intestinal blood loss; deworm after the first trimester."
         },
@@ -3159,7 +3159,7 @@
             "HbSC"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Chronic haemolysis with risk of crises and folate depletion."
         },
@@ -3169,7 +3169,7 @@
             "Twins"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Greater iron and folate demand."
         },
@@ -3179,7 +3179,7 @@
             "Closely spaced pregnancies"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Iron stores are not replenished between pregnancies."
         },
@@ -3189,7 +3189,7 @@
             "HIV"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Chronic disease, opportunistic infection and drugs contribute."
         },
@@ -3200,7 +3200,7 @@
             "Bilharzia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Chronic haematuria causes iron loss."
         },
@@ -3210,7 +3210,7 @@
             "APH"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Acute blood loss."
         },
@@ -3220,7 +3220,7 @@
             "Glucose-6-phosphate dehydrogenase deficiency"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Haemolysis triggered by oxidant drugs, infection or fava beans."
         },
@@ -3231,7 +3231,7 @@
             "Cobalamin deficiency"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Less common; consider in strict vegetarians."
         },
@@ -3241,7 +3241,7 @@
             "Anaemia of inflammation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Seen with chronic infection such as TB."
         },
@@ -3305,7 +3305,7 @@
             "Anaemia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Haemolysis and sequestration cause anaemia, especially in primigravidae."
         },
@@ -3315,7 +3315,7 @@
             "LBW"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Placental malaria impairs nutrient transfer."
         },
@@ -3325,7 +3325,7 @@
             "Spontaneous abortion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "High fever and placental infection can cause early loss."
         },
@@ -3336,7 +3336,7 @@
             "Prematurity"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Fever and placental inflammation trigger labour."
         },
@@ -3348,7 +3348,7 @@
             "Intrauterine growth restriction"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Placental malaria reduces uteroplacental blood flow."
         },
@@ -3359,7 +3359,7 @@
             "Intrauterine fetal death"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Severe malaria and high-grade placental infection increase fetal death."
         },
@@ -3369,7 +3369,7 @@
             "Maternal hypoglycaemia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "From parasite consumption and quinine-induced hyperinsulinaemia."
         },
@@ -3377,7 +3377,7 @@
           "canonicalAnswer": "Cerebral malaria",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pregnant women, especially non-immune ones, are more prone to severe malaria."
         },
@@ -3387,7 +3387,7 @@
             "Neonatal malaria"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Transplacental transmission; uncommon but recognised."
         },
@@ -3398,7 +3398,7 @@
             "Placental parasitisation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "VAR2CSA-expressing parasites bind chondroitin sulphate A in the placenta."
         },
@@ -3409,7 +3409,7 @@
             "Acute respiratory distress syndrome"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Severe falciparum malaria in pregnancy, often postpartum, can cause ARDS."
         },
@@ -3419,7 +3419,7 @@
             "AKI"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A feature of severe falciparum malaria."
         }
@@ -3465,7 +3465,7 @@
             "Sulfadoxine-pyrimethamine"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "WHO recommends doses from 13 weeks, at least a month apart, at each antenatal visit."
         },
@@ -3478,7 +3478,7 @@
             "Mosquito nets"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Sleeping under an ITN reduces malaria, anaemia and low birth weight."
         },
@@ -3489,7 +3489,7 @@
             "RDT testing"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Testing fever with RDTs and treating promptly prevents severe disease."
         },
@@ -3500,7 +3500,7 @@
             "Insect repellent"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Personal protection supplements nets."
         },
@@ -3510,7 +3510,7 @@
             "IRS"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Insecticide sprayed on walls kills resting mosquitoes."
         },
@@ -3522,7 +3522,7 @@
             "Environmental management"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reduces breeding sites around the home."
         },
@@ -3533,7 +3533,7 @@
             "Door screens"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Screening of windows and eaves reduces indoor biting."
         },
@@ -3544,7 +3544,7 @@
             "Septrin"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used instead of SP in HIV-positive women on co-trimoxazole, since combining raises adverse effect risk."
         }
@@ -3595,7 +3595,7 @@
             "TLD"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Lifelong ART with viral suppression is the most effective intervention."
         },
@@ -3606,7 +3606,7 @@
             "HIV testing at booking"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Identifying infection is the first step to starting ART early."
         },
@@ -3618,7 +3618,7 @@
             "Neonatal zidovudine"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Postnatal prophylaxis covers intrapartum and breastfeeding exposure."
         },
@@ -3628,7 +3628,7 @@
             "Pre-labour caesarean section"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Recommended when viral load is not suppressed near term."
         },
@@ -3639,7 +3639,7 @@
             "Avoiding breastfeeding"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Eliminates breastfeeding transmission where safe; UK guidance recommends it."
         },
@@ -3650,7 +3650,7 @@
             "Avoiding mixed feeding"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "WHO-recommended where formula is unsafe; mixed feeding increases transmission."
         },
@@ -3661,7 +3661,7 @@
             "Avoid prolonged rupture of membranes"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Longer membrane rupture increases intrapartum exposure in unsuppressed women."
         },
@@ -3672,7 +3672,7 @@
             "Avoid fetal blood sampling"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Scalp electrodes and sampling breach fetal skin."
         },
@@ -3683,7 +3683,7 @@
             "IV zidovudine"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Given in labour or before caesarean when maternal viral load is not suppressed."
         },
@@ -3746,7 +3746,7 @@
             "Sweeping of membranes"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Releases local prostaglandins; offered from 39-41 weeks before formal induction."
         },
@@ -3758,7 +3758,7 @@
             "Propess"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Ripens the cervix; available as gel, tablet or pessary."
         },
@@ -3769,7 +3769,7 @@
             "Oxytocin"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Used after amniotomy or when the cervix is favourable."
         },
@@ -3780,7 +3780,7 @@
             "ARM"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Releases prostaglandins once the cervix is favourable."
         },
@@ -3791,7 +3791,7 @@
             "PGE1"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cheap and heat-stable; widely used in Nigeria and recommended by WHO."
         },
@@ -3803,7 +3803,7 @@
             "Double-balloon catheter"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mechanical ripening with lower hyperstimulation risk; useful after previous caesarean."
         },
@@ -3813,7 +3813,7 @@
             "Breast stimulation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Releases endogenous oxytocin; limited evidence and some hyperstimulation risk."
         },
@@ -3824,7 +3824,7 @@
             "Laminaria"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Hygroscopic rods absorb fluid and dilate the cervix."
         },
@@ -3834,7 +3834,7 @@
             "RU-486"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used with misoprostol to induce labour after intrauterine fetal death."
         },
@@ -3899,7 +3899,7 @@
             "After delivery"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Given within 72 hours, with a Kleihauer test to size the dose."
         },
@@ -3910,7 +3910,7 @@
             "Routine antenatal anti-D"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Given in the third trimester (around 28 weeks) to cover silent sensitisation."
         },
@@ -3920,7 +3920,7 @@
             "APH"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Bleeding after 20 weeks requires anti-D and a Kleihauer test."
         },
@@ -3930,7 +3930,7 @@
             "Blunt abdominal trauma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Can cause fetomaternal haemorrhage."
         },
@@ -3942,7 +3942,7 @@
             "Abortion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Indicated in non-sensitised RhD-negative women."
         },
@@ -3950,7 +3950,7 @@
           "canonicalAnswer": "Ectopic pregnancy",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "UK guidance gives anti-D for surgically managed ectopic pregnancy."
         },
@@ -3960,7 +3960,7 @@
             "Spontaneous miscarriage after 12 weeks"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Anti-D is indicated for miscarriage from 12 weeks."
         },
@@ -3970,7 +3970,7 @@
             "ECV"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Manipulation can cause fetomaternal haemorrhage."
         },
@@ -3978,7 +3978,7 @@
           "canonicalAnswer": "Amniocentesis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Invasive testing breaches the placenta-membrane barrier."
         },
@@ -3988,7 +3988,7 @@
             "CVS"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Invasive prenatal diagnosis."
         },
@@ -3999,7 +3999,7 @@
             "IUFD"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fetomaternal haemorrhage may have occurred."
         },
@@ -4009,7 +4009,7 @@
             "Molar pregnancy"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Included by BSH guidance, although trophoblast may lack RhD antigen."
         },
@@ -4019,7 +4019,7 @@
             "Fetal blood sampling"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Directly breaches the fetal circulation."
         }
@@ -4071,7 +4071,7 @@
             "Myoma"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Especially submucosal fibroids; very common in Black African women."
         },
@@ -4079,7 +4079,7 @@
           "canonicalAnswer": "Adenomyosis",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Endometrial tissue in myometrium; causes heavy painful periods and a bulky uterus."
         },
@@ -4089,7 +4089,7 @@
             "Polyp"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A focal overgrowth; may also cause intermenstrual bleeding."
         },
@@ -4100,7 +4100,7 @@
             "Anovulatory cycles"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Unopposed oestrogen causes irregular heavy bleeding, common at menarche and perimenopause."
         },
@@ -4110,7 +4110,7 @@
             "Endometrial carcinoma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Exclude in women over 45 or with risk factors."
         },
@@ -4118,7 +4118,7 @@
           "canonicalAnswer": "Hypothyroidism",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A recognised endocrine cause; test only when clinically suspected."
         },
@@ -4130,7 +4130,7 @@
             "IUCD"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Iatrogenic cause; increases menstrual loss."
         },
@@ -4138,7 +4138,7 @@
           "canonicalAnswer": "Endometrial hyperplasia",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A premalignant lesion caused by unopposed oestrogen."
         },
@@ -4148,7 +4148,7 @@
             "vWD"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "The commonest inherited bleeding disorder; consider in heavy bleeding since menarche."
         },
@@ -4160,7 +4160,7 @@
             "Rivaroxaban"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Iatrogenic; part of the C (coagulopathy) or I categories."
         },
@@ -4171,7 +4171,7 @@
             "PID"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Local endometrial inflammation; an endometrial cause in PALM-COEIN."
         },
@@ -4181,7 +4181,7 @@
             "Uterine AVM"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Rare, can cause torrential bleeding, often after pregnancy or curettage."
         },
@@ -4246,7 +4246,7 @@
           "canonicalAnswer": "Pregnancy",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Always exclude pregnancy first."
         },
@@ -4256,7 +4256,7 @@
             "PCOS"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonly oligomenorrhoea, sometimes amenorrhoea, with hyperandrogenism."
         },
@@ -4266,7 +4266,7 @@
             "Prolactinoma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Prolactin inhibits GnRH; causes include prolactinoma and dopamine antagonists."
         },
@@ -4279,7 +4279,7 @@
             "Anorexia nervosa"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Energy deficit or stress suppresses GnRH pulsatility."
         },
@@ -4291,7 +4291,7 @@
             "Premature menopause"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Ovarian failure before 40 with raised FSH."
         },
@@ -4299,7 +4299,7 @@
           "canonicalAnswer": "Menopause",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Physiological; 12 months of amenorrhoea after 45."
         },
@@ -4311,7 +4311,7 @@
             "Injectable contraceptive"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Amenorrhoea is common with DMPA use."
         },
@@ -4319,7 +4319,7 @@
           "canonicalAnswer": "Hypothyroidism",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Raised TRH can increase prolactin and disrupt cycles."
         },
@@ -4329,7 +4329,7 @@
             "Intrauterine adhesions"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Adhesions after curettage or infection; frequent in Nigeria after D&C for incomplete abortion."
         },
@@ -4339,7 +4339,7 @@
             "Postpartum pituitary necrosis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pituitary infarction after severe PPH; failure of lactation is an early clue."
         },
@@ -4349,7 +4349,7 @@
             "Tuberculous endometritis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Destroys the endometrium; important in TB-endemic countries."
         },
@@ -4357,7 +4357,7 @@
           "canonicalAnswer": "Cushing syndrome",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Excess cortisol suppresses gonadotrophins."
         },
@@ -4368,7 +4368,7 @@
             "Adrenal androgen-secreting tumour"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Rapid virilisation with markedly raised testosterone."
         },
@@ -4376,7 +4376,7 @@
           "canonicalAnswer": "Cervical stenosis",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Can follow cone biopsy; outflow obstruction may cause haematometra."
         }
@@ -4434,7 +4434,7 @@
             "45XO"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Gonadal dysgenesis with short stature and absent puberty."
         },
@@ -4444,7 +4444,7 @@
             "Constitutional delay of growth and puberty"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A diagnosis of exclusion, often with family history."
         },
@@ -4452,7 +4452,7 @@
           "canonicalAnswer": "Imperforate hymen",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cyclical pain and a bulging bluish membrane from haematocolpos."
         },
@@ -4462,7 +4462,7 @@
             "Low body weight"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hypothalamic suppression of GnRH."
         },
@@ -4474,7 +4474,7 @@
             "Vaginal agenesis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Absent uterus and upper vagina with normal ovaries and secondary sexual characteristics."
         },
@@ -4485,7 +4485,7 @@
             "Testicular feminisation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "46,XY with breasts but scanty pubic hair and absent uterus."
         },
@@ -4493,7 +4493,7 @@
           "canonicalAnswer": "Kallmann syndrome",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Hypogonadotrophic hypogonadism with anosmia."
         },
@@ -4501,7 +4501,7 @@
           "canonicalAnswer": "Transverse vaginal septum",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Outflow obstruction; unlike imperforate hymen it does not bulge at the introitus."
         },
@@ -4512,7 +4512,7 @@
             "21-hydroxylase deficiency"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Androgen excess; non-classical forms may present with delayed menarche."
         },
@@ -4522,7 +4522,7 @@
             "5ARD"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "46,XY with virilisation at puberty."
         },
@@ -4575,7 +4575,7 @@
             "Anovulation"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Ovulatory dysfunction is a Rotterdam criterion."
         },
@@ -4586,7 +4586,7 @@
             "Clinical hyperandrogenism"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Clinical hyperandrogenism is a Rotterdam criterion."
         },
@@ -4596,7 +4596,7 @@
             "Central obesity"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Common but not diagnostic; worsens insulin resistance."
         },
@@ -4607,7 +4607,7 @@
             "20 or more follicles per ovary"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A Rotterdam criterion; 20 or more follicles per ovary on modern transvaginal ultrasound."
         },
@@ -4615,7 +4615,7 @@
           "canonicalAnswer": "Acne",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A clinical sign of androgen excess."
         },
@@ -4625,7 +4625,7 @@
             "Hyperinsulinaemia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Central to pathophysiology; increases type 2 diabetes risk."
         },
@@ -4635,7 +4635,7 @@
             "Infertility"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Caused by anovulation; the commonest cause of anovulatory infertility."
         },
@@ -4646,7 +4646,7 @@
             "Raised free androgen index"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Biochemical hyperandrogenism; markedly high levels suggest a tumour."
         },
@@ -4654,7 +4654,7 @@
           "canonicalAnswer": "Acanthosis nigricans",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A skin marker of insulin resistance."
         },
@@ -4665,7 +4665,7 @@
             "Raised LH"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Classically raised, though no longer used diagnostically."
         },
@@ -4675,7 +4675,7 @@
             "Male-pattern hair loss"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Scalp hair thinning from androgen excess."
         },
@@ -4685,7 +4685,7 @@
             "Low SHBG"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Insulin suppresses hepatic SHBG, raising free testosterone."
         },
@@ -4695,7 +4695,7 @@
             "Raised AMH"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Reflects increased antral follicles; the 2023 guideline accepts AMH as an alternative to ultrasound in adults."
         },
@@ -4705,7 +4705,7 @@
             "OSA"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "More common in PCOS, independent of BMI to some extent."
         },
@@ -4717,7 +4717,7 @@
             "Fatty liver"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Linked to insulin resistance."
         }
@@ -4767,7 +4767,7 @@
             "Diet and exercise"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Losing 5-10% of body weight can restore ovulation."
         },
@@ -4778,7 +4778,7 @@
             "Clomid"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A selective oestrogen receptor modulator; widely used in Nigeria."
         },
@@ -4788,7 +4788,7 @@
             "Femara"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Aromatase inhibitor; now first-line with higher live birth rates than clomifene."
         },
@@ -4798,7 +4798,7 @@
             "Glucophage"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Improves insulin resistance; used alone or with clomifene."
         },
@@ -4810,7 +4810,7 @@
             "hMG"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Second-line; risk of multiple pregnancy and OHSS."
         },
@@ -4821,7 +4821,7 @@
             "Ovarian diathermy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Second-line surgical option; avoids multiple pregnancy."
         },
@@ -4831,7 +4831,7 @@
             "IVF"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Third-line after failed ovulation induction."
         },
@@ -4839,7 +4839,7 @@
           "canonicalAnswer": "Tamoxifen",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Another SERM, used as an alternative to clomifene in some settings."
         },
@@ -4849,7 +4849,7 @@
             "Weight loss surgery"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Considered for severe obesity; delay conception after surgery."
         },
@@ -4913,7 +4913,7 @@
             "Post-infective tubal damage"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest cause in Nigeria, from PID, post-abortal or puerperal sepsis."
         },
@@ -4923,7 +4923,7 @@
             "PCOS"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest cause of anovulatory infertility."
         },
@@ -4931,7 +4931,7 @@
           "canonicalAnswer": "Endometriosis",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Adhesions, distorted anatomy and inflammatory factors impair fertility."
         },
@@ -4942,7 +4942,7 @@
             "Fibroids"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Submucosal fibroids distorting the cavity impair implantation."
         },
@@ -4950,7 +4950,7 @@
           "canonicalAnswer": "Hyperprolactinaemia",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Suppresses GnRH and ovulation."
         },
@@ -4961,7 +4961,7 @@
             "Premature ovarian failure"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Loss of ovarian function before 40."
         },
@@ -4972,7 +4972,7 @@
             "Age-related decline"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Fertility declines markedly after 35."
         },
@@ -4982,7 +4982,7 @@
             "Intrauterine adhesions"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Intrauterine scarring prevents implantation."
         },
@@ -4992,7 +4992,7 @@
             "Hypogonadotrophic hypogonadism"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Low GnRH from weight loss, exercise or stress."
         },
@@ -5003,7 +5003,7 @@
             "Hyperthyroidism"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Disturbs ovulation."
         },
@@ -5013,7 +5013,7 @@
             "Tuberculous salpingitis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Damages tubes and endometrium; important in TB-endemic regions."
         },
@@ -5073,7 +5073,7 @@
             "SFA"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Assesses male factor; repeat if abnormal."
         },
@@ -5083,7 +5083,7 @@
             "Day 21 progesterone"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Confirms ovulation; timed 7 days before the expected period."
         },
@@ -5093,7 +5093,7 @@
             "HSG"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Assesses tubal patency in women without comorbidities."
         },
@@ -5104,7 +5104,7 @@
             "TVS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Assesses fibroids, ovarian morphology and pathology."
         },
@@ -5115,7 +5115,7 @@
             "Diagnostic laparoscopy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Gold standard for tubal patency; also diagnoses endometriosis."
         },
@@ -5126,7 +5126,7 @@
             "FSH and LH"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Raised FSH suggests reduced ovarian reserve."
         },
@@ -5136,7 +5136,7 @@
             "Prolactin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Indicated in women with irregular cycles or galactorrhoea."
         },
@@ -5147,7 +5147,7 @@
             "TFTs"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Offered when symptoms suggest thyroid disease."
         },
@@ -5157,7 +5157,7 @@
             "AMH"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Predicts ovarian response to stimulation."
         },
@@ -5167,7 +5167,7 @@
             "AFC"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An ultrasound marker of ovarian reserve."
         },
@@ -5178,7 +5178,7 @@
             "HyFoSy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An ultrasound alternative to HSG."
         },
@@ -5186,7 +5186,7 @@
           "canonicalAnswer": "Hysteroscopy",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Evaluates the cavity for polyps, adhesions and septa."
         },
@@ -5197,7 +5197,7 @@
             "CAT"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Positive serology raises suspicion of tubal damage."
         },
@@ -5207,7 +5207,7 @@
             "Rubella serology"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Checked so susceptible women can be vaccinated before conception."
         }
@@ -5256,7 +5256,7 @@
           "canonicalAnswer": "Obesity",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Peripheral aromatisation of androgens increases oestrogen."
         },
@@ -5267,7 +5267,7 @@
             "Unopposed oestrogen"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Oestrogen without progestogen in women with a uterus."
         },
@@ -5275,7 +5275,7 @@
           "canonicalAnswer": "Nulliparity",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Fewer progesterone-dominant pregnancy periods."
         },
@@ -5285,7 +5285,7 @@
             "PCOS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Chronic anovulation leaves endometrium exposed to unopposed oestrogen."
         },
@@ -5293,7 +5293,7 @@
           "canonicalAnswer": "Tamoxifen",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Partial oestrogen agonist on the endometrium."
         },
@@ -5303,7 +5303,7 @@
             "Type 2 diabetes"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hyperinsulinaemia and obesity contribute."
         },
@@ -5311,7 +5311,7 @@
           "canonicalAnswer": "Early menarche",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Longer lifetime oestrogen exposure."
         },
@@ -5319,7 +5319,7 @@
           "canonicalAnswer": "Late menopause",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Longer lifetime oestrogen exposure."
         },
@@ -5330,7 +5330,7 @@
             "Hereditary non-polyposis colorectal cancer"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mismatch repair gene mutations; endometrial cancer may be the sentinel cancer."
         },
@@ -5338,7 +5338,7 @@
           "canonicalAnswer": "Hypertension",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Associated, partly via obesity and metabolic syndrome."
         },
@@ -5349,7 +5349,7 @@
             "Theca cell tumour"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Ovarian tumours producing oestrogen."
         },
@@ -5410,7 +5410,7 @@
             "HPV 18"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Persistent oncogenic HPV is necessary for almost all cervical cancers."
         },
@@ -5418,7 +5418,7 @@
           "canonicalAnswer": "Multiple sexual partners",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Increases HPV exposure."
         },
@@ -5428,7 +5428,7 @@
             "Early coitarche"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "The immature transformation zone is more susceptible to HPV."
         },
@@ -5436,7 +5436,7 @@
           "canonicalAnswer": "Smoking",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Carcinogens concentrate in cervical mucus and impair local immunity."
         },
@@ -5446,7 +5446,7 @@
             "HIV"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Impaired clearance of HPV; cervical cancer is AIDS-defining."
         },
@@ -5457,7 +5457,7 @@
             "No cervical screening"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Most cervical cancers occur in unscreened women, a major issue in Nigeria."
         },
@@ -5468,7 +5468,7 @@
             "COCP"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Use over 5 years modestly increases risk; risk falls after stopping."
         },
@@ -5479,7 +5479,7 @@
             "Grand multiparity"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Associated with greater risk in HPV-positive women."
         },
@@ -5490,7 +5490,7 @@
             "Immunosuppressive therapy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reduced HPV clearance after transplantation."
         },
@@ -5500,7 +5500,7 @@
             "Poverty"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Linked to reduced access to screening and vaccination."
         },
@@ -5510,7 +5510,7 @@
             "Chlamydia trachomatis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Co-infection may promote HPV persistence."
         },
@@ -5520,7 +5520,7 @@
             "HSV-2"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A suggested cofactor."
         },
@@ -5583,7 +5583,7 @@
             "Cervical cytology"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Cytology detects dyskaryosis; less sensitive than HPV testing."
         },
@@ -5595,7 +5595,7 @@
             "HPV test"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "WHO recommends HPV DNA testing as the primary screening test."
         },
@@ -5606,7 +5606,7 @@
             "ThinPrep"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Fewer inadequate samples and allows reflex HPV testing."
         },
@@ -5616,7 +5616,7 @@
             "VIA"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Low-cost screen-and-treat method used widely in Nigeria."
         },
@@ -5626,7 +5626,7 @@
             "VILI"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Abnormal epithelium fails to take up iodine."
         },
@@ -5637,7 +5637,7 @@
             "Self-sampling"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Increases uptake where clinic attendance is low."
         }
@@ -5684,7 +5684,7 @@
             "BRCA1"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Lifetime risk of up to around 40%."
         },
@@ -5694,7 +5694,7 @@
             "Family history"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "First-degree relatives raise risk."
         },
@@ -5705,7 +5705,7 @@
             "Age"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Most cases occur after menopause."
         },
@@ -5715,7 +5715,7 @@
             "BRCA2"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Lifetime risk around 10-20%."
         },
@@ -5723,7 +5723,7 @@
           "canonicalAnswer": "Nulliparity",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Uninterrupted ovulation increases risk."
         },
@@ -5733,7 +5733,7 @@
             "HNPCC"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mismatch repair defects also raise ovarian cancer risk."
         },
@@ -5741,7 +5741,7 @@
           "canonicalAnswer": "Endometriosis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Associated with clear cell and endometrioid ovarian cancers."
         },
@@ -5749,7 +5749,7 @@
           "canonicalAnswer": "Early menarche",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "More lifetime ovulations."
         },
@@ -5757,7 +5757,7 @@
           "canonicalAnswer": "Late menopause",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "More lifetime ovulations."
         },
@@ -5767,7 +5767,7 @@
             "HRT"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Small increased risk with current use."
         },
@@ -5775,7 +5775,7 @@
           "canonicalAnswer": "Obesity",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Modestly increased risk."
         },
@@ -5783,7 +5783,7 @@
           "canonicalAnswer": "Smoking",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Associated with mucinous tumours specifically."
         },
@@ -5849,7 +5849,7 @@
             "Cancer antigen 125"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Epithelial tumours; part of the Risk of Malignancy Index."
         },
@@ -5859,7 +5859,7 @@
             "AFP"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Yolk sac tumours; measured in young women with a mass."
         },
@@ -5870,7 +5870,7 @@
             "Human chorionic gonadotrophin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Choriocarcinoma and some dysgerminomas; also excludes pregnancy."
         },
@@ -5880,7 +5880,7 @@
             "LDH"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Raised in dysgerminoma."
         },
@@ -5890,7 +5890,7 @@
             "CEA"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mucinous tumours or GI metastases."
         },
@@ -5900,7 +5900,7 @@
             "CA19-9"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Raised in mucinous tumours and some mature teratomas."
         },
@@ -5911,7 +5911,7 @@
             "Inhibin A"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Marker for granulosa cell tumours."
         },
@@ -5921,7 +5921,7 @@
             "Human epididymis protein 4"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used with CA-125 in the ROMA algorithm."
         },
@@ -5973,7 +5973,7 @@
             "First-trimester bleeding"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The commonest presentation."
         },
@@ -5983,7 +5983,7 @@
             "Large-for-dates uterus"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Due to proliferating trophoblast and clot."
         },
@@ -5993,7 +5993,7 @@
             "Severe vomiting"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "From very high hCG levels."
         },
@@ -6003,7 +6003,7 @@
             "Very high beta-hCG"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Often far higher than expected for gestation."
         },
@@ -6014,7 +6014,7 @@
             "Bunch of grapes appearance"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Vesicular pattern without fetal parts."
         },
@@ -6022,7 +6022,7 @@
           "canonicalAnswer": "Anaemia",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "From recurrent bleeding."
         },
@@ -6030,7 +6030,7 @@
           "canonicalAnswer": "Theca lutein cysts",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "hCG stimulates bilateral ovarian cysts."
         },
@@ -6040,7 +6040,7 @@
             "Pre-eclampsia before 20 weeks"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pre-eclampsia before 20 weeks should suggest molar pregnancy."
         },
@@ -6050,7 +6050,7 @@
             "Thyrotoxicosis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "hCG shares an alpha subunit with TSH and stimulates the thyroid."
         },
@@ -6060,7 +6060,7 @@
             "Passage of vesicles"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pathognomonic when seen."
         },
@@ -6070,7 +6070,7 @@
             "Respiratory distress"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Embolisation to the lungs may cause acute respiratory distress."
         }
@@ -6119,7 +6119,7 @@
             "Desogestrel"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "UKMEC 1; does not affect milk supply."
         },
@@ -6130,7 +6130,7 @@
             "Female condom"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "No restrictions; also protects against STIs."
         },
@@ -6143,7 +6143,7 @@
             "Implanon"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "UKMEC 1 at any time postpartum."
         },
@@ -6155,7 +6155,7 @@
             "Sayana Press"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "UKMEC 2 under 6 weeks if breastfeeding; widely used in Nigeria."
         },
@@ -6165,7 +6165,7 @@
             "LAM"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Over 98% effective if exclusive breastfeeding, amenorrhoeic and under 6 months."
         },
@@ -6173,7 +6173,7 @@
           "canonicalAnswer": "Abstinence",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Always acceptable."
         },
@@ -6183,7 +6183,7 @@
             "Vasectomy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Permanent method for the partner."
         }
@@ -6250,7 +6250,7 @@
             "Morning-after pill"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "1.5 mg within 72 hours; Postinor is widely used in Nigeria."
         },
@@ -6262,7 +6262,7 @@
             "Cu-IUD"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "The most effective method; up to 5 days after intercourse or expected ovulation."
         },
@@ -6273,7 +6273,7 @@
             "UPA"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A progesterone receptor modulator, effective up to 120 hours."
         },
@@ -6283,7 +6283,7 @@
             "Combined pill regimen"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An older regimen using combined pills; less effective and more nausea."
         },
@@ -6293,7 +6293,7 @@
             "Mifepristone"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used for emergency contraception in some countries such as China."
         },
@@ -6353,7 +6353,7 @@
             "Menorrhagia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest symptom, especially with submucosal fibroids."
         },
@@ -6363,7 +6363,7 @@
             "Anaemia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "From chronic heavy menstrual blood loss."
         },
@@ -6374,7 +6374,7 @@
             "Pelvic pressure"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Large fibroids compress the bladder or rectum."
         },
@@ -6384,7 +6384,7 @@
             "Infertility"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Submucosal fibroids distort the cavity."
         },
@@ -6395,7 +6395,7 @@
             "Carneous degeneration"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Haemorrhagic infarction, typically in pregnancy, causing pain and fever."
         },
@@ -6405,7 +6405,7 @@
             "Torsion"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Acute pain from twisting of a subserosal pedunculated fibroid."
         },
@@ -6415,7 +6415,7 @@
             "Miscarriage"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Cavity distortion may impair implantation."
         },
@@ -6426,7 +6426,7 @@
             "Malpresentation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Lower segment fibroids can obstruct labour."
         },
@@ -6436,7 +6436,7 @@
             "PPH"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fibroids impair uterine contraction after delivery."
         },
@@ -6444,7 +6444,7 @@
           "canonicalAnswer": "Constipation",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "From posterior fibroids compressing the rectum."
         },
@@ -6454,7 +6454,7 @@
             "Ureteric obstruction"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Large fibroids may compress the ureters."
         },
@@ -6464,7 +6464,7 @@
             "Sarcomatous change"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Rare; rapid postmenopausal growth should prompt concern."
         },
@@ -6472,7 +6472,7 @@
           "canonicalAnswer": "Pseudo-Meigs syndrome",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Ascites and pleural effusion with a benign pelvic tumour, including fibroids."
         },
@@ -6527,7 +6527,7 @@
             "Hysteroscopic resection"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Removes fibroids while preserving fertility; common in Nigeria."
         },
@@ -6537,7 +6537,7 @@
             "Total abdominal hysterectomy"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Definitive when fertility is not desired."
         },
@@ -6548,7 +6548,7 @@
             "Cyklokapron"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reduces menstrual loss during menstruation."
         },
@@ -6559,7 +6559,7 @@
             "Mirena"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "For HMB with fibroids under 3 cm without cavity distortion."
         },
@@ -6570,7 +6570,7 @@
             "Non-steroidal anti-inflammatory drugs"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reduces menstrual bleeding and pain."
         },
@@ -6582,7 +6582,7 @@
             "Zoladex"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Shrink fibroids pre-operatively; limited to short use due to bone loss."
         },
@@ -6594,7 +6594,7 @@
             "UFE"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Interventional radiology; avoids surgery."
         },
@@ -6606,7 +6606,7 @@
             "GnRH antagonist"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Oral GnRH antagonist with add-back therapy, allowing longer use."
         },
@@ -6616,7 +6616,7 @@
             "Esmya"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Use restricted because of rare serious liver injury."
         },
@@ -6627,7 +6627,7 @@
             "HIFU"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Non-invasive thermal ablation."
         },
@@ -6638,7 +6638,7 @@
             "Sonata"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Laparoscopic or transcervical ablation."
         }
@@ -6689,7 +6689,7 @@
             "Painful periods"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Classically secondary and progressive."
         },
@@ -6699,7 +6699,7 @@
             "Dyspareunia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "From deposits in the pouch of Douglas and uterosacral ligaments."
         },
@@ -6707,7 +6707,7 @@
           "canonicalAnswer": "Chronic pelvic pain",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Often cyclical but may become constant."
         },
@@ -6717,7 +6717,7 @@
             "Infertility"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Found in a significant proportion of infertile women."
         },
@@ -6727,7 +6727,7 @@
             "Chocolate cyst"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An ovarian cyst filled with old blood."
         },
@@ -6737,7 +6737,7 @@
             "Painful defecation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "From rectovaginal or bowel deposits."
         },
@@ -6745,7 +6745,7 @@
           "canonicalAnswer": "Fixed retroverted uterus",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Adhesions fix the uterus backwards."
         },
@@ -6755,7 +6755,7 @@
             "Nodules in the pouch of Douglas"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Tender nodules felt on vaginal examination."
         },
@@ -6765,7 +6765,7 @@
             "Dysuria"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Bladder endometriosis."
         },
@@ -6773,7 +6773,7 @@
           "canonicalAnswer": "Cyclical rectal bleeding",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Bowel endometriosis."
         },
@@ -6784,7 +6784,7 @@
             "Umbilical endometriosis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Cyclically painful nodule in a scar or the umbilicus."
         },
@@ -6792,7 +6792,7 @@
           "canonicalAnswer": "Cyclical haemoptysis",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Thoracic endometriosis syndrome."
         },
@@ -6842,7 +6842,7 @@
             "Anticardiolipin antibodies"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The most important treatable cause; aspirin plus heparin improves live birth."
         },
@@ -6852,7 +6852,7 @@
             "Older mother"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Embryonic aneuploidy rises with age."
         },
@@ -6863,7 +6863,7 @@
             "Parental chromosomal abnormality"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Found in a small proportion of couples; karyotype if fetal tissue shows unbalanced rearrangement."
         },
@@ -6873,7 +6873,7 @@
             "Uterine septum"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "The commonest uterine anomaly linked to miscarriage."
         },
@@ -6884,7 +6884,7 @@
             "Cervical insufficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes second-trimester losses."
         },
@@ -6894,7 +6894,7 @@
             "Uncontrolled diabetes"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hyperglycaemia increases miscarriage risk."
         },
@@ -6905,7 +6905,7 @@
             "Thyroid autoimmunity"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Untreated hypothyroidism is associated."
         },
@@ -6913,7 +6913,7 @@
           "canonicalAnswer": "Obesity",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Increases miscarriage risk."
         },
@@ -6921,7 +6921,7 @@
           "canonicalAnswer": "Smoking",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Associated with increased risk."
         },
@@ -6931,7 +6931,7 @@
             "Submucosal fibroids"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Cavity distortion may contribute."
         },
@@ -6941,7 +6941,7 @@
             "Intrauterine adhesions"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Abnormal endometrium may impair implantation."
         },
@@ -6952,7 +6952,7 @@
             "Prothrombin gene mutation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Associated with second-trimester loss; evidence is weaker."
         },
@@ -6962,7 +6962,7 @@
             "BV"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Associated with second-trimester loss and preterm birth."
         },
@@ -7031,7 +7031,7 @@
             "Chlamydia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Tubal damage impairs ovum transport."
         },
@@ -7039,7 +7039,7 @@
           "canonicalAnswer": "Previous ectopic pregnancy",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Recurrence risk is significantly increased."
         },
@@ -7051,7 +7051,7 @@
             "Tubal reanastomosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Failed sterilisation is often ectopic."
         },
@@ -7063,7 +7063,7 @@
             "IUCD"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "If pregnancy occurs with an IUD, it is more likely to be ectopic."
         },
@@ -7074,7 +7074,7 @@
             "In vitro fertilisation"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Also raises heterotopic pregnancy risk."
         },
@@ -7085,7 +7085,7 @@
             "Unsafe abortion"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A common cause of tubal damage in Nigeria."
         },
@@ -7093,7 +7093,7 @@
           "canonicalAnswer": "Smoking",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Impairs tubal ciliary function."
         },
@@ -7103,7 +7103,7 @@
             "POP"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Slows tubal motility; failures are more often ectopic."
         },
@@ -7111,7 +7111,7 @@
           "canonicalAnswer": "Endometriosis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Tubal distortion and adhesions."
         },
@@ -7121,7 +7121,7 @@
             "Advanced maternal age"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Risk rises with age."
         },
@@ -7131,7 +7131,7 @@
             "SIN"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Nodular thickening of the isthmus."
         },
@@ -7141,7 +7141,7 @@
             "Tuberculous salpingitis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Tubal scarring in TB-endemic regions."
         },
@@ -7152,7 +7152,7 @@
             "Pelvic surgery"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Peritubal adhesions."
         },

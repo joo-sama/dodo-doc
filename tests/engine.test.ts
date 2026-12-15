@@ -51,7 +51,7 @@ describe('game engine', () => {
     expect(g.runs[0].deadline).toBe(deadline);
     expect(g.runs[0].attempts.map((a) => a.kind)).toEqual(['unrecognized', 'incorrect']);
     g = submitAnswer(g, 'CKD', qs[0], T0 + 3000).state;
-    expect(g.runs[0].points).toBe(10);
+    expect(g.runs[0].points).toBe(30);
   });
 
   it('never awards points twice (rapid double submission)', () => {
@@ -92,10 +92,10 @@ describe('game engine', () => {
     const g = play(['Liddle syndrome', 'CKD', null, 'Phaeochromocytoma', 'banana', 'Primary aldosteronism', 'renal artery stenosis']);
     expect(g.phase).toBe('done');
     const s = summarize(g);
-    expect(s.total).toBe(100 + 10 + 0 + 75 + 0 + 50 + 25);
+    expect(s.total).toBe(100 + 30 + 0 + 80 + 0 + 60 + 45);
     expect(s.max).toBe(700);
     expect(s.correct).toBe(5);
-    expect(s.animal).toBe('swan'); // 260 seeds
+    expect(s.animal).toBe('goose'); // 315 seeds
     expect(s.darkHorse).toBe(true);
   });
 
@@ -106,7 +106,7 @@ describe('game engine', () => {
     if (out.result.kind !== 'ambiguous') return;
     g = chooseClarification(out.state, out.result.options[1], 'hyperparathyroidism', qs[0], T0 + 2000);
     expect(g.runs[0].status).toBe('correct');
-    expect(g.runs[0].points).toBe(75);
+    expect(g.runs[0].points).toBe(80);
   });
 
   it('pausing in practice preserves the remaining time', () => {
@@ -151,7 +151,7 @@ describe('game engine', () => {
 
 describe('scoring and animals', () => {
   it('maps thresholds exactly', () => {
-    const cases: [number, string | null][] = [[0, null], [19, null], [20, 'chicken'], [69, 'chicken'], [70, 'duck'], [139, 'duck'], [140, 'goose'], [239, 'goose'], [240, 'swan'], [379, 'swan'], [380, 'blackswan'], [700, 'blackswan']];
+    const cases: [number, string | null][] = [[0, null], [29, null], [30, 'chicken'], [119, 'chicken'], [120, 'duck'], [209, 'duck'], [210, 'goose'], [329, 'goose'], [330, 'swan'], [479, 'swan'], [480, 'blackswan'], [700, 'blackswan']];
     for (const [s, a] of cases) expect(animalForScore(s)?.id ?? null).toBe(a);
   });
   it('normalises non-standard game lengths to 700', () => {

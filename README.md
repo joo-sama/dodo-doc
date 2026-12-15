@@ -3,9 +3,9 @@
 A personal daily medical trivia game. Each day announces four categories and asks seven broad
 questions ("Name something a doctor wears at work"), 30 seconds each. Any correct answer counts, but
 common answers earn a few seeds and rare ones earn lots. Your score raises a bird for your
-Aviary: Chicken (30+), Duck (110+), Goose (220+), Swan (340+) or Black Swan (480+). Below 30
-seeds there is no bird. Answers are graded Medical Student (10), Junior Registrar (25),
-Senior Registrar (50), Consultant (75) or Professor (100).
+Aviary: Chicken (30+), Duck (120+), Goose (210+), Swan (330+) or Black Swan (480+). Below 30
+seeds there is no bird. Answers are graded Medical Student (30), Junior Registrar (45),
+Senior Registrar (60), Consultant (80) or Professor (100).
 
 It's a free website with no ads. Play as a **guest** and everything is saved in your own browser,
 or **log in** (optional, free) to keep your streak, birds and progress safe across devices and

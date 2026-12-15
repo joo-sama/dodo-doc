@@ -226,7 +226,7 @@ export function HomePage() {
         <ol className="small how-to">
           <li>Each day there are 7 cues, such as “a cause of clubbing”. You get 30 seconds for each.</li>
           <li>Type any correct answer. Common answers earn a few seeds; rarer answers earn more (up to 100).</li>
-          <li>Your total decides the bird you raise that day: chicken (20+), duck (70+), goose (140+), swan (240+) or, on an exceptional day, a black swan (380+).</li>
+          <li>Your total decides the bird you raise that day: chicken (30+), duck (120+), goose (210+), swan (330+) or, on an exceptional day, a black swan (480+).</li>
           <li>Play every day to keep your streak. Past days (the last 10) and mini-games are free, but only the day’s own challenge, played on the day, earns a bird.</li>
           <li>Log in (optional) to keep your progress on every device.</li>
         </ol>

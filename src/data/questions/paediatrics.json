@@ -21,7 +21,7 @@
       "ABO isoimmunisation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Maternal anti-A or anti-B IgG haemolyses fetal red cells, typically in group O mothers with A or B babies."
     },
@@ -35,7 +35,7 @@
       "Anti-D haemolytic disease"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Anti-D antibodies from a sensitised Rh-negative mother cause severe early haemolysis."
     },
@@ -45,7 +45,7 @@
       "Glucose-6-phosphate dehydrogenase deficiency"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A major cause of severe neonatal jaundice and kernicterus in Nigeria; often triggered by naphthalene, herbal remedies or infection."
     },
@@ -56,7 +56,7 @@
       "Septicaemia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Infection increases haemolysis and impairs hepatic conjugation."
     },
@@ -68,7 +68,7 @@
       "Extravasated blood"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Breakdown of sequestered blood adds a bilirubin load."
     },
@@ -78,7 +78,7 @@
       "Spherocytosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Red cell membrane defect causing haemolysis; may present with neonatal jaundice."
     },
@@ -88,7 +88,7 @@
       "Neonatal polycythaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An increased red cell mass yields more bilirubin, e.g. in infants of diabetic mothers or delayed cord clamping."
     },
@@ -98,7 +98,7 @@
       "Hypothyroidism"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Reduced UGT activity and slow gut transit cause prolonged unconjugated jaundice."
     },
@@ -108,7 +108,7 @@
       "PK deficiency"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Glycolytic enzyme defect causing non-spherocytic haemolytic anaemia from birth."
     },
@@ -118,7 +118,7 @@
       "Crigler Najjar"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Absent (type 1) or reduced (type 2) UGT1A1 activity causes severe unconjugated hyperbilirubinaemia."
     },
@@ -129,7 +129,7 @@
       "Minor blood group incompatibility"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anti-Kell and other minor antibodies cause haemolysis and also suppress fetal erythropoiesis."
     },
@@ -203,7 +203,7 @@
       "PPROM"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Membranes ruptured for over 18 hours allow ascending infection of the amniotic cavity."
     },
@@ -214,7 +214,7 @@
       "Preterm"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Immature immunity and low transplacental IgG increase susceptibility."
     },
@@ -224,7 +224,7 @@
       "LBW"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Low birth weight babies have immature immune defences and often need invasive care."
     },
@@ -237,7 +237,7 @@
       "Foul-smelling liquor"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Infection of the membranes and liquor directly exposes the fetus to bacteria."
     },
@@ -249,7 +249,7 @@
       "Maternal GBS"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Vertical transmission of GBS during labour is a leading cause of early-onset sepsis."
     },
@@ -260,7 +260,7 @@
       "Unclean vaginal examinations"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Repeated or unclean examinations after membrane rupture introduce organisms."
     },
@@ -272,7 +272,7 @@
       "Unhygienic cord care"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Unclean birth practices remain an important risk in low-resource settings."
     },
@@ -282,7 +282,7 @@
       "Previous baby with GBS infection"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Indicates persistent maternal colonisation and low protective antibody."
     },
@@ -293,7 +293,7 @@
       "GBS bacteriuria"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "GBS bacteriuria in pregnancy marks heavy colonisation."
     },
@@ -304,7 +304,7 @@
       "Need for resuscitation at birth"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Asphyxia may reflect intrauterine infection and resuscitation adds invasive exposure."
     },
@@ -314,7 +314,7 @@
       "Male"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Male neonates have a modestly higher incidence of sepsis, probably from immunological differences."
     }
@@ -372,7 +372,7 @@
       "Group B strep"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The leading cause of early-onset sepsis in high-income countries."
     },
@@ -383,7 +383,7 @@
       "E coli"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A major cause of early-onset sepsis and meningitis, especially in preterm babies."
     },
@@ -393,7 +393,7 @@
       "Klebsiella"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A leading, often multidrug-resistant, cause of neonatal sepsis in Nigeria and sub-Saharan Africa."
     },
@@ -405,7 +405,7 @@
       "MRSA"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Important in late-onset and nosocomial sepsis and in low-resource settings."
     },
@@ -415,7 +415,7 @@
       "Listeria"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Transplacental infection causes early sepsis, granulomatosis infantiseptica and meningitis."
     },
@@ -427,7 +427,7 @@
       "Staph epidermidis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The commonest late-onset sepsis organism in preterm babies with central lines."
     },
@@ -437,7 +437,7 @@
       "Pseudomonas"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A nosocomial Gram-negative cause of late-onset sepsis."
     },
@@ -447,7 +447,7 @@
       "Acinetobacter"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An increasingly common resistant nosocomial pathogen in African neonatal units."
     },
@@ -459,7 +459,7 @@
       "Fungal sepsis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Invasive candidiasis affects extremely preterm infants receiving antibiotics and central lines."
     },
@@ -469,7 +469,7 @@
       "Enterococcus faecalis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Causes late-onset sepsis, especially with indwelling catheters."
     },
@@ -480,7 +480,7 @@
       "Neonatal herpes"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Disseminated neonatal HSV mimics bacterial sepsis with hepatitis and DIC."
     },
@@ -557,7 +557,7 @@
       "Fits"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Seizures typically begin within 24 hours in moderate-severe HIE."
     },
@@ -567,7 +567,7 @@
       "CP"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A long-term neurological outcome, often dyskinetic or spastic quadriplegic."
     },
@@ -580,7 +580,7 @@
       "Oliguria"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Renal hypoperfusion during diving reflex redistribution causes tubular injury."
     },
@@ -590,7 +590,7 @@
       "Low blood sugar"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Anaerobic metabolism rapidly depletes glycogen stores."
     },
@@ -601,7 +601,7 @@
       "Meconium aspiration"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fetal hypoxia triggers meconium passage and gasping."
     },
@@ -612,7 +612,7 @@
       "Persistent fetal circulation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hypoxia and acidosis keep pulmonary vascular resistance high."
     },
@@ -624,7 +624,7 @@
       "Transient myocardial ischaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hypoxic myocardial injury causes poor contractility and tricuspid regurgitation."
     },
@@ -634,7 +634,7 @@
       "NEC"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Gut ischaemia from blood flow redistribution predisposes to NEC."
     },
@@ -645,7 +645,7 @@
       "Coagulopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tissue injury and hepatic dysfunction cause consumptive coagulopathy."
     },
@@ -655,7 +655,7 @@
       "Low calcium"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Early neonatal hypocalcaemia is common after asphyxia."
     },
@@ -666,7 +666,7 @@
       "Hyponatraemia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Hypoxic brain injury causes inappropriate ADH release and dilutional hyponatraemia."
     },
@@ -678,7 +678,7 @@
       "Hepatic dysfunction"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised transaminases and impaired synthesis follow hepatic hypoperfusion."
     },
@@ -733,7 +733,7 @@
       "Surfactant deficiency"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Surfactant deficiency causes alveolar collapse; antenatal steroids reduce risk."
     },
@@ -743,7 +743,7 @@
       "Cold stress"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Large surface area, thin skin and little brown fat cause rapid heat loss."
     },
@@ -753,7 +753,7 @@
       "Low blood glucose"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Low glycogen stores and poor feeding cause hypoglycaemia."
     },
@@ -764,7 +764,7 @@
       "Infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Immature immunity and invasive procedures increase infection risk."
     },
@@ -775,7 +775,7 @@
       "Germinal matrix haemorrhage"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The fragile germinal matrix bleeds, mostly in the first 72 hours."
     },
@@ -785,7 +785,7 @@
       "NEC"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Gut immaturity, formula feeding and ischaemia cause bowel necrosis."
     },
@@ -796,7 +796,7 @@
       "Persistent ductus arteriosus"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The ductus often fails to close in preterm infants."
     },
@@ -807,7 +807,7 @@
       "Apnea of prematurity"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Immature respiratory control causes apnoea, treated with caffeine."
     },
@@ -818,7 +818,7 @@
       "Hyperbilirubinaemia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Immature hepatic conjugation and a lower kernicterus threshold."
     },
@@ -830,7 +830,7 @@
       "Chronic lung disease"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Oxygen requirement at 36 weeks corrected age from injured, arrested lung development."
     },
@@ -840,7 +840,7 @@
       "ROP"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Abnormal retinal vascularisation, worsened by excess oxygen; requires screening."
     },
@@ -850,7 +850,7 @@
       "Anaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Low erythropoietin, short red cell lifespan and phlebotomy losses."
     },
@@ -860,7 +860,7 @@
       "PVL"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "White matter injury that typically leads to spastic diplegia."
     },
@@ -871,7 +871,7 @@
       "Rickets of prematurity"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Inadequate calcium and phosphate accretion after missing third-trimester transfer."
     },
@@ -941,7 +941,7 @@
       "Extrahepatic biliary atresia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Progressive obliteration of extrahepatic ducts; Kasai portoenterostomy is best before 60 days."
     },
@@ -951,7 +951,7 @@
       "Neonatal hepatitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A diagnosis of exclusion with giant-cell hepatitis on histology."
     },
@@ -963,7 +963,7 @@
       "CMV"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Congenital infections (CMV, rubella, toxoplasma) can cause neonatal hepatitis."
     },
@@ -974,7 +974,7 @@
       "Sepsis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Gram-negative infection can cause cholestasis in young infants."
     },
@@ -985,7 +985,7 @@
       "Biliary cyst"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Cystic dilatation of the bile duct; seen on ultrasound."
     },
@@ -996,7 +996,7 @@
       "Alpha 1 antitrypsin deficiency"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "PiZZ phenotype causes neonatal cholestasis from retained misfolded protein."
     },
@@ -1007,7 +1007,7 @@
       "GALT deficiency"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Jaundice, vomiting and E. coli sepsis after milk feeds begin."
     },
@@ -1019,7 +1019,7 @@
       "PNALD"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Prolonged parenteral nutrition in preterm babies causes cholestasis."
     },
@@ -1029,7 +1029,7 @@
       "Syphilis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Causes hepatitis, hepatosplenomegaly and jaundice; still seen where antenatal screening is incomplete."
     },
@@ -1039,7 +1039,7 @@
       "Arteriohepatic dysplasia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "JAG1 mutation causing paucity of bile ducts, butterfly vertebrae and pulmonary stenosis."
     },
@@ -1049,7 +1049,7 @@
       "CF"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Inspissated bile can cause neonatal cholestasis."
     },
@@ -1059,7 +1059,7 @@
       "PFIC"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Inherited canalicular transporter defects; PFIC1 and 2 have low GGT."
     },
@@ -1070,7 +1070,7 @@
       "Tyrosinaemia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fumarylacetoacetate hydrolase deficiency causing liver failure; treated with nitisinone."
     },
@@ -1143,7 +1143,7 @@
       "Intensive phototherapy"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Blue-green light converts bilirubin to water-soluble isomers excreted without conjugation."
     },
@@ -1155,7 +1155,7 @@
       "Double volume exchange"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Rapidly removes bilirubin and antibody-coated cells when levels approach kernicterus thresholds."
     },
@@ -1167,7 +1167,7 @@
       "Hydration"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Frequent feeds reduce enterohepatic circulation and correct dehydration."
     },
@@ -1178,7 +1178,7 @@
       "IV immunoglobulin"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Used in isoimmune haemolysis when bilirubin keeps rising despite intensive phototherapy."
     },
@@ -1188,7 +1188,7 @@
       "Filtered sunlight"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Window-tinting film filters UV and IR; trials in Nigeria showed efficacy where electricity is unreliable."
     },
@@ -1198,7 +1198,7 @@
       "Phenobarbitone"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Induces UGT1A1; occasionally used in Crigler-Najjar type 2."
     },
@@ -1282,7 +1282,7 @@
       "Drowsiness"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Early phase of acute bilirubin encephalopathy."
     },
@@ -1292,7 +1292,7 @@
       "Floppiness"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Early hypotonia later gives way to hypertonia."
     },
@@ -1302,7 +1302,7 @@
       "Shrill cry"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A characteristic intermediate-phase sign."
     },
@@ -1314,7 +1314,7 @@
       "Hypertonia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Extensor hypertonia with back arching in the intermediate and advanced phase."
     },
@@ -1324,7 +1324,7 @@
       "Convulsions"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Occur in advanced acute bilirubin encephalopathy."
     },
@@ -1334,7 +1334,7 @@
       "Pyrexia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Central fever may occur in advanced acute disease."
     },
@@ -1346,7 +1346,7 @@
       "Hearing loss"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilirubin damages the auditory nuclei; auditory neuropathy spectrum disorder results."
     },
@@ -1358,7 +1358,7 @@
       "Athetosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Basal ganglia (globus pallidus) damage causes involuntary movements."
     },
@@ -1369,7 +1369,7 @@
       "Setting sun sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Brainstem nuclear involvement limits upward gaze."
     },
@@ -1429,7 +1429,7 @@
       "Wet lung"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Delayed clearance of lung fluid, common after caesarean section; resolves within days."
     },
@@ -1440,7 +1440,7 @@
       "Meconium aspiration"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Meconium causes airway obstruction, chemical pneumonitis and surfactant inactivation."
     },
@@ -1451,7 +1451,7 @@
       "Early-onset sepsis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Vertically acquired infection presents with respiratory distress."
     },
@@ -1461,7 +1461,7 @@
       "Air leak"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Spontaneous or resuscitation-related; may tension."
     },
@@ -1472,7 +1472,7 @@
       "Bochdalek hernia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Scaphoid abdomen, displaced heart sounds and bowel in the chest with pulmonary hypoplasia."
     },
@@ -1482,7 +1482,7 @@
       "PPHN"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Failure of pulmonary vascular resistance to fall causes labile hypoxaemia."
     },
@@ -1490,7 +1490,7 @@
      "canonicalAnswer": "Choanal atresia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilateral atresia causes cyclical cyanosis relieved by crying in an obligate nasal breather."
     },
@@ -1502,7 +1502,7 @@
       "Oesophageal atresia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Frothy secretions and choking with feeds; a nasogastric tube cannot be passed."
     },
@@ -1514,7 +1514,7 @@
       "Total anomalous pulmonary venous drainage"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Some lesions present with tachypnoea and cyanosis from day one."
     },
@@ -1526,7 +1526,7 @@
       "Congenital cystic adenomatoid malformation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A cystic lung lesion that may compress normal lung."
     },
@@ -1536,7 +1536,7 @@
       "Robin sequence"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Micrognathia and glossoptosis cause upper airway obstruction."
     },
@@ -1589,7 +1589,7 @@
       "Gestational diabetes"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Fetal hyperinsulinism persists after the maternal glucose supply stops."
     },
@@ -1599,7 +1599,7 @@
       "Preterm"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Low glycogen and fat stores."
     },
@@ -1612,7 +1612,7 @@
       "Low birth weight"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Depleted glycogen stores and relative hyperinsulinism."
     },
@@ -1622,7 +1622,7 @@
       "Cold stress"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Thermogenesis consumes glucose."
     },
@@ -1632,7 +1632,7 @@
       "Sepsis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Increased glucose use and impaired gluconeogenesis."
     },
@@ -1643,7 +1643,7 @@
       "Macrosomia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often reflects hyperinsulinism."
     },
@@ -1653,7 +1653,7 @@
       "Birth asphyxia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Anaerobic glycolysis exhausts glycogen."
     },
@@ -1665,7 +1665,7 @@
       "Beta blockers"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Blunts neonatal glycogenolysis and counter-regulation."
     },
@@ -1673,7 +1673,7 @@
      "canonicalAnswer": "Polycythaemia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Increased red cell glucose consumption."
     },
@@ -1683,7 +1683,7 @@
       "BWS"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Macroglossia, exomphalos and hyperinsulinaemic hypoglycaemia."
     },
@@ -1694,7 +1694,7 @@
       "Nesidioblastosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "KATP channel mutations cause persistent severe hypoglycaemia."
     },
@@ -1705,7 +1705,7 @@
       "Septo-optic dysplasia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "GH and cortisol deficiency cause hypoglycaemia, often with micropenis."
     },
@@ -1769,7 +1769,7 @@
       "Pitting oedema"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Oedema is the defining feature of kwashiorkor."
     },
@@ -1781,7 +1781,7 @@
       "Crazy paving dermatosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hyperpigmented patches that peel to leave raw areas."
     },
@@ -1794,7 +1794,7 @@
       "Depigmented hair"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sparse, straight, depigmented hair; alternating bands give the flag sign."
     },
@@ -1806,7 +1806,7 @@
       "Irritability"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Children are miserable and apathetic, unlike the alert hungry marasmic child."
     },
@@ -1817,7 +1817,7 @@
       "Puffy face"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Facial oedema produces a rounded face."
     },
@@ -1829,7 +1829,7 @@
       "Enlarged liver"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fatty infiltration from impaired lipoprotein export."
     },
@@ -1839,7 +1839,7 @@
       "Low albumin"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Markedly low serum albumin is typical of kwashiorkor."
     },
@@ -1849,7 +1849,7 @@
       "Preserved subcutaneous fat"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Some subcutaneous fat is retained, masking the wasting."
     }
@@ -1910,7 +1910,7 @@
       "Prevent hypoglycaemia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Feed early and frequently; give glucose if blood glucose is below 3 mmol/L."
     },
@@ -1922,7 +1922,7 @@
       "Kangaroo care"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Keep the child covered and warm; feed through the night."
     },
@@ -1934,7 +1934,7 @@
       "Rehydration"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Rehydrate slowly with ReSoMal; avoid IV fluids unless in shock."
     },
@@ -1946,7 +1946,7 @@
       "Infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Give broad-spectrum antibiotics routinely because signs of infection are often absent."
     },
@@ -1958,7 +1958,7 @@
       "Initial feeding"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Use F-75 in small frequent feeds during stabilisation."
     },
@@ -1970,7 +1970,7 @@
       "Electrolyte imbalance"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Give extra potassium and magnesium; total body sodium is high."
     },
@@ -1982,7 +1982,7 @@
       "Zinc and folic acid"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Give vitamin A, folic acid, zinc and copper; withhold iron initially."
     },
@@ -1995,7 +1995,7 @@
       "Catch-up growth"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Transition to F-100 or ready-to-use therapeutic food in rehabilitation."
     },
@@ -2007,7 +2007,7 @@
       "Play"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Structured play and loving care aid developmental recovery."
     },
@@ -2018,7 +2018,7 @@
       "Discharge planning"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Teach caregivers feeding and arrange outpatient follow-up."
     }
@@ -2078,7 +2078,7 @@
       "Nyctalopia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The earliest symptom, from impaired rhodopsin regeneration."
     },
@@ -2086,7 +2086,7 @@
      "canonicalAnswer": "Bitot spots",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Foamy, triangular conjunctival patches."
     },
@@ -2097,7 +2097,7 @@
       "Xerophthalmia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Dry, lustreless, wrinkled conjunctiva."
     },
@@ -2107,7 +2107,7 @@
       "Dry cornea"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A dry, hazy cornea signals advanced deficiency."
     },
@@ -2118,7 +2118,7 @@
       "Corneal melting"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Liquefactive corneal necrosis causing blindness; a medical emergency."
     },
@@ -2129,7 +2129,7 @@
       "Increased infection"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Deficiency increases severity and mortality of measles and diarrhoea."
     },
@@ -2140,7 +2140,7 @@
       "Toad skin"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rough papules on extensor surfaces from keratinisation defects."
     },
@@ -2151,7 +2151,7 @@
       "Xerophthalmic scars"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Healed keratomalacia leaves scars and permanent visual loss."
     },
@@ -2212,7 +2212,7 @@
       "Bow legs"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Weight-bearing on soft bones bends the legs outward."
     },
@@ -2223,7 +2223,7 @@
       "Rickety rosary"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Expanded costochondral junctions felt as beads."
     },
@@ -2235,7 +2235,7 @@
       "Swollen wrists"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Excess unmineralised osteoid at growth plates."
     },
@@ -2245,7 +2245,7 @@
       "Bossing of the skull"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Osteoid accumulation in the frontal and parietal bones."
     },
@@ -2258,7 +2258,7 @@
       "Hypocalcaemia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Low calcium causes tetany or seizures, especially in infants."
     },
@@ -2266,7 +2266,7 @@
      "canonicalAnswer": "Craniotabes",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ping-pong-ball softening of the skull in infants."
     },
@@ -2276,7 +2276,7 @@
       "Harrison groove"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A horizontal groove where the diaphragm pulls on soft lower ribs."
     },
@@ -2287,7 +2287,7 @@
       "Wide fontanelle"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Poor mineralisation delays closure."
     },
@@ -2298,7 +2298,7 @@
       "Enamel hypoplasia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Teeth erupt late and may have poor enamel."
     },
@@ -2308,7 +2308,7 @@
       "Genu valgum"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Seen in older children with rickets; Nigerian calcium-deficiency rickets often presents this way."
     },
@@ -2318,7 +2318,7 @@
       "Pigeon chest"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anterior protrusion of the sternum."
     },
@@ -2330,7 +2330,7 @@
       "Hypotonia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Proximal muscle weakness accompanies vitamin D deficiency."
     },
@@ -2391,7 +2391,7 @@
       "Persistent diarrhoea"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Zinc deficiency impairs gut mucosal integrity; supplementation shortens diarrhoeal episodes."
     },
@@ -2404,7 +2404,7 @@
       "Short stature"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Zinc is needed for cell division and growth."
     },
@@ -2417,7 +2417,7 @@
       "Acral dermatitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Erythematous scaly lesions around the mouth, anus and on the extremities."
     },
@@ -2428,7 +2428,7 @@
       "Impaired immunity"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Deficiency impairs T-cell function."
     },
@@ -2438,7 +2438,7 @@
       "Hair loss"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Patchy hair loss accompanies the dermatitis."
     },
@@ -2448,7 +2448,7 @@
       "Poor wound healing"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Zinc is a cofactor in collagen synthesis."
     },
@@ -2459,7 +2459,7 @@
       "Delayed sexual maturation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Classically described in Middle Eastern adolescents with zinc deficiency."
     },
@@ -2471,7 +2471,7 @@
       "Anorexia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Reduced taste acuity and poor appetite."
     },
@@ -2527,7 +2527,7 @@
       "Thyroid enlargement"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "TSH stimulation enlarges the thyroid."
     },
@@ -2537,7 +2537,7 @@
       "Endemic cretinism"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Severe fetal iodine deficiency causes profound neurodevelopmental damage."
     },
@@ -2547,7 +2547,7 @@
       "Underactive thyroid"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Inadequate substrate for thyroid hormone synthesis."
     },
@@ -2559,7 +2559,7 @@
       "Intellectual disability"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Even mild deficiency lowers population IQ; the commonest preventable cause of brain damage."
     },
@@ -2570,7 +2570,7 @@
       "Hearing loss"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A feature of neurological cretinism."
     },
@@ -2581,7 +2581,7 @@
       "Neurological cretinism"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Neurological cretinism includes spastic diplegia and squint."
     },
@@ -2592,7 +2592,7 @@
       "Pregnancy loss"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Severe deficiency increases miscarriage, stillbirth and perinatal mortality."
     },
@@ -2603,7 +2603,7 @@
       "Stunting"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Myxoedematous cretinism causes marked growth failure."
     }
@@ -2650,7 +2650,7 @@
       "Bacillus Calmette-Guerin"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Given intradermally into the left upper arm at birth to protect against severe childhood TB."
     },
@@ -2664,7 +2664,7 @@
       "Polio"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "OPV0 is given at birth, followed by doses at 6, 10 and 14 weeks."
     },
@@ -2678,7 +2678,7 @@
       "HBV vaccine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Ideally within 24 hours of birth to prevent mother-to-child transmission."
     }
@@ -2736,7 +2736,7 @@
       "MR vaccine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "First measles-containing dose at 9 months; Nigeria is introducing measles-rubella vaccine."
     },
@@ -2748,7 +2748,7 @@
       "17D vaccine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A live attenuated vaccine given with the first measles dose in endemic Nigeria."
     },
@@ -2761,7 +2761,7 @@
       "Meningococcal vaccine"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Introduced into routine schedules across the African meningitis belt, including northern Nigeria."
     }
@@ -2812,7 +2812,7 @@
      "canonicalAnswer": "Diphtheria",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Toxoid component; diphtheria outbreaks in Nigeria since 2023 reflect immunisation gaps."
     },
@@ -2820,7 +2820,7 @@
      "canonicalAnswer": "Tetanus",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Tetanus toxoid protects against tetanus, including later neonatal tetanus risk."
     },
@@ -2830,7 +2830,7 @@
       "Whooping cough"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Whole-cell pertussis component in most African pentavalent products."
     },
@@ -2841,7 +2841,7 @@
       "HBV"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Recombinant HBsAg component; follows the birth dose."
     },
@@ -2853,7 +2853,7 @@
       "Haemophilus influenzae"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Conjugate component protecting against Hib meningitis and pneumonia."
     }
@@ -2900,7 +2900,7 @@
       "Bacille Calmette-Guerin"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Live attenuated Mycobacterium bovis."
     },
@@ -2913,7 +2913,7 @@
       "nOPV2"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Live attenuated polioviruses; rarely causes vaccine-derived polio."
     },
@@ -2923,7 +2923,7 @@
       "Measles"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Live attenuated; given alone or as MR or MMR."
     },
@@ -2934,7 +2934,7 @@
       "17D"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The 17D live attenuated strain."
     },
@@ -2948,7 +2948,7 @@
       "Rotasiil"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Oral live vaccine; small intussusception risk."
     },
@@ -2958,7 +2958,7 @@
       "Mumps"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Live attenuated component of MMR."
     },
@@ -2968,7 +2968,7 @@
       "Rubella"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Live attenuated; avoid in pregnancy."
     },
@@ -2980,7 +2980,7 @@
       "Oka vaccine"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Live attenuated Oka strain."
     },
@@ -2993,7 +2993,7 @@
       "FluMist"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Intranasal vaccine used in UK children."
     },
@@ -3004,7 +3004,7 @@
       "Vivotif"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Live attenuated Ty21a strain; injectable typhoid vaccines are not live."
     },
@@ -3014,7 +3014,7 @@
       "Zostavax"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Live high-titre Oka; largely replaced by recombinant Shingrix."
     },
@@ -3095,7 +3095,7 @@
       "Symptomatic HIV"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Live organisms can cause disseminated disease, e.g. BCG-osis in SCID or advanced HIV."
     },
@@ -3106,7 +3106,7 @@
       "Previous anaphylaxis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A contraindication for any vaccine with that component."
     },
@@ -3118,7 +3118,7 @@
       "Prednisolone"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "E.g. prednisolone 2 mg/kg/day or 20 mg/day for two weeks or more."
     },
@@ -3129,7 +3129,7 @@
       "Radiotherapy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Defer until immune recovery, usually at least 6 months after treatment."
     },
@@ -3137,7 +3137,7 @@
      "canonicalAnswer": "Pregnancy",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Relevant for adolescent girls; theoretical fetal risk."
     },
@@ -3148,7 +3148,7 @@
       "Recent blood transfusion"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Passive antibodies inhibit measles-containing and varicella vaccines; defer accordingly."
     },
@@ -3158,7 +3158,7 @@
       "Intussusception"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A contraindication to rotavirus vaccine."
     },
@@ -3170,7 +3170,7 @@
       "Biologics"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Children on biologics should not receive live vaccines."
     },
@@ -3252,7 +3252,7 @@
       "Cold abscess"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Often from subcutaneous rather than intradermal injection."
     },
@@ -3264,7 +3264,7 @@
       "Suppurative lymphadenitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Ipsilateral axillary nodes enlarge, sometimes suppurating."
     },
@@ -3275,7 +3275,7 @@
       "Hypertrophic scar"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "More common with deltoid-tip sites and in people of African descent."
     },
@@ -3287,7 +3287,7 @@
       "Disseminated BCG"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Occurs in severe immunodeficiency such as SCID, CGD or advanced HIV."
     },
@@ -3298,7 +3298,7 @@
       "BCG-IRIS"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Local or regional BCG reactions after starting ART in HIV-infected infants."
     },
@@ -3363,7 +3363,7 @@
       "Moro"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Abduction then adduction of the arms on sudden head drop; disappears by about 4-6 months."
     },
@@ -3373,7 +3373,7 @@
       "Rooting"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Head turns towards a cheek stroke."
     },
@@ -3384,7 +3384,7 @@
       "Sucking"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Rhythmic sucking when the palate is touched."
     },
@@ -3395,7 +3395,7 @@
       "Grasp reflex"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Fingers flex around an object placed in the palm."
     },
@@ -3406,7 +3406,7 @@
       "Placing reflex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Stepping movements when held upright with feet on a surface."
     },
@@ -3418,7 +3418,7 @@
       "Tonic neck reflex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fencing posture when the head is turned; abnormal if persistent or obligatory."
     },
@@ -3428,7 +3428,7 @@
       "Plantar grasp"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Toes curl when the sole is pressed; persists until about 9-12 months."
     },
@@ -3438,7 +3438,7 @@
       "Oculocephalic reflex"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Eyes lag behind head rotation in the newborn."
     },
@@ -3448,7 +3448,7 @@
       "Truncal incurvation reflex"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Stroking beside the spine curves the trunk towards that side."
     },
@@ -3506,7 +3506,7 @@
       "Familial"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Normal growth velocity with height consistent with mid-parental target."
     },
@@ -3517,7 +3517,7 @@
       "CDGP"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Delayed bone age and puberty with normal final height."
     },
@@ -3528,7 +3528,7 @@
       "Stunting"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Chronic undernutrition causes stunting, affecting over a third of Nigerian under-fives."
     },
@@ -3538,7 +3538,7 @@
       "Acquired hypothyroidism"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Growth failure with delayed bone age and weight gain."
     },
@@ -3549,7 +3549,7 @@
       "GHD"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Low growth velocity, central adiposity and delayed bone age."
     },
@@ -3561,7 +3561,7 @@
       "Monosomy X"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Always consider in a short girl; SHOX haploinsufficiency."
     },
@@ -3569,7 +3569,7 @@
      "canonicalAnswer": "Achondroplasia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "FGFR3 gain-of-function causing disproportionate short stature."
     },
@@ -3580,7 +3580,7 @@
       "Gluten-sensitive enteropathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "May present with isolated short stature."
     },
@@ -3592,7 +3592,7 @@
       "Renal tubular acidosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Acidosis, renal osteodystrophy and GH resistance impair growth."
     },
@@ -3604,7 +3604,7 @@
       "Iatrogenic steroids"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Growth arrest with weight gain suggests Cushing or steroid use."
     },
@@ -3615,7 +3615,7 @@
       "IUGR"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "About 10% of SGA children fail to catch up by age 2."
     },
@@ -3626,7 +3626,7 @@
       "Sickle cell anaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Chronic haemolysis and nutritional demands slow growth."
     },
@@ -3638,7 +3638,7 @@
       "Neglect"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Reversible GH suppression in neglected children."
     },
@@ -3648,7 +3648,7 @@
       "Noonan"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "PTPN11 RASopathy with pulmonary stenosis and webbed neck."
     },
@@ -3658,7 +3658,7 @@
       "Russell-Silver syndrome"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Prenatal growth restriction, relative macrocephaly and limb asymmetry."
     },
@@ -3735,7 +3735,7 @@
       "Bronchopneumonia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest cause of measles deaths, from the virus or secondary bacteria."
     },
@@ -3745,7 +3745,7 @@
       "Gastroenteritis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Contributes to dehydration and malnutrition."
     },
@@ -3755,7 +3755,7 @@
       "Ear infection"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest complication overall."
     },
@@ -3765,7 +3765,7 @@
       "Acute measles encephalitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Occurs in about 1 in 1000 cases."
     },
@@ -3776,7 +3776,7 @@
       "Convulsions"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "High fever may trigger seizures in young children."
     },
@@ -3788,7 +3788,7 @@
       "Keratoconjunctivitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "With vitamin A deficiency, a leading cause of childhood blindness in Africa."
     },
@@ -3799,7 +3799,7 @@
       "Kwashiorkor"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Anorexia, diarrhoea and stomatitis can precipitate kwashiorkor."
     },
@@ -3810,7 +3810,7 @@
       "Measles croup"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Laryngotracheobronchitis may complicate measles."
     },
@@ -3820,7 +3820,7 @@
       "SSPE"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A fatal progressive encephalitis years after infection."
     },
@@ -3830,7 +3830,7 @@
       "Noma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Gangrenous stomatitis in malnourished children after measles, seen in northern Nigeria."
     },
@@ -3841,7 +3841,7 @@
       "Post-infectious encephalomyelitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Autoimmune demyelination a week or two after the rash."
     },
@@ -3851,7 +3851,7 @@
       "Thrombocytopenic purpura"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Immune thrombocytopenia may follow infection."
     },
@@ -3928,7 +3928,7 @@
       "Apnoeic episodes"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Young infants may have apnoea instead of the classic whoop."
     },
@@ -3939,7 +3939,7 @@
       "Bronchopneumonia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The main cause of pertussis deaths."
     },
@@ -3951,7 +3951,7 @@
       "Weight loss"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Repeated vomiting after paroxysms impairs nutrition."
     },
@@ -3961,7 +3961,7 @@
       "Conjunctival haemorrhage"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Raised venous pressure during paroxysms."
     },
@@ -3971,7 +3971,7 @@
       "Convulsions"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From hypoxia, hyponatraemia or intracranial haemorrhage."
     },
@@ -3982,7 +3982,7 @@
       "Pertussis encephalopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hypoxic brain injury may leave permanent deficits."
     },
@@ -3990,7 +3990,7 @@
      "canonicalAnswer": "Rectal prolapse",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Raised intra-abdominal pressure during coughing."
     },
@@ -3998,7 +3998,7 @@
      "canonicalAnswer": "Bronchiectasis",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A long-term sequel of severe pertussis pneumonia."
     },
@@ -4010,7 +4010,7 @@
       "Subcutaneous emphysema"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Alveolar rupture during paroxysms."
     },
@@ -4021,7 +4021,7 @@
       "Inguinal hernia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised intra-abdominal pressure."
     },
@@ -4032,7 +4032,7 @@
       "Lingual frenulum ulcer"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The tongue rubs against lower incisors during coughing."
     },
@@ -4042,7 +4042,7 @@
       "Nosebleed"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised venous pressure during paroxysms."
     },
@@ -4100,7 +4100,7 @@
       "ORT"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Low-osmolarity ORS uses sodium-glucose co-transport to rehydrate."
     },
@@ -4110,7 +4110,7 @@
       "Zinc"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Zinc for 10-14 days reduces duration and recurrence."
     },
@@ -4122,7 +4122,7 @@
       "Feeding"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Continue breastfeeding and normal diet to prevent malnutrition."
     },
@@ -4134,7 +4134,7 @@
       "Plan C"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Plan C: IV Ringer lactate or normal saline for severe dehydration."
     },
@@ -4145,7 +4145,7 @@
       "Danger signs"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Return if unable to drink, blood in stool, or worsening."
     },
@@ -4156,7 +4156,7 @@
       "Antibiotics for dysentery"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ciprofloxacin is recommended for dysentery, presumed Shigella."
     },
@@ -4168,7 +4168,7 @@
       "Azithromycin for cholera"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Given for severe dehydration in suspected cholera."
     }
@@ -4230,7 +4230,7 @@
       "Fallot tetralogy"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest cyanotic lesion after infancy."
     },
@@ -4242,7 +4242,7 @@
       "D-TGA"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest cyanotic lesion presenting in the newborn period."
     },
@@ -4250,7 +4250,7 @@
      "canonicalAnswer": "Tricuspid atresia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Absent tricuspid valve with hypoplastic right ventricle; left axis deviation on ECG."
     },
@@ -4262,7 +4262,7 @@
       "Total anomalous pulmonary venous return"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pulmonary veins drain to the systemic venous circulation."
     },
@@ -4273,7 +4273,7 @@
       "Common arterial trunk"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A single outflow vessel; associated with 22q11 deletion."
     },
@@ -4283,7 +4283,7 @@
       "HLHS"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Duct-dependent systemic circulation; mixed cyanosis and shock."
     },
@@ -4294,7 +4294,7 @@
       "Pulmonary atresia with VSD"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Duct-dependent pulmonary circulation."
     },
@@ -4304,7 +4304,7 @@
       "Ebstein"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Apically displaced tricuspid valve; linked to maternal lithium."
     },
@@ -4314,7 +4314,7 @@
       "DORV"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Both great arteries arise from the right ventricle."
     },
@@ -4322,7 +4322,7 @@
      "canonicalAnswer": "Critical pulmonary stenosis",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Severe stenosis causes right-to-left atrial shunting."
     },
@@ -4334,7 +4334,7 @@
       "Univentricular heart"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A functionally single ventricle with mixing."
     }
@@ -4394,7 +4394,7 @@
       "Blue spells"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Episodes of infundibular spasm with increased cyanosis."
     },
@@ -4402,7 +4402,7 @@
      "canonicalAnswer": "Squatting",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Raises systemic vascular resistance, reducing right-to-left shunting."
     },
@@ -4413,7 +4413,7 @@
       "Boot-shaped heart on chest X-ray"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Upturned apex from RVH with a concave pulmonary bay."
     },
@@ -4423,7 +4423,7 @@
       "Finger clubbing"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Develops with chronic cyanosis."
     },
@@ -4434,7 +4434,7 @@
       "Systolic murmur at left upper sternal edge"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "From RVOT obstruction; it softens during spells."
     },
@@ -4445,7 +4445,7 @@
       "Raised haematocrit"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Compensatory erythrocytosis from chronic hypoxaemia."
     },
@@ -4456,7 +4456,7 @@
       "Pulmonary oligaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Reduced pulmonary blood flow on chest X-ray."
     },
@@ -4466,7 +4466,7 @@
       "Brain abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Right-to-left shunting bypasses lung filtering of bacteria."
     },
@@ -4474,7 +4474,7 @@
      "canonicalAnswer": "Right aortic arch",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Present in about a quarter of cases."
     },
@@ -4484,7 +4484,7 @@
       "Endocarditis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Turbulent flow predisposes to endocarditis."
     },
@@ -4494,7 +4494,7 @@
       "Single S2"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The pulmonary component is soft or inaudible."
     },
@@ -4505,7 +4505,7 @@
       "RVH on ECG"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "ECG shows RAD and RVH."
     },
@@ -4517,7 +4517,7 @@
       "Velocardiofacial syndrome"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Associated with conotruncal defects including tetralogy."
     },
@@ -4528,7 +4528,7 @@
       "Stroke"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Venous thrombi cross to the systemic circulation."
     }
@@ -4580,7 +4580,7 @@
       "Squatting position"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Increases systemic vascular resistance and venous return."
     },
@@ -4590,7 +4590,7 @@
       "Supplemental oxygen"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A pulmonary vasodilator; limited effect but routinely given."
     },
@@ -4598,7 +4598,7 @@
      "canonicalAnswer": "Morphine",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduces agitation, hyperpnoea and catecholamine drive."
     },
@@ -4609,7 +4609,7 @@
       "Hold by parent"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduce distress, ideally held by a parent."
     },
@@ -4621,7 +4621,7 @@
       "Volume expansion"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Increases preload and right ventricular output."
     },
@@ -4632,7 +4632,7 @@
       "Beta-blocker"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Relaxes infundibular spasm and slows heart rate."
     },
@@ -4643,7 +4643,7 @@
       "Vasopressor"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Increases systemic vascular resistance, reversing the shunt."
     },
@@ -4653,7 +4653,7 @@
       "Bicarbonate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Corrects acidosis that drives pulmonary vasoconstriction."
     },
@@ -4661,7 +4661,7 @@
      "canonicalAnswer": "Ketamine",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sedates while raising systemic vascular resistance."
     },
@@ -4748,7 +4748,7 @@
       "High-output failure from anaemia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Malaria and sickle cell disease commonly cause severe anaemia and high-output failure."
     },
@@ -4758,7 +4758,7 @@
       "VSD"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Large left-to-right shunts cause failure at 4-8 weeks as pulmonary resistance falls."
     },
@@ -4770,7 +4770,7 @@
       "Acute rheumatic fever"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Valvular disease remains a major cause in older African children."
     },
@@ -4780,7 +4780,7 @@
       "PDA"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Large ducts cause pulmonary overcirculation."
     },
@@ -4792,7 +4792,7 @@
       "Endocardial cushion defect"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Common in Down syndrome."
     },
@@ -4802,7 +4802,7 @@
       "Viral myocarditis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Viral or diphtheritic myocarditis can cause acute failure."
     },
@@ -4813,7 +4813,7 @@
       "Cardiomyopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Idiopathic, viral, nutritional or familial."
     },
@@ -4825,7 +4825,7 @@
       "Hypertensive heart failure"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fluid overload and hypertension cause acute failure."
     },
@@ -4835,7 +4835,7 @@
       "Coarctation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Critical coarctation presents with shock as the duct closes."
     },
@@ -4845,7 +4845,7 @@
       "EMF"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Restrictive cardiomyopathy endemic in tropical Africa."
     },
@@ -4855,7 +4855,7 @@
       "SVT"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Prolonged SVT causes tachycardia-induced failure in infants."
     },
@@ -4866,7 +4866,7 @@
       "Constrictive pericarditis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Effusion or constriction causes right-sided failure."
     },
@@ -4877,7 +4877,7 @@
       "Infantile beriberi"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "High-output failure in breastfed infants of thiamine-deficient mothers."
     },
@@ -4942,7 +4942,7 @@
       "Febrile convulsion"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Brief, generalised seizure with fever in a child aged 6 months to 5 years."
     },
@@ -4953,7 +4953,7 @@
       "Falciparum malaria"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Must be excluded in every febrile convulsing child in Nigeria."
     },
@@ -4965,7 +4965,7 @@
       "Meningococcal meningitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Neck stiffness may be absent in young children."
     },
@@ -4976,7 +4976,7 @@
       "HSV encephalitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Altered behaviour, focal seizures and reduced consciousness."
     },
@@ -4984,7 +4984,7 @@
      "canonicalAnswer": "Hypoglycaemia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Common in severe malaria and sepsis; always check glucose."
     },
@@ -4994,7 +4994,7 @@
       "Electrolyte imbalance"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From diarrhoea, SIADH or hypotonic fluids."
     },
@@ -5005,7 +5005,7 @@
       "TBM"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Subacute illness with cranial nerve palsies and hydrocephalus."
     },
@@ -5015,7 +5015,7 @@
       "Cerebral abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Consider in cyanotic heart disease or after otitis media."
     },
@@ -5026,7 +5026,7 @@
       "SCN1A"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Prolonged febrile seizures in infancy evolve into drug-resistant epilepsy."
     },
@@ -5037,7 +5037,7 @@
       "Ekiri syndrome"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Seizures may precede dysentery in Shigella infection."
     },
@@ -5098,7 +5098,7 @@
       "Hypoxic-ischaemic encephalopathy"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A leading cause in Nigeria, though under 10% in high-income settings."
     },
@@ -5109,7 +5109,7 @@
       "Very low birth weight"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The strongest single risk factor in high-income countries."
     },
@@ -5120,7 +5120,7 @@
       "Severe neonatal jaundice"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Causes dyskinetic CP; still common in Nigeria."
     },
@@ -5131,7 +5131,7 @@
       "Neonatal sepsis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Postnatal CNS infection damages the developing brain."
     },
@@ -5143,7 +5143,7 @@
       "Shaken baby"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Acquired CP from trauma before about age 2-3."
     },
@@ -5155,7 +5155,7 @@
       "Congenital infection"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Congenital infections disrupt brain development."
     },
@@ -5165,7 +5165,7 @@
       "PVL"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Preterm white matter injury causing spastic diplegia."
     },
@@ -5176,7 +5176,7 @@
       "Multiple birth"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Twins have a markedly increased risk."
     },
@@ -5184,7 +5184,7 @@
      "canonicalAnswer": "Cerebral malaria",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Survivors can have motor deficits."
     },
@@ -5194,7 +5194,7 @@
       "Maternal infection"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fetal inflammatory response damages white matter."
     },
@@ -5205,7 +5205,7 @@
       "Perinatal stroke"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The commonest cause of hemiplegic CP in term babies."
     },
@@ -5217,7 +5217,7 @@
       "Cortical malformation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Disorders of neuronal migration."
     }
@@ -5277,7 +5277,7 @@
       "MCD"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Steroid-sensitive; less dominant in Nigerian than in European children."
     },
@@ -5287,7 +5287,7 @@
       "FSGS"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often steroid-resistant; relatively common in African children."
     },
@@ -5298,7 +5298,7 @@
       "Mesangiocapillary glomerulonephritis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Associated with chronic infections; low complement."
     },
@@ -5310,7 +5310,7 @@
       "Membranous nephropathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Important where HBV is endemic."
     },
@@ -5320,7 +5320,7 @@
       "HIVAN"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Collapsing FSGS in children of African descent with HIV."
     },
@@ -5331,7 +5331,7 @@
       "Systemic lupus erythematosus"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Consider in adolescent girls."
     },
@@ -5341,7 +5341,7 @@
       "Sickle cell glomerulopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hyperfiltration leads to FSGS-like lesions."
     },
@@ -5352,7 +5352,7 @@
       "HSP nephritis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Can cause nephritic-nephrotic overlap."
     },
@@ -5363,7 +5363,7 @@
       "Malarial nephropathy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Immune-complex GN from P. malariae, classically described in Nigeria; steroid-unresponsive."
     },
@@ -5374,7 +5374,7 @@
       "Schistosoma mansoni nephropathy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Mainly S. mansoni, with hepatosplenic disease."
     },
@@ -5385,7 +5385,7 @@
       "NPHS1"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Onset before 3 months from nephrin mutations."
     },
@@ -5447,7 +5447,7 @@
       "Nephroblastoma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Smooth flank mass in an otherwise well toddler."
     },
@@ -5455,7 +5455,7 @@
      "canonicalAnswer": "Neuroblastoma",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Irregular mass crossing the midline in an unwell child; raised urinary catecholamines."
     },
@@ -5465,7 +5465,7 @@
       "Burkitt"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Abdominal Burkitt is common in Nigeria and grows very rapidly."
     },
@@ -5476,7 +5476,7 @@
       "Pelviureteric junction obstruction"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A ballotable flank mass."
     },
@@ -5487,7 +5487,7 @@
       "Hyperreactive malarial splenomegaly"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Malaria and haemoglobinopathies commonly cause splenomegaly in Nigeria."
     },
@@ -5498,7 +5498,7 @@
       "Faecal mass"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "An indentable left iliac fossa mass."
     },
@@ -5509,7 +5509,7 @@
       "Posterior urethral valves"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A suprapubic mass; posterior urethral valves in boys."
     },
@@ -5517,7 +5517,7 @@
      "canonicalAnswer": "Intussusception",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A sausage-shaped mass with intermittent colicky pain."
     },
@@ -5525,7 +5525,7 @@
      "canonicalAnswer": "Hepatoblastoma",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The commonest malignant liver tumour in young children; high AFP."
     },
@@ -5535,7 +5535,7 @@
       "Infantile hypertrophic pyloric stenosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An olive-shaped mass during a test feed."
     },
@@ -5545,7 +5545,7 @@
       "MCDK"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A common neonatal renal mass."
     },
@@ -5556,7 +5556,7 @@
       "Autosomal recessive polycystic kidney disease"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilateral enlarged kidneys in infancy."
     },
@@ -5567,7 +5567,7 @@
       "Ovarian cyst"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A pelvic-abdominal mass in girls."
     },
@@ -5575,7 +5575,7 @@
      "canonicalAnswer": "Rhabdomyosarcoma",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Can arise in the bladder, prostate or retroperitoneum."
     },
@@ -5583,7 +5583,7 @@
      "canonicalAnswer": "Choledochal cyst",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Right upper quadrant mass with jaundice and pain."
     },
@@ -5648,7 +5648,7 @@
       "Hand-foot syndrome"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Often the first presentation, at 6-24 months."
     },
@@ -5660,7 +5660,7 @@
       "VOC"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest acute complication."
     },
@@ -5670,7 +5670,7 @@
       "ACS"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "New infiltrate with chest pain, fever or hypoxia; a leading cause of death."
     },
@@ -5680,7 +5680,7 @@
       "Splenic sequestration"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Rapid splenic enlargement with a fall in Hb; can be fatal."
     },
@@ -5691,7 +5691,7 @@
       "Transient red cell aplasia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Parvovirus B19 halts erythropoiesis; reticulocytes fall."
     },
@@ -5702,7 +5702,7 @@
       "Ischaemic stroke"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Occurs in about 11% by age 20 without screening."
     },
@@ -5714,7 +5714,7 @@
       "Bacteraemia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Functional hyposplenism raises risk of encapsulated organism sepsis."
     },
@@ -5724,7 +5724,7 @@
       "Salmonella osteomyelitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Salmonella and S. aureus are typical causes."
     },
@@ -5732,7 +5732,7 @@
      "canonicalAnswer": "Priapism",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Painful prolonged erection; can cause impotence."
     },
@@ -5743,7 +5743,7 @@
       "Cholelithiasis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilirubin stones from chronic haemolysis."
     },
@@ -5754,7 +5754,7 @@
       "Osteonecrosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Infarction of the femoral or humeral head."
     },
@@ -5765,7 +5765,7 @@
       "Delayed puberty"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Chronic illness and increased metabolic demand."
     },
@@ -5775,7 +5775,7 @@
       "Chronic leg ulcers"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Malleolar ulcers, more common in adolescents."
     },
@@ -5786,7 +5786,7 @@
       "Hyposthenuria"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Impaired urinary concentration from medullary sickling."
     },
@@ -5796,7 +5796,7 @@
       "Silent infarcts"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Seen on MRI and linked to cognitive impairment."
     },
@@ -5806,7 +5806,7 @@
       "Sickle retinopathy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Commoner in HbSC disease."
     },
@@ -5867,7 +5867,7 @@
       "Hydroxycarbamide"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Raises HbF and reduces crises, acute chest syndrome and stroke; recommended from 9 months."
     },
@@ -5879,7 +5879,7 @@
       "Oral penicillin"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Reduces invasive pneumococcal disease in young children."
     },
@@ -5889,7 +5889,7 @@
       "Folate"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Commonly given for high red cell turnover."
     },
@@ -5900,7 +5900,7 @@
       "Antimalarial prophylaxis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Widely used in Nigeria because malaria precipitates crises."
     },
@@ -5912,7 +5912,7 @@
       "PPV23"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Conjugate then polysaccharide vaccines protect against pneumococcus."
     },
@@ -5924,7 +5924,7 @@
       "LLIN"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduces malaria exposure."
     },
@@ -5934,7 +5934,7 @@
       "Neonatal screening"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Allows early prophylaxis and parental education."
     },
@@ -5945,7 +5945,7 @@
       "Transcranial Doppler"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Identifies high stroke risk; abnormal velocities prompt transfusion or hydroxyurea."
     },
@@ -5956,7 +5956,7 @@
       "Chronic transfusion"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Primary and secondary stroke prevention."
     },
@@ -5968,7 +5968,7 @@
       "Stem cell transplant"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Curative; performed in Nigeria at a few centres."
     },
@@ -5978,7 +5978,7 @@
       "Glutamine"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Approved in the US to reduce crises; reduces oxidative stress."
     },
@@ -5986,7 +5986,7 @@
      "canonicalAnswer": "Crizanlizumab",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anti-P-selectin antibody; its efficacy has been questioned in later trials."
     },
@@ -6000,7 +6000,7 @@
       "Gene editing"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "CRISPR-based exa-cel reactivates HbF; approved in 2023 in the UK and US."
     }
@@ -6059,7 +6059,7 @@
       "Airway obstruction"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Airway emergency requiring immediate management."
     },
@@ -6069,7 +6069,7 @@
       "Respiratory distress"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Very fast breathing with severe chest indrawing or grunting."
     },
@@ -6080,7 +6080,7 @@
       "Weak fast pulse"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Cold hands, capillary refill over 3 seconds and weak fast pulse."
     },
@@ -6091,7 +6091,7 @@
       "Seizures"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Active convulsions need immediate treatment."
     },
@@ -6101,7 +6101,7 @@
       "Cyanosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Blue tongue or lips indicates severe hypoxaemia."
     },
@@ -6112,7 +6112,7 @@
       "Unresponsive"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Unresponsive or responsive only to pain on AVPU."
     },
@@ -6122,7 +6122,7 @@
       "Diarrhoea with severe dehydration"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Diarrhoea with lethargy, sunken eyes and very slow skin pinch."
     }
@@ -6178,7 +6178,7 @@
       "Petrol"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Often stored in drink bottles; aspiration pneumonitis is the main danger."
     },
@@ -6190,7 +6190,7 @@
       "Alkali"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Used in local soap making; causes oesophageal strictures."
     },
@@ -6202,7 +6202,7 @@
       "Sniper"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cholinergic crisis treated with atropine and pralidoxime."
     },
@@ -6212,7 +6212,7 @@
       "Acetaminophen"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Widely available; risk of hepatotoxicity."
     },
@@ -6223,7 +6223,7 @@
       "Native concoctions"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Traditional preparations may cause renal or hepatic injury."
     },
@@ -6233,7 +6233,7 @@
       "Sodium hypochlorite"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Common household irritant."
     },
@@ -6244,7 +6244,7 @@
       "CO poisoning"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Generators used indoors cause family poisonings."
     },
@@ -6255,7 +6255,7 @@
       "Ferrous sulphate"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Maternal supplements mistaken for sweets."
     },
@@ -6265,7 +6265,7 @@
       "Ethanol"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Children may drink spirits or be given alcohol-containing preparations."
     },
@@ -6275,7 +6275,7 @@
       "Button battery"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Oesophageal impaction causes burns within hours."
     },
@@ -6286,7 +6286,7 @@
       "Rodenticide"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A locally sold Nigerian rodenticide, often a carbamate or organophosphate."
     },
@@ -6354,7 +6354,7 @@
       "Endocardial cushion defect"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The classic cardiac lesion; around 40-50% have CHD."
     },
@@ -6364,7 +6364,7 @@
       "Floppy baby"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Prominent in the newborn period."
     },
@@ -6374,7 +6374,7 @@
       "Upslanting eyes"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Together with epicanthic folds."
     },
@@ -6385,7 +6385,7 @@
       "Single transverse palmar crease"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Seen in about half, but also in normal people."
     },
@@ -6396,7 +6396,7 @@
       "Developmental delay"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Usually mild to moderate."
     },
@@ -6406,7 +6406,7 @@
       "Double bubble"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Bilious vomiting with a double-bubble X-ray."
     },
@@ -6416,7 +6416,7 @@
       "Congenital hypothyroidism"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Requires lifelong screening."
     },
@@ -6424,7 +6424,7 @@
      "canonicalAnswer": "Sandal gap",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Wide gap between first and second toes."
     },
@@ -6438,7 +6438,7 @@
       "Acute megakaryoblastic leukaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Increased risk of ALL and especially AML-M7."
     },
@@ -6448,7 +6448,7 @@
       "Hirschsprung"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Aganglionic bowel causing delayed meconium."
     },
@@ -6456,7 +6456,7 @@
      "canonicalAnswer": "Atlantoaxial instability",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Risk of cord compression."
     },
@@ -6467,7 +6467,7 @@
       "Dementia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Extra APP gene copy on chromosome 21."
     },
@@ -6477,7 +6477,7 @@
       "OSA"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Midface hypoplasia and hypotonia."
     },
@@ -6485,7 +6485,7 @@
      "canonicalAnswer": "Brushfield spots",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Speckled iris spots."
     },
@@ -6496,7 +6496,7 @@
       "Transient myeloproliferative disorder"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Neonatal GATA1-mutant blast proliferation; usually resolves."
     },
@@ -6504,7 +6504,7 @@
      "canonicalAnswer": "Coeliac disease",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Increased risk."
     },
@@ -6570,7 +6570,7 @@
       "Trisomy 21"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "AVSD and VSD."
     },
@@ -6581,7 +6581,7 @@
       "Monosomy X"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Coarctation and bicuspid aortic valve."
     },
@@ -6592,7 +6592,7 @@
       "Velocardiofacial syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Conotruncal defects: tetralogy, truncus, interrupted aortic arch."
     },
@@ -6602,7 +6602,7 @@
       "Trisomy 18"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "VSD and polyvalvular disease."
     },
@@ -6612,7 +6612,7 @@
       "Trisomy 13"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "VSD, ASD and PDA."
     },
@@ -6622,7 +6622,7 @@
       "Congenital rubella"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "PDA and peripheral pulmonary stenosis."
     },
@@ -6632,7 +6632,7 @@
       "Williams-Beuren syndrome"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Supravalvular aortic stenosis."
     },
@@ -6640,7 +6640,7 @@
      "canonicalAnswer": "Noonan syndrome",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Dysplastic pulmonary stenosis and hypertrophic cardiomyopathy."
     },
@@ -6648,7 +6648,7 @@
      "canonicalAnswer": "Marfan syndrome",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Aortic root dilatation and mitral valve prolapse."
     },
@@ -6658,7 +6658,7 @@
       "Fetal alcohol spectrum disorder"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Septal defects."
     },
@@ -6668,7 +6668,7 @@
       "Heart-hand syndrome"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "ASD with thumb and radial anomalies (TBX5)."
     },
@@ -6676,7 +6676,7 @@
      "canonicalAnswer": "CHARGE syndrome",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Conotruncal defects with coloboma, choanal atresia and ear anomalies."
     },
@@ -6684,7 +6684,7 @@
      "canonicalAnswer": "Alagille syndrome",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Peripheral pulmonary stenosis and bile duct paucity."
     },
@@ -6694,7 +6694,7 @@
       "Maternal diabetes"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "TGA, VSD and hypertrophic cardiomyopathy."
     },
@@ -6756,7 +6756,7 @@
       "Congenital cataract"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Part of the classic triad with deafness and heart disease."
     },
@@ -6768,7 +6768,7 @@
       "Sensorineural hearing loss"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest single feature."
     },
@@ -6778,7 +6778,7 @@
       "PDA"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest cardiac lesion."
     },
@@ -6786,7 +6786,7 @@
      "canonicalAnswer": "Microcephaly",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "With intellectual disability."
     },
@@ -6797,7 +6797,7 @@
       "Low birth weight"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Infection impairs fetal growth."
     },
@@ -6807,7 +6807,7 @@
       "Hepatitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Part of the expanded rubella syndrome."
     },
@@ -6818,7 +6818,7 @@
       "Pulmonary artery stenosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Branch pulmonary artery narrowing."
     },
@@ -6829,7 +6829,7 @@
       "Rubella retinopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pigmentary retinal changes; vision usually preserved."
     },
@@ -6839,7 +6839,7 @@
       "Dermal erythropoiesis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Purpuric lesions from extramedullary haematopoiesis."
     },
@@ -6847,7 +6847,7 @@
      "canonicalAnswer": "Thrombocytopenia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Causes petechiae in the newborn."
     },
@@ -6855,7 +6855,7 @@
      "canonicalAnswer": "Microphthalmia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Small eyes."
     },
@@ -6865,7 +6865,7 @@
       "Congenital glaucoma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Less common than cataract."
     },
@@ -6876,7 +6876,7 @@
       "Radiolucent bone lesions"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Longitudinal metaphyseal striations."
     },
@@ -6886,7 +6886,7 @@
       "Type 1 diabetes"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A late-onset complication."
     },
@@ -6958,7 +6958,7 @@
       "Fever"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "An essential diagnostic criterion."
     },
@@ -6969,7 +6969,7 @@
       "Conjunctivitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Limbal-sparing, non-exudative."
     },
@@ -6981,7 +6981,7 @@
       "Red lips"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Red cracked lips and strawberry tongue."
     },
@@ -6991,7 +6991,7 @@
       "Rash"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Non-vesicular rash, often accentuated in the groin."
     },
@@ -7003,7 +7003,7 @@
       "Peeling fingers"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Oedema and erythema, then desquamation in week 2-3."
     },
@@ -7013,7 +7013,7 @@
       "Lymphadenopathy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Usually unilateral, at least 1.5 cm."
     },
@@ -7023,7 +7023,7 @@
       "Coronary aneurysm"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The key complication; IVIG reduces risk."
     },
@@ -7033,7 +7033,7 @@
       "Raised platelets"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Platelets rise in the second week."
     },
@@ -7044,7 +7044,7 @@
       "Raised ESR"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "High CRP and ESR support the diagnosis."
     },
@@ -7052,7 +7052,7 @@
      "canonicalAnswer": "Sterile pyuria",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Urethritis gives leucocytes without bacteria."
     },
@@ -7062,7 +7062,7 @@
       "Hydrops of the gallbladder"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Acute acalculous gallbladder distension."
     },
@@ -7121,7 +7121,7 @@
       "Severe acute malnutrition"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Common in untreated perinatal HIV."
     },
@@ -7132,7 +7132,7 @@
       "Thrush"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Persistent or recurrent thrush after the neonatal period."
     },
@@ -7144,7 +7144,7 @@
       "Pneumocystis jirovecii pneumonia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Severe hypoxaemic pneumonia peaking at 2-6 months."
     },
@@ -7154,7 +7154,7 @@
       "Recurrent chest infections"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Recurrent bacterial infections."
     },
@@ -7164,7 +7164,7 @@
       "Chronic diarrhoea"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Lasting 14 days or more."
     },
@@ -7174,7 +7174,7 @@
       "Lymphadenopathy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Persistent generalised lymph node enlargement."
     },
@@ -7184,7 +7184,7 @@
       "Splenomegaly"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Unexplained organomegaly."
     },
@@ -7195,7 +7195,7 @@
       "Parotid swelling"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilateral painless swelling."
     },
@@ -7205,7 +7205,7 @@
       "Shingles"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Shingles in a child suggests immunosuppression."
     },
@@ -7216,7 +7216,7 @@
       "HIV encephalopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "HIV encephalopathy causes loss of milestones and microcephaly."
     },
@@ -7227,7 +7227,7 @@
       "Chronic suppurative otitis media"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Persistent otitis media is common."
     },
@@ -7237,7 +7237,7 @@
       "LIP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic reticulonodular infiltrates with clubbing and parotid enlargement."
     },
@@ -7245,7 +7245,7 @@
      "canonicalAnswer": "Kaposi sarcoma",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rare in infants but HIV-defining."
     }

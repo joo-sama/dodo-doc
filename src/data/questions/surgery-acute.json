@@ -21,7 +21,7 @@
       "Lung collapse"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Traditionally blamed for early fever; the evidence linking it to pyrexia is weak, but it is commonly cited."
     },
@@ -33,7 +33,7 @@
       "Wound abscess"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Usually days 5-7; erythema, discharge and wound tenderness."
     },
@@ -45,7 +45,7 @@
       "CAUTI"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Linked to urinary catheters; common from day 3 onwards."
     },
@@ -59,7 +59,7 @@
       "Aspiration pneumonia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pain-limited coughing, aspiration and immobility predispose."
     },
@@ -69,7 +69,7 @@
       "DVT"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Low-grade fever with calf swelling, typically after the first postoperative week."
     },
@@ -79,7 +79,7 @@
       "PE"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fever, tachycardia, hypoxia and pleuritic pain in an immobile postoperative patient."
     },
@@ -89,7 +89,7 @@
       "Anastomotic dehiscence"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Classically days 5-7: fever, tachycardia, peritonism or ileus after bowel anastomosis."
     },
@@ -101,7 +101,7 @@
       "Subphrenic abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Swinging fever, often a week or more after surgery; confirm on CT or ultrasound."
     },
@@ -113,7 +113,7 @@
       "Cannula infection"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Peripheral or central line sites are an easily missed source."
     },
@@ -124,7 +124,7 @@
       "FNHTR"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fever during or soon after blood transfusion."
     },
@@ -137,7 +137,7 @@
       "Pseudomembranous colitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Antibiotic-associated diarrhoea with fever after perioperative antibiotics."
     },
@@ -148,7 +148,7 @@
       "Adverse drug reaction"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A diagnosis of exclusion, e.g. beta-lactams or anticonvulsants."
     },
@@ -159,7 +159,7 @@
       "Falciparum malaria"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "In endemic areas such as Nigeria, surgical stress and transfusion can unmask or transmit malaria."
     },
@@ -227,7 +227,7 @@
       "McBurney point"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Maximal tenderness one-third of the way from the ASIS to the umbilicus."
     },
@@ -235,7 +235,7 @@
      "canonicalAnswer": "Rovsing's sign",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Pressing the left iliac fossa causes pain in the right iliac fossa."
     },
@@ -245,7 +245,7 @@
       "Iliopsoas sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pain on passive hip extension suggests a retrocaecal appendix irritating psoas."
     },
@@ -256,7 +256,7 @@
       "Obturator test"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pain on internal rotation of the flexed hip suggests a pelvic appendix."
     },
@@ -267,7 +267,7 @@
       "Blumberg sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pain on sudden release of pressure indicates peritoneal irritation."
     },
@@ -277,7 +277,7 @@
       "Cough sign"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Increased abdominal pain on coughing."
     },
@@ -289,7 +289,7 @@
       "Heel strike test"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Pain when the patient drops from tiptoes onto the heels."
     },
@@ -359,7 +359,7 @@
       "Bands"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest cause in high-income settings after previous abdominal surgery."
     },
@@ -371,7 +371,7 @@
       "Incarcerated hernia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The leading cause in many African series, especially obstructed inguinal hernia."
     },
@@ -384,7 +384,7 @@
       "Carcinomatosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Primary small bowel tumours or peritoneal spread from other cancers."
     },
@@ -395,7 +395,7 @@
       "Stricturing Crohn disease"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fibrotic or inflammatory strictures, typically terminal ileum."
     },
@@ -403,7 +403,7 @@
      "canonicalAnswer": "Intussusception",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Adult intussusception usually has a pathological lead point such as a tumour."
     },
@@ -414,7 +414,7 @@
       "Midgut volvulus"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Twisting around a band or mesentery; common in some African settings."
     },
@@ -426,7 +426,7 @@
       "TB"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hyperplastic or stricturing ileocaecal TB is important in endemic regions."
     },
@@ -434,7 +434,7 @@
      "canonicalAnswer": "Gallstone ileus",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A large gallstone passes via a cholecystoenteric fistula and impacts at the ileocaecal valve."
     },
@@ -445,7 +445,7 @@
       "Trichobezoar"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Masses of vegetable matter or hair, especially after gastric surgery."
     },
@@ -457,7 +457,7 @@
       "Roundworm obstruction"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A mass of roundworms can obstruct the ileum, particularly in children in endemic areas."
     },
@@ -468,7 +468,7 @@
       "Post-radiation stricture"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fibrotic strictures after pelvic or abdominal radiotherapy."
     },
@@ -529,7 +529,7 @@
       "Richter hernia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Only part of the bowel wall circumference is trapped, so strangulation can occur without obstruction."
     },
@@ -539,7 +539,7 @@
       "Spigelian"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Through the linea semilunaris, usually at the arcuate line."
     },
@@ -549,7 +549,7 @@
       "Littre hernia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A hernia sac containing a Meckel's diverticulum."
     },
@@ -559,7 +559,7 @@
       "Amyand hernia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An inguinal hernia containing the appendix."
     },
@@ -570,7 +570,7 @@
       "W hernia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Two loops in the sac; the strangulated intervening loop lies inside the abdomen."
     },
@@ -581,7 +581,7 @@
       "Petit hernia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Through the inferior lumbar triangle."
     },
@@ -592,7 +592,7 @@
       "Grynfeltt-Lesshaft hernia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Through the superior lumbar triangle."
     },
@@ -602,7 +602,7 @@
       "Bochdalek"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Posterolateral congenital diaphragmatic hernia, usually left-sided."
     },
@@ -612,7 +612,7 @@
       "Morgagni"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anterior retrosternal congenital diaphragmatic hernia."
     },
@@ -703,7 +703,7 @@
       "Hypocalcemia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Parathyroid devascularisation or removal; perioral tingling and tetany."
     },
@@ -716,7 +716,7 @@
       "Hoarse voice"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Unilateral causes hoarseness; bilateral may cause stridor and airway obstruction."
     },
@@ -728,7 +728,7 @@
       "Haematoma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A tense neck haematoma can compress the airway and needs urgent clip and suture removal."
     },
@@ -738,7 +738,7 @@
       "Hypothyroid"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Inevitable after total thyroidectomy; lifelong levothyroxine is needed."
     },
@@ -749,7 +749,7 @@
       "EBSLN injury"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Loss of cricothyroid function reduces pitch range; important for singers."
     },
@@ -760,7 +760,7 @@
       "Thyroid crisis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Occurs if thyrotoxic patients are not rendered euthyroid preoperatively."
     },
@@ -770,7 +770,7 @@
       "Surgical site infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Uncommon in the neck but recognised."
     },
@@ -778,7 +778,7 @@
      "canonicalAnswer": "Tracheomalacia",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Airway collapse after removal of a long-standing large goitre; debated incidence."
     },
@@ -789,7 +789,7 @@
       "Keloid"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A particular cosmetic concern in patients of African descent."
     },
@@ -800,7 +800,7 @@
       "Chylous fistula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Mainly with lateral neck dissection on the left."
     },
@@ -864,7 +864,7 @@
       "Haemostat"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Straight or curved artery forceps used to clamp bleeding vessels."
     },
@@ -875,7 +875,7 @@
       "Allis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Toothed grasper for holding tissue such as fascia; traumatic to bowel."
     },
@@ -885,7 +885,7 @@
       "Babcock"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Atraumatic fenestrated grasper for bowel, appendix or fallopian tube."
     },
@@ -896,7 +896,7 @@
       "Kocher clamp"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Heavy toothed clamp for tough tissue."
     },
@@ -906,7 +906,7 @@
       "DeBakey"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Atraumatic dissecting forceps used in vascular surgery."
     },
@@ -916,7 +916,7 @@
       "Adson"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fine toothed forceps for skin edges."
     },
@@ -927,7 +927,7 @@
       "Lane's forceps"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Toothed tissue-holding forceps."
     },
@@ -937,7 +937,7 @@
       "Littlewood"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Toothed tissue forceps for skin edges and fascia."
     },
@@ -949,7 +949,7 @@
       "Sponge holder"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Used for skin preparation and holding swabs."
     },
@@ -960,7 +960,7 @@
       "Doyen clamp"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Non-crushing intestinal clamp used in bowel resection."
     },
@@ -1038,7 +1038,7 @@
      "canonicalAnswer": "Murphy's sign",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Inspiratory arrest on palpation of the right upper quadrant in acute cholecystitis."
     },
@@ -1049,7 +1049,7 @@
       "Courvoisier law"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A palpable gallbladder with painless jaundice is unlikely to be due to stones."
     },
@@ -1059,7 +1059,7 @@
       "Charcot triad"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fever, jaundice and RUQ pain in ascending cholangitis."
     },
@@ -1069,7 +1069,7 @@
       "Reynolds pentad"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Charcot's triad plus hypotension and confusion; suppurative cholangitis."
     },
@@ -1079,7 +1079,7 @@
       "Cullen sign"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Periumbilical bruising in severe haemorrhagic pancreatitis."
     },
@@ -1089,7 +1089,7 @@
       "Grey Turner's sign"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Flank bruising from retroperitoneal haemorrhage."
     },
@@ -1099,7 +1099,7 @@
       "Boas sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Hyperaesthesia below the right scapula in acute cholecystitis."
     },
@@ -1110,7 +1110,7 @@
       "Migratory thrombophlebitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Migratory thrombophlebitis associated with pancreatic cancer."
     },
@@ -1131,7 +1131,7 @@
       "Umbilical metastasis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Periumbilical metastatic deposit, e.g. from gastric or pancreatic cancer."
     }
@@ -1182,7 +1182,7 @@
       "PANCREAS"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Eight criteria within 48 hours; 3 or more predicts severe disease."
     },
@@ -1193,7 +1193,7 @@
       "Ranson score"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Criteria at admission and 48 hours, originally for alcoholic pancreatitis."
     },
@@ -1203,7 +1203,7 @@
       "Acute Physiology and Chronic Health Evaluation II"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "General ICU severity score; 8 or more suggests severe pancreatitis."
     },
@@ -1214,7 +1214,7 @@
       "Atlanta criteria"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Grades severity as mild, moderately severe or severe by organ failure and complications."
     },
@@ -1225,7 +1225,7 @@
       "Bedside Index for Severity in Acute Pancreatitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Simple five-item bedside score in the first 24 hours."
     },
@@ -1238,7 +1238,7 @@
       "Balthazar grade"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "CT grading of inflammation and necrosis."
     },
@@ -1248,7 +1248,7 @@
       "CRP"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "CRP above about 150 mg/L at 48 hours suggests severe disease."
     },
@@ -1258,7 +1258,7 @@
       "Marshall score"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Scores respiratory, renal and cardiovascular organ failure in the Atlanta classification."
     },
@@ -1269,7 +1269,7 @@
       "Sequential Organ Failure Assessment"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Organ failure score applicable in severe pancreatitis."
     },
@@ -1332,7 +1332,7 @@
      "canonicalAnswer": "Parastomal hernia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest late complication, especially with colostomies."
     },
@@ -1342,7 +1342,7 @@
       "Prolapse"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Bowel telescopes out through the stoma."
     },
@@ -1352,7 +1352,7 @@
       "Retraction"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The stoma sinks below skin level, causing leakage."
     },
@@ -1364,7 +1364,7 @@
       "Necrosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Early dusky or black stoma from inadequate blood supply."
     },
@@ -1375,7 +1375,7 @@
       "Stricture"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Narrowing at skin or fascial level."
     },
@@ -1387,7 +1387,7 @@
       "Irritant dermatitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Effluent leakage, especially from ileostomies."
     },
@@ -1398,7 +1398,7 @@
       "Dehydration"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ileostomy output above about 1.5-2 L/day causes dehydration and electrolyte loss."
     },
@@ -1409,7 +1409,7 @@
       "Low magnesium"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Recognised consequence of high-output ileostomy."
     },
@@ -1420,7 +1420,7 @@
       "Nephrolithiasis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic dehydration and acidic urine increase uric acid and oxalate stones with ileostomy."
     },
@@ -1441,7 +1441,7 @@
       "Peristomal pyoderma gangrenosum"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Painful peristomal ulceration, especially in inflammatory bowel disease."
     },
@@ -1452,7 +1452,7 @@
       "Psychological distress"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Altered body image and sexual function are common and under-recognised."
     }
@@ -1500,7 +1500,7 @@
       "Volvulus"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A surgical emergency until proven otherwise; risk of losing the whole midgut."
     },
@@ -1508,7 +1508,7 @@
      "canonicalAnswer": "Duodenal atresia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Double bubble on X-ray; associated with Down syndrome."
     },
@@ -1520,7 +1520,7 @@
       "Small bowel atresia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Usually from an intrauterine vascular accident; multiple dilated loops."
     },
@@ -1531,7 +1531,7 @@
       "Congenital aganglionic megacolon"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Delayed passage of meconium beyond 48 hours with distension."
     },
@@ -1539,7 +1539,7 @@
      "canonicalAnswer": "Meconium ileus",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Inspissated meconium obstructing the terminal ileum; strongly associated with cystic fibrosis."
     },
@@ -1547,7 +1547,7 @@
      "canonicalAnswer": "Annular pancreas",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pancreatic tissue encircling the duodenum."
     },
@@ -1557,7 +1557,7 @@
       "NEC"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Mainly in preterm infants; pneumatosis intestinalis on X-ray."
     },
@@ -1568,7 +1568,7 @@
       "Anorectal atresia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Found on perineal examination; often part of VACTERL association."
     },
@@ -1579,7 +1579,7 @@
       "Windsock deformity"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Incomplete obstruction; may present later."
     },
@@ -1589,7 +1589,7 @@
       "Obstructed inguinal hernia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Always examine the groins of a vomiting infant."
     },
@@ -1655,7 +1655,7 @@
       "PPU"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Sudden severe epigastric pain with a rigid abdomen; NSAIDs and H. pylori are risk factors."
     },
@@ -1666,7 +1666,7 @@
       "Enteric perforation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A major cause of peritonitis in Nigeria, usually in the second or third week of illness."
     },
@@ -1676,7 +1676,7 @@
       "Perforated appendix"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Untreated appendicitis may perforate and cause generalised peritonitis."
     },
@@ -1686,7 +1686,7 @@
       "Diverticular perforation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sigmoid perforation with purulent or faecal peritonitis."
     },
@@ -1697,7 +1697,7 @@
       "Colon cancer"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "At the tumour or proximally (caecal blowout) in obstructed colon."
     },
@@ -1708,7 +1708,7 @@
       "Bowel infarction"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Infarcted bowel becomes gangrenous and perforates."
     },
@@ -1716,7 +1716,7 @@
      "canonicalAnswer": "Toxic megacolon",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A complication of ulcerative colitis or C. difficile colitis."
     },
@@ -1727,7 +1727,7 @@
       "Fulminant amoebic colitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Necrotising amoebic colitis may perforate, particularly in tropical regions."
     },
@@ -1738,7 +1738,7 @@
       "Boerhaave"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Oesophageal rupture after forceful vomiting."
     },
@@ -1749,7 +1749,7 @@
       "Tuberculous perforation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Tuberculous ulcers in the ileum may perforate."
     },
@@ -1760,7 +1760,7 @@
       "Fish bone"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sharp objects such as fish bones perforate at points of narrowing."
     },
@@ -1826,7 +1826,7 @@
       "ASA"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Grades I-VI from healthy to brainstem dead; widely used but subjective."
     },
@@ -1838,7 +1838,7 @@
       "Lee criteria"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Six predictors of major cardiac complications after non-cardiac surgery."
     },
@@ -1848,7 +1848,7 @@
       "Physiological and Operative Severity Score for the enUmeration of Mortality and morbidity"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Combines physiological and operative scores to predict morbidity and mortality."
     },
@@ -1858,7 +1858,7 @@
       "Portsmouth POSSUM"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Portsmouth modification correcting POSSUM's overprediction of mortality."
     },
@@ -1869,7 +1869,7 @@
       "CPEX"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Anaerobic threshold and peak VO2 objectively measure functional capacity."
     },
@@ -1879,7 +1879,7 @@
       "Caprini risk assessment"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Venous thromboembolism risk model in surgical patients."
     },
@@ -1890,7 +1890,7 @@
       "NSQIP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "American College of Surgeons online risk calculator."
     },
@@ -1901,7 +1901,7 @@
       "Goldman criteria"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Original 1977 cardiac risk index, superseded by RCRI."
     },
@@ -1911,7 +1911,7 @@
       "DASI"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Questionnaire estimating functional capacity in METs."
     },
@@ -1932,7 +1932,7 @@
       "STOPBANG"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Screens for obstructive sleep apnoea before anaesthesia."
     },
@@ -1943,7 +1943,7 @@
       "Rockwood frailty scale"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Frailty strongly predicts poor outcome in older surgical patients."
     }
@@ -1997,7 +1997,7 @@
       "Tobacco"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The single most important risk factor for urothelial carcinoma."
     },
@@ -2010,7 +2010,7 @@
       "Schistosoma haematobium"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Chronic infection in endemic areas, including Nigeria, predisposes to squamous cell carcinoma."
     },
@@ -2025,7 +2025,7 @@
       "Dye industry"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Dye, rubber and leather workers; latency of decades."
     },
@@ -2035,7 +2035,7 @@
       "Male gender"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Men are affected about three to four times as often as women."
     },
@@ -2043,7 +2043,7 @@
      "canonicalAnswer": "Cyclophosphamide",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Acrolein metabolite causes haemorrhagic cystitis and bladder cancer; mesna reduces cystitis."
     },
@@ -2054,7 +2054,7 @@
       "Pelvic irradiation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "For example after prostate or cervical cancer radiotherapy."
     },
@@ -2065,7 +2065,7 @@
       "Chronic catheterisation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Chronic irritation predisposes to squamous cell carcinoma, e.g. spinal cord injury."
     },
@@ -2076,7 +2076,7 @@
       "Bladder calculi"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic mucosal irritation leading to squamous metaplasia."
     },
@@ -2086,7 +2086,7 @@
       "Analgesic abuse"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Historical analgesic linked to urothelial cancers."
     },
@@ -2096,7 +2096,7 @@
       "Arsenic"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Strong association in parts of Asia and South America."
     },
@@ -2163,7 +2163,7 @@
       "Loss of cremasteric reflex"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The cremasteric reflex is usually absent on the side of torsion."
     },
@@ -2173,7 +2173,7 @@
       "Prehn sign"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Elevating the testis relieves pain in epididymitis but not in torsion; unreliable alone."
     },
@@ -2185,7 +2185,7 @@
       "Elevated testis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The twisted cord shortens and pulls the testis upward."
     },
@@ -2198,7 +2198,7 @@
       "Horizontal lie"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A horizontal lie, including of the contralateral testis (Angell's sign), suggests a bell-clapper deformity."
     },
@@ -2206,7 +2206,7 @@
      "canonicalAnswer": "Blue dot sign",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A bluish nodule at the upper pole suggests torsion of the appendix testis, not the testis."
     },
@@ -2217,7 +2217,7 @@
       "Absent colour Doppler flow"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduced or absent intratesticular flow on colour Doppler ultrasound."
     },
@@ -2227,7 +2227,7 @@
       "Whirl sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Spiral twist of the spermatic cord on ultrasound; highly specific for torsion."
     }
@@ -2280,7 +2280,7 @@
       "Weddellite"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest stone type, radio-opaque."
     },
@@ -2292,7 +2292,7 @@
       "Infection stone"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Formed with urease-producing organisms such as Proteus; may form staghorn calculi."
     },
@@ -2302,7 +2302,7 @@
       "Urate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Radiolucent on plain film; associated with gout, acidic urine and tumour lysis."
     },
@@ -2314,7 +2314,7 @@
       "Apatite"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Associated with alkaline urine and renal tubular acidosis."
     },
@@ -2322,7 +2322,7 @@
      "canonicalAnswer": "Cystine",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Autosomal recessive cystinuria; hexagonal crystals."
     },
@@ -2332,7 +2332,7 @@
       "Ammonium acid urate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Typical of endemic childhood bladder stones in low-income settings."
     },
@@ -2340,7 +2340,7 @@
      "canonicalAnswer": "Xanthine",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Hereditary xanthinuria or allopurinol therapy in high urate turnover."
     },
@@ -2351,7 +2351,7 @@
       "Atazanavir"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Antiretroviral drug stones, radiolucent and often invisible even on CT."
     },
@@ -2436,7 +2436,7 @@
       "Acute compartment syndrome"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Pain out of proportion and on passive stretch; needs urgent fasciotomy."
     },
@@ -2444,7 +2444,7 @@
      "canonicalAnswer": "Malunion",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Healing in an abnormal position."
     },
@@ -2454,7 +2454,7 @@
       "Nonunion"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Failure to heal; may be hypertrophic or atrophic."
     },
@@ -2462,7 +2462,7 @@
      "canonicalAnswer": "Delayed union",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Healing slower than expected for the bone and fracture type."
     },
@@ -2472,7 +2472,7 @@
       "Fat embolism"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hypoxia, confusion and petechiae 24-72 hours after femoral fractures."
     },
@@ -2483,7 +2483,7 @@
       "Osteonecrosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Classically femoral head, scaphoid and talus."
     },
@@ -2494,7 +2494,7 @@
       "Bone infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Especially after open fractures."
     },
@@ -2506,7 +2506,7 @@
       "Deep vein thrombosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Immobility and injury promote thrombosis."
     },
@@ -2517,7 +2517,7 @@
       "Radial nerve palsy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "For example radial nerve with humeral shaft fractures."
     },
@@ -2528,7 +2528,7 @@
       "Haemorrhage"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Femoral and pelvic fractures can lose litres of blood."
     },
@@ -2538,7 +2538,7 @@
       "Volkmann contracture"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Late sequel of untreated forearm compartment syndrome; also seen after tight traditional bone-setter splints."
     },
@@ -2551,7 +2551,7 @@
       "Algodystrophy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Disproportionate pain, swelling and trophic changes after injury."
     },
@@ -2561,7 +2561,7 @@
       "Heterotopic ossification"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ectopic bone formation in muscle, classically around the elbow."
     },
@@ -2571,7 +2571,7 @@
       "Gangrene"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A tragic complication of tight splinting by traditional bone-setters, common in Nigerian series."
     },
@@ -2581,7 +2581,7 @@
       "Secondary osteoarthritis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "After intra-articular fractures or malunion."
     },
@@ -2592,7 +2592,7 @@
       "Growth disturbance"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Physeal injuries in children can cause shortening or angular deformity."
     },
@@ -2648,7 +2648,7 @@
       "Colles fracture"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Distal radius with dorsal displacement after a fall on an outstretched hand."
     },
@@ -2659,7 +2659,7 @@
       "Reverse Colles fracture"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Distal radius with volar displacement."
     },
@@ -2669,7 +2669,7 @@
       "Barton fracture"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Intra-articular distal radius fracture with carpal subluxation."
     },
@@ -2679,7 +2679,7 @@
       "Monteggia fracture-dislocation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Proximal ulna fracture with radial head dislocation."
     },
@@ -2689,7 +2689,7 @@
       "Galeazzi fracture-dislocation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Distal radial shaft fracture with distal radioulnar joint dislocation."
     },
@@ -2699,7 +2699,7 @@
       "Bennett fracture"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Intra-articular two-part fracture of the base of the thumb metacarpal."
     },
@@ -2707,7 +2707,7 @@
      "canonicalAnswer": "Rolando fracture",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Comminuted intra-articular fracture of the thumb metacarpal base."
     },
@@ -2719,7 +2719,7 @@
       "Radial styloid fracture"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Radial styloid fracture, historically from car starting handles."
     },
@@ -2729,7 +2729,7 @@
       "Hill-Sachs"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Posterolateral humeral head impaction fracture from anterior dislocation."
     },
@@ -2739,7 +2739,7 @@
       "Essex-Lopresti fracture"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Radial head fracture with interosseous membrane disruption and DRUJ injury."
     },
@@ -2804,7 +2804,7 @@
       "Sequestra"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A fragment of dead bone separated from living bone."
     },
@@ -2812,7 +2812,7 @@
      "canonicalAnswer": "Involucrum",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "New periosteal bone forming a sheath around the sequestrum."
     },
@@ -2823,7 +2823,7 @@
       "Sinus"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Chronic pus drainage to the skin."
     },
@@ -2833,7 +2833,7 @@
       "Cloacae"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "An opening in the involucrum through which pus drains."
     },
@@ -2843,7 +2843,7 @@
       "Periosteal new bone"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Seen on plain radiograph."
     },
@@ -2851,7 +2851,7 @@
      "canonicalAnswer": "Pathological fracture",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Weakened bone fractures with minimal trauma."
     },
@@ -2861,7 +2861,7 @@
       "Brodie abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A walled-off subacute abscess, typically in the tibial metaphysis."
     },
@@ -2872,7 +2872,7 @@
       "Squamous cell carcinoma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Squamous cell carcinoma arising in a long-standing sinus tract."
     },
@@ -2883,7 +2883,7 @@
       "Limb shortening"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "From physeal damage in children."
     },
@@ -2894,7 +2894,7 @@
       "Amyloidosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic inflammation causes AA amyloid, presenting with nephrotic syndrome."
     },
@@ -2904,7 +2904,7 @@
       "Anaemia of inflammation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic inflammation suppresses erythropoiesis."
     }
@@ -2951,7 +2951,7 @@
       "Mastoid ecchymosis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Bruising over the mastoid process, often delayed by 24-48 hours."
     },
@@ -2963,7 +2963,7 @@
       "Bilateral periorbital haematoma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Anterior cranial fossa fracture; bruising confined to the orbital margin."
     },
@@ -2974,7 +2974,7 @@
       "Cerebrospinal fluid rhinorrhoea"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Anterior cranial fossa fracture with dural tear."
     },
@@ -2985,7 +2985,7 @@
       "Cerebrospinal fluid otorrhoea"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Middle cranial fossa or petrous temporal fracture."
     },
@@ -2995,7 +2995,7 @@
       "Blood behind the eardrum"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Blood behind an intact tympanic membrane."
     },
@@ -3006,7 +3006,7 @@
       "Target sign"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Blood-stained CSF on gauze separates into a central red spot with a clear ring."
     },
@@ -3017,7 +3017,7 @@
       "CN VII palsy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Petrous temporal bone fracture, especially transverse."
     },
@@ -3028,7 +3028,7 @@
       "Deafness"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "From petrous temporal fracture involving the cochlea or nerve VIII."
     },
@@ -3039,7 +3039,7 @@
       "Loss of smell"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Cribriform plate fracture shears the olfactory filaments."
     },
@@ -3049,7 +3049,7 @@
       "Subconjunctival haemorrhage"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Blood tracking forward from an orbital roof fracture has no visible posterior edge."
     },
@@ -3106,7 +3106,7 @@
       "Subfalcine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The cingulate gyrus herniates beneath the falx; may compress the anterior cerebral artery."
     },
@@ -3117,7 +3117,7 @@
       "Uncal"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Medial temporal lobe compresses CN III: ipsilateral fixed dilated pupil."
     },
@@ -3129,7 +3129,7 @@
       "Tonsillar"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Cerebellar tonsils through the foramen magnum compress the medulla."
     },
@@ -3140,7 +3140,7 @@
       "Descending transtentorial herniation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Downward displacement of the diencephalon and brainstem; Duret haemorrhages may follow."
     },
@@ -3151,7 +3151,7 @@
       "Upward transtentorial herniation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Posterior fossa masses push the cerebellum upward through the tentorial notch."
     },
@@ -3162,7 +3162,7 @@
       "Transcranial herniation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Brain extrudes through a skull defect such as a craniectomy."
     },
@@ -3173,7 +3173,7 @@
       "Alar herniation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Frontal or temporal lobe displaced over the sphenoid ridge."
     },
@@ -3238,7 +3238,7 @@
       "Intercostal vessel injury"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Inserting just above the rib avoids the neurovascular bundle."
     },
@@ -3248,7 +3248,7 @@
       "Subcutaneous emphysema"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Air tracks into soft tissues, often with blocked or misplaced drains."
     },
@@ -3260,7 +3260,7 @@
       "Drain site infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pleural or site infection, more likely with prolonged drainage."
     },
@@ -3273,7 +3273,7 @@
       "Subcutaneous placement"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Tubes may sit subcutaneously, in a fissure or fall out."
     },
@@ -3284,7 +3284,7 @@
       "Lung puncture"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Especially with trocar insertion or pleural adhesions."
     },
@@ -3294,7 +3294,7 @@
       "Re-expansion oedema"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "After rapid drainage of a large effusion or long-standing pneumothorax."
     },
@@ -3306,7 +3306,7 @@
       "Diaphragm injury"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Low insertion below the safe triangle risks liver, spleen or diaphragm."
     },
@@ -3317,7 +3317,7 @@
       "Chronic pain"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Injury to the intercostal nerve causes persistent chest wall pain."
     },
@@ -3327,7 +3327,7 @@
       "Vasovagal syncope"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Pleural manipulation can trigger bradycardia and hypotension."
     },
@@ -3338,7 +3338,7 @@
       "Arrhythmia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rare but potentially fatal, especially left-sided trocar insertion."
     },
@@ -3391,7 +3391,7 @@
      "canonicalAnswer": "Pain",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Sudden severe pain, often the earliest symptom."
     },
@@ -3399,7 +3399,7 @@
      "canonicalAnswer": "Pallor",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A white limb that later becomes mottled."
     },
@@ -3409,7 +3409,7 @@
       "Absent pulses"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Distal pulses are lost."
     },
@@ -3420,7 +3420,7 @@
       "Cold limb"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The limb cools to ambient temperature."
     },
@@ -3431,7 +3431,7 @@
       "Sensory loss"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sensory loss indicates threatened viability."
     },
@@ -3442,7 +3442,7 @@
       "Weakness"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Motor loss indicates advanced ischaemia needing immediate revascularisation."
     },
@@ -3453,7 +3453,7 @@
       "Non-blanching mottling"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Non-blanching staining suggests irreversible ischaemia."
     },
@@ -3463,7 +3463,7 @@
       "Calf tenderness"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tender, swollen muscle suggests muscle necrosis or compartment syndrome."
     },
@@ -3473,7 +3473,7 @@
       "Prolonged capillary refill"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Slow refill reflects poor perfusion."
     },
@@ -3484,7 +3484,7 @@
       "Woody muscles"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Late feature of irreversible ischaemia; amputation is usually required."
     }
@@ -3537,7 +3537,7 @@
       "Ruptured aneurysm"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Risk rises sharply above 5.5 cm diameter; high mortality."
     },
@@ -3549,7 +3549,7 @@
       "Blue toe syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Mural thrombus embolises to the lower limbs."
     },
@@ -3560,7 +3560,7 @@
       "Thrombosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Sudden occlusion causes bilateral leg ischaemia."
     },
@@ -3570,7 +3570,7 @@
       "Aortoduodenal fistula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Herald GI bleed then massive haemorrhage; more often after aortic grafting."
     },
@@ -3578,7 +3578,7 @@
      "canonicalAnswer": "Aortocaval fistula",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rupture into the IVC causes high-output cardiac failure and leg oedema."
     },
@@ -3589,7 +3589,7 @@
       "Retroperitoneal fibrosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Especially with inflammatory aneurysms."
     },
@@ -3599,7 +3599,7 @@
       "Vertebral body erosion"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic pressure erosion causes back pain."
     },
@@ -3669,7 +3669,7 @@
       "Granulation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Leaving the wound open to granulate and contract."
     },
@@ -3680,7 +3680,7 @@
       "Primary intention"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Edges sutured together directly."
     },
@@ -3690,7 +3690,7 @@
       "Tertiary intention"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Closure after a few days once contamination is controlled."
     },
@@ -3702,7 +3702,7 @@
       "Thiersch graft"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Epidermis and part of the dermis; takes well but contracts."
     },
@@ -3713,7 +3713,7 @@
       "Wolfe graft"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Whole dermis; better cosmesis, less contraction."
     },
@@ -3725,7 +3725,7 @@
       "Advancement flap"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Adjacent tissue with its own blood supply moved into the defect."
     },
@@ -3736,7 +3736,7 @@
       "Distant flap"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tissue on a named pedicle, e.g. latissimus dorsi or pectoralis major flap."
     },
@@ -3747,7 +3747,7 @@
       "Microvascular free flap"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Tissue moved with vessels anastomosed microsurgically at the recipient site."
     },
@@ -3757,7 +3757,7 @@
       "Tissue expander"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Gradual expansion of nearby skin to provide like-for-like cover."
     },
@@ -3769,7 +3769,7 @@
       "Vacuum-assisted closure"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Promotes granulation and reduces wound size."
     },
@@ -3833,7 +3833,7 @@
      "canonicalAnswer": "Tension pneumothorax",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Clinical diagnosis; decompress immediately then insert a chest drain."
     },
@@ -3843,7 +3843,7 @@
       "Pericardial tamponade"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Beck's triad; FAST helps; pericardiocentesis or thoracotomy."
     },
@@ -3851,7 +3851,7 @@
      "canonicalAnswer": "Airway obstruction",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "From laryngeal injury, posterior sternoclavicular dislocation or blood and debris."
     },
@@ -3861,7 +3861,7 @@
       "Sucking chest wound"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cover with a three-sided or vented dressing, then a chest drain away from the wound."
     },
@@ -3869,7 +3869,7 @@
      "canonicalAnswer": "Massive haemothorax",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Over 1500 mL blood initially; may need thoracotomy."
     },
@@ -3879,7 +3879,7 @@
       "Flail segment"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Part of the classic \"lethal six\"; ATLS 10th edition discusses it with pulmonary contusion in the secondary survey."
     },
@@ -3891,7 +3891,7 @@
       "Tracheal injury"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Persistent air leak after drainage, haemoptysis and surgical emphysema."
     },
@@ -3901,7 +3901,7 @@
       "Traumatic cardiac arrest"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "ATLS lists it among primary survey thoracic conditions; address reversible causes."
     }
@@ -3958,7 +3958,7 @@
       "Cullen sign"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Periumbilical bruising, e.g. haemorrhagic pancreatitis or ruptured ectopic pregnancy."
     },
@@ -3969,7 +3969,7 @@
       "Flank bruising"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Flank ecchymosis from retroperitoneal blood."
     },
@@ -3979,7 +3979,7 @@
       "Kehr sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Left shoulder tip pain from diaphragmatic irritation by splenic haemorrhage."
     },
@@ -3989,7 +3989,7 @@
       "Seat belt bruising"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Abdominal wall bruising predicting hollow viscus and lumbar spine (Chance) injuries."
     },
@@ -3999,7 +3999,7 @@
       "Ballance sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fixed dullness in the left flank with shifting dullness on the right in splenic rupture."
     },
@@ -4009,7 +4009,7 @@
       "Fox's sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Ecchymosis over the inguinal ligament from retroperitoneal haemorrhage."
     },
@@ -4070,7 +4070,7 @@
       "TXA"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Give within 3 hours of injury (CRASH-2)."
     },
@@ -4081,7 +4081,7 @@
       "Pressure dressing"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Simple external haemorrhage control comes first."
     },
@@ -4089,7 +4089,7 @@
      "canonicalAnswer": "Tourniquet",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "For catastrophic limb haemorrhage."
     },
@@ -4099,7 +4099,7 @@
       "Hypotensive resuscitation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Target a lower systolic pressure until bleeding is controlled; avoid in head injury."
     },
@@ -4109,7 +4109,7 @@
       "Pelvic splint"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduces pelvic volume and bleeding in pelvic fractures."
     },
@@ -4120,7 +4120,7 @@
       "Warmed fluids"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hypothermia worsens coagulopathy (lethal triad)."
     },
@@ -4132,7 +4132,7 @@
       "Massive transfusion protocol"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Red cells, plasma and platelets in near-equal ratios."
     },
@@ -4143,7 +4143,7 @@
       "Minimal crystalloid"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Large volumes dilute clotting factors and worsen acidosis."
     },
@@ -4153,7 +4153,7 @@
       "Damage control laparotomy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Abbreviated surgery to stop bleeding and contamination, then ICU, then definitive repair."
     },
@@ -4164,7 +4164,7 @@
       "Calcium chloride"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Citrate in blood products causes hypocalcaemia, the fourth corner of the \"lethal diamond\"."
     },
@@ -4175,7 +4175,7 @@
       "Fibrinogen concentrate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fibrinogen falls early in major haemorrhage."
     },
@@ -4187,7 +4187,7 @@
       "Thromboelastography"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Point-of-care testing guides targeted product replacement."
     },
@@ -4198,7 +4198,7 @@
       "Embolisation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Endovascular control of pelvic or solid-organ bleeding."
     },
@@ -4208,7 +4208,7 @@
       "Whole blood"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Increasingly used, and often the only product available in resource-limited settings."
     },
@@ -4270,7 +4270,7 @@
       "Burn shock"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Capillary leak causes massive fluid loss in the first 24-48 hours."
     },
@@ -4281,7 +4281,7 @@
       "Wound infection"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The leading cause of late death in burns."
     },
@@ -4291,7 +4291,7 @@
       "Scar contracture"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Especially across joints, a major cause of disability in Nigeria."
     },
@@ -4302,7 +4302,7 @@
       "Smoke inhalation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Airway oedema may need early intubation."
     },
@@ -4312,7 +4312,7 @@
       "Hypertrophic scar"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Raised scar confined to the burn margins."
     },
@@ -4322,7 +4322,7 @@
       "Keloid scar"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Scar extending beyond the original wound; more common in people of African descent."
     },
@@ -4333,7 +4333,7 @@
       "Renal failure"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "From hypovolaemia, myoglobin or sepsis."
     },
@@ -4341,7 +4341,7 @@
      "canonicalAnswer": "Hypothermia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Loss of skin barrier and large exposed areas."
     },
@@ -4351,7 +4351,7 @@
       "CO poisoning"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pulse oximetry is falsely normal; measure carboxyhaemoglobin."
     },
@@ -4362,7 +4362,7 @@
       "Extremity compartment syndrome"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Circumferential full-thickness burns need escharotomy."
     },
@@ -4373,7 +4373,7 @@
       "Stress ulcer"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Stress ulceration of the stomach or duodenum."
     },
@@ -4383,7 +4383,7 @@
       "Acute respiratory distress syndrome"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From inhalation injury, sepsis or massive resuscitation."
     },
@@ -4393,7 +4393,7 @@
       "Hydrogen cyanide poisoning"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "From burning plastics in enclosed spaces; lactic acidosis."
     },
@@ -4403,7 +4403,7 @@
       "Myoglobinuria"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Especially high-voltage electrical burns."
     },
@@ -4414,7 +4414,7 @@
       "Hypermetabolism"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised energy expenditure for months; muscle wasting."
     },
@@ -4422,7 +4422,7 @@
      "canonicalAnswer": "Abdominal compartment syndrome",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "From massive fluid resuscitation (\"fluid creep\")."
     },
@@ -4432,7 +4432,7 @@
       "Marjolin ulcer"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Squamous cell carcinoma in a chronic burn scar, years later."
     },
@@ -4489,7 +4489,7 @@
       "Baxter formula"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "4 mL x kg x %TBSA Hartmann's in 24 hours; half in the first 8 hours from the burn."
     },
@@ -4499,7 +4499,7 @@
       "Modified Brooke"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "2 mL x kg x %TBSA crystalloid; used in some US centres."
     },
@@ -4510,7 +4510,7 @@
       "Muir and Barclay"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Colloid-based formula historically used in the UK."
     },
@@ -4520,7 +4520,7 @@
       "Original Brooke formula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Original formula combining crystalloid, colloid and dextrose."
     },
@@ -4530,7 +4530,7 @@
       "Shriners Galveston formula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Paediatric formula based on body surface area."
     },
@@ -4623,7 +4623,7 @@
       "Sux"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The only depolarising neuromuscular blocker and a potent trigger."
     },
@@ -4631,7 +4631,7 @@
      "canonicalAnswer": "Halothane",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Classic trigger, still used in some low-resource settings."
     },
@@ -4639,7 +4639,7 @@
      "canonicalAnswer": "Sevoflurane",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Commonest volatile agent today; a recognised trigger."
     },
@@ -4647,7 +4647,7 @@
      "canonicalAnswer": "Isoflurane",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "All potent volatile agents can trigger MH."
     },
@@ -4655,7 +4655,7 @@
      "canonicalAnswer": "Desflurane",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Also a volatile trigger."
     },
@@ -4663,7 +4663,7 @@
      "canonicalAnswer": "Enflurane",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An older volatile agent."
     },
@@ -4673,7 +4673,7 @@
       "Penthrox"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Used as an inhaled analgesic; a theoretical trigger and contraindicated in MH susceptibility."
     },
@@ -4741,7 +4741,7 @@
       "Mallampati"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Oropharyngeal view with mouth open and tongue protruded, classes I-IV."
     },
@@ -4751,7 +4751,7 @@
       "Patil test"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Less than about 6.5 cm suggests difficult laryngoscopy."
     },
@@ -4762,7 +4762,7 @@
       "Inter-incisor gap"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Less than about 3 cm suggests difficulty."
     },
@@ -4773,7 +4773,7 @@
       "Neck mobility"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduced extension limits alignment for laryngoscopy."
     },
@@ -4781,7 +4781,7 @@
      "canonicalAnswer": "Sternomental distance",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Less than about 12.5 cm with full extension predicts difficulty."
     },
@@ -4792,7 +4792,7 @@
       "Prognathism test"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Inability to protrude lower incisors beyond upper incisors."
     },
@@ -4802,7 +4802,7 @@
       "ULBT"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ability to bite the upper lip with lower incisors."
     },
@@ -4812,7 +4812,7 @@
       "LEMON"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Look, Evaluate 3-3-2, Mallampati, Obstruction, Neck mobility."
     },
@@ -4822,7 +4822,7 @@
       "Wilson score"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Combines weight, head and neck movement, jaw movement, receding mandible and buck teeth."
     },
@@ -4833,7 +4833,7 @@
       "Airway alert"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The best single predictor of future difficulty."
     },
@@ -4854,7 +4854,7 @@
       "Airway ultrasound"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Emerging point-of-care airway assessment."
     }
@@ -4898,7 +4898,7 @@
      "canonicalAnswer": "Hypotension",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Sympathetic blockade causes vasodilatation; common in caesarean section."
     },
@@ -4909,7 +4909,7 @@
       "Spinal headache"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Postural headache from CSF leak; epidural blood patch if persistent."
     },
@@ -4917,7 +4917,7 @@
      "canonicalAnswer": "Bradycardia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Block of cardioaccelerator fibres (T1-T4) and reduced venous return."
     },
@@ -4928,7 +4928,7 @@
       "Vomiting"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often a sign of hypotension."
     },
@@ -4936,7 +4936,7 @@
      "canonicalAnswer": "Urinary retention",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sacral parasympathetic blockade."
     },
@@ -4948,7 +4948,7 @@
       "Total spinal anaesthesia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Respiratory failure, bradycardia and loss of consciousness."
     },
@@ -4956,7 +4956,7 @@
      "canonicalAnswer": "Shivering",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Common, especially during caesarean section."
     },
@@ -4966,7 +4966,7 @@
       "Itching"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Usually from intrathecal opioids."
     },
@@ -4977,7 +4977,7 @@
       "Vertebral canal haematoma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rare but devastating; risk increased by anticoagulants."
     },
@@ -4987,7 +4987,7 @@
       "Bacterial meningitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rare, from breach of asepsis."
     },
@@ -4998,7 +4998,7 @@
       "Neurological injury"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Paraesthesia on needle insertion warrants needle withdrawal."
     },
@@ -5009,7 +5009,7 @@
       "Transient radicular irritation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Buttock and leg pain, classically after intrathecal lidocaine."
     },
@@ -5017,7 +5017,7 @@
      "canonicalAnswer": "Cauda equina syndrome",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Associated with maldistribution of local anaesthetic, e.g. via microcatheters."
     },
@@ -5075,7 +5075,7 @@
       "Xylocaine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The most widely used amide; also a class Ib antiarrhythmic."
     },
@@ -5085,7 +5085,7 @@
       "Marcaine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Long-acting and the most cardiotoxic; used for spinals."
     },
@@ -5095,7 +5095,7 @@
       "Chirocaine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The S-enantiomer of bupivacaine; less cardiotoxic."
     },
@@ -5105,7 +5105,7 @@
       "Naropin"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Long-acting with less motor block and cardiotoxicity."
     },
@@ -5115,7 +5115,7 @@
       "Citanest"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Used in Bier's block; can cause methaemoglobinaemia."
     },
@@ -5123,7 +5123,7 @@
      "canonicalAnswer": "Mepivacaine",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Intermediate-acting amide, common in dentistry."
     },
@@ -5133,7 +5133,7 @@
       "Septocaine"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Dental amide with an ester side chain, partly metabolised by plasma esterases."
     },
@@ -5208,7 +5208,7 @@
       "Esmeron"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Fast onset aminosteroid; reversible with sugammadex; used in modified RSI."
     },
@@ -5218,7 +5218,7 @@
       "Tracrium"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Benzylisoquinolinium undergoing Hofmann elimination; histamine release."
     },
@@ -5228,7 +5228,7 @@
       "Norcuron"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Aminosteroid; also reversed by sugammadex."
     },
@@ -5238,7 +5238,7 @@
       "Nimbex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hofmann elimination with less histamine release; useful in organ failure."
     },
@@ -5248,7 +5248,7 @@
       "Pavulon"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Long-acting aminosteroid with vagolytic tachycardia."
     },
@@ -5258,7 +5258,7 @@
       "Mivacron"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Short-acting; metabolised by plasma cholinesterase."
     },
@@ -5269,7 +5269,7 @@
       "Curare"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The prototype, derived from curare arrow poison."
     },
@@ -5348,7 +5348,7 @@
       "Septic shock"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest indirect cause."
     },
@@ -5359,7 +5359,7 @@
       "COVID-19 pneumonia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The commonest direct cause."
     },
@@ -5371,7 +5371,7 @@
       "Mendelson's syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Direct chemical injury to the lung."
     },
@@ -5382,7 +5382,7 @@
       "Trauma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Through shock, contusion and transfusion."
     },
@@ -5392,7 +5392,7 @@
       "Pancreatitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Systemic inflammation damages the alveolar-capillary membrane."
     },
@@ -5403,7 +5403,7 @@
       "Transfusion-related acute lung injury"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Antibody-mediated or volume-related lung injury."
     },
@@ -5414,7 +5414,7 @@
       "Inhalation injury"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Direct inhalation injury and systemic inflammation."
     },
@@ -5424,7 +5424,7 @@
       "Lung contusion"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Direct parenchymal injury from blunt chest trauma."
     },
@@ -5434,7 +5434,7 @@
       "Drowning"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Aspirated water damages surfactant."
     },
@@ -5444,7 +5444,7 @@
       "Fat embolism syndrome"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "After long bone fractures."
     },
@@ -5455,7 +5455,7 @@
       "Falciparum malaria"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A cause of ARDS in endemic areas such as Nigeria, sometimes after treatment starts."
     },
@@ -5463,7 +5463,7 @@
      "canonicalAnswer": "Amniotic fluid embolism",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Obstetric catastrophe with ARDS and DIC."
     },
@@ -5484,7 +5484,7 @@
       "Post-bypass lung injury"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Systemic inflammatory response to the circuit."
     }
@@ -5538,7 +5538,7 @@
       "NEWS"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "UK ward track-and-trigger score using six physiological parameters plus consciousness."
     },
@@ -5549,7 +5549,7 @@
       "Quick Sequential Organ Failure Assessment"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Respiratory rate 22 or more, altered mentation, SBP 100 or less."
     },
@@ -5560,7 +5560,7 @@
       "Sequential Organ Failure Assessment"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A 2-point rise defines organ dysfunction in Sepsis-3."
     },
@@ -5570,7 +5570,7 @@
       "Acute Physiology and Chronic Health Evaluation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Worst values in the first 24 hours predict ICU mortality."
     },
@@ -5581,7 +5581,7 @@
       "SAPS"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "European ICU mortality prediction score."
     },
@@ -5591,7 +5591,7 @@
       "MEWS"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Earlier track-and-trigger tool."
     },
@@ -5601,7 +5601,7 @@
       "MPM"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "ICU mortality model usable at admission."
     },
@@ -5612,7 +5612,7 @@
       "Systemic inflammatory response syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Former basis of sepsis definitions; sensitive but non-specific."
     },
@@ -5622,7 +5622,7 @@
       "ICNARC"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "UK ICU risk-adjustment model."
     },
@@ -5645,7 +5645,7 @@
       "Marshall MODS"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Scores six organ systems."
     }
@@ -5701,7 +5701,7 @@
       "Low blood pressure"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Part of Beck's triad, reflecting reduced stroke volume."
     },
@@ -5713,7 +5713,7 @@
       "Elevated JVP"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Part of Beck's triad; may be absent if hypovolaemic."
     },
@@ -5724,7 +5724,7 @@
       "Distant heart sounds"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The third component of Beck's triad."
     },
@@ -5734,7 +5734,7 @@
       "Paradoxical pulse"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Inspiratory fall in systolic pressure greater than 10 mmHg."
     },
@@ -5742,7 +5742,7 @@
      "canonicalAnswer": "Tachycardia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Compensates for a fixed, reduced stroke volume."
     },
@@ -5750,7 +5750,7 @@
      "canonicalAnswer": "Electrical alternans",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Beat-to-beat QRS amplitude variation from the heart swinging in fluid."
     },
@@ -5761,7 +5761,7 @@
       "Small QRS complexes"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fluid dampens ECG voltages."
     },
@@ -5773,7 +5773,7 @@
       "Chamber collapse"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Echocardiographic hallmark of tamponade physiology."
     },
@@ -5784,7 +5784,7 @@
       "IVC plethora"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised right-sided pressures prevent inspiratory IVC collapse."
     },
@@ -5794,7 +5794,7 @@
       "Loss of y descent"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Impaired early diastolic filling abolishes the y descent of the JVP."
     },
@@ -5862,7 +5862,7 @@
       "Ferrous sulphate"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Charged metals are poorly adsorbed; consider desferrioxamine."
     },
@@ -5870,7 +5870,7 @@
      "canonicalAnswer": "Lithium",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Not adsorbed; haemodialysis for severe toxicity."
     },
@@ -5880,7 +5880,7 @@
       "Alcohol"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Small alcohol molecules are rapidly absorbed and poorly bound."
     },
@@ -5888,7 +5888,7 @@
      "canonicalAnswer": "Methanol",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Treat with fomepizole or ethanol and haemodialysis."
     },
@@ -5900,7 +5900,7 @@
       "Petrol"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Common childhood poisoning in Nigeria; charcoal does not help and vomiting risks aspiration pneumonitis."
     },
@@ -5913,7 +5913,7 @@
       "Caustic soda"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Charcoal obscures endoscopy and does not bind them."
     },
@@ -5923,7 +5923,7 @@
       "Antifreeze"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Toxic alcohol; treat with fomepizole."
     },
@@ -5935,7 +5935,7 @@
       "Arsenic"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Poorly adsorbed; chelation is used instead."
     },
@@ -5945,7 +5945,7 @@
       "Potassium chloride"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Ionised salts are not adsorbed."
     },
@@ -6019,7 +6019,7 @@
      "canonicalAnswer": "Hypoxia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Ensure airway, oxygen and ventilation."
     },
@@ -6030,7 +6030,7 @@
       "Hypovolemia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Give fluids or blood and control bleeding."
     },
@@ -6038,7 +6038,7 @@
      "canonicalAnswer": "Hypothermia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Rewarm; \"not dead until warm and dead\"."
     },
@@ -6046,7 +6046,7 @@
      "canonicalAnswer": "Tension pneumothorax",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Needle or finger thoracostomy."
     },
@@ -6056,7 +6056,7 @@
       "Tamponade"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Pericardiocentesis or resuscitative thoracotomy in trauma."
     },
@@ -6066,7 +6066,7 @@
       "High potassium"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Give calcium, insulin-glucose and salbutamol."
     },
@@ -6078,7 +6078,7 @@
       "Acute coronary syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Consider percutaneous coronary intervention."
     },
@@ -6089,7 +6089,7 @@
       "Pulmonary thrombosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Consider thrombolysis and prolonged CPR."
     },
@@ -6101,7 +6101,7 @@
       "Tablets"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Antidotes such as lipid emulsion or digoxin-specific antibody."
     },
@@ -6111,7 +6111,7 @@
       "Low potassium"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Arrhythmogenic; replace potassium and magnesium."
     },
@@ -6121,7 +6121,7 @@
       "Low blood sugar"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Included under metabolic causes; check glucose."
     },
@@ -6132,7 +6132,7 @@
       "Metabolic acidosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The \"hydrogen ion\" H in AHA guidance."
     },
@@ -6142,7 +6142,7 @@
       "Low calcium"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Metabolic cause in RCUK guidance, e.g. after massive transfusion."
     },
@@ -6152,7 +6152,7 @@
       "Low magnesium"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Predisposes to torsades de pointes."
     }
@@ -6219,7 +6219,7 @@
       "Abnormal 20WBCT"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Detected with the 20-minute whole blood clotting test; the key indication for antivenom."
     },
@@ -6232,7 +6232,7 @@
       "Bleeding from puncture sites"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Haemorrhagins damage vessel walls while the blood is incoagulable."
     },
@@ -6242,7 +6242,7 @@
       "Swelling"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Progressive painful swelling of the bitten limb."
     },
@@ -6252,7 +6252,7 @@
       "Bullae"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Haemorrhagic blisters around the bite site."
     },
@@ -6262,7 +6262,7 @@
       "Necrosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "May require debridement and lead to amputation."
     },
@@ -6272,7 +6272,7 @@
       "Shock"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From bleeding and fluid shift into the swollen limb."
     },
@@ -6282,7 +6282,7 @@
       "AKI"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From hypotension, haemoglobinuria or microangiopathy."
     },
@@ -6292,7 +6292,7 @@
       "Cerebral haemorrhage"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A leading cause of death in Echis envenoming."
     },
@@ -6302,7 +6302,7 @@
       "Painful lymphadenopathy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "An early sign of venom spread."
     },
@@ -6310,7 +6310,7 @@
      "canonicalAnswer": "Anaemia",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "From persistent bleeding; transfusion may be needed."
     },
@@ -6373,7 +6373,7 @@
       "Constricted pupils"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Muscarinic effect; very common in significant poisoning."
     },
@@ -6384,7 +6384,7 @@
       "Drooling"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Muscarinic glandular secretion."
     },
@@ -6395,7 +6395,7 @@
       "Wet chest"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The main cause of death through hypoxia; the target of atropine therapy."
     },
@@ -6403,7 +6403,7 @@
      "canonicalAnswer": "Bradycardia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Muscarinic vagal effect, though nicotinic tachycardia may predominate."
     },
@@ -6413,7 +6413,7 @@
       "Diaphoresis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sympathetic cholinergic sweat glands are stimulated."
     },
@@ -6423,7 +6423,7 @@
       "Wheeze"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Muscarinic bronchial smooth muscle contraction."
     },
@@ -6433,7 +6433,7 @@
       "Emesis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Increased gut motility and secretions."
     },
@@ -6441,7 +6441,7 @@
      "canonicalAnswer": "Diarrhoea",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Muscarinic gut hypermotility."
     },
@@ -6451,7 +6451,7 @@
       "Urination"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Detrusor contraction."
     },
@@ -6461,7 +6461,7 @@
       "Tearing"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Muscarinic glandular secretion."
     },
@@ -6472,7 +6472,7 @@
       "Twitching"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Nicotinic effect at the neuromuscular junction."
     },
@@ -6483,7 +6483,7 @@
       "Respiratory muscle weakness"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Nicotinic depolarising block; may cause respiratory failure."
     },
@@ -6493,7 +6493,7 @@
       "Convulsions"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Central cholinergic toxicity."
     },
@@ -6504,7 +6504,7 @@
       "Confusion"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Central nervous system effects."
     },
@@ -6512,7 +6512,7 @@
      "canonicalAnswer": "Intermediate syndrome",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Proximal, neck flexor and cranial nerve weakness 1-4 days after apparent recovery."
     },
@@ -6589,7 +6589,7 @@
       "Free air under diaphragm"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Seen on erect chest X-ray; as little as 1-2 mL may be detected."
     },
@@ -6600,7 +6600,7 @@
       "Double wall sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Both sides of the bowel wall visible on supine film."
     },
@@ -6608,7 +6608,7 @@
      "canonicalAnswer": "Football sign",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Large oval lucency of a massive pneumoperitoneum, classically in neonates."
     },
@@ -6616,7 +6616,7 @@
      "canonicalAnswer": "Falciform ligament sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Falciform ligament outlined by free gas."
     },
@@ -6624,7 +6624,7 @@
      "canonicalAnswer": "Cupola sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Gas trapped beneath the central tendon of the diaphragm on supine film."
     },
@@ -6634,7 +6634,7 @@
       "Triangle sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Triangular gas between bowel loops and abdominal wall."
     },
@@ -6642,7 +6642,7 @@
      "canonicalAnswer": "Lucent liver sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Abnormal lucency over the liver on supine film."
     },
@@ -6714,7 +6714,7 @@
       "Rat tail sign"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Smooth tapering at the oesophagogastric junction in achalasia."
     },
@@ -6724,7 +6724,7 @@
       "Apple core"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Annular stricture of colorectal carcinoma."
     },
@@ -6735,7 +6735,7 @@
       "Kantor string sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Severe narrowing of the terminal ileum in Crohn's disease."
     },
@@ -6745,7 +6745,7 @@
       "Lead pipe"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Featureless, haustra-free colon of chronic ulcerative colitis."
     },
@@ -6755,7 +6755,7 @@
       "Cobblestoning"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Linear ulcers with oedematous mucosa in Crohn's disease."
     },
@@ -6765,7 +6765,7 @@
       "Rosary bead oesophagus"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Diffuse oesophageal spasm."
     },
@@ -6775,7 +6775,7 @@
       "Coiled spring"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Contrast trapped between the layers of an intussusception."
     },
@@ -6785,7 +6785,7 @@
       "Collar stud ulcers"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Undermined ulcers in ulcerative colitis."
     },
@@ -6795,7 +6795,7 @@
       "Thumb printing"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Submucosal oedema or haemorrhage in ischaemic colitis."
     },
@@ -6805,7 +6805,7 @@
       "Stacked coin sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Thickened folds from intramural small bowel haemorrhage."
     },
@@ -6815,7 +6815,7 @@
       "Shouldered stricture"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Abrupt margins indicating a malignant stricture."
     },
@@ -6874,7 +6874,7 @@
       "Filling defect"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The defining CTPA finding."
     },
@@ -6884,7 +6884,7 @@
       "Westermark's sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Regional oligaemia distal to an occluded artery on chest X-ray."
     },
@@ -6894,7 +6894,7 @@
       "Hampton hump"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pleural-based wedge-shaped opacity from pulmonary infarction."
     },
@@ -6902,7 +6902,7 @@
      "canonicalAnswer": "Fleischner sign",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Enlarged proximal pulmonary artery from clot distension."
     },
@@ -6912,7 +6912,7 @@
       "Polo mint"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Central filling defect surrounded by contrast in a vessel seen end-on."
     },
@@ -6924,7 +6924,7 @@
       "RV strain"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Suggests haemodynamically significant PE."
     },
@@ -6934,7 +6934,7 @@
       "Tram track sign"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Thrombus within a vessel imaged longitudinally, with contrast on both sides."
     },
@@ -6945,7 +6945,7 @@
       "Septal flattening"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Pressure overload of the right ventricle."
     },
@@ -6953,7 +6953,7 @@
      "canonicalAnswer": "Knuckle sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Abrupt tapering of an occluded pulmonary artery on chest X-ray."
     },
@@ -6974,7 +6974,7 @@
       "Hepatic vein reflux"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Indicates right heart dysfunction."
     }
@@ -7029,7 +7029,7 @@
       "Coffee bean"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A massively dilated sigmoid loop on plain film."
     },
@@ -7041,7 +7041,7 @@
       "Beak sign"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Tapering at the point of twist on contrast enema."
     },
@@ -7049,7 +7049,7 @@
      "canonicalAnswer": "Northern exposure sign",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The dilated sigmoid apex rises above the transverse colon."
     },
@@ -7059,7 +7059,7 @@
       "Frimann Dahl"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Three dense lines converging toward the point of obstruction."
     },
@@ -7069,7 +7069,7 @@
       "Whirlpool sign"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Twisted mesentery on CT."
     },
@@ -7077,7 +7077,7 @@
      "canonicalAnswer": "Liver overlap sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The dilated loop overlaps the inferior liver margin."
     },
@@ -7085,7 +7085,7 @@
      "canonicalAnswer": "Left flank overlap sign",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The dilated sigmoid overlaps the descending colon."
     },

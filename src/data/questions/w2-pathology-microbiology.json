@@ -20,7 +20,7 @@
             "Coagulative"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Ischaemic death of most solid organs with cell outlines preserved."
         },
@@ -31,7 +31,7 @@
             "Liquefaction necrosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Enzymatic digestion to a fluid mass, typical of brain infarction and abscesses."
         },
@@ -41,7 +41,7 @@
             "Caseation"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cheese-like necrosis seen in tuberculosis and some fungal infections."
         },
@@ -49,7 +49,7 @@
           "canonicalAnswer": "Fat necrosis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Lipase-mediated saponification, as in acute pancreatitis or breast trauma."
         },
@@ -57,7 +57,7 @@
           "canonicalAnswer": "Fibrinoid necrosis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fibrin-like deposition in vessel walls in malignant hypertension and vasculitis."
         },
@@ -67,7 +67,7 @@
             "Gangrene"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Coagulative (dry) or superimposed liquefactive (wet) necrosis, usually of a limb."
         }
@@ -108,7 +108,7 @@
             "TP53 gene"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Guardian of the genome; inactivated in Li-Fraumeni syndrome and most cancers."
         },
@@ -120,7 +120,7 @@
             "RB"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Controls the G1-S checkpoint; germline loss causes retinoblastoma."
         },
@@ -130,7 +130,7 @@
             "Adenomatous polyposis coli"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Wnt pathway regulator mutated in familial adenomatous polyposis."
         },
@@ -140,7 +140,7 @@
             "BRCA 1"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "DNA repair gene; germline mutation raises breast and ovarian cancer risk."
         },
@@ -150,7 +150,7 @@
             "BRCA 2"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "DNA repair; breast, ovarian, pancreatic and prostate cancer risk."
         },
@@ -160,7 +160,7 @@
             "Von Hippel-Lindau gene"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Loss causes von Hippel-Lindau syndrome with renal cell carcinoma and haemangioblastomas."
         },
@@ -168,7 +168,7 @@
           "canonicalAnswer": "PTEN",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Lipid phosphatase antagonising PI3K-AKT; lost in Cowden syndrome."
         }
@@ -217,7 +217,7 @@
             "NRAS"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "GTPase driving proliferation; mutated in colorectal, pancreatic and lung cancer."
         },
@@ -227,7 +227,7 @@
             "c-MYC"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Transcription factor; translocated t(8;14) in Burkitt lymphoma."
         },
@@ -238,7 +238,7 @@
             "Neu"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Growth factor receptor amplified in some breast and gastric cancers."
         },
@@ -249,7 +249,7 @@
             "Philadelphia chromosome fusion"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Fusion tyrosine kinase of chronic myeloid leukaemia, targeted by imatinib."
         },
@@ -259,7 +259,7 @@
             "BRAF V600E"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Kinase; V600E mutation in melanoma and hairy cell leukaemia."
         },
@@ -269,7 +269,7 @@
             "Epidermal growth factor receptor"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Mutated in non-small-cell lung cancer; targeted by tyrosine kinase inhibitors."
         },
@@ -279,7 +279,7 @@
             "BCL-2"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Anti-apoptotic gene, t(14;18) in follicular lymphoma, blocking cell death."
         }
@@ -323,7 +323,7 @@
             "AL amyloid"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Immunoglobulin light chains, associated with plasma cell dyscrasias such as myeloma."
         },
@@ -335,7 +335,7 @@
             "Serum amyloid A"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Serum amyloid A deposition driven by chronic inflammation or infection."
         },
@@ -346,7 +346,7 @@
             "Transthyretin amyloid"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Transthyretin deposition, hereditary or senile (wild-type) cardiac amyloid."
         },
@@ -357,7 +357,7 @@
             "A-beta amyloid"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Amyloid-beta plaques of Alzheimer disease."
         },
@@ -368,7 +368,7 @@
             "Abeta2M"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Beta-2 microglobulin accumulates in long-term haemodialysis, causing carpal tunnel syndrome."
         },
@@ -422,7 +422,7 @@
             "Barrett esophagus"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Squamous to columnar (intestinal) metaplasia from chronic acid reflux."
         },
@@ -432,7 +432,7 @@
             "Bronchial squamous metaplasia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Ciliated respiratory epithelium becomes squamous in smokers."
         },
@@ -442,7 +442,7 @@
             "Gastric intestinal metaplasia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Gastric mucosa becomes intestinal-type with chronic Helicobacter pylori gastritis."
         },
@@ -453,7 +453,7 @@
             "Transformation zone metaplasia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Columnar endocervical epithelium becomes squamous at the transformation zone."
         },
@@ -463,7 +463,7 @@
             "Osteoid metaplasia"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Formation of bone in soft tissue, for example myositis ossificans."
         },
@@ -512,7 +512,7 @@
           "canonicalAnswer": "Histamine",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Mast cell-derived; causes vasodilatation and increased vascular permeability."
         },
@@ -520,7 +520,7 @@
           "canonicalAnswer": "Bradykinin",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Kinin causing vasodilatation, pain and increased permeability."
         },
@@ -530,7 +530,7 @@
             "Prostaglandin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cyclo-oxygenase products causing vasodilatation, pain and fever."
         },
@@ -540,7 +540,7 @@
             "Leukotriene"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Lipoxygenase products; LTB4 is chemotactic, the cysteinyl ones increase permeability."
         },
@@ -551,7 +551,7 @@
             "Complement anaphylatoxins"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Anaphylatoxins causing mast cell degranulation and neutrophil chemotaxis."
         },
@@ -562,7 +562,7 @@
             "TNF"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Cytokine driving endothelial activation and the acute-phase response."
         },
@@ -572,7 +572,7 @@
             "PAF"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Phospholipid mediator causing bronchoconstriction, vasodilatation and platelet aggregation."
         }
@@ -611,7 +611,7 @@
             "RA"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Chronic inflammation raises serum amyloid A deposition."
         },
@@ -621,7 +621,7 @@
             "TB"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Chronic infection, important in Nigeria, drives reactive amyloid."
         },
@@ -629,7 +629,7 @@
           "canonicalAnswer": "Chronic osteomyelitis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Long-standing suppuration is a classic cause."
         },
@@ -637,7 +637,7 @@
           "canonicalAnswer": "Bronchiectasis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Chronic pulmonary suppuration sustains serum amyloid A."
         },
@@ -648,7 +648,7 @@
             "Ulcerative colitis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Chronic gut inflammation can lead to reactive amyloid."
         },
@@ -658,7 +658,7 @@
             "Hansen disease"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Chronic mycobacterial infection relevant in endemic regions."
         }
@@ -698,7 +698,7 @@
             "Mitochondrial ATP loss"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Failure of the Na/K-ATPase causes cellular swelling."
         },
@@ -710,7 +710,7 @@
             "ROS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Free radicals peroxidise lipids, proteins and DNA."
         },
@@ -721,7 +721,7 @@
             "Calcium overload"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Activates phospholipases, proteases and endonucleases."
         },
@@ -731,7 +731,7 @@
             "Mitochondrial permeability transition"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Loss of membrane potential and cytochrome c release."
         },
@@ -741,7 +741,7 @@
             "Plasma membrane damage"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Loss of membrane integrity is a hallmark of irreversible injury."
         },
@@ -749,7 +749,7 @@
           "canonicalAnswer": "DNA damage",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Unrepaired DNA damage triggers apoptosis."
         },
@@ -760,7 +760,7 @@
             "ER stress"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Accumulated misfolded proteins stress the endoplasmic reticulum."
         }
@@ -801,7 +801,7 @@
             "RS cell"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Binucleate owl-eye cell diagnostic of Hodgkin lymphoma."
         },
@@ -811,7 +811,7 @@
             "Aschoff nodule"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Granuloma of rheumatic carditis."
         },
@@ -821,7 +821,7 @@
             "Apoptotic hepatocyte"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Apoptotic hepatocyte in viral hepatitis and yellow fever."
         },
@@ -829,7 +829,7 @@
           "canonicalAnswer": "Negri body",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Cytoplasmic inclusion of rabies in neurones."
         },
@@ -839,7 +839,7 @@
             "Caterpillar cell"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Caterpillar-nucleus macrophage within Aschoff bodies of rheumatic fever."
         },
@@ -847,7 +847,7 @@
           "canonicalAnswer": "Touton giant cell",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Multinucleate cell seen in xanthomas and fat necrosis."
         },
@@ -898,7 +898,7 @@
             "Congo-red stain"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Stains amyloid, showing apple-green birefringence under polarised light."
         },
@@ -910,7 +910,7 @@
             "Ziehl Neelsen"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Stains acid-fast bacilli such as Mycobacterium tuberculosis red."
         },
@@ -921,7 +921,7 @@
             "PAS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Stains glycogen, basement membranes and fungi magenta."
         },
@@ -932,7 +932,7 @@
             "Perls Prussian blue"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Demonstrates iron (haemosiderin)."
         },
@@ -942,7 +942,7 @@
             "Trichrome stain"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Highlights collagen and fibrosis."
         },
@@ -953,7 +953,7 @@
             "Silver stain"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Stains fungi and Pneumocystis."
         },
@@ -961,7 +961,7 @@
           "canonicalAnswer": "Reticulin stain",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Outlines the reticulin framework, used in liver and marrow."
         }
@@ -1004,7 +1004,7 @@
             "Nuclear atypia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Variation in nuclear size and shape."
         },
@@ -1015,7 +1015,7 @@
             "High mitotic rate"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Frequent and abnormal mitotic figures."
         },
@@ -1027,7 +1027,7 @@
             "Basement membrane invasion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Breach of the basement membrane into surrounding tissue."
         },
@@ -1035,7 +1035,7 @@
           "canonicalAnswer": "Tumour necrosis",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Outgrowth of blood supply causes central necrosis."
         },
@@ -1046,7 +1046,7 @@
             "Raised nucleocytoplasmic ratio"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Enlarged nuclei relative to cytoplasm."
         },
@@ -1057,7 +1057,7 @@
             "Disorganised architecture"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Disordered cell arrangement and architecture."
         },
@@ -1067,7 +1067,7 @@
             "Hyperchromasia"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Dark, DNA-dense nuclei."
         }
@@ -1108,7 +1108,7 @@
             "PTC"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Commonest; Orphan-Annie nuclei and psammoma bodies, spreads via lymphatics."
         },
@@ -1118,7 +1118,7 @@
             "Follicular thyroid carcinoma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Haematogenous spread; capsular and vascular invasion define it."
         },
@@ -1129,7 +1129,7 @@
             "MTC"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Parafollicular C-cell tumour secreting calcitonin, part of MEN 2."
         },
@@ -1140,7 +1140,7 @@
             "Anaplastic thyroid carcinoma"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Aggressive undifferentiated tumour of the elderly."
         },
@@ -1151,7 +1151,7 @@
             "Hürthle cell carcinoma"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Oxyphil-cell variant of follicular carcinoma."
         }
@@ -1189,7 +1189,7 @@
           "canonicalAnswer": "Neuroblastoma",
           "aliases": [],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Adrenal or sympathetic chain tumour with Homer-Wright rosettes."
         },
@@ -1199,7 +1199,7 @@
             "Ewing's sarcoma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Bone tumour with t(11;22), CD99 positive."
         },
@@ -1207,7 +1207,7 @@
           "canonicalAnswer": "Rhabdomyosarcoma",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Skeletal muscle tumour; embryonal type in children."
         },
@@ -1218,7 +1218,7 @@
             "Wilms' tumour"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Childhood renal tumour with a blastemal component."
         },
@@ -1226,7 +1226,7 @@
           "canonicalAnswer": "Medulloblastoma",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Cerebellar embryonal tumour."
         },
@@ -1236,7 +1236,7 @@
             "Lymphoblastic leukaemia"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Immature lymphoid round-cell tumour."
         },
@@ -1288,7 +1288,7 @@
             "Rabies Negri bodies"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Cytoplasmic Negri bodies in neurones."
         },
@@ -1299,7 +1299,7 @@
             "Owl eye inclusion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Intranuclear owl's-eye inclusions."
         },
@@ -1310,7 +1310,7 @@
             "Cowdry A inclusion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Cowdry type A intranuclear inclusions, also seen in varicella-zoster."
         },
@@ -1321,7 +1321,7 @@
             "Molluscum bodies"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Large cytoplasmic Henderson-Paterson inclusions."
         },
@@ -1332,7 +1332,7 @@
             "Variola"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Cytoplasmic Guarnieri inclusions of poxvirus."
         },
@@ -1383,7 +1383,7 @@
             "Metastatic bone disease"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Increased osteoblastic activity raises bone ALP."
         },
@@ -1395,7 +1395,7 @@
             "Bile duct obstruction"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Canalicular enzyme induction in cholestasis."
         },
@@ -1405,7 +1405,7 @@
             "Paget's disease of bone"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Very high ALP from greatly increased bone turnover."
         },
@@ -1416,7 +1416,7 @@
             "Vitamin D deficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Defective mineralisation raises ALP."
         },
@@ -1426,7 +1426,7 @@
             "Third trimester pregnancy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Placental ALP isoenzyme raises the level physiologically."
         },
@@ -1437,7 +1437,7 @@
             "Primary biliary cirrhosis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Chronic cholestatic liver disease."
         }
@@ -1481,7 +1481,7 @@
             "Bendroflumethiazide"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Increased distal sodium delivery drives kaliuresis."
         },
@@ -1491,7 +1491,7 @@
             "Protracted vomiting"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Gastrointestinal loss plus metabolic alkalosis."
         },
@@ -1499,7 +1499,7 @@
           "canonicalAnswer": "Diarrhoea",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Direct gastrointestinal potassium loss."
         },
@@ -1510,7 +1510,7 @@
             "Conn's syndrome"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Aldosterone excess drives renal potassium loss with hypertension."
         },
@@ -1521,7 +1521,7 @@
             "Refeeding syndrome"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Shifts potassium into cells."
         },
@@ -1532,7 +1532,7 @@
             "Distal renal tubular acidosis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Tubular potassium wasting."
         },
@@ -1583,7 +1583,7 @@
             "Refeeding"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Carbohydrate-driven insulin release shifts phosphate into cells."
         },
@@ -1594,7 +1594,7 @@
             "Insulin therapy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Insulin drives phosphate intracellularly during treatment."
         },
@@ -1605,7 +1605,7 @@
             "Chronic alcohol use"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Poor intake plus renal phosphate wasting."
         },
@@ -1615,7 +1615,7 @@
             "Hyperparathyroidism"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Parathyroid hormone promotes renal phosphate loss."
         },
@@ -1625,7 +1625,7 @@
             "Hyperventilation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Intracellular shift of phosphate with a rising pH."
         },
@@ -1635,7 +1635,7 @@
             "Osteomalacia"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Reduced intestinal phosphate absorption."
         },
@@ -1690,7 +1690,7 @@
             "Gallstone in the bile duct"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Mechanical obstruction raises ALP and bilirubin."
         },
@@ -1700,7 +1700,7 @@
             "Pancreatic head cancer"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Compresses the distal bile duct."
         },
@@ -1711,7 +1711,7 @@
             "Primary biliary cirrhosis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Autoimmune small-duct destruction, anti-mitochondrial antibody positive."
         },
@@ -1721,7 +1721,7 @@
             "PSC"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Multifocal bile duct strictures, linked to ulcerative colitis."
         },
@@ -1732,7 +1732,7 @@
             "Co-amoxiclav cholestasis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "For example flucloxacillin or co-amoxiclav."
         },
@@ -1742,7 +1742,7 @@
             "Bile duct cancer"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Malignant biliary obstruction."
         }
@@ -1782,7 +1782,7 @@
             "Muscle breakdown"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Massive release from damaged muscle, risking acute kidney injury."
         },
@@ -1793,7 +1793,7 @@
             "Heart attack"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The CK-MB isoenzyme rises after myocardial injury."
         },
@@ -1804,7 +1804,7 @@
             "Strenuous exercise"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A transient physiological rise."
         },
@@ -1815,7 +1815,7 @@
             "Statins"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Drug-induced muscle injury."
         },
@@ -1825,7 +1825,7 @@
             "Myxoedema"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reduced clearance and an associated myopathy raise CK."
         },
@@ -1836,7 +1836,7 @@
             "Inflammatory myopathy"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Autoimmune muscle inflammation."
         },
@@ -1846,7 +1846,7 @@
             "Duchenne muscular dystrophy"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Very high CK from ongoing muscle fibre destruction."
         }
@@ -1887,7 +1887,7 @@
             "Cancer antigen 125"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Raised in epithelial ovarian cancer."
         },
@@ -1898,7 +1898,7 @@
             "Prostate specific antigen"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Prostate cancer and benign prostatic enlargement."
         },
@@ -1908,7 +1908,7 @@
             "CEA"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Monitors colorectal cancer."
         },
@@ -1919,7 +1919,7 @@
             "Cancer antigen 19-9"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Pancreatic and biliary cancers."
         },
@@ -1930,7 +1930,7 @@
             "Beta hCG"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Gestational trophoblastic disease and germ cell tumours."
         },
@@ -1940,7 +1940,7 @@
             "CA15-3"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Used in breast cancer monitoring."
         },
@@ -1990,7 +1990,7 @@
             "Malabsorption"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Gastrointestinal magnesium loss."
         },
@@ -2001,7 +2001,7 @@
             "Chronic alcohol use"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Poor intake plus renal magnesium wasting."
         },
@@ -2014,7 +2014,7 @@
             "Furosemide"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Renal magnesium wasting."
         },
@@ -2025,7 +2025,7 @@
             "Omeprazole"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reduced intestinal magnesium absorption with long-term use."
         },
@@ -2035,7 +2035,7 @@
             "Gentamicin"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Tubular toxicity causing renal wasting."
         },
@@ -2045,7 +2045,7 @@
             "Refeeding"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Intracellular shift during carbohydrate refeeding."
         }
@@ -2086,7 +2086,7 @@
             "Obstructive jaundice"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Excess red cell membrane cholesterol creates target cells."
         },
@@ -2097,7 +2097,7 @@
             "Thalassaemia trait"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Imbalanced globin synthesis."
         },
@@ -2107,7 +2107,7 @@
             "Iron deficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reduced haemoglobin content."
         },
@@ -2118,7 +2118,7 @@
             "Hb C"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An abnormal haemoglobin, relevant in West Africa."
         },
@@ -2129,7 +2129,7 @@
             "Asplenia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Loss of splenic membrane remodelling."
         },
@@ -2139,7 +2139,7 @@
             "HbSS"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Target cells accompany sickle forms."
         }
@@ -2180,7 +2180,7 @@
             "Marrow infiltration"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Metastatic tumour displaces normal haematopoiesis."
         },
@@ -2190,7 +2190,7 @@
             "Primary myelofibrosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Marrow fibrosis forces extramedullary haematopoiesis."
         },
@@ -2200,7 +2200,7 @@
             "Severe infection"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A marked marrow stress response."
         },
@@ -2211,7 +2211,7 @@
             "Severe haemolysis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Marked marrow stimulation spills immature cells."
         },
@@ -2221,7 +2221,7 @@
             "Acute leukaemia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Marrow replacement by blasts."
         },
@@ -2231,7 +2231,7 @@
             "Disseminated TB"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Granulomatous marrow infiltration, relevant in Nigeria."
         }
@@ -2271,7 +2271,7 @@
             "DIC"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Fibrin strands shear red cells."
         },
@@ -2281,7 +2281,7 @@
             "HUS"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Microangiopathy with renal failure, often after E. coli O157."
         },
@@ -2291,7 +2291,7 @@
             "TTP"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "ADAMTS13 deficiency causes platelet microthrombi."
         },
@@ -2302,7 +2302,7 @@
             "Prosthetic heart valve"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mechanical red cell destruction."
         },
@@ -2313,7 +2313,7 @@
             "Pre-eclampsia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Microangiopathic haemolysis in pregnancy."
         },
@@ -2323,7 +2323,7 @@
             "Accelerated hypertension"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Severe vascular damage shears red cells."
         },
@@ -2376,7 +2376,7 @@
             "Vitamin K antagonist"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Inhibits the vitamin K-dependent factors."
         },
@@ -2387,7 +2387,7 @@
             "Hepatic failure"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Impaired synthesis of clotting factors."
         },
@@ -2397,7 +2397,7 @@
             "Vitamin K deficiency bleeding"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reduces factors II, VII, IX and X."
         },
@@ -2407,7 +2407,7 @@
             "DIC"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Consumption of clotting factors prolongs PT and APTT."
         },
@@ -2417,7 +2417,7 @@
             "Factor 7 deficiency"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Isolated extrinsic defect prolonging PT with a normal APTT."
         },
@@ -2428,7 +2428,7 @@
             "Rivaroxaban"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Can variably prolong the PT."
         }
@@ -2469,7 +2469,7 @@
             "Marrow failure"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Hypoplasia of all marrow lineages."
         },
@@ -2480,7 +2480,7 @@
             "Acute myeloid leukaemia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Marrow replacement by blasts."
         },
@@ -2492,7 +2492,7 @@
             "Vitamin B12 deficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Ineffective haematopoiesis of all lineages."
         },
@@ -2503,7 +2503,7 @@
             "Splenomegaly"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pooling and destruction of cells in the spleen."
         },
@@ -2514,7 +2514,7 @@
             "Myelodysplasia"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Dysplastic, ineffective haematopoiesis."
         },
@@ -2525,7 +2525,7 @@
             "Marrow metastases"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Crowding out of normal haematopoiesis."
         },
@@ -2577,7 +2577,7 @@
             "Tuberculin skin test"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "T cell-mediated induration at 48-72 hours."
         },
@@ -2588,7 +2588,7 @@
             "Nickel dermatitis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "T cell response to haptens."
         },
@@ -2599,7 +2599,7 @@
             "T1DM"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "T cell destruction of pancreatic beta cells."
         },
@@ -2610,7 +2610,7 @@
             "Sarcoidosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Chronic T cell and macrophage response, as in tuberculosis."
         },
@@ -2621,7 +2621,7 @@
             "Allograft rejection"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "T cell-mediated graft rejection."
         },
@@ -2631,7 +2631,7 @@
             "MS"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "T cell-mediated central nervous system demyelination."
         }
@@ -2671,7 +2671,7 @@
             "Anaphylactic shock"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "IgE-triggered mast cell degranulation."
         },
@@ -2681,7 +2681,7 @@
             "Hay fever"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Seasonal IgE response to pollen."
         },
@@ -2692,7 +2692,7 @@
             "Extrinsic asthma"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "IgE-mediated airway inflammation."
         },
@@ -2703,7 +2703,7 @@
             "Nut allergy"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Immediate IgE reaction to food allergens."
         },
@@ -2714,7 +2714,7 @@
             "Allergic angioedema"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Histamine-driven weals and angioedema."
         },
@@ -2722,7 +2722,7 @@
           "canonicalAnswer": "Allergic conjunctivitis",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "IgE response at the conjunctiva."
         }
@@ -2764,7 +2764,7 @@
             "Bruton's agammaglobulinaemia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "BTK defect, with absent B cells and antibodies."
         },
@@ -2774,7 +2774,7 @@
             "SCID"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Absent T (and B) cell function presenting in infancy."
         },
@@ -2784,7 +2784,7 @@
             "22q11 deletion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Thymic aplasia with absent T cells."
         },
@@ -2794,7 +2794,7 @@
             "CGD"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "NADPH oxidase defect with catalase-positive infections."
         },
@@ -2804,7 +2804,7 @@
             "CVID"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Low immunoglobulins with recurrent infection in adults."
         },
@@ -2814,7 +2814,7 @@
             "Wiskott Aldrich syndrome"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Eczema, thrombocytopenia and immunodeficiency."
         },
@@ -2867,7 +2867,7 @@
             "Anti-CCP antibody"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Specific for rheumatoid arthritis."
         },
@@ -2878,7 +2878,7 @@
             "Antithyroid peroxidase antibody"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Autoimmune hypothyroidism."
         },
@@ -2889,7 +2889,7 @@
             "Antimitochondrial antibody"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Primary biliary cholangitis."
         },
@@ -2900,7 +2900,7 @@
             "Acetylcholine receptor antibody"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Myasthenia gravis."
         },
@@ -2911,7 +2911,7 @@
             "Goodpasture antibody"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Pulmonary-renal syndrome."
         },
@@ -2922,7 +2922,7 @@
             "Scl-70 antibody"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Diffuse cutaneous systemic sclerosis."
         },
@@ -2975,7 +2975,7 @@
             "C5-C9 deficiency"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Membrane attack complex (C5-9) defects impair killing of Neisseria."
         },
@@ -2986,7 +2986,7 @@
             "C1-INH deficiency"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Uncontrolled bradykinin causes recurrent angioedema."
         },
@@ -2998,7 +2998,7 @@
             "C2 deficiency"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Early classical pathway defects impair immune complex clearance."
         },
@@ -3008,7 +3008,7 @@
             "C3 deficiency"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Severe susceptibility to encapsulated bacteria."
         }
@@ -3049,7 +3049,7 @@
             "TNF"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Drives inflammation and cachexia; blocked by anti-TNF drugs."
         },
@@ -3059,7 +3059,7 @@
             "IL-1"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An endogenous pyrogen causing fever."
         },
@@ -3069,7 +3069,7 @@
             "IL-6"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Drives the hepatic acute-phase response."
         },
@@ -3080,7 +3080,7 @@
             "Interferon gamma"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Activates macrophages; key in granuloma formation."
         },
@@ -3090,7 +3090,7 @@
             "IL-2"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A T cell growth factor."
         },
@@ -3100,7 +3100,7 @@
             "IL-5"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Stimulates eosinophil production."
         },
@@ -3111,7 +3111,7 @@
             "TGF beta"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Immunosuppressive and pro-fibrotic."
         }
@@ -3151,7 +3151,7 @@
             "MacConkey's agar"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Differentiates lactose fermenters among Gram-negative bacilli."
         },
@@ -3162,7 +3162,7 @@
             "Lowenstein-Jensen medium"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Grows Mycobacterium tuberculosis."
         },
@@ -3173,7 +3173,7 @@
             "Modified Thayer-Martin"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Selective chocolate agar for Neisseria gonorrhoeae."
         },
@@ -3183,7 +3183,7 @@
             "Thiosulphate citrate bile salts sucrose agar"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Grows Vibrio cholerae as yellow colonies."
         },
@@ -3193,7 +3193,7 @@
             "Sabouraud dextrose agar"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Isolates fungi and dermatophytes."
         },
@@ -3203,7 +3203,7 @@
             "Bordet Gengou medium"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Grows Bordetella pertussis."
         },
@@ -3253,7 +3253,7 @@
             "Polysaccharide capsule"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Resists phagocytosis, as in pneumococcus."
         },
@@ -3263,7 +3263,7 @@
             "Toxin secretion"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Secreted proteins that damage host cells."
         },
@@ -3274,7 +3274,7 @@
             "Lipopolysaccharide"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Gram-negative outer membrane component triggering septic shock."
         },
@@ -3285,7 +3285,7 @@
             "Adhesins"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Mediate adhesion to host cells."
         },
@@ -3293,7 +3293,7 @@
           "canonicalAnswer": "Coagulase",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Staphylococcus aureus enzyme forming a protective fibrin coat."
         },
@@ -3303,7 +3303,7 @@
             "IgA1 protease"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Cleaves mucosal IgA, aiding colonisation."
         },
@@ -3313,7 +3313,7 @@
             "Biofilm formation"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Protects organisms on devices and tissues."
         }
@@ -3353,7 +3353,7 @@
             "Rabies"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Transmitted by the bite of an infected dog, important in Nigeria."
         },
@@ -3364,7 +3364,7 @@
             "Undulant fever"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "From unpasteurised milk or livestock contact."
         },
@@ -3376,7 +3376,7 @@
             "Weil disease"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Rat urine-contaminated water."
         },
@@ -3386,7 +3386,7 @@
             "Bacillus anthracis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "From cattle, sheep and their hides."
         },
@@ -3396,7 +3396,7 @@
             "Toxoplasma"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Cat faeces and undercooked meat."
         },
@@ -3406,7 +3406,7 @@
             "Mycobacterium bovis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Unpasteurised milk, relevant in pastoral Nigeria."
         },
@@ -3458,7 +3458,7 @@
             "E. coli"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The commonest uropathogen, with adhesive fimbriae."
         },
@@ -3468,7 +3468,7 @@
             "Klebsiella"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Gram-negative, more common in catheterised patients."
         },
@@ -3478,7 +3478,7 @@
             "Proteus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Urease producer causing struvite stones and alkaline urine."
         },
@@ -3488,7 +3488,7 @@
             "Staph saprophyticus"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "UTI in young sexually active women."
         },
@@ -3498,7 +3498,7 @@
             "Enterococcus"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Common in hospital and catheter-related infection."
         },
@@ -3508,7 +3508,7 @@
             "Pseudomonas"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Catheter-associated and complicated UTI."
         },
@@ -3557,7 +3557,7 @@
             "TB bacillus"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Survives within macrophages."
         },
@@ -3567,7 +3567,7 @@
             "Chlamydia"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Obligate intracellular; causes trachoma and genital infection."
         },
@@ -3578,7 +3578,7 @@
             "Rickettsia rickettsii"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Obligate intracellular, arthropod-borne typhus and spotted fevers."
         },
@@ -3588,7 +3588,7 @@
             "Salmonella typhi"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Facultative intracellular, survives in macrophages."
         },
@@ -3598,7 +3598,7 @@
             "Brucella species"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Facultative intracellular organism."
         },
@@ -3608,7 +3608,7 @@
             "Q fever organism"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Obligate intracellular cause of Q fever."
         },
@@ -3618,7 +3618,7 @@
             "Listeria"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Facultative intracellular, spreads cell to cell."
         }
@@ -3659,7 +3659,7 @@
             "Tetanus bacillus"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Soil spores cause tetanus, important in Nigeria."
         },
@@ -3671,7 +3671,7 @@
             "C. difficile"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Antibiotic-associated colitis; spores resist alcohol gel."
         },
@@ -3681,7 +3681,7 @@
             "Anthrax bacillus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Spore-forming cause of anthrax."
         },
@@ -3691,7 +3691,7 @@
             "C perfringens"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Gas gangrene and food poisoning."
         },
@@ -3701,7 +3701,7 @@
             "C botulinum"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Botulinum toxin from improperly preserved foods."
         },
@@ -3711,7 +3711,7 @@
             "B cereus"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Reheated-rice food poisoning."
         }
@@ -3751,7 +3751,7 @@
             "Staph aureus"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Preformed enterotoxin causes vomiting within hours."
         },
@@ -3762,7 +3762,7 @@
             "Salmonella"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Poultry and eggs, 12-48 hour incubation."
         },
@@ -3772,7 +3772,7 @@
             "Campylobacter"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "The commonest bacterial diarrhoea; poultry and milk."
         },
@@ -3782,7 +3782,7 @@
             "B cereus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Reheated rice; emetic and diarrhoeal forms."
         },
@@ -3792,7 +3792,7 @@
             "C perfringens"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Reheated meat dishes."
         },
@@ -3802,7 +3802,7 @@
             "Cholera"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Contaminated water causing profuse watery diarrhoea, epidemic in Nigeria."
         },
@@ -3812,7 +3812,7 @@
             "Listeria"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Soft cheeses and deli meats; risky in pregnancy."
         }
@@ -3852,7 +3852,7 @@
             "HSV"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A double-stranded DNA herpesvirus."
         },
@@ -3862,7 +3862,7 @@
             "HBV"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A partially double-stranded DNA hepadnavirus."
         },
@@ -3872,7 +3872,7 @@
             "HPV"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A DNA papillomavirus causing warts and cervical cancer."
         },
@@ -3883,7 +3883,7 @@
             "Chickenpox virus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A herpesvirus causing chickenpox and shingles."
         },
@@ -3893,7 +3893,7 @@
             "CMV"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A betaherpesvirus."
         },
@@ -3903,7 +3903,7 @@
             "EBV"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A gammaherpesvirus linked to Burkitt lymphoma."
         },
@@ -3911,7 +3911,7 @@
           "canonicalAnswer": "Adenovirus",
           "aliases": [],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A DNA virus causing respiratory and eye infection."
         }
@@ -3951,7 +3951,7 @@
             "Yellow fever"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "An Aedes-borne flavivirus, re-emerging in Nigeria, vaccine-preventable."
         },
@@ -3961,7 +3961,7 @@
             "Dengue"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "An Aedes aegypti-borne flavivirus."
         },
@@ -3971,7 +3971,7 @@
             "Zika"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An Aedes-borne flavivirus causing congenital microcephaly."
         },
@@ -3981,7 +3981,7 @@
             "Chikungunya"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "An Aedes-borne alphavirus with severe arthralgia."
         },
@@ -3991,7 +3991,7 @@
             "West Nile"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A Culex-borne flavivirus causing encephalitis."
         },
@@ -4045,7 +4045,7 @@
             "Gonococcal urethritis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Purulent discharge from Gram-negative diplococci."
         },
@@ -4056,7 +4056,7 @@
             "Non-gonococcal urethritis"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "The commonest non-gonococcal urethritis."
         },
@@ -4067,7 +4067,7 @@
             "Trichomonas"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A flagellate protozoan causing frothy discharge."
         },
@@ -4077,7 +4077,7 @@
             "M genitalium"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An increasingly recognised cause of persistent urethritis."
         },
@@ -4087,7 +4087,7 @@
             "Ureaplasma"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Associated with non-gonococcal urethritis."
         }
@@ -4128,7 +4128,7 @@
             "Beta lactamase"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Enzymatic destruction of the drug."
         },
@@ -4139,7 +4139,7 @@
             "Penicillin-binding protein alteration"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "For example PBP2a in MRSA."
         },
@@ -4149,7 +4149,7 @@
             "ESBL"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Hydrolyses most beta-lactams."
         },
@@ -4159,7 +4159,7 @@
             "Drug efflux"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Actively expel the antibiotic."
         },
@@ -4170,7 +4170,7 @@
             "Porin loss"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Loss of porins limits drug entry."
         },
@@ -4181,7 +4181,7 @@
             "erm gene"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Confers macrolide resistance."
         },
@@ -4233,7 +4233,7 @@
             "Candida"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Invasive candidiasis in immunocompromised and ICU patients."
         },
@@ -4243,7 +4243,7 @@
             "Cryptococcus"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Meningitis in advanced HIV, important in Nigeria."
         },
@@ -4254,7 +4254,7 @@
             "Invasive aspergillosis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Invasive pulmonary disease in neutropenia."
         },
@@ -4264,7 +4264,7 @@
             "Histoplasmosis"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "A dimorphic fungus; African histoplasmosis occurs in Nigeria."
         },
@@ -4276,7 +4276,7 @@
             "Pneumocystis carinii"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Opportunistic pneumonia in HIV."
         },
@@ -4288,7 +4288,7 @@
             "Zygomycosis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "Angioinvasive in diabetics and the immunosuppressed."
         }
@@ -4331,7 +4331,7 @@
             "River blindness worm"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Blackfly-borne; causes river blindness."
         },
@@ -4342,7 +4342,7 @@
             "Lymphatic filariasis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Mosquito-borne lymphatic filariasis causing elephantiasis."
         },
@@ -4352,7 +4352,7 @@
             "African eye worm"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Mango-fly (Chrysops) borne; causes Calabar swellings."
         },
@@ -4362,7 +4362,7 @@
             "Mansonella"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Midge-borne, often asymptomatic microfilaraemia."
         },
@@ -4415,7 +4415,7 @@
             "Roundworm"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Faecal-oral; a large roundworm that can cause obstruction."
         },
@@ -4426,7 +4426,7 @@
             "Ancylostoma duodenale"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Larvae penetrate skin and cause iron-deficiency anaemia."
         },
@@ -4436,7 +4436,7 @@
             "Whipworm"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes colitis and rectal prolapse in heavy infection."
         },
@@ -4446,7 +4446,7 @@
             "Strongyloides"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Autoinfection; hyperinfection in immunosuppression."
         }
@@ -4489,7 +4489,7 @@
             "Bilharzia"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "A bladder fluke causing haematuria in Nigeria."
         },
@@ -4499,7 +4499,7 @@
             "Intestinal schistosomiasis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Causes intestinal and hepatic schistosomiasis."
         },
@@ -4510,7 +4510,7 @@
             "Fascioliasis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "A sheep liver fluke acquired from watercress."
         },
@@ -4520,7 +4520,7 @@
             "Chinese liver fluke"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "From raw fish; raises cholangiocarcinoma risk."
         },
@@ -4531,7 +4531,7 @@
             "Paragonimiasis"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "A lung fluke that can mimic tuberculosis."
         }
@@ -4571,7 +4571,7 @@
             "Beef tapeworm"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "From undercooked beef; cattle are the intermediate host."
         },
@@ -4581,7 +4581,7 @@
             "Pork tapeworm"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Pigs are intermediate hosts; its eggs cause cysticercosis."
         },
@@ -4592,7 +4592,7 @@
             "Dog tapeworm"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Dogs are definitive hosts; causes hydatid cysts."
         },
@@ -4602,7 +4602,7 @@
             "Dwarf tapeworm"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "The commonest tapeworm, spread faecal-orally."
         },
@@ -4612,7 +4612,7 @@
             "Fish tapeworm"
           ],
           "tier": "Consultant",
-          "points": 75,
+          "points": 80,
           "darkHorse": false,
           "explanation": "From raw fish; can cause B12 deficiency."
         },
@@ -4664,7 +4664,7 @@
             "Female Anopheles mosquito"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Transmits Plasmodium species."
         },
@@ -4675,7 +4675,7 @@
             "Tsetse fly"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Transmits sleeping sickness."
         },
@@ -4686,7 +4686,7 @@
             "Black fly"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Simulium breeds in fast rivers and transmits river blindness."
         },
@@ -4697,7 +4697,7 @@
             "Sand fly"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Transmits Leishmania."
         },
@@ -4708,7 +4708,7 @@
             "Deer fly"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Transmits Loa loa."
         },
@@ -4763,7 +4763,7 @@
             "Dysentery"
           ],
           "tier": "Student",
-          "points": 10,
+          "points": 30,
           "darkHorse": false,
           "explanation": "Bloody diarrhoea from flask-shaped colonic ulcers."
         },
@@ -4774,7 +4774,7 @@
             "Hepatic amoebiasis"
           ],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "Anchovy-sauce pus, usually in the right lobe."
         },
@@ -4782,7 +4782,7 @@
           "canonicalAnswer": "Tenesmus",
           "aliases": [],
           "tier": "Foundation",
-          "points": 25,
+          "points": 45,
           "darkHorse": false,
           "explanation": "From rectal inflammation."
         },
@@ -4792,7 +4792,7 @@
             "Bowel perforation"
           ],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "Severe ulceration can perforate."
         },
@@ -4800,7 +4800,7 @@
           "canonicalAnswer": "Amoeboma",
           "aliases": [],
           "tier": "Registrar",
-          "points": 50,
+          "points": 60,
           "darkHorse": false,
           "explanation": "An inflammatory colonic mass mimicking carcinoma."
         },

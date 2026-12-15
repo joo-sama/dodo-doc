@@ -21,7 +21,7 @@
       "Random allocation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Distributes known and unknown confounders evenly between groups if the sample is large enough."
     },
@@ -32,7 +32,7 @@
       "Frequency matching"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Cases and controls are made similar for the confounder, e.g. age and sex."
     },
@@ -42,7 +42,7 @@
       "Exclusion criteria"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Limiting the study to one level of the confounder, e.g. non-smokers only, removes its effect."
     },
@@ -54,7 +54,7 @@
       "Mantel-Haenszel"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Analysing within strata of the confounder and pooling the stratum-specific estimates."
     },
@@ -68,7 +68,7 @@
       "Statistical adjustment"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Models the exposure effect while adjusting simultaneously for several measured confounders."
     },
@@ -80,7 +80,7 @@
       "Age standardisation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Adjusts rates to a common population structure, removing confounding by age or similar factors."
     },
@@ -92,7 +92,7 @@
       "Inverse probability weighting"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Summarises many measured confounders into the probability of exposure for matching or weighting."
     },
@@ -102,7 +102,7 @@
       "Instrumental variable"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Uses a variable affecting exposure but not outcome directly, addressing unmeasured confounding under strict assumptions."
     },
@@ -171,7 +171,7 @@
       "Significant health problem"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Burden (frequency or severity) must justify a screening programme."
     },
@@ -183,7 +183,7 @@
       "Treatment available"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Detecting disease earlier is pointless unless treatment improves outcome."
     },
@@ -194,7 +194,7 @@
       "Suitable screening test"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The test must be adequately sensitive, specific, safe and simple."
     },
@@ -205,7 +205,7 @@
       "Test acceptable to the population"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Poor acceptability, e.g. invasive tests, reduces uptake and programme effectiveness."
     },
@@ -216,7 +216,7 @@
       "Diagnostic and treatment facilities available"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Screen-positives need accessible confirmation and care."
     },
@@ -229,7 +229,7 @@
       "Detectable preclinical phase"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A detectable preclinical phase gives a window in which screening can act."
     },
@@ -240,7 +240,7 @@
       "Natural history known"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Including progression from latent to declared disease."
     },
@@ -251,7 +251,7 @@
       "Policy on whom to treat"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Avoids overtreatment of borderline or indolent findings."
     },
@@ -263,7 +263,7 @@
       "Economically balanced cost"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Costs should be balanced against overall medical care expenditure."
     },
@@ -333,7 +333,7 @@
       "Prevalence"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Proportion of a population with the disease at a specific point in time."
     },
@@ -345,7 +345,7 @@
       "Risk"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Proportion of an initially disease-free population developing disease over a set period."
     },
@@ -356,7 +356,7 @@
       "Person-time incidence rate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "New cases divided by person-time at risk."
     },
@@ -364,7 +364,7 @@
      "canonicalAnswer": "Period prevalence",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Proportion with disease at any time during a defined period."
     },
@@ -372,7 +372,7 @@
      "canonicalAnswer": "Attack rate",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Cumulative incidence used in outbreaks over a short period."
     },
@@ -382,7 +382,7 @@
       "SAR"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Cases among contacts of primary cases divided by susceptible contacts; measures infectiousness."
     },
@@ -390,7 +390,7 @@
      "canonicalAnswer": "Lifetime prevalence",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Proportion who have had the condition at any time in their lives; common in psychiatric epidemiology."
     },
@@ -458,7 +458,7 @@
      "canonicalAnswer": "Recall bias",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Cases may remember or report past exposures differently from controls."
     },
@@ -468,7 +468,7 @@
       "Observer bias"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Interviewers aware of case status may probe exposure more thoroughly in cases."
     },
@@ -479,7 +479,7 @@
       "Participation bias"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Those who agree to take part may differ systematically from those who refuse."
     },
@@ -490,7 +490,7 @@
       "Berksonian bias"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hospital-based controls have different admission probabilities, distorting exposure-disease associations."
     },
@@ -500,7 +500,7 @@
       "Misclassification bias"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Exposure is misclassified to a different extent in cases and controls, biasing the odds ratio either way."
     },
@@ -512,7 +512,7 @@
       "Survival bias"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Using prevalent cases misses fatal or brief cases, distorting the exposure profile."
     },
@@ -523,7 +523,7 @@
       "Unmasking bias"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Exposure prompts more diagnostic testing, so cases are found more often among the exposed."
     },
@@ -589,7 +589,7 @@
       "True positive rate"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Proportion of people with the disease who test positive."
     },
@@ -599,7 +599,7 @@
       "True negative rate"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Proportion of people without the disease who test negative."
     },
@@ -609,7 +609,7 @@
       "PPV"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Probability of disease given a positive test; rises with prevalence."
     },
@@ -619,7 +619,7 @@
       "NPV"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Probability of no disease given a negative test; falls as prevalence rises."
     },
@@ -630,7 +630,7 @@
       "Likelihood ratio of a positive test"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Sensitivity divided by (1 - specificity); independent of prevalence."
     },
@@ -641,7 +641,7 @@
       "Likelihood ratio of a negative test"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "(1 - sensitivity) divided by specificity; small values help rule out disease."
     },
@@ -654,7 +654,7 @@
       "Receiver operating characteristic curve"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Summarises discrimination across all cut-offs; 0.5 is chance, 1.0 perfect."
     },
@@ -664,7 +664,7 @@
       "Overall accuracy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "True results (positive and negative) divided by all tests; depends on prevalence."
     },
@@ -675,7 +675,7 @@
       "J statistic"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sensitivity + specificity - 1; often used to choose an optimal cut-off."
     },
@@ -745,7 +745,7 @@
       "IMR"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Deaths under one year per 1000 live births; a sensitive indicator of socioeconomic development."
     },
@@ -756,7 +756,7 @@
       "Maternal mortality rate"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Maternal deaths per 100 000 live births; Nigeria carries one of the world's highest burdens."
     },
@@ -766,7 +766,7 @@
       "Life expectancy at birth"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Average years a newborn is expected to live under current mortality rates."
     },
@@ -777,7 +777,7 @@
       "Child mortality rate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Deaths before age five per 1000 live births; an SDG 3 target indicator."
     },
@@ -787,7 +787,7 @@
       "NMR"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Deaths in the first 28 days per 1000 live births."
     },
@@ -798,7 +798,7 @@
       "Crude mortality rate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Deaths per 1000 mid-year population; confounded by age structure."
     },
@@ -808,7 +808,7 @@
       "PMR"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Stillbirths plus early neonatal deaths per 1000 total births; reflects maternity care quality."
     },
@@ -819,7 +819,7 @@
       "DALYs"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Combines years of life lost and years lived with disability; used in Global Burden of Disease."
     },
@@ -830,7 +830,7 @@
       "Stunting"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Low height-for-age in under-fives reflects chronic undernutrition."
     },
@@ -841,7 +841,7 @@
       "Healthy life expectancy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Life expectancy weighted for time lived in less than full health."
     },
@@ -852,7 +852,7 @@
       "LBW rate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Proportion of births under 2500 g; reflects maternal nutrition and health."
     },
@@ -924,7 +924,7 @@
      "canonicalAnswer": "Silicosis",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Crystalline silica from quarrying, mining, stone-cutting and sandblasting; increases TB risk."
     },
@@ -932,7 +932,7 @@
      "canonicalAnswer": "Asbestosis",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Asbestos fibres cause basal fibrosis; associated with mesothelioma and lung cancer."
     },
@@ -944,7 +944,7 @@
       "Black lung"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Coal dust deposition; may progress to progressive massive fibrosis."
     },
@@ -955,7 +955,7 @@
       "Monday fever"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cotton, flax or hemp dust; chest tightness worst on the first day back at work."
     },
@@ -963,7 +963,7 @@
      "canonicalAnswer": "Farmer's lung",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hypersensitivity pneumonitis from thermophilic actinomycetes in mouldy hay."
     },
@@ -971,7 +971,7 @@
      "canonicalAnswer": "Bagassosis",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Hypersensitivity pneumonitis from mouldy sugar-cane bagasse; relevant in sugar-producing regions."
     },
@@ -981,7 +981,7 @@
       "Chronic beryllium disease"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Granulomatous disease from beryllium in aerospace and electronics; mimics sarcoidosis."
     },
@@ -991,7 +991,7 @@
       "Welder's lung"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Iron oxide deposition in welders; usually benign radiologically dense lungs."
     },
@@ -1063,7 +1063,7 @@
       "Abdominal pain"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Colicky abdominal pain with constipation is a classic presentation."
     },
@@ -1073,7 +1073,7 @@
       "Microcytic anaemia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Lead inhibits haem synthesis enzymes (ALA dehydratase, ferrochelatase)."
     },
@@ -1085,7 +1085,7 @@
       "Convulsions"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cerebral oedema with seizures and coma, especially in young children; a major cause of death in Zamfara."
     },
@@ -1097,7 +1097,7 @@
       "Radial nerve palsy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Predominantly motor neuropathy affecting extensors."
     },
@@ -1109,7 +1109,7 @@
       "Low IQ"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Even low blood lead levels impair neurodevelopment in children."
     },
@@ -1119,7 +1119,7 @@
       "Punctate basophilia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Aggregated ribosomal RNA in red cells due to pyrimidine 5'-nucleotidase inhibition."
     },
@@ -1131,7 +1131,7 @@
       "Lead line on gums"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Blue-black line of lead sulphide at the gingival margin."
     },
@@ -1142,7 +1142,7 @@
       "Dense metaphyseal bands"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Dense metaphyseal bands in growing bones of children."
     },
@@ -1154,7 +1154,7 @@
       "Raised FEP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Ferrochelatase inhibition leaves protoporphyrin unincorporated into haem."
     },
@@ -1229,7 +1229,7 @@
      "canonicalAnswer": "Cholera",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Vibrio cholerae causes recurrent outbreaks in northern Nigeria, especially in the rainy season."
     },
@@ -1240,7 +1240,7 @@
       "Enteric fever"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Salmonella Typhi spreads via faecally contaminated water and food."
     },
@@ -1250,7 +1250,7 @@
       "HAV"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Faeco-oral RNA virus; usually self-limiting in children."
     },
@@ -1261,7 +1261,7 @@
       "Shigella"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Very low infectious dose; spreads via water, food and hands."
     },
@@ -1272,7 +1272,7 @@
       "Entamoeba histolytica"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cysts are resistant to chlorine at usual doses."
     },
@@ -1282,7 +1282,7 @@
       "HEV"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Waterborne epidemics; severe in pregnancy with high maternal mortality."
     },
@@ -1292,7 +1292,7 @@
       "Polio"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Faeco-oral enterovirus; wild polio was eliminated from Nigeria in 2020."
     },
@@ -1302,7 +1302,7 @@
       "Giardia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Causes malabsorption and steatorrhoea; cysts resist chlorination."
     },
@@ -1312,7 +1312,7 @@
       "Rotavirus"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Leading cause of severe childhood diarrhoea; vaccine is in the Nigerian schedule."
     },
@@ -1323,7 +1323,7 @@
       "Guinea worm"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Ingesting Cyclops copepods carrying larvae; Nigeria was certified free in 2013."
     },
@@ -1333,7 +1333,7 @@
       "Cryptosporidium"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chlorine-resistant oocysts; severe in advanced HIV."
     },
@@ -1409,7 +1409,7 @@
       "Breastfeeding promotion"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Six months of exclusive breastfeeding reduces infection and undernutrition."
     },
@@ -1419,7 +1419,7 @@
       "Vitamin A"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Six-monthly high-dose vitamin A from 6-59 months, often during Maternal, Newborn and Child Health Weeks."
     },
@@ -1430,7 +1430,7 @@
       "Road to Health chart"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Regular weighing detects faltering early; the G of GOBI-FFF."
     },
@@ -1441,7 +1441,7 @@
       "Iodised salt"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Nigeria achieved high household coverage of iodised salt."
     },
@@ -1452,7 +1452,7 @@
       "Mass deworming"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Periodic albendazole or mebendazole reduces worm-associated anaemia and malnutrition."
     },
@@ -1465,7 +1465,7 @@
       "Ready-to-use therapeutic food"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Outpatient treatment of uncomplicated severe acute malnutrition with RUTF."
     },
@@ -1476,7 +1476,7 @@
       "Fortification of staple foods"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Mandatory fortification of flour, sugar and oil with micronutrients."
     },
@@ -1487,7 +1487,7 @@
       "IYCF"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Appropriate complementary feeding from six months prevents growth faltering."
     },
@@ -1498,7 +1498,7 @@
       "Zinc supplementation"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Ten to fourteen days of zinc shortens diarrhoea and reduces recurrence."
     },
@@ -1510,7 +1510,7 @@
       "NHGSFP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Provides a daily meal to public primary pupils, sourcing food locally."
     },
@@ -1521,7 +1521,7 @@
       "Ten steps to successful breastfeeding"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "WHO/UNICEF hospital standards supporting early and exclusive breastfeeding."
     },
@@ -1594,7 +1594,7 @@
       "Mosquito nets"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Mass campaigns distribute LLINs; they reduce child mortality substantially."
     },
@@ -1604,7 +1604,7 @@
       "IRS"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Spraying walls with residual insecticide kills resting mosquitoes."
     },
@@ -1616,7 +1616,7 @@
       "Sulfadoxine-pyrimethamine in pregnancy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Monthly SP from the second trimester at antenatal contacts."
     },
@@ -1628,7 +1628,7 @@
       "Rapid diagnostic tests"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Confirming with RDT or microscopy and treating with ACT reduces transmission and death."
     },
@@ -1639,7 +1639,7 @@
       "SPAQ"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Monthly SP plus amodiaquine to young children during the rainy season in the Sahel, including northern Nigeria."
     },
@@ -1653,7 +1653,7 @@
       "Malaria vaccine"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "RTS,S and R21 are WHO-recommended for children in endemic areas; Nigeria began rollout in 2024."
     },
@@ -1665,7 +1665,7 @@
       "Source reduction"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Removing or treating breeding sites; most suited to urban settings with few, fixed habitats."
     },
@@ -1677,7 +1677,7 @@
       "Intermittent preventive treatment in infants"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "SP given to infants alongside routine immunisation contacts."
     },
@@ -1689,7 +1689,7 @@
       "House modification"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Screening windows and eaves reduces indoor biting."
     },
@@ -1772,7 +1772,7 @@
       "Family tree"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Three-generation diagram showing relationships, illnesses and patterns."
     },
@@ -1783,7 +1783,7 @@
       "Smilkstein's Family APGAR"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Five-item questionnaire on adaptation, partnership, growth, affection and resolve."
     },
@@ -1794,7 +1794,7 @@
       "Family life cycle stages"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Identifies predictable developmental stages and transitions a family passes through."
     },
@@ -1805,7 +1805,7 @@
       "Ecogram"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Diagram of the family's links with external systems such as work, church and school."
     },
@@ -1815,7 +1815,7 @@
       "Family circle method"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The patient draws themselves and family members as circles to show closeness and influence."
     },
@@ -1825,7 +1825,7 @@
       "SCREEM tool"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Assesses Social, Cultural, Religious, Economic, Educational and Medical family resources."
     },
@@ -1836,7 +1836,7 @@
       "Family chronology"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronology of important family events alongside illness episodes."
     },
@@ -1904,7 +1904,7 @@
       "Longitudinal care"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "An ongoing relationship with the same doctor or practice over time."
     },
@@ -1916,7 +1916,7 @@
       "Holistic care"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Care for all problems regardless of age, sex or organ system."
     },
@@ -1927,7 +1927,7 @@
       "Accessibility"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The usual entry point into the health system."
     },
@@ -1938,7 +1938,7 @@
       "Care coordination"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Integrating care across specialists and services."
     },
@@ -1949,7 +1949,7 @@
       "Patient centredness"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Exploring disease and the illness experience; finding common ground."
     },
@@ -1960,7 +1960,7 @@
       "Family-centred care"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Considering the family as the context and resource for care."
     },
@@ -1972,7 +1972,7 @@
       "COPC"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Responsibility for the health of the practice population."
     },
@@ -1983,7 +1983,7 @@
       "Prevention"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Opportunistic and planned preventive activities in every consultation."
     },
@@ -1993,7 +1993,7 @@
       "Gatekeeper role"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Controlling access to specialist care to avoid over-investigation and cost."
     },
@@ -2050,7 +2050,7 @@
      "canonicalAnswer": "Vaccine carrier",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Insulated box with ice packs for outreach sessions and transport to health posts."
     },
@@ -2061,7 +2061,7 @@
       "Refrigerator"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Keeps vaccines at +2 to +8 °C and tolerates power cuts."
     },
@@ -2069,7 +2069,7 @@
      "canonicalAnswer": "Cold box",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Larger insulated container for transporting or storing vaccines for days."
     },
@@ -2080,7 +2080,7 @@
       "Cool packs"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Frozen water packs, conditioned before use to avoid freezing vaccines."
     },
@@ -2090,7 +2090,7 @@
       "VVM"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Heat-sensitive label whose inner square darkens with cumulative heat exposure."
     },
@@ -2102,7 +2102,7 @@
       "Solar fridge"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Powered directly by solar panels without batteries; vital in off-grid Nigerian facilities."
     },
@@ -2113,7 +2113,7 @@
       "Ice pack freezer"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "For freezing ice packs (and formerly OPV storage)."
     },
@@ -2124,7 +2124,7 @@
       "Fridge thermometer"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Twice-daily temperature recording on a chart is required."
     },
@@ -2132,7 +2132,7 @@
      "canonicalAnswer": "Shake test",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Detects freeze damage in adsorbed vaccines such as pentavalent by sedimentation rate."
     },
@@ -2143,7 +2143,7 @@
       "Electronic freeze indicator"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Shows whether freeze-sensitive vaccines have been exposed to sub-zero temperatures."
     },
@@ -2156,7 +2156,7 @@
       "Remote temperature monitoring"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Records temperature continuously and alarms on excursions."
     },
@@ -2167,7 +2167,7 @@
       "Walk-in freezer room"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Bulk storage at national and state stores."
     },
@@ -2230,7 +2230,7 @@
       "High intraocular pressure"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "The major modifiable risk factor and the target of all treatment."
     },
@@ -2241,7 +2241,7 @@
       "Old age"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Prevalence rises steeply after 40."
     },
@@ -2253,7 +2253,7 @@
       "Black ethnicity"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Earlier onset and more severe disease; a major cause of blindness in Nigeria."
     },
@@ -2264,7 +2264,7 @@
       "First-degree relative with glaucoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "First-degree relatives have several-fold increased risk."
     },
@@ -2275,7 +2275,7 @@
       "High myopia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Myopic discs are more susceptible to damage."
     },
@@ -2287,7 +2287,7 @@
       "Thin CCT"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "An independent risk factor in the Ocular Hypertension Treatment Study."
     },
@@ -2297,7 +2297,7 @@
       "Diabetes"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A possible association; evidence is mixed."
     },
@@ -2309,7 +2309,7 @@
       "Topical steroids"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Steroid response raises IOP via trabecular meshwork changes."
     },
@@ -2321,7 +2321,7 @@
       "Nocturnal hypotension"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Reduced optic nerve head perfusion supports the vascular theory of glaucoma."
     },
@@ -2332,7 +2332,7 @@
       "Optic disc haemorrhage"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Splinter haemorrhages at the disc margin predict progression."
     },
@@ -2408,7 +2408,7 @@
       "Diabetes"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Sorbitol accumulation in the lens; snowflake cataract in young poorly controlled diabetes."
     },
@@ -2420,7 +2420,7 @@
       "Traumatic cataract"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Blunt or penetrating injury; may produce a Vossius ring or rosette cataract."
     },
@@ -2431,7 +2431,7 @@
       "Steroid-induced cataract"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Causes posterior subcapsular cataract."
     },
@@ -2442,7 +2442,7 @@
       "Congenital rubella syndrome"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Dense nuclear cataract with deafness and heart defects."
     },
@@ -2453,7 +2453,7 @@
       "Complicated cataract"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Chronic inflammation and steroid treatment both contribute."
     },
@@ -2464,7 +2464,7 @@
       "UV light"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cortical cataract, relevant in tropical climates."
     },
@@ -2472,7 +2472,7 @@
      "canonicalAnswer": "Galactosaemia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "\"Oil droplet\" cataract from galactitol accumulation; reversible with early diet."
     },
@@ -2482,7 +2482,7 @@
       "Hypoparathyroidism"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Punctate cortical opacities."
     },
@@ -2492,7 +2492,7 @@
       "Dystrophia myotonica"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Polychromatic \"Christmas tree\" cataract."
     },
@@ -2503,7 +2503,7 @@
       "Radiation cataract"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Posterior subcapsular opacity years after exposure."
     },
@@ -2513,7 +2513,7 @@
       "Tobacco smoking"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Associated with nuclear cataract."
     },
@@ -2523,7 +2523,7 @@
       "Hepatolenticular degeneration"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sunflower cataract from copper deposition."
     },
@@ -2533,7 +2533,7 @@
       "Atopic eczema"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anterior or posterior subcapsular cataract in young adults."
     },
@@ -2612,7 +2612,7 @@
       "Secondary cataract"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Most common late complication; treated with Nd:YAG laser capsulotomy."
     },
@@ -2622,7 +2622,7 @@
       "Postoperative endophthalmitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Rare but sight-threatening infection; intracameral cefuroxime reduces risk."
     },
@@ -2634,7 +2634,7 @@
       "PCR"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Commonest serious intraoperative complication."
     },
@@ -2644,7 +2644,7 @@
       "Rhegmatogenous retinal detachment"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Higher risk in myopes and after vitreous loss."
     },
@@ -2655,7 +2655,7 @@
       "Secondary glaucoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often due to retained viscoelastic or inflammation."
     },
@@ -2667,7 +2667,7 @@
       "CME"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Prostaglandin-mediated macular oedema a few weeks after surgery."
     },
@@ -2678,7 +2678,7 @@
       "Pseudophakic bullous keratopathy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Endothelial damage; worse with Fuchs dystrophy."
     },
@@ -2689,7 +2689,7 @@
       "Dropped lens fragment"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Lens material falling into the vitreous requires vitrectomy."
     },
@@ -2701,7 +2701,7 @@
       "Biometry error"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Unexpected postoperative refraction from biometry or IOL selection errors."
     },
@@ -2712,7 +2712,7 @@
       "Choroidal haemorrhage"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rare, catastrophic intraoperative haemorrhage."
     },
@@ -2723,7 +2723,7 @@
       "IOL decentration"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Malposition, often with zonular weakness or pseudoexfoliation."
     },
@@ -2733,7 +2733,7 @@
       "Iris prolapse through wound"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Iris herniates through the wound; risk in small-incision or sutureless surgery."
     },
@@ -2810,7 +2810,7 @@
       "Topical beta blocker"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Reduces aqueous production; caution in asthma and heart block."
     },
@@ -2822,7 +2822,7 @@
       "Travoprost"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Increases uveoscleral outflow; first-line once nightly."
     },
@@ -2833,7 +2833,7 @@
       "Systemic carbonic anhydrase inhibitor"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Oral or IV carbonic anhydrase inhibitor for acute pressure lowering."
     },
@@ -2844,7 +2844,7 @@
       "Cholinergic agonist"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Opens the drainage angle; used in angle-closure glaucoma."
     },
@@ -2855,7 +2855,7 @@
       "Apraclonidine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Reduces aqueous production and increases uveoscleral outflow; avoid in infants."
     },
@@ -2866,7 +2866,7 @@
       "Topical carbonic anhydrase inhibitor"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Topical carbonic anhydrase inhibitor reducing aqueous secretion."
     },
@@ -2878,7 +2878,7 @@
       "Oral glycerol"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "IV osmotic agent dehydrates the vitreous in acute angle closure."
     },
@@ -2890,7 +2890,7 @@
       "Ripasudil"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rho-kinase inhibitor improving trabecular outflow."
     },
@@ -2966,7 +2966,7 @@
       "Postseptal cellulitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Usually from ethmoid sinusitis; fever, pain and restricted movements."
     },
@@ -2976,7 +2976,7 @@
       "Endemic Burkitt lymphoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Endemic in Nigeria; jaw and orbital involvement with very rapid growth."
     },
@@ -2986,7 +2986,7 @@
       "Orbital rhabdomyosarcoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Most common primary orbital malignancy of childhood; rapid proptosis."
     },
@@ -2997,7 +2997,7 @@
       "Retinoblastoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Late presentation in low-resource settings leads to orbital spread."
     },
@@ -3008,7 +3008,7 @@
       "Neuroblastoma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Abrupt proptosis with periorbital ecchymosis (\"raccoon eyes\")."
     },
@@ -3020,7 +3020,7 @@
       "Acute myeloid leukaemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Myeloid sarcoma may present as an orbital mass."
     },
@@ -3030,7 +3030,7 @@
       "Orbital abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Complication of sinusitis requiring drainage."
     },
@@ -3040,7 +3040,7 @@
       "Optic pathway glioma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Associated with neurofibromatosis type 1; usually slower."
     },
@@ -3052,7 +3052,7 @@
       "Histiocytosis X"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Lytic orbital bone lesion, often superotemporal."
     },
@@ -3062,7 +3062,7 @@
       "Infantile haemangioma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Usually infants; grows then regresses; less likely at six years."
     },
@@ -3130,7 +3130,7 @@
       "CMV retinitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Necrotising retinitis with haemorrhage (\"pizza pie\") at CD4 below 50."
     },
@@ -3141,7 +3141,7 @@
       "Ophthalmic shingles"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "In young Africans, HZO strongly suggests HIV infection."
     },
@@ -3152,7 +3152,7 @@
       "Cotton wool spots"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cotton wool spots and haemorrhages; usually asymptomatic."
     },
@@ -3163,7 +3163,7 @@
       "Eyelid Kaposi sarcoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Purple vascular lesions of the lid or conjunctiva."
     },
@@ -3173,7 +3173,7 @@
       "Toxoplasma retinochoroiditis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often more extensive and bilateral in HIV."
     },
@@ -3185,7 +3185,7 @@
       "Conjunctival intraepithelial neoplasia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Strongly associated with HIV, HPV and UV in Africa."
     },
@@ -3196,7 +3196,7 @@
       "Eyelid molluscum"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Multiple, large lid lesions; may cause follicular conjunctivitis."
     },
@@ -3207,7 +3207,7 @@
       "Cryptococcal meningitis optic disc swelling"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Raised intracranial pressure from cryptococcal meningitis can cause blindness."
     },
@@ -3218,7 +3218,7 @@
       "Immune reconstitution uveitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Inflammation after ART in patients with prior CMV retinitis."
     },
@@ -3228,7 +3228,7 @@
       "PORN"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rapid VZV retinitis with poor visual outcome."
     },
@@ -3239,7 +3239,7 @@
       "Syphilis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "More common and aggressive with HIV coinfection."
     },
@@ -3250,7 +3250,7 @@
       "Ocular tuberculosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Choroidal tubercles may help diagnose disseminated TB."
     },
@@ -3326,7 +3326,7 @@
       "HLA-B27"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Recurrent acute anterior uveitis; HLA-B27-associated."
     },
@@ -3334,7 +3334,7 @@
      "canonicalAnswer": "Sarcoidosis",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Granulomatous uveitis with mutton-fat keratic precipitates."
     },
@@ -3344,7 +3344,7 @@
       "TB"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Granulomatous uveitis and choroiditis; important in Nigeria."
     },
@@ -3354,7 +3354,7 @@
       "Toxoplasma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Commonest cause of posterior uveitis; \"headlight in the fog\"."
     },
@@ -3365,7 +3365,7 @@
       "Juvenile chronic arthritis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Asymptomatic chronic anterior uveitis in ANA-positive oligoarticular disease."
     },
@@ -3373,7 +3373,7 @@
      "canonicalAnswer": "Syphilis",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "The great mimic; can cause any form of uveitis."
     },
@@ -3383,7 +3383,7 @@
       "Behcet syndrome"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Occlusive retinal vasculitis and hypopyon uveitis."
     },
@@ -3395,7 +3395,7 @@
       "IBD"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Anterior uveitis, often with spondyloarthropathy."
     },
@@ -3405,7 +3405,7 @@
       "Reiter's syndrome"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Conjunctivitis and acute anterior uveitis after GI or genitourinary infection."
     },
@@ -3415,7 +3415,7 @@
       "River blindness"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Microfilariae cause anterior uveitis and chorioretinitis."
     },
@@ -3426,7 +3426,7 @@
       "VZV"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Anterior uveitis with sectoral iris atrophy."
     },
@@ -3437,7 +3437,7 @@
       "Vogt Koyanagi Harada"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Bilateral granulomatous panuveitis with meningism, vitiligo and poliosis."
     },
@@ -3448,7 +3448,7 @@
       "Ocular toxocariasis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Childhood granuloma or chronic endophthalmitis from dog roundworm."
     },
@@ -3458,7 +3458,7 @@
       "Psoriasis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Anterior uveitis, sometimes bilateral and chronic."
     },
@@ -3541,7 +3541,7 @@
       "Irrigation with saline"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Immediate, prolonged irrigation is the single most important step."
     },
@@ -3554,7 +3554,7 @@
       "Oxybuprocaine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Facilitates irrigation and examination."
     },
@@ -3566,7 +3566,7 @@
       "Check pH of tear film"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Irrigate until conjunctival pH is neutral (7.0-7.5)."
     },
@@ -3579,7 +3579,7 @@
       "Lid eversion"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Retained lime particles in fornices continue to release alkali."
     },
@@ -3590,7 +3590,7 @@
       "Antibiotic drops"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Prophylaxis against infection of the epithelial defect."
     },
@@ -3602,7 +3602,7 @@
       "Cycloplegia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Relieve ciliary spasm and pain."
     },
@@ -3614,7 +3614,7 @@
       "Prednisolone acetate"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Reduce inflammation in the first week; tapered to avoid corneal melting."
     },
@@ -3627,7 +3627,7 @@
       "Dua classification"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Assesses epithelial loss and limbal ischaemia for prognosis."
     },
@@ -3639,7 +3639,7 @@
       "Sodium ascorbate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Supports collagen synthesis and reduces corneal melting."
     },
@@ -3650,7 +3650,7 @@
       "Tetracycline"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Inhibits collagenase (matrix metalloproteinases) to limit melting."
     },
@@ -3661,7 +3661,7 @@
       "Citrate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chelates calcium and inhibits neutrophil activity."
     },
@@ -3743,7 +3743,7 @@
       "Keratomalacia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Corneal ulceration and keratomalacia, often triggered by measles."
     },
@@ -3753,7 +3753,7 @@
       "Measles keratitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Precipitates corneal ulceration in vitamin A-deficient children."
     },
@@ -3764,7 +3764,7 @@
       "Paediatric cataract"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A leading treatable cause; needs early surgery to prevent amblyopia."
     },
@@ -3776,7 +3776,7 @@
       "Native eye medicine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Herbal, urine or other preparations cause corneal ulceration and scarring."
     },
@@ -3787,7 +3787,7 @@
       "Gonococcal conjunctivitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Gonococcal infection can perforate the cornea within days."
     },
@@ -3798,7 +3798,7 @@
       "Childhood glaucoma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Enlarged hazy corneas with photophobia and epiphora."
     },
@@ -3806,7 +3806,7 @@
      "canonicalAnswer": "Retinoblastoma",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Often presents late with leukocoria or proptosis in Africa."
     },
@@ -3816,7 +3816,7 @@
       "ROP"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Increasing in Nigeria as neonatal survival improves with unmonitored oxygen."
     },
@@ -3828,7 +3828,7 @@
       "CVI"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "After meningitis, cerebral malaria or perinatal asphyxia."
     },
@@ -3836,7 +3836,7 @@
      "canonicalAnswer": "Optic atrophy",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Follows meningitis, hydrocephalus, cerebral malaria or trauma."
     },
@@ -3848,7 +3848,7 @@
       "Uncorrected myopia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The commonest cause of visual impairment in school children; correctable with glasses."
     },
@@ -3858,7 +3858,7 @@
       "Congenital rubella"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Cataract, microphthalmia and retinopathy; rubella vaccine was introduced in Nigeria only recently."
     },
@@ -3934,7 +3934,7 @@
       "Squamous cell carcinoma of the larynx"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Persistent hoarseness over three weeks in a smoker needs urgent laryngoscopy."
     },
@@ -3945,7 +3945,7 @@
       "Chronic laryngitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Infective or irritant inflammation of the larynx."
     },
@@ -3957,7 +3957,7 @@
       "Screamer's nodules"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Bilateral nodules at the junction of anterior and middle thirds from voice misuse."
     },
@@ -3967,7 +3967,7 @@
       "Vocal fold polyp"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Usually unilateral, related to phonotrauma and smoking."
     },
@@ -3978,7 +3978,7 @@
       "Vocal cord paralysis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Thyroid surgery, lung cancer, mediastinal masses or aortic aneurysm."
     },
@@ -3988,7 +3988,7 @@
       "Myxoedema"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Mucopolysaccharide deposition causes a deep, husky voice."
     },
@@ -3999,7 +3999,7 @@
       "Polypoid degeneration"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Oedema of the superficial lamina propria in smokers; low-pitched voice."
     },
@@ -4010,7 +4010,7 @@
       "Reflux laryngitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Acid reflux causes posterior laryngeal inflammation."
     },
@@ -4020,7 +4020,7 @@
       "Tuberculous laryngitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Usually secondary to pulmonary TB; mimics carcinoma."
     },
@@ -4032,7 +4032,7 @@
       "Laryngeal candidiasis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Steroid myopathy or candidiasis of the cords."
     },
@@ -4043,7 +4043,7 @@
       "Laryngeal papilloma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "HPV 6 and 11; more common in children."
     },
@@ -4053,7 +4053,7 @@
       "Functional dysphonia"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Hyperfunctional voice production without structural lesion."
     },
@@ -4063,7 +4063,7 @@
       "Rheumatoid arthritis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rheumatoid involvement fixes the cricoarytenoid joint."
     },
@@ -4139,7 +4139,7 @@
       "Bleeding within 24 hours"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Bleeding within 24 hours, usually from inadequate haemostasis."
     },
@@ -4150,7 +4150,7 @@
       "Late bleeding"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Typically days 5-10, often associated with infection of the tonsillar fossa."
     },
@@ -4161,7 +4161,7 @@
       "Odynophagia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Throat pain, worst around days 3-7."
     },
@@ -4171,7 +4171,7 @@
       "Ear pain"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Via the glossopharyngeal nerve (Jacobson nerve)."
     },
@@ -4181,7 +4181,7 @@
       "Poor oral intake"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "From pain-related reluctance to swallow, especially in children."
     },
@@ -4192,7 +4192,7 @@
       "Fossa infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Slough is normal; true infection may trigger secondary haemorrhage."
     },
@@ -4203,7 +4203,7 @@
       "Respiratory compromise"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Higher risk in young children with obstructive sleep apnoea."
     },
@@ -4214,7 +4214,7 @@
       "Dental trauma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From the mouth gag."
     },
@@ -4226,7 +4226,7 @@
       "VPI"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Especially if adenoidectomy is combined or with a submucous cleft."
     },
@@ -4236,7 +4236,7 @@
       "Negative pressure pulmonary oedema"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Relief of chronic obstruction or laryngospasm causes pulmonary oedema."
     },
@@ -4247,7 +4247,7 @@
       "Glossopharyngeal nerve injury"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Injury to the lingual branch of the glossopharyngeal nerve."
     },
@@ -4257,7 +4257,7 @@
       "Pharyngeal stenosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Scarring after aggressive dissection."
     },
@@ -4335,7 +4335,7 @@
       "Postseptal cellulitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Ethmoidal spread through the lamina papyracea; commonest complication in children."
     },
@@ -4343,7 +4343,7 @@
      "canonicalAnswer": "Meningitis",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Intracranial spread, especially from sphenoid or frontal sinuses."
     },
@@ -4353,7 +4353,7 @@
       "Preseptal cellulitis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Lid swelling anterior to the orbital septum."
     },
@@ -4363,7 +4363,7 @@
       "Orbital subperiosteal abscess"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pus between periorbita and lamina papyracea."
     },
@@ -4374,7 +4374,7 @@
       "Cerebral abscess"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Usually frontal lobe from frontal sinusitis."
     },
@@ -4382,7 +4382,7 @@
      "canonicalAnswer": "Orbital abscess",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pus within orbital fat; vision threatened."
     },
@@ -4392,7 +4392,7 @@
       "Cavernous sinus thrombophlebitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Bilateral eye signs, cranial nerve palsies and sepsis."
     },
@@ -4402,7 +4402,7 @@
       "Subdural abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Neurosurgical emergency, often from frontal sinusitis in adolescent boys."
     },
@@ -4412,7 +4412,7 @@
       "Epidural abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Collection between dura and the posterior frontal sinus wall."
     },
@@ -4423,7 +4423,7 @@
       "Frontal osteomyelitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Subperiosteal abscess with frontal bone osteomyelitis causing forehead swelling."
     },
@@ -4434,7 +4434,7 @@
       "Frontoethmoidal mucocele"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Expanding mucus-filled sinus causing proptosis."
     },
@@ -4445,7 +4445,7 @@
       "Cerebral venous sinus thrombosis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Spread via diploic veins."
     },
@@ -4510,7 +4510,7 @@
       "Epstein-Barr virus"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "EBV is present in almost all non-keratinising nasopharyngeal carcinomas."
     },
@@ -4522,7 +4522,7 @@
       "South-east Asian ancestry"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Highest incidence in Guangdong province and South-east Asia."
     },
@@ -4533,7 +4533,7 @@
       "Salt-preserved fish"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Nitrosamines in salted fish, especially eaten in childhood."
     },
@@ -4544,7 +4544,7 @@
       "Tobacco"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Mainly increases risk of the keratinising subtype."
     },
@@ -4554,7 +4554,7 @@
       "First-degree relative with NPC"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Familial clustering reflects shared genetic and environmental factors."
     },
@@ -4565,7 +4565,7 @@
       "Being male"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "About two to three times more common in men."
     },
@@ -4577,7 +4577,7 @@
       "HLA association"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Certain HLA types are associated with increased risk in Chinese populations."
     },
@@ -4588,7 +4588,7 @@
       "Dietary nitrosamines"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Other preserved foods also carry volatile nitrosamines."
     },
@@ -4600,7 +4600,7 @@
       "Formaldehyde"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Occupational exposures are associated with increased risk."
     },
@@ -4612,7 +4612,7 @@
       "North African ethnicity"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Intermediate-incidence populations outside Asia."
     },
@@ -4685,7 +4685,7 @@
       "Age-related hearing loss"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Bilateral symmetrical high-frequency loss with ageing."
     },
@@ -4697,7 +4697,7 @@
       "Acoustic trauma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Characteristic notch at 4 kHz on audiometry."
     },
@@ -4707,7 +4707,7 @@
       "Meningitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Labyrinthitis ossificans; urgent audiology and cochlear implant assessment."
     },
@@ -4720,7 +4720,7 @@
       "Amikacin"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hair cell toxicity; streptomycin and amikacin are relevant in TB treatment."
     },
@@ -4728,7 +4728,7 @@
      "canonicalAnswer": "Mumps",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Usually unilateral, sudden and profound."
     },
@@ -4739,7 +4739,7 @@
       "Endolymphatic hydrops"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Fluctuating low-frequency loss with vertigo, tinnitus and aural fullness."
     },
@@ -4749,7 +4749,7 @@
       "Acoustic neuroma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Unilateral progressive loss; asymmetrical loss needs MRI."
     },
@@ -4760,7 +4760,7 @@
       "Carboplatin"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Dose-related high-frequency ototoxicity."
     },
@@ -4771,7 +4771,7 @@
       "Transverse temporal bone fracture"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Transverse fractures often breach the otic capsule."
     },
@@ -4779,7 +4779,7 @@
      "canonicalAnswer": "Lassa fever",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Sensorineural deafness in about a third of survivors; a key Nigerian sequela."
     },
@@ -4789,7 +4789,7 @@
       "Otosyphilis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Treatable cause of progressive or fluctuating loss."
     },
@@ -4799,7 +4799,7 @@
       "Cinchonism"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tinnitus and usually reversible hearing loss."
     },
@@ -4810,7 +4810,7 @@
       "Immune-mediated inner ear disease"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rapidly progressive bilateral loss responsive to steroids."
     },
@@ -4820,7 +4820,7 @@
       "Perilymphatic fistula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Barotrauma or stapes surgery; fluctuating loss and vertigo."
     },
@@ -4830,7 +4830,7 @@
       "HIV"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Direct neural effects, opportunistic infections and ototoxic drugs."
     },
@@ -4912,7 +4912,7 @@
       "DNS"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Common; often post-traumatic."
     },
@@ -4922,7 +4922,7 @@
       "Nasal foreign body"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Unilateral foul discharge in a child is a foreign body until proven otherwise."
     },
@@ -4933,7 +4933,7 @@
       "Choanal polyp"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Single polyp from the maxillary sinus into the nasopharynx; young adults."
     },
@@ -4943,7 +4943,7 @@
       "Choanal atresia"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Unilateral atresia may present late with unilateral discharge."
     },
@@ -4955,7 +4955,7 @@
       "Nasal cancer"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Unilateral obstruction with bleeding in an adult needs urgent assessment."
     },
@@ -4967,7 +4967,7 @@
       "Nasopharyngeal angiofibroma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Adolescent boys with obstruction and severe epistaxis; avoid biopsy."
     },
@@ -4978,7 +4978,7 @@
       "Inverting papilloma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Lateral wall tumour with malignant potential."
     },
@@ -4988,7 +4988,7 @@
       "Septal abscess"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "After trauma; needs urgent drainage to prevent saddle deformity."
     },
@@ -4998,7 +4998,7 @@
       "Pneumatised middle turbinate"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Aerated middle turbinate."
     },
@@ -5006,7 +5006,7 @@
      "canonicalAnswer": "Rhinolith",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Calcified mass around a retained foreign body."
     },
@@ -5016,7 +5016,7 @@
       "Rhinosporidium seeberi"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Friable strawberry-like polyps; from stagnant water exposure."
     },
@@ -5027,7 +5027,7 @@
       "Scleroma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chronic granulomatous Klebsiella infection."
     },
@@ -5038,7 +5038,7 @@
       "Nasal glioma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Never biopsy a unilateral midline-related polyp in a child without imaging."
     },
@@ -5123,7 +5123,7 @@
       "Toothache"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Referred via the mandibular branch of the trigeminal nerve."
     },
@@ -5135,7 +5135,7 @@
       "Peritonsillar abscess"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Referred via the glossopharyngeal nerve."
     },
@@ -5147,7 +5147,7 @@
       "Temporomandibular disorder"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Pain worse on chewing with joint clicking."
     },
@@ -5157,7 +5157,7 @@
       "Cervical spondylosis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Referred via C2 and C3 (great auricular and lesser occipital nerves)."
     },
@@ -5167,7 +5167,7 @@
       "After tonsillectomy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Classic referred otalgia via IX."
     },
@@ -5178,7 +5178,7 @@
       "Laryngeal cancer"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Referred via the vagus (Arnold's nerve)."
     },
@@ -5189,7 +5189,7 @@
       "Tongue base carcinoma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Unilateral otalgia in a smoker with a normal ear is a red flag."
     },
@@ -5199,7 +5199,7 @@
       "Piriform fossa carcinoma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Referred via the vagus."
     },
@@ -5209,7 +5209,7 @@
       "Maxillary sinusitis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Via the trigeminal nerve."
     },
@@ -5217,7 +5217,7 @@
      "canonicalAnswer": "Trigeminal neuralgia",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Paroxysmal lancinating pain."
     },
@@ -5225,7 +5225,7 @@
      "canonicalAnswer": "Glossopharyngeal neuralgia",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Paroxysmal pain in throat and ear triggered by swallowing."
     },
@@ -5235,7 +5235,7 @@
       "Temporal arteritis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Occasionally causes ear or jaw pain in older patients."
     },
@@ -5319,7 +5319,7 @@
       "Bleeding"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Early bleeding from thyroid isthmus or anterior jugular veins."
     },
@@ -5331,7 +5331,7 @@
       "Mucus plugging"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Secretions block the tube; humidification and suction prevent it."
     },
@@ -5342,7 +5342,7 @@
       "Dislodgement"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Life-threatening before a tract matures (around 7 days)."
     },
@@ -5350,7 +5350,7 @@
      "canonicalAnswer": "Pneumothorax",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Especially in children, where pleural domes are high."
     },
@@ -5360,7 +5360,7 @@
       "Subcutaneous emphysema"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Air tracks into tissues from tight wound closure or false passage."
     },
@@ -5371,7 +5371,7 @@
       "Infection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Local cellulitis or tracheitis."
     },
@@ -5381,7 +5381,7 @@
       "Subglottic stenosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From cuff pressure ischaemia or stomal granulation."
     },
@@ -5392,7 +5392,7 @@
       "Pretracheal placement"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tube placed anterior to the trachea at insertion or reinsertion."
     },
@@ -5402,7 +5402,7 @@
       "Tracheal granulations"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Can cause bleeding or obstruction."
     },
@@ -5412,7 +5412,7 @@
       "Vocal cord palsy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "If dissection strays laterally."
     },
@@ -5423,7 +5423,7 @@
       "Innominate artery erosion"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sentinel bleed then massive haemorrhage; usually 1-3 weeks post-op."
     },
@@ -5433,7 +5433,7 @@
       "TOF"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Posterior wall erosion by cuff or tube tip."
     },
@@ -5441,7 +5441,7 @@
      "canonicalAnswer": "Tracheomalacia",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Weakened tracheal cartilage after prolonged cuff pressure."
     },
@@ -5451,7 +5451,7 @@
       "Tracheocutaneous fistula"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Stoma fails to close after decannulation."
     },
@@ -5515,7 +5515,7 @@
       "Lymphadenitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Follows upper respiratory or dental infection."
     },
@@ -5527,7 +5527,7 @@
       "Cervical tuberculous lymphadenitis"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Matted, cold abscess-forming nodes; very common in Nigeria and with HIV."
     },
@@ -5538,7 +5538,7 @@
       "Non-Hodgkin lymphoma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Rubbery painless nodes with B symptoms."
     },
@@ -5550,7 +5550,7 @@
       "Nodal metastasis"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Hard nodes in older smokers; look for the upper aerodigestive primary."
     },
@@ -5560,7 +5560,7 @@
       "Branchial cleft cyst"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Anterior to sternocleidomastoid in young adults; exclude cystic nodal metastasis."
     },
@@ -5571,7 +5571,7 @@
       "Warthin's tumour"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Lump at the angle of the jaw."
     },
@@ -5583,7 +5583,7 @@
       "Submandibular stone"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Swelling with meals suggests a calculus."
     },
@@ -5594,7 +5594,7 @@
       "Chemodectoma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pulsatile lump moving side to side, not vertically; splays the carotid bifurcation."
     },
@@ -5602,7 +5602,7 @@
      "canonicalAnswer": "Lipoma",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Soft, lobulated, mobile subcutaneous lump."
     },
@@ -5612,7 +5612,7 @@
       "Nasopharyngeal carcinoma"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "May present with a level V or upper deep cervical node."
     },
@@ -5622,7 +5622,7 @@
       "External laryngocele"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Air-filled sac that inflates with Valsalva; trumpet players and glassblowers."
     },
@@ -5632,7 +5632,7 @@
       "Zenker's diverticulum"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Usually left-sided, gurgling, with regurgitation and halitosis."
     },
@@ -5642,7 +5642,7 @@
       "Lymphatic malformation"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Transilluminable; usually presents in childhood."
     },
@@ -5652,7 +5652,7 @@
       "Kaposi sarcoma"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Nodal Kaposi sarcoma in HIV."
     },
@@ -5726,7 +5726,7 @@
      "canonicalAnswer": "Hanging",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Constriction of the neck by a ligature tightened by body weight."
     },
@@ -5734,7 +5734,7 @@
      "canonicalAnswer": "Drowning",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Immersion in liquid preventing respiration."
     },
@@ -5745,7 +5745,7 @@
       "Garrotting"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Ligature tightened by a force other than body weight; usually homicidal."
     },
@@ -5755,7 +5755,7 @@
       "Throttling"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Neck compression with the hands; fingertip bruises and nail marks."
     },
@@ -5763,7 +5763,7 @@
      "canonicalAnswer": "Smothering",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Occlusion of nose and mouth by hand or soft material."
     },
@@ -5774,7 +5774,7 @@
       "Cafe coronary"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Obstruction of the airway lumen by a foreign body."
     },
@@ -5785,7 +5785,7 @@
       "Compression asphyxia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "External chest compression, e.g. crowd crush; intense facial congestion."
     },
@@ -5795,7 +5795,7 @@
       "Postural asphyxia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Body position prevents adequate breathing, e.g. during restraint or intoxication."
     },
@@ -5803,7 +5803,7 @@
      "canonicalAnswer": "Gagging",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Cloth stuffed into the mouth obstructs the airway."
     },
@@ -5811,7 +5811,7 @@
      "canonicalAnswer": "Burking",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Combined smothering and traumatic asphyxia by sitting on the chest."
     },
@@ -5823,7 +5823,7 @@
       "Carotid sleeper hold"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Strangulation by the crook of the arm."
     },
@@ -5831,7 +5831,7 @@
      "canonicalAnswer": "Bansdola",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Neck compressed between two bamboo sticks; described in South Asian texts."
     },
@@ -5910,7 +5910,7 @@
       "Frothy fluid"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Fine persistent white froth from mixing of air, water and surfactant during respiration."
     },
@@ -5921,7 +5921,7 @@
       "Fluid in stomach"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Water and debris in stomach or duodenum suggest swallowing while alive."
     },
@@ -5933,7 +5933,7 @@
       "Instantaneous rigor"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Grasped weed or gravel indicates the victim was alive in the water."
     },
@@ -5945,7 +5945,7 @@
       "Voluminous lungs"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Heavy, waterlogged, overdistended lungs that may meet in the midline."
     },
@@ -5957,7 +5957,7 @@
       "Diatoms"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Diatoms entering circulation reach marrow and kidneys only if the heart was beating; interpretation is debated."
     },
@@ -5968,7 +5968,7 @@
       "Froth in bronchi"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fine froth throughout the trachea and bronchi."
     },
@@ -5980,7 +5980,7 @@
       "Sand in airways"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Foreign material deep in the bronchial tree indicates aspiration."
     },
@@ -5990,7 +5990,7 @@
       "Paltauf haemorrhages"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Pale bluish subpleural haemorrhages from ruptured alveolar walls."
     },
@@ -6001,7 +6001,7 @@
       "Sphenoid sinus fluid"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fluid aspirated into paranasal sinuses during terminal respiration."
     },
@@ -6013,7 +6013,7 @@
       "Mastoid haemorrhage"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Pressure changes cause haemorrhage in the middle ear or mastoid air cells."
     },
@@ -6082,7 +6082,7 @@
       "Absent pulse"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "No central pulse or heart sounds over at least a minute."
     },
@@ -6094,7 +6094,7 @@
       "No breath sounds"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "No breath sounds on auscultation."
     },
@@ -6105,7 +6105,7 @@
       "Unreactive pupils"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "No response to light."
     },
@@ -6115,7 +6115,7 @@
       "Loss of corneal reflex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "No blink on corneal stimulation."
     },
@@ -6126,7 +6126,7 @@
       "No motor response to pain"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Supraorbital pressure produces no motor response."
     },
@@ -6137,7 +6137,7 @@
       "Loss of skin elasticity"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Circulation stops; skin becomes pale and inelastic."
     },
@@ -6148,7 +6148,7 @@
       "Primary flaccidity"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "All muscles relax immediately after death, before rigor develops."
     },
@@ -6160,7 +6160,7 @@
       "Cattle trucking"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fragmentation of blood in retinal vessels within minutes of death."
     },
@@ -6170,7 +6170,7 @@
       "Tache noire sclerotique"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Brown-black triangular discolouration of exposed sclera from drying."
     },
@@ -6182,7 +6182,7 @@
       "Loss of corneal transparency"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Develops within hours, faster with eyes open."
     },
@@ -6194,7 +6194,7 @@
       "Asystole"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Continuous asystole confirms circulatory death."
     },
@@ -6205,7 +6205,7 @@
       "Reduced intraocular pressure"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "The eyeball softens quickly after death."
     },
@@ -6274,7 +6274,7 @@
       "CO"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Cherry-pink hypostasis and tissues from carboxyhaemoglobin."
     },
@@ -6285,7 +6285,7 @@
       "Potassium cyanide"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Bright red hypostasis and a bitter almond odour (not detectable by everyone)."
     },
@@ -6296,7 +6296,7 @@
       "Organophosphate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Kerosene-like or garlicky smell of gastric contents (from solvents); miosis; pulmonary oedema."
     },
@@ -6308,7 +6308,7 @@
       "Hydrochloric acid"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sulphuric acid causes black charring; nitric acid causes yellow staining."
     },
@@ -6316,7 +6316,7 @@
      "canonicalAnswer": "Paraquat",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Oral ulceration and progressive pulmonary fibrosis; a common agricultural poison in Nigeria."
     },
@@ -6327,7 +6327,7 @@
       "Methaemoglobinaemia-inducing agents"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Chocolate-brown hypostasis from methaemoglobin."
     },
@@ -6335,7 +6335,7 @@
      "canonicalAnswer": "Arsenic",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Mees lines, rain-drop pigmentation and slow putrefaction in chronic poisoning; red velvety gastric mucosa."
     },
@@ -6346,7 +6346,7 @@
       "White phosphorus"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Garlic odour, luminous vomit and fatty liver."
     },
@@ -6356,7 +6356,7 @@
       "Phenol"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Grey-white leathery mouth mucosa and dark (carboluria) urine."
     },
@@ -6366,7 +6366,7 @@
       "Sewer gas"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Greenish discolouration of brain and hypostasis; rotten-egg odour."
     },
@@ -6377,7 +6377,7 @@
       "Sodium chlorate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Chocolate-brown blood and tissues from methaemoglobinaemia."
     },
@@ -6388,7 +6388,7 @@
       "Corrosive sublimate"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Grey-white gastric mucosa and acute tubular necrosis."
     },
@@ -6455,7 +6455,7 @@
       "Arterial spurting"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Copious external haemorrhage requires circulating blood under pressure."
     },
@@ -6466,7 +6466,7 @@
       "Extravasation of blood into tissues"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Blood infiltrates tissues under pressure in life; post-mortem bruising is minimal."
     },
@@ -6478,7 +6478,7 @@
       "Everted edges"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Living tissue elasticity and muscle tone cause edges to retract."
     },
@@ -6489,7 +6489,7 @@
       "Firm clot"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Firm adherent clots form in vital wounds."
     },
@@ -6500,7 +6500,7 @@
       "Redness and swelling"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Erythema and swelling require living tissue."
     },
@@ -6512,7 +6512,7 @@
       "Signs of healing"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Scab, granulation or scarring indicate survival for hours to days."
     },
@@ -6523,7 +6523,7 @@
       "Polymorph infiltration"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Neutrophil margination and infiltration within hours on histology."
     },
@@ -6534,7 +6534,7 @@
       "Suppuration"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Requires hours to days of survival."
     },
@@ -6544,7 +6544,7 @@
       "Fibrin"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Fibrin strands within the wound on histology."
     },
@@ -6556,7 +6556,7 @@
       "ATPase activity"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Raised enzyme activity at the wound margin within an hour of injury."
     },
@@ -6631,7 +6631,7 @@
       "Light reflex"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Pupils fixed and unresponsive to bright light (cranial nerves II and III)."
     },
@@ -6639,7 +6639,7 @@
      "canonicalAnswer": "Apnoea test",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "No respiratory effort despite PaCO2 rise to above 6.5 kPa with pH below 7.40."
     },
@@ -6647,7 +6647,7 @@
      "canonicalAnswer": "Corneal reflex",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "No blink on stimulation of the cornea (V and VII)."
     },
@@ -6657,7 +6657,7 @@
       "Pharyngeal reflex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "No response to stimulation of the posterior pharynx (IX and X)."
     },
@@ -6667,7 +6667,7 @@
       "Tracheal reflex"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "No cough on suction catheter passed down the trachea (X)."
     },
@@ -6679,7 +6679,7 @@
       "Cold caloric test"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "No eye movement with 50 mL ice-cold water in each ear (VIII, III, VI)."
     },
@@ -6690,7 +6690,7 @@
       "Facial motor response to pain"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "No facial grimace to supraorbital pressure or central stimuli."
     },
@@ -6762,7 +6762,7 @@
       "Autonomy"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Respecting a competent person's right to make their own decisions."
     },
@@ -6770,7 +6770,7 @@
      "canonicalAnswer": "Beneficence",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Acting in the patient's best interests."
     },
@@ -6781,7 +6781,7 @@
       "Primum non nocere"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Avoiding harm or minimising it."
     },
@@ -6792,7 +6792,7 @@
       "Fairness"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Fair distribution of benefits, risks and resources."
     },
@@ -6802,7 +6802,7 @@
       "Consequentialism"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Right action maximises overall good consequences."
     },
@@ -6813,7 +6813,7 @@
       "Duty-based ethics"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Actions are judged by duties and rules, not just outcomes."
     },
@@ -6823,7 +6823,7 @@
       "Aristotelian ethics"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Focuses on the moral character of the agent."
     },
@@ -6834,7 +6834,7 @@
       "Honesty"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "The duty to tell patients the truth."
     },
@@ -6844,7 +6844,7 @@
       "Double effect"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "A foreseen harmful effect may be permissible if not intended, e.g. opioids at end of life."
     },
@@ -6855,7 +6855,7 @@
       "Feminist ethics"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Emphasises relationships, compassion and responsibility."
     },
@@ -6865,7 +6865,7 @@
       "Case-based reasoning"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Reasoning from paradigm cases by analogy."
     },
@@ -6926,7 +6926,7 @@
       "Voluntary informed consent"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Freely given, informed consent, usually written, from each participant."
     },
@@ -6939,7 +6939,7 @@
       "Institutional review board approval"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Independent review and approval before the study begins; in Nigeria by NHREC-registered committees."
     },
@@ -6950,7 +6950,7 @@
       "Data protection"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Protecting participants' personal information."
     },
@@ -6961,7 +6961,7 @@
       "Risks justified by benefits"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Risks must be minimised and proportionate to the importance of the objective."
     },
@@ -6971,7 +6971,7 @@
       "Freedom to withdraw without penalty"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Participants may withdraw at any time without reprisal."
     },
@@ -6982,7 +6982,7 @@
       "Special protection for vulnerable participants"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Research in vulnerable groups must be justified and responsive to their needs."
     },
@@ -6993,7 +6993,7 @@
       "Scientifically valid protocol"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Poorly designed research exposes participants to risk without benefit."
     },
@@ -7004,7 +7004,7 @@
       "Registration in a public database"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Every trial must be registered before recruiting the first participant."
     },
@@ -7015,7 +7015,7 @@
       "Use of placebo"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "New interventions should be tested against the best proven intervention except in specific circumstances."
     },
@@ -7025,7 +7025,7 @@
       "Post-trial provisions"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Arrangements for continued access to beneficial interventions after the trial."
     },
@@ -7036,7 +7036,7 @@
       "Publication of negative results"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Negative and inconclusive results must be published or made publicly available."
     },
@@ -7047,7 +7047,7 @@
       "Treatment for research injury"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Appropriate compensation and treatment for participants harmed."
     },
@@ -7110,7 +7110,7 @@
      "canonicalAnswer": "Hyperkalaemia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Potassium rises about 0.5 mmol/L; dangerously more after burns, crush or denervation."
     },
@@ -7118,7 +7118,7 @@
      "canonicalAnswer": "Malignant hyperthermia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A potent trigger in susceptible individuals (RYR1 mutations)."
     },
@@ -7128,7 +7128,7 @@
       "Sinus bradycardia"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Muscarinic effect, especially with a second dose or in children."
     },
@@ -7140,7 +7140,7 @@
       "Suxamethonium pains"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "From fasciculations; common in young ambulatory patients."
     },
@@ -7152,7 +7152,7 @@
       "Pseudocholinesterase deficiency"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Inherited or acquired plasma cholinesterase deficiency prolongs block."
     },
@@ -7162,7 +7162,7 @@
       "Allergic reaction"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "A leading cause of perioperative anaphylaxis among neuromuscular blockers."
     },
@@ -7172,7 +7172,7 @@
       "Raised IOP"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Transient rise; a theoretical concern in open eye injury."
     },
@@ -7183,7 +7183,7 @@
       "Masseter muscle rigidity"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "May herald malignant hyperthermia, particularly in children."
     },
@@ -7191,7 +7191,7 @@
      "canonicalAnswer": "Raised intragastric pressure",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Fasciculations raise gastric pressure, but lower oesophageal sphincter tone rises too."
     },
@@ -7202,7 +7202,7 @@
       "Desensitisation block"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Repeated doses or infusion produce a non-depolarising-like block with fade."
     },
@@ -7212,7 +7212,7 @@
       "Raised ICP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "A small transient rise of uncertain clinical significance."
     },
@@ -7276,7 +7276,7 @@
       "Vivid dreams"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Emergence reactions are commoner in adults; reduced by benzodiazepines."
     },
@@ -7286,7 +7286,7 @@
       "Raised blood pressure"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Sympathomimetic effect raises blood pressure."
     },
@@ -7294,7 +7294,7 @@
      "canonicalAnswer": "Tachycardia",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Indirect sympathetic stimulation."
     },
@@ -7302,7 +7302,7 @@
      "canonicalAnswer": "Bronchodilation",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Useful in severe asthma."
     },
@@ -7310,7 +7310,7 @@
      "canonicalAnswer": "Analgesia",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Potent analgesic via NMDA receptor antagonism."
     },
@@ -7321,7 +7321,7 @@
       "Sialorrhoea"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Antisialagogue such as glycopyrronium may be given."
     },
@@ -7332,7 +7332,7 @@
       "Catalepsy"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Eyes open, nystagmus, with a trance-like state."
     },
@@ -7340,7 +7340,7 @@
      "canonicalAnswer": "Nystagmus",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Common during ketamine anaesthesia."
     },
@@ -7351,7 +7351,7 @@
       "Maintained airway reflexes"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Relative preservation makes it valuable in low-resource and field settings."
     },
@@ -7361,7 +7361,7 @@
       "Raised IOP"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Traditionally avoided in open eye injury."
     },
@@ -7369,7 +7369,7 @@
      "canonicalAnswer": "Laryngospasm",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Especially in children with upper respiratory infection or excess secretions."
     },
@@ -7379,7 +7379,7 @@
       "Raised ICP"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Historically a contraindication; recent evidence suggests little harm with controlled ventilation."
     },
@@ -7390,7 +7390,7 @@
       "Esketamine"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Rapid antidepressant effects led to intranasal esketamine for resistant depression."
     },
@@ -7471,7 +7471,7 @@
       "Fits"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Generalised tonic-clonic seizures from CNS toxicity."
     },
@@ -7483,7 +7483,7 @@
       "Circumoral tingling"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "An early warning symptom."
     },
@@ -7491,7 +7491,7 @@
      "canonicalAnswer": "Tinnitus",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "An early CNS symptom."
     },
@@ -7499,7 +7499,7 @@
      "canonicalAnswer": "Metallic taste",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Early prodromal symptom."
     },
@@ -7509,7 +7509,7 @@
       "Dizziness"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Early CNS excitation."
     },
@@ -7519,7 +7519,7 @@
       "Cardiovascular collapse"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Ventricular fibrillation or asystole, especially with bupivacaine."
     },
@@ -7531,7 +7531,7 @@
       "Ventricular fibrillation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sodium channel blockade in the myocardium."
     },
@@ -7542,7 +7542,7 @@
       "Conduction block"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Conduction slowing with widening QRS."
     },
@@ -7550,7 +7550,7 @@
      "canonicalAnswer": "Hypotension",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "From myocardial depression and vasodilatation."
     },
@@ -7561,7 +7561,7 @@
       "Restlessness"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "CNS excitation before depression."
     },
@@ -7571,7 +7571,7 @@
       "Tremor"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Precedes generalised convulsions."
     },
@@ -7582,7 +7582,7 @@
       "Diplopia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Part of the CNS prodrome."
     },
@@ -7593,7 +7593,7 @@
       "Drowsiness"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "CNS depression follows excitation."
     },
@@ -7603,7 +7603,7 @@
       "QRS widening"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Sodium channel blockade on ECG; treated with lipid emulsion."
     },
@@ -7665,7 +7665,7 @@
       "Diprivan"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Most widely used; causes hypotension and pain on injection."
     },
@@ -7673,7 +7673,7 @@
      "canonicalAnswer": "Ketamine",
      "aliases": [],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Maintains blood pressure and airway reflexes; useful in shock and low-resource settings."
     },
@@ -7685,7 +7685,7 @@
       "Pentothal"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Barbiturate used in rapid sequence induction; contraindicated in porphyria."
     },
@@ -7693,7 +7693,7 @@
      "canonicalAnswer": "Etomidate",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Cardiovascularly stable but suppresses adrenal steroidogenesis."
     },
@@ -7703,7 +7703,7 @@
       "Benzodiazepine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Slower onset; used for co-induction or sedation."
     },
@@ -7714,7 +7714,7 @@
       "Brevital"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Short-acting barbiturate formerly preferred for electroconvulsive therapy."
     },
@@ -7724,7 +7724,7 @@
       "Precedex"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Alpha-2 agonist used for sedation; can induce in high doses but not a standard induction agent."
     },
@@ -7732,7 +7732,7 @@
      "canonicalAnswer": "Remimazolam",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Ultra-short-acting ester benzodiazepine metabolised by tissue esterases."
     },
@@ -7811,7 +7811,7 @@
       "Lack of consent"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "An absolute contraindication."
     },
@@ -7823,7 +7823,7 @@
       "Low platelets"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Risk of spinal or epidural haematoma."
     },
@@ -7834,7 +7834,7 @@
       "Skin infection over puncture site"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Risk of epidural abscess or meningitis."
     },
@@ -7847,7 +7847,7 @@
       "Enoxaparin"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Follow timing guidelines for stopping drugs before neuraxial block."
     },
@@ -7859,7 +7859,7 @@
       "Haemorrhagic shock"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Sympathetic block may cause profound hypotension."
     },
@@ -7870,7 +7870,7 @@
       "Intracranial mass"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Dural puncture risks coning."
     },
@@ -7883,7 +7883,7 @@
       "Mitral stenosis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Cannot compensate for vasodilatation; relative contraindication."
     },
@@ -7894,7 +7894,7 @@
       "Bacteraemia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Relative; risk of seeding infection into the neuraxis."
     },
@@ -7904,7 +7904,7 @@
       "Local anaesthetic allergy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "True allergy (usually esters) is rare."
     },
@@ -7915,7 +7915,7 @@
       "Demyelinating disease"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Relative; for medicolegal and clinical clarity, document carefully."
     },
@@ -7927,7 +7927,7 @@
       "Spina bifida"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Technically difficult and unpredictable spread."
     },
@@ -7995,7 +7995,7 @@
       "Capnograph"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "A sustained waveform is the gold standard; \"no trace = wrong place\"."
     },
@@ -8006,7 +8006,7 @@
       "Auscultation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Equal breath sounds bilaterally and absent sounds over the epigastrium."
     },
@@ -8017,7 +8017,7 @@
       "Chest expansion"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Symmetrical chest wall movement with ventilation."
     },
@@ -8028,7 +8028,7 @@
       "Direct visualisation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Seeing the tube pass between the cords."
     },
@@ -8038,7 +8038,7 @@
       "CXR"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Confirms depth (tip above carina), not tracheal versus oesophageal placement."
     },
@@ -8048,7 +8048,7 @@
       "Epigastric auscultation"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Gurgling over the stomach suggests oesophageal intubation."
     },
@@ -8059,7 +8059,7 @@
       "Flexible bronchoscopy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Visualising tracheal rings and carina through the tube."
     },
@@ -8069,7 +8069,7 @@
       "Video laryngoscope"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Allows shared visual confirmation of placement."
     },
@@ -8081,7 +8081,7 @@
       "Pedi-Cap"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Colour change indicates CO2; useful where capnography is unavailable."
     },
@@ -8092,7 +8092,7 @@
       "Fogging of tube"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Unreliable, as oesophageal tubes can mist too."
     },
@@ -8104,7 +8104,7 @@
       "Syringe aspiration test"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Bulb or syringe re-expands freely if the tube is in the rigid trachea."
     },
@@ -8115,7 +8115,7 @@
       "Lung sliding"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Visualises tube in trachea or bilateral lung sliding."
     },
@@ -8179,7 +8179,7 @@
       "Empirical antibiotics"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Give within one hour of recognition of septic shock or probable sepsis."
     },
@@ -8189,7 +8189,7 @@
       "Cultures before antibiotics"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Before antibiotics, if this does not delay them."
     },
@@ -8202,7 +8202,7 @@
       "Fluid resuscitation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "30 mL/kg crystalloid for hypotension or lactate 4 mmol/L or above."
     },
@@ -8213,7 +8213,7 @@
       "Lactate"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Remeasure if initial lactate is above 2 mmol/L."
     },
@@ -8224,7 +8224,7 @@
       "Norepinephrine"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "For hypotension during or after fluids to keep MAP at 65 mmHg or more."
     },
@@ -8234,7 +8234,7 @@
       "Supplemental oxygen"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Titrated oxygen to target saturations."
     },
@@ -8245,7 +8245,7 @@
       "Removal of infected device"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Identify and control the source as soon as practical."
     },
@@ -8256,7 +8256,7 @@
       "Hourly urine output"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Target at least 0.5 mL/kg/h."
     },
@@ -8267,7 +8267,7 @@
       "IV hydrocortisone"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Suggested for septic shock with ongoing vasopressor need."
     },
@@ -8278,7 +8278,7 @@
       "CRT"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Suggested adjunct to guide resuscitation."
     },
@@ -8350,7 +8350,7 @@
       "Levophed"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "First-line vasopressor in septic shock."
     },
@@ -8360,7 +8360,7 @@
       "Epinephrine"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Inotrope and vasopressor; first-line in anaphylaxis and cardiac arrest."
     },
@@ -8368,7 +8368,7 @@
      "canonicalAnswer": "Dobutamine",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Beta-1 inotrope for low cardiac output states."
     },
@@ -8376,7 +8376,7 @@
      "canonicalAnswer": "Dopamine",
      "aliases": [],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Dose-dependent effects; associated with more arrhythmias than noradrenaline."
     },
@@ -8387,7 +8387,7 @@
       "ADH"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Added to noradrenaline in refractory septic shock."
     },
@@ -8395,7 +8395,7 @@
      "canonicalAnswer": "Phenylephrine",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Pure alpha-1 agonist; reflex bradycardia."
     },
@@ -8403,7 +8403,7 @@
      "canonicalAnswer": "Metaraminol",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Alpha agonist often given peripherally in theatre and emergency settings."
     },
@@ -8414,7 +8414,7 @@
       "Enoximone"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Phosphodiesterase-3 inhibitor; inodilator."
     },
@@ -8422,7 +8422,7 @@
      "canonicalAnswer": "Ephedrine",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Indirect sympathomimetic for spinal hypotension."
     },
@@ -8430,7 +8430,7 @@
      "canonicalAnswer": "Levosimendan",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Calcium sensitiser and inodilator."
     },
@@ -8438,7 +8438,7 @@
      "canonicalAnswer": "Terlipressin",
      "aliases": [],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Vasopressin analogue used in hepatorenal syndrome and variceal bleeding."
     },
@@ -8448,7 +8448,7 @@
       "Isoproterenol"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Beta agonist for bradycardia or heart block."
     },
@@ -8521,7 +8521,7 @@
       "VAP"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Pneumonia more than 48 hours after intubation."
     },
@@ -8531,7 +8531,7 @@
       "Barotrauma"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "High airway pressures rupture alveoli."
     },
@@ -8542,7 +8542,7 @@
       "Haemodynamic compromise"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Positive intrathoracic pressure reduces preload."
     },
@@ -8555,7 +8555,7 @@
       "Biotrauma"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Overdistension and cyclic collapse injure the lung."
     },
@@ -8566,7 +8566,7 @@
       "Laryngeal injury"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "From prolonged intubation or cuff pressure."
     },
@@ -8578,7 +8578,7 @@
       "Breath stacking"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Incomplete exhalation, especially in obstructive disease."
     },
@@ -8588,7 +8588,7 @@
       "Hyperoxia"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Prolonged high FiO2 causes lung injury and absorption atelectasis."
     },
@@ -8599,7 +8599,7 @@
       "Diaphragm atrophy"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Diaphragm atrophy with controlled modes."
     },
@@ -8610,7 +8610,7 @@
       "Fighting the ventilator"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Mismatch between patient effort and ventilator delivery."
     },
@@ -8621,7 +8621,7 @@
       "Stress ulcer"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Mechanical ventilation over 48 hours is a risk factor."
     },
@@ -8632,7 +8632,7 @@
       "Critical illness myopathy"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Prolonged ventilation, sepsis and steroids are risk factors."
     },
@@ -8642,7 +8642,7 @@
       "Nosocomial sinusitis"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "With nasotracheal or nasogastric tubes."
     },
@@ -8653,7 +8653,7 @@
       "VTE"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Immobility in ventilated patients."
     },
@@ -8730,7 +8730,7 @@
       "ARDSNet ventilation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "6 mL/kg predicted body weight reduced mortality in the ARDSNet trial."
     },
@@ -8741,7 +8741,7 @@
       "Prone ventilation"
      ],
      "tier": "Student",
-     "points": 10,
+     "points": 30,
      "darkHorse": false,
      "explanation": "Over 12-16 hours a day in severe ARDS improved survival (PROSEVA)."
     },
@@ -8752,7 +8752,7 @@
       "Positive end-expiratory pressure"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Higher PEEP for moderate-severe ARDS keeps alveoli open."
     },
@@ -8763,7 +8763,7 @@
       "Limit plateau pressure"
      ],
      "tier": "Foundation",
-     "points": 25,
+     "points": 45,
      "darkHorse": false,
      "explanation": "Keep plateau pressure 30 cmH2O or less."
     },
@@ -8775,7 +8775,7 @@
       "Diuresis"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "More ventilator-free days (FACTT trial)."
     },
@@ -8783,7 +8783,7 @@
      "canonicalAnswer": "Permissive hypercapnia",
      "aliases": [],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Tolerating raised CO2 to avoid injurious ventilation."
     },
@@ -8795,7 +8795,7 @@
       "Venovenous ECMO"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "For refractory hypoxaemia in specialist centres."
     },
@@ -8805,7 +8805,7 @@
       "Driving pressure"
      ],
      "tier": "Registrar",
-     "points": 50,
+     "points": 60,
      "darkHorse": false,
      "explanation": "Lower driving pressure (plateau minus PEEP) associated with survival."
     },
@@ -8816,7 +8816,7 @@
       "Neuromuscular blocking agents"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Short-course paralysis for severe ARDS with asynchrony; mortality benefit unconfirmed in ROSE."
     },
@@ -8827,7 +8827,7 @@
       "Methylprednisolone"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Supported in some guidelines and for COVID-19 ARDS."
     },
@@ -8837,7 +8837,7 @@
       "Lung recruitment"
      ],
      "tier": "Consultant",
-     "points": 75,
+     "points": 80,
      "darkHorse": false,
      "explanation": "Brief high pressures to open alveoli; prolonged manoeuvres were harmful in ART trial."
     },

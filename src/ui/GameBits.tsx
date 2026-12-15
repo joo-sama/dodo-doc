@@ -8,8 +8,8 @@ import type { GameState, QuestionRun } from '../engine/game.ts';
 import type { Question, Tier } from '../engine/types.ts';
 import { AnimalArt, Seed } from './Animals.tsx';
 
-/** Piecewise scale: birds evenly spaced, the Black Swan (380+) at the far right end. */
-const STOPS: [number, number][] = [[0, 0], [20, 8], [70, 31], [140, 54], [240, 77], [380, 100], [700, 100]];
+/** Piecewise scale: birds evenly spaced, the Black Swan (480+) at the far right end. */
+const STOPS: [number, number][] = [[0, 0], [30, 8], [120, 31], [210, 54], [330, 77], [480, 100], [700, 100]];
 export function trackPos(score: number): number {
   const s = Math.max(0, Math.min(700, score));
   for (let i = 1; i < STOPS.length; i++) {

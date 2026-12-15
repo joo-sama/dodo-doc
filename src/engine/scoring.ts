@@ -18,13 +18,13 @@ export interface AnimalInfo {
   message: string;
 }
 
-/** Thresholds on the 700-point scale, from lowest. Below 20 seeds there is no bird. */
+/** Thresholds on the 700-point scale, from lowest. Below 30 seeds there is no bird. */
 export const ANIMALS: AnimalInfo[] = [
-  { id: 'chicken', name: 'Chicken', min: 20, max: 69, message: 'Everyone starts in the coop. Good honest scratching around.' },
-  { id: 'duck', name: 'Duck', min: 70, max: 139, message: 'Calm on the surface, paddling hard underneath. Solid work.' },
-  { id: 'goose', name: 'Goose', min: 140, max: 239, message: 'Loud, confident and hard to argue with. A strong showing.' },
-  { id: 'swan', name: 'Swan', min: 240, max: 379, message: 'Graceful and powerful. A seriously impressive day.' },
-  { id: 'blackswan', name: 'Black Swan', min: 380, max: 700, message: 'Rare and unexpected. Almost nobody gets here. An exceptional day.' },
+  { id: 'chicken', name: 'Chicken', min: 30, max: 119, message: 'Everyone starts in the coop. Good honest scratching around.' },
+  { id: 'duck', name: 'Duck', min: 120, max: 209, message: 'Calm on the surface, paddling hard underneath. Solid work.' },
+  { id: 'goose', name: 'Goose', min: 210, max: 329, message: 'Loud, confident and hard to argue with. A strong showing.' },
+  { id: 'swan', name: 'Swan', min: 330, max: 479, message: 'Graceful and powerful. A seriously impressive day.' },
+  { id: 'blackswan', name: 'Black Swan', min: 480, max: 700, message: 'Rare and unexpected. Almost nobody gets here. An exceptional day.' },
 ];
 
 /** Legacy info record for answers marked darkHorse in the data (no longer shown to players). */
@@ -36,8 +36,8 @@ export const DARK_HORSE: AnimalInfo = {
   message: 'You found an answer almost nobody thinks of.',
 };
 
-/** Shown when the score stays under the first bird (20 seeds). */
-export const EGG = { name: 'No bird', message: 'Reach 20 seeds for a chicken.' };
+/** Shown when the score stays under the first bird (30 seeds). */
+export const EGG = { name: 'No bird', message: 'Reach 30 seeds for a chicken.' };
 
 export function pointsForTier(tier: Tier): number {
   return TIER_POINTS[tier];

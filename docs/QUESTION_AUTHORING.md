@@ -80,7 +80,7 @@ A plain array of questions is also accepted.
 | `subspecialty` | Free text, for example Cardiology, Neonatology, Parasitology, Gross Anatomy |
 | `questionType` | Aetiology, Clinical features, Complications, Associations, Pharmacology, Anatomy, Investigations, Clinical scenario, Management, Classification, Mechanism, Other |
 | `difficulty` | Basic, Intermediate, Advanced |
-| `tier` / `points` | Student 10, Foundation 25, Registrar 50, Consultant 75, Professor 100. Points must match the tier. |
+| `tier` / `points` | Student 30, Foundation 45, Registrar 60, Consultant 80, Professor 100. Points must match the tier. |
 | `reviewStatus` | Unreviewed, Needs correction, Reviewed, Disabled |
 | `id` | 2–8 capital letters or digits, a hyphen, then a number, for example `PAED-0042`. It must be unique across the whole bank. |
 

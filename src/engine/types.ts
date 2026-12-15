@@ -17,10 +17,10 @@ export const TIER_LABELS: Record<Tier, string> = {
 };
 
 export const TIER_POINTS: Record<Tier, number> = {
-  Student: 10,
-  Foundation: 25,
-  Registrar: 50,
-  Consultant: 75,
+  Student: 30,
+  Foundation: 45,
+  Registrar: 60,
+  Consultant: 80,
   Professor: 100,
 };
 
