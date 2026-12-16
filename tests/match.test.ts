@@ -149,5 +149,15 @@ describe('how players phrase answers', () => {
   });
   it('does not accept a loose leftover word', () => {
     expect(hit('Ruptured liver')).not.toBe('Liver failure');
+    expect(hit('Liver')).toBe('vague');
+    expect(hit('Liver disease')).toBe('Liver failure');
+  });
+  it('spells out shorthand, but only to answers on the list', () => {
+    expect(hit('PUD')).toBe('Stomach ulcer');
+    expect(hit('Bleeding PUD')).toBe('Stomach ulcer');
+    expect(hit('RTA')).toBe('unrecognized');
+  });
+  it('copes with words that look like built-in names', () => {
+    for (const w of ['constructor', 'toString', '__proto__', 'hasOwnProperty']) expect(() => matchAnswer(w, BLEED)).not.toThrow();
   });
 });

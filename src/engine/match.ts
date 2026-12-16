@@ -10,6 +10,7 @@
  *  6. Unrecognised-answer handling (distinct from known-incorrect)
  */
 import type { Question, IncorrectAnswer } from './types.ts';
+import { SHORTHAND } from './shorthand.ts';
 import { clean, compactKey, contentTokens, normalize, sortedKey } from './normalize.ts';
 import { osaDistance } from './distance.ts';
 
@@ -239,7 +240,8 @@ export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): Matc
     let suggestion: MatchResult | null = null;
     for (const v of phrasingVariants(raw)) {
       const r = matchSingle(v, q, lexicon);
-      if (r.kind === 'accepted' && (r.via === 'exact' || r.via === 'alias')) return { ...r, via: 'variant' };
+      // A listed term, or a close variant of one when the rewrite still has 2+ words; never a single leftover word.
+      if (r.kind === 'accepted' && (r.via === 'exact' || r.via === 'alias' || (r.via === 'variant' && contentTokens(v).length >= 2))) return { ...r, via: 'variant' };
       if (r.kind === 'ambiguous' && !suggestion) suggestion = r;
     }
     if (suggestion) return suggestion;
@@ -247,6 +249,8 @@ export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): Matc
   return whole;
 }
 
+/** Organ and tissue words that need more than "disease" or "infection" added to be an answer. */
+const BODY_WORDS = new Set(['liver', 'kidney', 'heart', 'lung', 'brain', 'bowel', 'skin', 'eye', 'bone', 'blood', 'thyroid', 'stomach', 'gut', 'joint', 'muscle', 'nerve', 'ear', 'breast', 'prostate', 'bladder', 'pancrea', 'pancreas', 'spleen', 'adrenal', 'pituitary', 'ovary', 'ovarian', 'uterus', 'uterine', 'gum', 'tooth', 'dental', 'renal', 'hepatic', 'cardiac', 'pulmonary', 'gastric', 'neurological', 'psychiatric', 'mental', 'chest', 'head', 'back', 'foot', 'leg', 'arm', 'hand']);
 const TOO_GENERAL = 'Too general. Can you be more specific?';
 /** Words that describe severity or a complication but don't change what the answer is. */
 const QUALIFIERS = /\b(?:ruptured|rupture of(?: the)?|bleeding|massive|severe|major|significant|perforated|untreated|uncontrolled|complicated|recurrent)\b/gi;
@@ -256,17 +260,27 @@ const ORGAN_SYNONYMS: [string, string][] = [
   ['pulmonary', 'lung'], ['intestinal', 'bowel'], ['ocular', 'eye'], ['cutaneous', 'skin'],
 ];
 
-/** Other ways of reading the same input: qualifiers dropped, organ words swapped. */
+/** Other ways of reading the same input: qualifiers dropped, shorthand spelled out, organ words swapped. */
 export function phrasingVariants(raw: string): string[] {
   const out = new Set<string>();
   const stripped = raw.replace(QUALIFIERS, ' ').replace(/\s+/g, ' ').trim();
   const bases = stripped && stripped.toLowerCase() !== raw.toLowerCase() && clean(stripped) ? [raw, stripped] : [raw];
-  if (bases.length > 1) out.add(stripped);
+  const forms = new Set<string>(bases);
   for (const base of bases) {
+    const words = base.split(/\s+/);
+    words.forEach((w, i) => {
+      const k = w.toLowerCase().replace(/[^a-z0-9]/g, '');
+      for (const meaning of Object.prototype.hasOwnProperty.call(SHORTHAND, k) ? SHORTHAND[k] : []) {
+        forms.add([...words.slice(0, i), meaning, ...words.slice(i + 1)].join(' '));
+      }
+    });
+  }
+  for (const form of forms) {
+    out.add(form);
     for (const [a, b] of ORGAN_SYNONYMS) {
       for (const [from, to] of [[a, b], [b, a]]) {
         const re = new RegExp(`\\b${from}\\b`, 'gi');
-        if (re.test(base)) out.add(base.replace(re, to));
+        if (re.test(form)) out.add(form.replace(re, to));
       }
     }
   }
@@ -302,7 +316,8 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
   if (variantIdx.length === 1) return { kind: 'accepted', answerIndex: variantIdx[0], via: 'variant', matchedTerm: variant[0].term };
 
   // "Graves" for "Graves disease": only when the input itself omits the generic word.
-  if (lKey === key) {
+  // A bare organ word ("Liver") is too general to stand for "Liver disease".
+  if (lKey === key && !BODY_WORDS.has(lKey)) {
     const loose = entries.filter((e) => e.loose === lKey && e.key !== e.loose);
     const looseIdx = uniq(loose.map((e) => e.answerIndex));
     if (looseIdx.length === 1 && !(lexicon && lexicon.keys.has(key))) {
