@@ -19766,7 +19766,9 @@
      "aliases": [
       "Striae",
       "Purple stretch marks",
-      "Stretch marks"
+      "Stretch marks",
+      "Abdominal striae",
+      "Abdominal stretch marks"
      ],
      "tier": "Foundation",
      "points": 45,
@@ -31841,7 +31843,9 @@
     },
     {
      "canonicalAnswer": "Tumour lysis syndrome",
-     "aliases": [],
+     "aliases": [
+      "TLS"
+     ],
      "tier": "Foundation",
      "points": 45,
      "darkHorse": false

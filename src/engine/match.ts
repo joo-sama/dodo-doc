@@ -234,7 +234,44 @@ export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): Matc
       }
     }
   }
+  // Nothing found: retry the way players often phrase things ("Ruptured ectopic", "Gastric ulcer" for "Stomach ulcer").
+  if (whole.kind === 'unrecognized' || (whole.kind === 'vague' && whole.message === TOO_GENERAL)) {
+    let suggestion: MatchResult | null = null;
+    for (const v of phrasingVariants(raw)) {
+      const r = matchSingle(v, q, lexicon);
+      if (r.kind === 'accepted' && (r.via === 'exact' || r.via === 'alias')) return { ...r, via: 'variant' };
+      if (r.kind === 'ambiguous' && !suggestion) suggestion = r;
+    }
+    if (suggestion) return suggestion;
+  }
   return whole;
+}
+
+const TOO_GENERAL = 'Too general. Can you be more specific?';
+/** Words that describe severity or a complication but don't change what the answer is. */
+const QUALIFIERS = /\b(?:ruptured|rupture of(?: the)?|bleeding|massive|severe|major|significant|perforated|untreated|uncontrolled|complicated|recurrent)\b/gi;
+/** Everyday and Latin-root words for the same organ. */
+const ORGAN_SYNONYMS: [string, string][] = [
+  ['gastric', 'stomach'], ['renal', 'kidney'], ['hepatic', 'liver'], ['cardiac', 'heart'], ['cerebral', 'brain'],
+  ['pulmonary', 'lung'], ['intestinal', 'bowel'], ['ocular', 'eye'], ['cutaneous', 'skin'],
+];
+
+/** Other ways of reading the same input: qualifiers dropped, organ words swapped. */
+export function phrasingVariants(raw: string): string[] {
+  const out = new Set<string>();
+  const stripped = raw.replace(QUALIFIERS, ' ').replace(/\s+/g, ' ').trim();
+  const bases = stripped && stripped.toLowerCase() !== raw.toLowerCase() && clean(stripped) ? [raw, stripped] : [raw];
+  if (bases.length > 1) out.add(stripped);
+  for (const base of bases) {
+    for (const [a, b] of ORGAN_SYNONYMS) {
+      for (const [from, to] of [[a, b], [b, a]]) {
+        const re = new RegExp(`\\b${from}\\b`, 'gi');
+        if (re.test(base)) out.add(base.replace(re, to));
+      }
+    }
+  }
+  out.delete(raw);
+  return [...out];
 }
 
 function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
@@ -328,7 +365,7 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
       const close = partial.filter((e) => e.tokens.length - toks.length === 1 && e.tokens[e.tokens.length - 1] === toks[toks.length - 1]);
       const closeIdx = uniq(close.map((e) => e.answerIndex));
       if (closeIdx.length === idx.length && closeIdx.length <= 3 && (closeIdx.length >= 2 || toks.length >= 2)) return ambiguous(closeIdx, q);
-      return { kind: 'vague', message: 'Too general. Can you be more specific?' };
+      return { kind: 'vague', message: TOO_GENERAL };
     }
   }
 

@@ -60192,6 +60192,167 @@
           "tier": "Registrar",
           "points": 60,
           "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Anatomical dead space",
+          "aliases": [
+            "Dead space",
+            "Respiratory dead space"
+          ],
+          "tier": "Foundation",
+          "points": 45,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Vaginal fornix",
+          "aliases": [
+            "Posterior fornix",
+            "Anterior fornix",
+            "Lateral fornix",
+            "Posterior vaginal fornix"
+          ],
+          "tier": "Registrar",
+          "points": 60,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Sternocostal triangle",
+          "aliases": [
+            "Space of Morgagni",
+            "Morgagni space",
+            "Larrey space",
+            "Larrey's space"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intercostal space",
+          "aliases": [],
+          "tier": "Student",
+          "points": 30,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Uterine cavity",
+          "aliases": [
+            "Endometrial cavity"
+          ],
+          "tier": "Foundation",
+          "points": 45,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Interstitial space",
+          "aliases": [
+            "Interstitium"
+          ],
+          "tier": "Foundation",
+          "points": 45,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Synaptic cleft",
+          "aliases": [
+            "Synaptic space"
+          ],
+          "tier": "Foundation",
+          "points": 45,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Web space",
+          "aliases": [
+            "Interdigital web space",
+            "First web space"
+          ],
+          "tier": "Registrar",
+          "points": 60,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Hypothenar space",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 80,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Traube's space",
+          "aliases": [
+            "Traube space",
+            "Traube's semilunar space"
+          ],
+          "tier": "Consultant",
+          "points": 80,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Intervertebral disc space",
+          "aliases": [
+            "Disc space",
+            "Intervertebral space"
+          ],
+          "tier": "Registrar",
+          "points": 60,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Retrosternal space",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 60,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Retrocardiac space",
+          "aliases": [],
+          "tier": "Registrar",
+          "points": 60,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Suprahyoid space",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 80,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Infrahyoid space",
+          "aliases": [],
+          "tier": "Consultant",
+          "points": 80,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Space of Mall",
+          "aliases": [
+            "Periportal space"
+          ],
+          "tier": "Professor",
+          "points": 100,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Gingival sulcus",
+          "aliases": [
+            "Gingival crevice"
+          ],
+          "tier": "Consultant",
+          "points": 80,
+          "darkHorse": false
+        },
+        {
+          "canonicalAnswer": "Alveolar space",
+          "aliases": [
+            "Alveoli",
+            "Alveolus"
+          ],
+          "tier": "Foundation",
+          "points": 45,
+          "darkHorse": false
         }
       ],
       "incorrectAnswers": [

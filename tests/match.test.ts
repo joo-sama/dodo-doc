@@ -123,3 +123,31 @@ describe('hyphenated short words', () => {
     expect(matchAnswer('x ray', Q).kind).toBe('accepted');
   });
 });
+
+describe('how players phrase answers', () => {
+  const BLEED = {
+    ...HTN,
+    id: 'TEST-BLEED',
+    question: 'Name a cause of serious bleeding',
+    answers: [
+      { canonicalAnswer: 'Stomach ulcer', aliases: ['Peptic ulcer'], tier: 'Student' as const, points: 30, darkHorse: false },
+      { canonicalAnswer: 'Postpartum haemorrhage', aliases: ['PPH'], tier: 'Student' as const, points: 30, darkHorse: false },
+      { canonicalAnswer: 'Liver failure', aliases: ['Liver disease'], tier: 'Foundation' as const, points: 45, darkHorse: false },
+    ],
+    incorrectAnswers: [],
+    vagueAnswers: [],
+  };
+  const hit = (s: string) => { const r = matchAnswer(s, BLEED); return r.kind === 'accepted' ? BLEED.answers[r.answerIndex].canonicalAnswer : r.kind; };
+  it('drops severity words like ruptured, bleeding or massive', () => {
+    expect(hit('Massive PPH')).toBe('Postpartum haemorrhage');
+    expect(hit('Bleeding peptic ulcer')).toBe('Stomach ulcer');
+  });
+  it('swaps organ words like gastric and stomach', () => {
+    expect(hit('Gastric ulcer')).toBe('Stomach ulcer');
+    expect(hit('Ruptured gastric ulcer')).toBe('Stomach ulcer');
+    expect(hit('Hepatic failure')).toBe('Liver failure');
+  });
+  it('does not accept a loose leftover word', () => {
+    expect(hit('Ruptured liver')).not.toBe('Liver failure');
+  });
+});

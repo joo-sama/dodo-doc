@@ -33489,7 +33489,10 @@
     },
     {
      "canonicalAnswer": "Metoclopramide",
-     "aliases": [],
+     "aliases": [
+      "Plasil",
+      "Maxolon"
+     ],
      "tier": "Registrar",
      "points": 60,
      "darkHorse": false
@@ -34768,6 +34771,13 @@
      "aliases": [
       "Magnesium"
      ],
+     "tier": "Registrar",
+     "points": 60,
+     "darkHorse": false
+    },
+    {
+     "canonicalAnswer": "Warfarin",
+     "aliases": [],
      "tier": "Registrar",
      "points": 60,
      "darkHorse": false
