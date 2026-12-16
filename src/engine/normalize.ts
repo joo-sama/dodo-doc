@@ -40,6 +40,8 @@ function canonSpelling(word: string): string {
 /** Very light plural / possessive stemming (symmetric, so it only needs consistency). */
 function stem(word: string): string {
   if (/^\d/.test(word)) return word;
+  // "headache" and "headaches" both become "headach" (the -ches rule below drops "es").
+  if (word.length > 4 && word.endsWith('che')) return word.slice(0, -1);
   if (word.length > 4 && word.endsWith('ies')) return word.slice(0, -3) + 'y';
   if (word.length > 4 && /(sses|xes|ches|shes)$/.test(word)) return word.slice(0, -2);
   if (word.length > 3 && word.endsWith('s') && !/(ss|us|is|as|ys)$/.test(word)) return word.slice(0, -1);
