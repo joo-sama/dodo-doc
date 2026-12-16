@@ -157,6 +157,19 @@ describe('how players phrase answers', () => {
     expect(hit('Bleeding PUD')).toBe('Stomach ulcer');
     expect(hit('RTA')).toBe('unrecognized');
   });
+  it('accepts the distinctive part of one answer, asks when two fit', () => {
+    const Q = { ...BLEED, answers: [
+      ...BLEED.answers,
+      { canonicalAnswer: 'Graves disease', aliases: [], tier: 'Student' as const, points: 30, darkHorse: false },
+      { canonicalAnswer: 'Acute pancreatitis', aliases: [], tier: 'Student' as const, points: 30, darkHorse: false },
+      { canonicalAnswer: 'Chronic pancreatitis', aliases: [], tier: 'Student' as const, points: 30, darkHorse: false },
+      { canonicalAnswer: 'Ruptured liver cancer', aliases: [], tier: 'Student' as const, points: 30, darkHorse: false },
+    ] };
+    const r = (s: string) => matchAnswer(s, Q);
+    expect(r('Graves')).toMatchObject({ kind: 'accepted', answerIndex: 3 });
+    expect(r('Pancreatitis').kind).toBe('ambiguous');
+    expect(r('Ruptured liver').kind).not.toBe('accepted');
+  });
   it('copes with words that look like built-in names', () => {
     for (const w of ['constructor', 'toString', '__proto__', 'hasOwnProperty']) expect(() => matchAnswer(w, BLEED)).not.toThrow();
   });

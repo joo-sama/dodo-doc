@@ -57,6 +57,9 @@ const CONTRAST_PAIRS: [string, string][] = [
   ['third', 'fourth'],
   ['fourth', 'fifth'],
   ['hyper', 'hyp'],
+  ['infrequent', 'frequent'],
+  ['unruptured', 'ruptured'],
+  ['carcinoma', 'sarcoma'],
   ['inter', 'intra'],
   ['ante', 'anti'],
   ['pre', 'post'],
@@ -207,6 +210,7 @@ export function contrastConflict(a: string, b: string): boolean {
 function hasPart(s: string, part: string): boolean {
   // "hyp" should not fire on "hyper"/"hypo" words, it is for "hypertension" vs "hypotension" style roots.
   if (part === 'hyp') return /\bhyp(?!er|o)/.test(s);
+  if (part === 'frequent' || part === 'ruptured') return new RegExp(`\\b${part}`).test(s);
   return s.includes(part);
 }
 
@@ -251,13 +255,16 @@ export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): Matc
 
 /** Organ and tissue words that need more than "disease" or "infection" added to be an answer. */
 const BODY_WORDS = new Set(['liver', 'kidney', 'heart', 'lung', 'brain', 'bowel', 'skin', 'eye', 'bone', 'blood', 'thyroid', 'stomach', 'gut', 'joint', 'muscle', 'nerve', 'ear', 'breast', 'prostate', 'bladder', 'pancrea', 'pancreas', 'spleen', 'adrenal', 'pituitary', 'ovary', 'ovarian', 'uterus', 'uterine', 'gum', 'tooth', 'dental', 'renal', 'hepatic', 'cardiac', 'pulmonary', 'gastric', 'neurological', 'psychiatric', 'mental', 'chest', 'head', 'back', 'foot', 'leg', 'arm', 'hand']);
+/** Generic words a player may leave off a name ("Typhoid" for Typhoid fever). Spelled as normalised tokens. */
+const FILLER_WORDS = new Set(['disease', 'syndrome', 'disorder', 'tumor', 'tumour', 'cancer', 'carcinoma', 'infection', 'deficiency', 'sex', 'gender', 'fever', 'virus', 'infestation', 'poisoning', 'condition', 'acute', 'chronic']);
+const DESCRIBING_WORDS = new Set(['ruptured', 'rupture', 'bleeding', 'massive', 'severe', 'major', 'significant', 'perforated', 'acute', 'chronic', 'large', 'small', 'left', 'right', 'upper', 'lower', 'primary', 'secondary', 'benign', 'malignant']);
 const TOO_GENERAL = 'Too general. Can you be more specific?';
 /** Words that describe severity or a complication but don't change what the answer is. */
 const QUALIFIERS = /\b(?:ruptured|rupture of(?: the)?|bleeding|massive|severe|major|significant|perforated|untreated|uncontrolled|complicated|recurrent)\b/gi;
 /** Everyday and Latin-root words for the same organ. */
 const ORGAN_SYNONYMS: [string, string][] = [
   ['gastric', 'stomach'], ['renal', 'kidney'], ['hepatic', 'liver'], ['cardiac', 'heart'], ['cerebral', 'brain'],
-  ['pulmonary', 'lung'], ['intestinal', 'bowel'], ['ocular', 'eye'], ['cutaneous', 'skin'],
+  ['pulmonary', 'lung'], ['intestinal', 'bowel'], ['ocular', 'eye'], ['cutaneous', 'skin'], ['carcinoma', 'cancer'],
 ];
 
 /** Other ways of reading the same input: qualifiers dropped, shorthand spelled out, organ words swapped. */
@@ -374,6 +381,16 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
     const partial = entries.filter((e) => e.tokens.length > toks.length && toks.every((t) => e.tokens.includes(t)));
     const idx = uniq(partial.map((e) => e.answerIndex));
     if (idx.length) {
+      // The distinctive part of a single answer ("Graves" for Graves disease, "Wilms" for Wilms tumour):
+      // accept it when the only words left out are generic ones like disease, syndrome or tumour.
+      // If two or three answers fit that way ("Pancreatitis": acute or chronic), ask which one.
+      // The player must have typed something distinctive, not just an organ and a describing word ("Ruptured liver").
+      if (toks.some((t) => !BODY_WORDS.has(t) && !DESCRIBING_WORDS.has(t))) {
+        const named = partial.filter((e) => e.tokens.every((t) => toks.includes(t) || FILLER_WORDS.has(t)));
+        const namedIdx = uniq(named.map((e) => e.answerIndex));
+        if (namedIdx.length === 1) return { kind: 'accepted', answerIndex: namedIdx[0], via: 'variant', matchedTerm: named[0].term };
+        if (namedIdx.length >= 2 && namedIdx.length <= 3) return ambiguous(namedIdx, q);
+      }
       // Only offer "Did you mean…?" when the player typed the main word and just one describing
       // word is missing ("hyperparathyroidism" → primary or secondary, "Kerley lines" → A or B).
       // A loose word ("social" → Social health insurance…) would just hand the answers over.
