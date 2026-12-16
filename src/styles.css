@@ -543,7 +543,7 @@ details.card > summary { cursor: pointer; }
 .review-points { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex: none; }
 .answers-card { padding-top: 0; }
 .answers-head { position: sticky; top: 0; z-index: 3; background: var(--surface); padding: 12px 0 8px; border-radius: 14px 14px 0 0; }
-.answers-toggle { display: inline-flex; align-items: center; gap: 2px; font-size: var(--t-small); font-weight: 600; color: var(--muted); text-decoration: none; }
+.answers-toggle { display: inline-flex; align-items: center; gap: 4px; flex: none; }
 
 .board-rank-blank { visibility: hidden; }
 .board .not-played { font-size: var(--t-small); color: var(--muted); }
