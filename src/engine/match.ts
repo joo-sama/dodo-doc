@@ -59,6 +59,13 @@ const CONTRAST_PAIRS: [string, string][] = [
   ['hyper', 'hyp'],
   ['infrequent', 'frequent'],
   ['unruptured', 'ruptured'],
+  ['triceps', 'biceps'],
+  ['medius', 'maximus'], ['minimus', 'maximus'], ['medius', 'minimus'],
+  ['entropion', 'ectropion'],
+  ['bilaminar', 'trilaminar'],
+  ['stapedius', 'trapezius'],
+  ['near', 'far'], ['short', 'long'],
+  ['sixth', 'seventh'], ['seventh', 'eighth'], ['eighth', 'ninth'], ['ninth', 'tenth'], ['tenth', 'eleventh'], ['eleventh', 'twelfth'], ['tenth', 'twelfth'],
   ['carcinoma', 'sarcoma'],
   ['inter', 'intra'],
   ['ante', 'anti'],
@@ -256,7 +263,7 @@ export function matchAnswer(input: string, q: Question, lexicon?: Lexicon): Matc
 /** Organ and tissue words that need more than "disease" or "infection" added to be an answer. */
 const BODY_WORDS = new Set(['liver', 'kidney', 'heart', 'lung', 'brain', 'bowel', 'skin', 'eye', 'bone', 'blood', 'thyroid', 'stomach', 'gut', 'joint', 'muscle', 'nerve', 'ear', 'breast', 'prostate', 'bladder', 'pancrea', 'pancreas', 'spleen', 'adrenal', 'pituitary', 'ovary', 'ovarian', 'uterus', 'uterine', 'gum', 'tooth', 'dental', 'renal', 'hepatic', 'cardiac', 'pulmonary', 'gastric', 'neurological', 'psychiatric', 'mental', 'chest', 'head', 'back', 'foot', 'leg', 'arm', 'hand']);
 /** Generic words a player may leave off a name ("Typhoid" for Typhoid fever). Spelled as normalised tokens. */
-const FILLER_WORDS = new Set(['disease', 'syndrome', 'disorder', 'tumor', 'tumour', 'cancer', 'carcinoma', 'infection', 'deficiency', 'sex', 'gender', 'fever', 'virus', 'infestation', 'poisoning', 'condition', 'acute', 'chronic']);
+const FILLER_WORDS = new Set(['disease', 'syndrome', 'disorder', 'tumor', 'tumour', 'cancer', 'carcinoma', 'infection', 'deficiency', 'sex', 'gender', 'fever', 'virus', 'infestation', 'poisoning', 'condition', 'acute', 'chronic', 'nerve', 'muscle', 'artery', 'vein', 'test', 'sign', 'reflex', 'chart', 'manoeuvre', 'maneuver', 'gland', 'ligament', 'tendon']);
 const DESCRIBING_WORDS = new Set(['ruptured', 'rupture', 'bleeding', 'massive', 'severe', 'major', 'significant', 'perforated', 'acute', 'chronic', 'large', 'small', 'left', 'right', 'upper', 'lower', 'primary', 'secondary', 'benign', 'malignant']);
 const TOO_GENERAL = 'Too general. Can you be more specific?';
 /** Words that describe severity or a complication but don't change what the answer is. */
