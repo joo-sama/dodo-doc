@@ -265,6 +265,19 @@ const BODY_WORDS = new Set(['liver', 'kidney', 'heart', 'lung', 'brain', 'bowel'
 /** Generic words a player may leave off a name ("Typhoid" for Typhoid fever). Spelled as normalised tokens. */
 const FILLER_WORDS = new Set(['disease', 'syndrome', 'disorder', 'tumor', 'tumour', 'cancer', 'carcinoma', 'infection', 'deficiency', 'sex', 'gender', 'fever', 'virus', 'infestation', 'poisoning', 'condition', 'acute', 'chronic', 'nerve', 'muscle', 'artery', 'vein', 'test', 'sign', 'reflex', 'chart', 'manoeuvre', 'maneuver', 'gland', 'ligament', 'tendon']);
 const DESCRIBING_WORDS = new Set(['ruptured', 'rupture', 'bleeding', 'massive', 'severe', 'major', 'significant', 'perforated', 'acute', 'chronic', 'large', 'small', 'left', 'right', 'upper', 'lower', 'primary', 'secondary', 'benign', 'malignant']);
+/**
+ * When the input and an answer share whole words ("Urine infection" / "Line infection"), only the
+ * other words can carry a typo, so the allowance is set by their length: "urine" vs "line" gets none.
+ * Returns undefined when no word is shared.
+ */
+function sharedWordThreshold(a: string[], b: string[]): number | undefined {
+  const shared = a.filter((t) => b.includes(t));
+  if (!shared.length) return undefined;
+  const restA = a.filter((t) => !shared.includes(t)).join(' ');
+  const restB = b.filter((t) => !shared.includes(t)).join(' ');
+  if (!restA || !restB) return 0;
+  return fuzzyThreshold(Math.max(restA.length, restB.length));
+}
 const TOO_GENERAL = 'Too general. Can you be more specific?';
 /** Words that describe severity or a complication but don't change what the answer is. */
 const QUALIFIERS = /\b(?:ruptured|rupture of(?: the)?|bleeding|massive|severe|major|significant|perforated|untreated|uncontrolled|complicated|recurrent)\b/gi;
@@ -348,7 +361,7 @@ function matchSingle(raw: string, q: Question, lexicon?: Lexicon): MatchResult {
     let bestEntries: Entry[] = [];
     for (const e of entries) {
       if (e.abbreviation) continue;
-      const th = fuzzyThreshold(e.key.length);
+      const th = sharedWordThreshold(toks, e.tokens) ?? fuzzyThreshold(e.key.length);
       if (th === 0) continue;
       if (digits(e.key) !== digits(key)) continue;
       // Short distinguishing tokens ("Kerley B lines", "type A") must match exactly.
